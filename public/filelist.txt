@@ -1,0 +1,6 @@
+file 'temp-intro.wav'
+file 'temp-training.wav'
+file 'temp-definition.wav'
+file 'temp-analogy.wav'
+file 'temp-examples.wav'
+file 'temp-scale.wav'

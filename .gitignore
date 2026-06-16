@@ -1,0 +1,26 @@
+node_modules/
+out/
+dist/
+
+# Audio files
+*.aiff
+*.wav
+*.mp3
+*.m4a
+
+# Video output
+*.mp4
+
+# Images fetched at runtime
+public/images/
+linkedin-images/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temp
+/tmp/

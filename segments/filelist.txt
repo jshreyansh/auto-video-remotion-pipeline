@@ -1,0 +1,8 @@
+file '01-intro.wav'
+file '02-pride.wav'
+file '03-greed.wav'
+file '04-lust.wav'
+file '05-envy.wav'
+file '06-gluttony.wav'
+file '07-wrath.wav'
+file '08-sloth.wav'
