@@ -1,22 +1,32 @@
 #!/bin/bash
 # I-Kul Patient Education Video — Full Pipeline
 # Portrait 1080x1920 | 30fps | ~62s
-# Usage: bash ~/my-video/make_ikul.sh
+# Usage: bash make_ikul.sh
 
 set -e
 
-cd /Users/openclaw/my-video
+# Load .env if present (set -a auto-exports all vars to subshells)
+if [ -f "$(dirname "$0")/.env" ]; then
+  set -a; source "$(dirname "$0")/.env"; set +a
+fi
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+cd "$SCRIPT_DIR"
+
+# Ensure nvm node is on PATH
+export PATH="$HOME/.nvm/versions/node/v22.22.1/bin:$PATH"
+
 echo "🎬  I-Kul Education Video Pipeline"
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 
-# ── Step 1: TTS ───────────────────────────────────────────────────────────────
+# ── Step 1: TTS (per slide) ───────────────────────────────────────────────────
+# Each slide gets its own Cartesia request. Frame count comes from the actual
+# measured audio duration — not word-count estimation. No drift possible.
 echo ""
-echo "1️⃣   Generating narration (Samantha, 175 wpm)..."
-say -v Samantha -r 175 -f ikul-narration.txt -o ikul-narration.aiff
-ffmpeg -y -i ikul-narration.aiff -ar 48000 -ac 2 ikul-narration.wav 2>/dev/null
-DURATION=$(ffprobe -v error -show_entries format=duration \
-  -of default=noprint_wrappers=1:nokey=1 ikul-narration.wav 2>/dev/null)
-echo "    ✓ Audio: ${DURATION}s"
+echo "1️⃣   Generating narration (Cartesia ${CARTESIA_MODEL:-sonic-2}, per slide)..."
+NEW_FRAMES=$(bash tts-slides.sh ikul-narration.txt ikul)
+sed -i '' "s/^const SLIDE_FRAMES = \[.*\];/const SLIDE_FRAMES = $NEW_FRAMES;/" ikul-education.tsx
+echo "    ✓ SLIDE_FRAMES → $NEW_FRAMES"
 
 # ── Step 2: Render video ──────────────────────────────────────────────────────
 echo ""
@@ -37,6 +47,7 @@ echo "3️⃣   Merging audio + video..."
 ffmpeg -y \
   -i out/ikul_video.mp4 \
   -i ikul-narration.wav \
+  -map 0:v -map 1:a \
   -c:v copy \
   -c:a aac \
   -b:a 192k \

@@ -6,7 +6,7 @@ A portrait-mode (1080×1920) video generation pipeline built on [Remotion](https
 
 **Owner:** [@jshreyansh](https://github.com/jshreyansh)  
 **Output format:** 1080×1920 portrait · 30fps · AAC audio  
-**TTS engine:** macOS `say` (Samantha voice, 175 wpm)  
+**TTS engine:** [Cartesia](https://cartesia.ai) `sonic-2` via `cartesia-tts.sh`  
 **Renderer:** Remotion via `npx remotion render`
 
 ---
@@ -67,7 +67,7 @@ npx remotion render pharma-supply-chain-visual.tsx PharmaSupplyChain out/pharma.
 ffmpeg -i out/pharma.mp4 -i narration.wav -c:v copy -c:a aac -shortest out/pharma_final.mp4
 ```
 
-**macOS only** for TTS (`say` command). On Linux/Windows, swap `say` with your TTS tool and output a `.wav` file — the rest of the pipeline is cross-platform.
+**Requires a Cartesia API key** — copy `.env.example` to `.env` and fill in `CARTESIA_API_KEY` and `CARTESIA_VOICE_ID`. The rest of the pipeline is cross-platform (macOS/Linux/Windows).
 
 ---
 
@@ -235,23 +235,20 @@ Count words per slide — you'll need this for frame calculation.
 Save as: <topic>-narration.txt
 ```
 
-### Step 2 — Generate TTS and get duration
+### Step 2 — Generate per-slide TTS and get exact frame counts
 ```bash
-say -v Samantha -r 175 -f <topic>-narration.txt -o <topic>-narration.aiff
-ffmpeg -y -i <topic>-narration.aiff -ar 48000 -ac 2 <topic>-narration.wav 2>/dev/null
-ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <topic>-narration.wav
+# Set credentials once in .env (copy from .env.example)
+NEW_FRAMES=$(bash tts-slides.sh <topic>-narration.txt <topic>)
 ```
 
-### Step 3 — Calculate frame allocation
-```python
-word_counts = [...]           # count words per slide
-audio_s = <ffprobe output>
-total = int(audio_s * 30)
-fpw = total / sum(word_counts)
-frames = [round(wc * fpw) for wc in word_counts]
-frames[-1] += total - sum(frames)  # fix rounding
-print(frames)
+`tts-slides.sh` generates one Cartesia WAV per slide, measures each with `ffprobe`, concatenates into `<topic>-narration.wav`, and prints the exact `SLIDE_FRAMES` array.
+
+### Step 3 — Patch the TSX
+```bash
+sed -i '' "s/^const SLIDE_FRAMES = \[.*\];/const SLIDE_FRAMES = $NEW_FRAMES;/" <topic>.tsx
 ```
+
+**Never hardcode `SLIDE_FRAMES` and never use word-count estimation.** Words like "Phenylephrine" take 3× longer to say than "in" — word-count estimation drifts across slides and the error accumulates. Per-slide audio measurement is the only way to guarantee frame-perfect sync.
 
 ### Step 4 — Write the TSX
 Copy the structure from `ikul-education.tsx` (cleanest, most recent example):
@@ -321,7 +318,7 @@ External CLI tools required (must be on PATH):
 
 1. **Portrait always:** `width={1080} height={1920}` — never landscape
 2. **Word-count sync:** Frame allocation must match narration word count — visuals stay in sync
-3. **TTS settings:** `say -v Samantha -r 175` — consistent voice and pace
+3. **TTS settings:** Cartesia `sonic-2` via `cartesia-tts.sh` — set `CARTESIA_API_KEY` + `CARTESIA_VOICE_ID` in `.env`
 4. **No letterboxing:** Images use `objectFit: "cover"`
 5. **Subtitle text = TTS text:** Subtitles in `SUBTITLES[]` must exactly match narration
 6. **Output goes to `out/`:** Never committed (gitignored)

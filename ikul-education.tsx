@@ -16,7 +16,7 @@ import {
 // ─── TIMING ───────────────────────────────────────────────────────────────────
 // Word counts: 18, 18, 15, 17, 17, 18, 18, 19, 19, 18 = 177 words @ 175wpm
 // Audio ~60.7s = 1820 frames total
-const SLIDE_FRAMES = [185, 185, 154, 175, 175, 185, 185, 195, 195, 186];
+const SLIDE_FRAMES = [177, 219, 192, 215, 183, 201, 176, 176, 183, 199];
 const TOTAL_FRAMES = SLIDE_FRAMES.reduce((a, b) => a + b, 0);
 const SLIDE_COUNT = SLIDE_FRAMES.length;
 const FPS = 30;
