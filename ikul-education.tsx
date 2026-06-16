@@ -11,12 +11,15 @@ import {
   useCurrentFrame,
   useVideoConfig,
   interpolate,
+  Img,
+  staticFile,
 } from "remotion";
 
 // ─── TIMING ───────────────────────────────────────────────────────────────────
-// Word counts: 18, 18, 15, 17, 17, 18, 18, 19, 19, 18 = 177 words @ 175wpm
-// Audio ~60.7s = 1820 frames total
-const SLIDE_FRAMES = [177, 219, 192, 215, 183, 201, 176, 176, 183, 199];
+const SLIDE_FRAMES = [191, 203, 205, 281, 203, 208, 185, 181, 195, 196];
+
+// ─── ASSETS — auto-patched by make_ikul.sh, do not edit manually ──────────────
+const ASSET_PATHS: string[] = ["generated/ikul-00.png", "generated/ikul-01.png", "generated/ikul-02.png", "generated/ikul-03.png", "generated/ikul-04.png", "generated/ikul-05.png", "generated/ikul-06.png", "generated/ikul-07.png", "generated/ikul-08.png", "generated/ikul-09.png"];
 const TOTAL_FRAMES = SLIDE_FRAMES.reduce((a, b) => a + b, 0);
 const SLIDE_COUNT = SLIDE_FRAMES.length;
 const FPS = 30;
@@ -1141,6 +1144,30 @@ const IkulVideo: React.FC = () => {
           pointerEvents: "none",
         }}
       />
+
+      {/* Gemini-generated image — full bleed background, fades in per slide */}
+      {ASSET_PATHS[slide] && (
+        <div style={{ position: "absolute", inset: 0, zIndex: 5 }}>
+          <Img
+            src={staticFile(ASSET_PATHS[slide])}
+            style={{
+              width: "100%",
+              height: "100%",
+              objectFit: "cover",
+              opacity: interpolate(sf, [0, 22], [0, 0.52], clamp),
+            }}
+          />
+          {/* Vignette keeps title/cards legible over the image */}
+          <div
+            style={{
+              position: "absolute",
+              inset: 0,
+              background:
+                "radial-gradient(ellipse at 50% 38%, rgba(5,10,26,0.22) 0%, rgba(5,10,26,0.82) 100%)",
+            }}
+          />
+        </div>
+      )}
 
       {/* Subtle grid */}
       <div

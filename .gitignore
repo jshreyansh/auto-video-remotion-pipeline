@@ -15,6 +15,9 @@ dist/
 public/images/
 linkedin-images/
 
+# Gemini-generated assets (regenerated each run by make_*.sh)
+public/generated/
+
 # macOS
 .DS_Store
 

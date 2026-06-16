@@ -28,9 +28,25 @@ NEW_FRAMES=$(bash tts-slides.sh ikul-narration.txt ikul)
 sed -i '' "s/^const SLIDE_FRAMES = \[.*\];/const SLIDE_FRAMES = $NEW_FRAMES;/" ikul-education.tsx
 echo "    ✓ SLIDE_FRAMES → $NEW_FRAMES"
 
-# ── Step 2: Render video ──────────────────────────────────────────────────────
+# ── Step 2: Generate slide images (Imagen 3) ─────────────────────────────────
+# One Cartesia call per slide → exact per-slide duration → zero timing drift.
+# Uses ikul-prompts.txt (curated prompts) or falls back to narration text.
 echo ""
-echo "2️⃣   Rendering Remotion composition..."
+echo "2️⃣   Generating slide images (Imagen 3)..."
+export PATH="$HOME/google-cloud-sdk/bin:$PATH"
+NEW_PATHS=$(bash gemini-assets.sh ikul-prompts.txt ikul)
+NEW_PATHS="$NEW_PATHS" python3 -c "
+import re, os
+content = open('ikul-education.tsx').read()
+replacement = 'const ASSET_PATHS: string[] = ' + os.environ['NEW_PATHS'] + ';'
+content = re.sub(r'^const ASSET_PATHS: string\[\] = \[.*?\];', replacement, content, flags=re.MULTILINE)
+open('ikul-education.tsx', 'w').write(content)
+"
+echo "    ✓ ASSET_PATHS → $NEW_PATHS"
+
+# ── Step 3: Render video ──────────────────────────────────────────────────────
+echo ""
+echo "3️⃣   Rendering Remotion composition..."
 mkdir -p out
 npx remotion render ikul-education.tsx IkulEducation out/ikul_video.mp4 \
   --log=error 2>&1 | tail -8
@@ -43,7 +59,7 @@ echo "    ✓ Video rendered"
 
 # ── Step 3: Merge audio ───────────────────────────────────────────────────────
 echo ""
-echo "3️⃣   Merging audio + video..."
+echo "4️⃣   Merging audio + video..."
 ffmpeg -y \
   -i out/ikul_video.mp4 \
   -i ikul-narration.wav \
