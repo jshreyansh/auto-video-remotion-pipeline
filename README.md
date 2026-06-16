@@ -1,0 +1,328 @@
+# Auto Video Remotion Pipeline
+
+> **For AI agents:** This is the complete context you need to generate, render, and extend videos in this repo. Read this fully before touching any file.
+
+A portrait-mode (1080×1920) video generation pipeline built on [Remotion](https://www.remotion.dev/). It converts structured TSX compositions + TTS narration into polished MP4 videos — the kind used for TikTok, Instagram Reels, and LinkedIn short-form content.
+
+**Owner:** [@jshreyansh](https://github.com/jshreyansh)  
+**Output format:** 1080×1920 portrait · 30fps · AAC audio  
+**TTS engine:** macOS `say` (Samantha voice, 175 wpm)  
+**Renderer:** Remotion via `npx remotion render`
+
+---
+
+## How the Pipeline Works
+
+```
+TOPIC / BRIEF
+    ↓
+Narration text  (one paragraph per slide, written by agent)
+    ↓
+TTS audio       (say -v Samantha -r 175 → .aiff → .wav)
+    ↓
+Word-count sync (frame allocation per slide proportional to word count)
+    ↓
+TSX composition (React components with interpolate() animations)
+    ↓
+Remotion render (npx remotion render file.tsx ComponentId out/video.mp4)
+    ↓
+Audio merge     (ffmpeg -i video.mp4 -i narration.wav → final.mp4)
+```
+
+### The Word-Count Sync System (Critical)
+
+Every slide's frame duration is calculated from its word count so the visuals stay in sync with the narration. This is the core timing mechanic — **do not skip it**.
+
+```python
+# Calculate frames per slide
+word_counts = [18, 18, 15, 17, ...]     # count words per slide
+audio_seconds = 62.0                     # get from ffprobe after TTS
+total_frames = int(audio_seconds * 30)   # 30 fps
+
+frames_per_word = total_frames / sum(word_counts)
+slide_frames = [round(wc * frames_per_word) for wc in word_counts]
+
+# Adjust last slide so total matches exactly
+diff = total_frames - sum(slide_frames)
+slide_frames[-1] += diff
+```
+
+Then set `const SLIDE_FRAMES = [185, 185, 154, ...]` at the top of the TSX.
+
+---
+
+## Quick Start
+
+```bash
+# Clone and install
+git clone https://github.com/jshreyansh/auto-video-remotion-pipeline.git
+cd auto-video-remotion-pipeline
+npm install
+
+# Render a pre-built video
+bash make_ikul.sh          # I-Kul pharma education video (~62s)
+
+# Or render any TSX directly
+npx remotion render pharma-supply-chain-visual.tsx PharmaSupplyChain out/pharma.mp4
+ffmpeg -i out/pharma.mp4 -i narration.wav -c:v copy -c:a aac -shortest out/pharma_final.mp4
+```
+
+**macOS only** for TTS (`say` command). On Linux/Windows, swap `say` with your TTS tool and output a `.wav` file — the rest of the pipeline is cross-platform.
+
+---
+
+## Visual Design System
+
+### Palette Options Used Across Videos
+
+| Style | Background | Accent | Use case |
+|---|---|---|---|
+| **dark-tech** | `#0a0a0a` / `#1a1a2e` | `#ff6b35` (orange) | CS / algorithms / startup |
+| **medical-blue** | `#050a1a` | `#00b4d8` (cyan) | Pharma / health / education |
+| **brutal** | `#000` | `#00FF88` (green) | Tech drops / announcements |
+
+### Standard Layout (Portrait 1080×1920)
+
+```
+y=50     → Header: brand badge (left) + slide counter (right)
+y=128    → Title: UPPERCASE, accent color, 38px bold
+y=50%    → Visual diagram: centered, max ~900px wide, ~720px tall
+bottom=76 → Subtitle box: frosted glass, 32px white text
+bottom=0  → Progress bar: 5px accent gradient
+```
+
+### Animation Primitives (Remotion)
+
+```tsx
+import { interpolate, useCurrentFrame } from "remotion";
+
+const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" };
+
+// Fade in over 18 frames
+const opacity = interpolate(frame, [0, 18], [0, 1], clamp);
+
+// Slide up from 20px below
+const y = interpolate(frame, [0, 22], [20, 0], clamp);
+
+// Stagger: item i starts at i*12 frames
+const staggerOpacity = (i) => interpolate(frame, [i*12, i*12+22], [0, 1], clamp);
+
+// Pulse loop (e.g. every 40 frames)
+const pulse = interpolate(frame % 40, [0, 20, 40], [1, 1.06, 1]);
+
+// Fade in + fade out (for full scene opacity)
+const fadeInOut = (sf, dur) =>
+  interpolate(sf, [0, 18], [0, 1], clamp) *
+  interpolate(sf, [dur - 18, dur], [1, 0], clamp);
+```
+
+---
+
+## Example Videos Built With This Pipeline
+
+### 1. I-Kul Patient Education (`ikul-education.tsx`)
+**Brief:** Teach patients how to use I-Kul (Intas Pharmaceuticals) eye drops  
+**Scenes:** 10 · **Duration:** ~62s · **Style:** medical-blue  
+**Render:** `bash make_ikul.sh`
+
+Scene breakdown:
+- Eye with animated red veins (pulsing glow)
+- 3×2 trigger icon grid (stagger cards in)
+- Product bottle reveal with brand glow
+- 2×2 ingredient cards (color-coded per ingredient)
+- Before/after blood vessel cross-section (vasoconstriction)
+- Rotating snowflake (cooling effect)
+- 4-step application guide (slide in from left)
+- Dosage dashboard with pulsing 72h warning
+- 3 precaution warning cards (slide up)
+- Pulsing 72h clock + doctor CTA
+
+Narration file: `ikul-narration.txt` (one paragraph per slide)  
+Plan file: `IKUL_VIDEO_PLAN.md` (full visual + dialogue spec)
+
+---
+
+### 2. Pharma Supply Chain (`pharma-supply-chain-visual.tsx`)
+**Brief:** Explain how medicine travels from factory to patient  
+**Scenes:** 8 · **Duration:** ~45s · **Style:** dark-tech (orange)  
+**Render:**
+```bash
+npx remotion render pharma-supply-chain-visual.tsx PharmaSupplyChain out/pharma.mp4
+ffmpeg -i out/pharma.mp4 -i narration.wav -c:v copy -c:a aac -shortest out/pharma_final.mp4
+```
+Custom diagram components: `SupplyChainDiagram`, `FlaskDiagram`, `FactoryDiagram`, `QualityCheckDiagram`, `WarehouseDiagram`, `LogisticsDiagram`, `PharmacyDiagram`, `RegulationDiagram`
+
+---
+
+### 3. One Piece Manga Reader (`src/onepiece-chapter1177.tsx`)
+**Brief:** Fullscreen manga page viewer with narration overlay  
+**Style:** Dark background, fullscreen `objectFit: cover` images, subtitle bar  
+**Input:** PNG pages in `public/manga-images-latest/`  
+**Key mechanic:** Each page gets frames proportional to its panel count / word count in narration
+
+---
+
+### 4. Algorithm Explainers
+- `binary-search.tsx` — Binary search visualization with animated array
+- `greedy-algorithm.tsx` — Greedy algorithm step-by-step
+- `neural-network.tsx` — Neural network layer diagram
+- `how-ai-works.tsx` — AI explainer with layered diagram
+
+---
+
+### 5. News / Opinion Videos
+- `us-iran.tsx` — Geopolitical breakdown
+- `entrepreneurship.tsx` / `entrepreneurship-v2.tsx` — Startup mindset
+- `xai-video.tsx` / `xai-video-with-images.tsx` — xAI news with Pexels images
+- `threads-final.tsx` — Threads platform breakdown
+
+---
+
+### 6. Quote / Wisdom Videos
+- `nietzsche.tsx` — Single quote, cinematic dark
+- `wisdom-video.tsx` — Multi-quote carousel
+- `seven-sins-video.tsx` — Seven deadly sins breakdown
+
+---
+
+## File Structure
+
+```
+auto-video-remotion-pipeline/
+├── *.tsx                    # Root-level video compositions (render directly)
+├── src/
+│   ├── *.tsx                # src-level compositions (some registered in index.tsx)
+│   ├── components/
+│   │   ├── engine.tsx       # Shared typography, animation primitives, TYPOGRAPHY const
+│   │   ├── animations.tsx   # Reusable animation components
+│   │   ├── primitives.tsx   # Low-level visual primitives
+│   │   ├── composition.tsx  # Composition layout helpers
+│   │   └── templates.tsx    # Scene templates
+│   ├── dls/
+│   │   ├── schema.ts        # Video DSL type definitions
+│   │   ├── parser.ts        # DSL parser
+│   │   └── resolver.ts      # DSL → Remotion resolver
+│   ├── manga/               # Manga-specific pipeline
+│   │   ├── extractor.ts     # PDF → PNG extraction
+│   │   ├── composer.ts      # Page composition
+│   │   └── templates/       # Panel layout templates
+│   └── index.tsx            # Root registration (MangaVideo, InferenceTutorial)
+├── public/
+│   ├── manga-images-latest/ # PNG pages for manga videos
+│   ├── assets/images/       # Static images for educational videos
+│   └── summer/              # Summer destinations image set
+├── scripts/
+│   ├── pexels-search.sh     # Search Pexels API for topic images
+│   ├── pexels-download.sh   # Download images from Pexels
+│   └── linkedin_image_pipeline.sh
+├── make_ikul.sh             # Full pipeline: TTS → render → merge (I-Kul)
+├── make_quote_video.sh      # Quote video pipeline
+├── make_nietzsche.sh        # Nietzsche quote pipeline
+├── ikul-narration.txt       # Narration text for I-Kul video
+├── IKUL_VIDEO_PLAN.md       # Scene-by-scene visual plan for I-Kul
+├── package.json             # Remotion + deps
+└── .gitignore               # Excludes: node_modules, out/, *.wav, *.mp4, *.aiff
+```
+
+---
+
+## How to Create a New Video (Agent Instructions)
+
+### Step 1 — Write the narration
+```
+One paragraph per slide. Plain text. No special characters.
+Count words per slide — you'll need this for frame calculation.
+Save as: <topic>-narration.txt
+```
+
+### Step 2 — Generate TTS and get duration
+```bash
+say -v Samantha -r 175 -f <topic>-narration.txt -o <topic>-narration.aiff
+ffmpeg -y -i <topic>-narration.aiff -ar 48000 -ac 2 <topic>-narration.wav 2>/dev/null
+ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 <topic>-narration.wav
+```
+
+### Step 3 — Calculate frame allocation
+```python
+word_counts = [...]           # count words per slide
+audio_s = <ffprobe output>
+total = int(audio_s * 30)
+fpw = total / sum(word_counts)
+frames = [round(wc * fpw) for wc in word_counts]
+frames[-1] += total - sum(frames)  # fix rounding
+print(frames)
+```
+
+### Step 4 — Write the TSX
+Copy the structure from `ikul-education.tsx` (cleanest, most recent example):
+- Set `SLIDE_FRAMES`, `TITLES`, `SUBTITLES` arrays at the top
+- Write one scene component per slide (`const SceneN: React.FC<{sf:number}> = ...`)
+- `sf` = slide-local frame (frame since slide started)
+- `dur` = total frames for current slide
+- Use `interpolate(sf, [start, end], [from, to], clamp)` for all animations
+- Register with `registerRoot(() => <Composition id="..." ... />)`
+
+### Step 5 — Render
+```bash
+npx remotion render <file>.tsx <ComponentId> out/<topic>_video.mp4
+ffmpeg -y -i out/<topic>_video.mp4 -i <topic>-narration.wav -c:v copy -c:a aac -shortest out/<topic>_final.mp4
+```
+
+---
+
+## Shared Components Worth Reusing
+
+**`src/components/engine.tsx`** — `TYPOGRAPHY` constant with font stacks, weights, letter-spacing presets, and glow values.
+
+**Standard card pattern** (used across all videos):
+```tsx
+<div style={{
+  background: "rgba(0,180,216,0.08)",
+  border: "1.5px solid rgba(0,180,216,0.28)",
+  borderRadius: 20,
+  padding: "22px 26px",
+}}>
+```
+
+**Stagger animation pattern:**
+```tsx
+{items.map((item, i) => (
+  <div style={{
+    opacity: interpolate(sf, [i*12, i*12+22], [0, 1], clamp),
+    transform: `translateY(${interpolate(sf, [i*12, i*12+22], [20, 0], clamp)}px)`,
+  }}>
+    {item}
+  </div>
+))}
+```
+
+---
+
+## Dependencies
+
+```json
+{
+  "remotion": "^4.0.441",
+  "react": "^18",
+  "react-dom": "^18",
+  "typescript": "^5"
+}
+```
+
+External CLI tools required (must be on PATH):
+- `ffmpeg` — audio/video processing
+- `ffprobe` — audio duration detection
+- `say` — macOS TTS (built-in)
+- `npx` — Remotion CLI runner
+
+---
+
+## Permanent Rules
+
+1. **Portrait always:** `width={1080} height={1920}` — never landscape
+2. **Word-count sync:** Frame allocation must match narration word count — visuals stay in sync
+3. **TTS settings:** `say -v Samantha -r 175` — consistent voice and pace
+4. **No letterboxing:** Images use `objectFit: "cover"`
+5. **Subtitle text = TTS text:** Subtitles in `SUBTITLES[]` must exactly match narration
+6. **Output goes to `out/`:** Never committed (gitignored)
+7. **Audio files not committed:** `.wav`, `.aiff`, `.mp3`, `.m4a` are gitignored — regenerate on each machine
