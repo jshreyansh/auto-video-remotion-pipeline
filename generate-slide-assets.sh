@@ -64,9 +64,11 @@ PYEOF
 
   while [ $ATTEMPT -lt 4 ]; do
     ATTEMPT=$((ATTEMPT + 1))
+    set +e
     GCLOUD_TOKEN="$TOKEN" VERTEX_PROJECT="$PROJECT" VERTEX_LOCATION="$LOCATION" \
       PROMPT_FILE="$PROMPT_TMP" OUTPUT_FILE="$OUTPUT" python3 "$PY_SCRIPT"
     EXIT_CODE=$?
+    set -e
     if [ $EXIT_CODE -eq 0 ]; then
       SUCCESS=true; break
     elif [ $EXIT_CODE -eq 2 ] && [ $ATTEMPT -lt 4 ]; then
@@ -79,7 +81,10 @@ PYEOF
   done
 
   rm -f "$PROMPT_TMP" "$PY_SCRIPT"
-  [ "$SUCCESS" != "true" ] && { echo "Error: Imagen 3 failed for slide $((SLIDE_IDX+1))" >&2; exit 1; }
+  if [ "$SUCCESS" != "true" ]; then
+    echo "Error: Imagen 3 failed for slide $((SLIDE_IDX+1))" >&2
+    exit 1
+  fi
 }
 
 _generate_veo() {
@@ -148,12 +153,17 @@ PYEOF
   PROMPT_TMP=$(mktemp /tmp/prompt-XXXXXX.txt)
   printf '%s' "$FULL_PROMPT" > "$PROMPT_TMP"
 
+  set +e
   GCLOUD_TOKEN="$TOKEN" VERTEX_PROJECT="$PROJECT" VERTEX_LOCATION="$LOCATION" \
     PROMPT_FILE="$PROMPT_TMP" OUTPUT_FILE="$OUTPUT" python3 "$PY_SCRIPT"
   EXIT_CODE=$?
+  set -e
 
   rm -f "$PROMPT_TMP" "$PY_SCRIPT"
-  [ $EXIT_CODE -ne 0 ] && { echo "Error: Veo 2 failed for slide $((SLIDE_IDX+1))" >&2; exit 1; }
+  if [ $EXIT_CODE -ne 0 ]; then
+    echo "Error: Veo 2 failed for slide $((SLIDE_IDX+1))" >&2
+    exit 1
+  fi
 }
 
 # ── Main ──────────────────────────────────────────────────────────────────────

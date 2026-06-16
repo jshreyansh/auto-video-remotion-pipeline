@@ -1,0 +1,72 @@
+[
+  {
+    "slide": 0,
+    "title": "THE CHALLENGE",
+    "layout": "CINEMATIC",
+    "visual": { "type": "video", "file": "generated/atenopress-00.mp4" },
+    "note": "ECG tachycardia video full-bleed. Sympathetic overdrive stats float over center."
+  },
+  {
+    "slide": 1,
+    "title": "ATENOPRESS®",
+    "layout": "PRODUCT_HERO",
+    "visual": { "type": "image", "file": "generated/atenopress-01.png" },
+    "note": "Product photography dims to 30% as context. Three dose tablet strips hero-centered."
+  },
+  {
+    "slide": 2,
+    "title": "MECHANISM OF ACTION",
+    "layout": "CINEMATIC",
+    "visual": { "type": "video", "file": "generated/atenopress-02.mp4" },
+    "note": "Beta-receptor molecular animation full-bleed. MoA diagram floats over the visual."
+  },
+  {
+    "slide": 3,
+    "title": "CARDIOSELECTIVITY",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/atenopress-03.png" },
+    "note": "Beta-1 vs Beta-2 anatomy image top 55%. Selectivity comparison bars in bottom zone."
+  },
+  {
+    "slide": 4,
+    "title": "HAEMODYNAMIC CASCADE",
+    "layout": "SPLIT_VERTICAL",
+    "visual": { "type": "video", "file": "generated/atenopress-04.mp4" },
+    "note": "BP gauge animation fills left 60%. Cascade equations panel fills right 40%."
+  },
+  {
+    "slide": 5,
+    "title": "APPROVED INDICATIONS",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/atenopress-05.png" },
+    "note": "Medical symbols image top 55%. Four indication cards stacked below."
+  },
+  {
+    "slide": 6,
+    "title": "DOSING PROTOCOL",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/atenopress-06.png" },
+    "note": "Dose ladder image top 55%. Three dose cards in bottom zone with titration notes."
+  },
+  {
+    "slide": 7,
+    "title": "PHARMACOKINETICS",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/atenopress-07.png" },
+    "note": "Molecular/PK image top 55%. Four PK property cards in bottom zone."
+  },
+  {
+    "slide": 8,
+    "title": "CLINICAL POSITIONING",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/atenopress-08.png" },
+    "note": "Comparison chart image top 55%. Where-we-win callout + mini competitor table below."
+  },
+  {
+    "slide": 9,
+    "title": "TRIAL EVIDENCE",
+    "layout": "CINEMATIC",
+    "visual": { "type": "image", "file": "generated/atenopress-09.png" },
+    "note": "Clinical data visualization full-bleed. ISIS-1 trial outcome badge + bar chart float over."
+  }
+]

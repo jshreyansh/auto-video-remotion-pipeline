@@ -1,0 +1,58 @@
+[
+  {
+    "slide": 0,
+    "title": "THE CHALLENGE",
+    "layout": "CINEMATIC",
+    "visual": { "type": "video", "file": "generated/atenopress-00.mp4" },
+    "note": "ECG tachycardia video. Glass panel: ECG strip + vital stats + CTA banner."
+  },
+  {
+    "slide": 1,
+    "title": "ATENOPRESS®",
+    "layout": "PRODUCT_HERO",
+    "visual": { "type": "image", "file": "generated/atenopress-01.png" },
+    "note": "Product photography dim backdrop. Three dose strips hero-centered."
+  },
+  {
+    "slide": 2,
+    "title": "MECHANISM OF ACTION",
+    "layout": "CINEMATIC",
+    "visual": { "type": "video", "file": "generated/atenopress-02.mp4" },
+    "note": "Molecular video behind glass panel. Receptor diagram + 4 effect cards."
+  },
+  {
+    "slide": 3,
+    "title": "APPROVED INDICATIONS",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/atenopress-05.png" },
+    "note": "Medical symbols image top 55%. Four indication cards in bottom zone."
+  },
+  {
+    "slide": 4,
+    "title": "TRIAL EVIDENCE",
+    "layout": "CINEMATIC",
+    "visual": { "type": "image", "file": "generated/atenopress2-04.png" },
+    "note": "Abstract ECG dark background (NO CHARTS). ISIS-1 stats in glass panel — big numbers."
+  },
+  {
+    "slide": 5,
+    "title": "CNS SAFETY PROFILE",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/atenopress-07.png" },
+    "note": "Hydrophilicity/BBB image top. CNS comparison: Atenolol vs lipophilic agents below."
+  },
+  {
+    "slide": 6,
+    "title": "DOSING PROTOCOL",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/atenopress-06.png" },
+    "note": "Dose ladder image top. 25/50/100mg cards + titration notes in bottom zone."
+  },
+  {
+    "slide": 7,
+    "title": "FIRST-LINE CHOICE",
+    "layout": "CINEMATIC",
+    "visual": { "type": "image", "file": "generated/atenopress2-07.png" },
+    "note": "Cardiologist image behind glass panel. 4-pillar summary + prescriber CTA."
+  }
+]
