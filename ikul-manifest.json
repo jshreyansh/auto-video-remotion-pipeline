@@ -1,0 +1,123 @@
+[
+  {
+    "slide": 0,
+    "title": "THE PROBLEM",
+    "layout": "CINEMATIC",
+    "visual": { "type": "video", "file": "generated/ikul-00.mp4" },
+    "elements": [
+      { "type": "symptom_chip", "text": "REDNESS",  "icon": "🔴", "position": { "x": "18%", "y": "62%" } },
+      { "type": "symptom_chip", "text": "BURNING",  "icon": "🔥", "position": { "x": "50%", "y": "68%" } },
+      { "type": "symptom_chip", "text": "ITCHING",  "icon": "😤", "position": { "x": "75%", "y": "62%" } }
+    ],
+    "note": "Eye pulsing with red veins. Chips float over the eye in the lower third."
+  },
+  {
+    "slide": 1,
+    "title": "COMMON TRIGGERS",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/ikul-01.png" },
+    "elements": [
+      { "type": "trigger_card", "icon": "🌫️", "text": "DUST & POLLUTION" },
+      { "type": "trigger_card", "icon": "💨", "text": "SMOKE & SMOG" },
+      { "type": "trigger_card", "icon": "🌸", "text": "POLLEN & ALLERGENS" },
+      { "type": "trigger_card", "icon": "📱", "text": "SCREEN GLARE" }
+    ],
+    "note": "Image in top 55%, 4 trigger cards in 2x2 grid below."
+  },
+  {
+    "slide": 2,
+    "title": "MEET I-KUL",
+    "layout": "PRODUCT_HERO",
+    "visual": { "type": "image", "file": "generated/ikul-02.png" },
+    "elements": [
+      { "type": "feature_badge", "text": "FAST RELIEF",    "position": { "x": "15%", "y": "35%" } },
+      { "type": "feature_badge", "text": "CLINICALLY TESTED","position": { "x": "78%", "y": "35%" } },
+      { "type": "feature_badge", "text": "4 ACTIVES",      "position": { "x": "15%", "y": "65%" } },
+      { "type": "feature_badge", "text": "INTAS PHARMA",   "position": { "x": "78%", "y": "65%" } }
+    ],
+    "note": "Product bottle hero centered. Feature badges pinned at 4 corners around it."
+  },
+  {
+    "slide": 3,
+    "title": "4 ACTIVE INGREDIENTS",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/ikul-03.png" },
+    "elements": [
+      { "type": "ingredient_card", "name": "Phenylephrine", "role": "Vasoconstrictor",  "color": "#00b4d8" },
+      { "type": "ingredient_card", "name": "Naphazoline",   "role": "Decongestant",     "color": "#06d6a0" },
+      { "type": "ingredient_card", "name": "Menthol",       "role": "Cooling Agent",    "color": "#90e0ef" },
+      { "type": "ingredient_card", "name": "Camphor",       "role": "Soothing Agent",   "color": "#ff9500" }
+    ],
+    "note": "Molecular image top 55%. 4 ingredient cards in 2x2 grid below."
+  },
+  {
+    "slide": 4,
+    "title": "HOW IT FIGHTS REDNESS",
+    "layout": "SPLIT_VERTICAL",
+    "visual": { "type": "video", "file": "generated/ikul-04.mp4" },
+    "elements": [
+      { "type": "comparison_label", "text": "BEFORE", "subtext": "Dilated vessels", "side": "left",  "color": "#ef476f" },
+      { "type": "comparison_label", "text": "AFTER",  "subtext": "Constricted",     "side": "right", "color": "#06d6a0" }
+    ],
+    "note": "Video left 60% full height. BEFORE/AFTER labels anchored left+right in the right 40% panel."
+  },
+  {
+    "slide": 5,
+    "title": "INSTANT COOLING RELIEF",
+    "layout": "CINEMATIC",
+    "visual": { "type": "video", "file": "generated/ikul-05.mp4" },
+    "elements": [
+      { "type": "ingredient_spotlight", "name": "MENTHOL",  "effect": "Cooling sensation", "position": { "x": "25%", "y": "38%" } },
+      { "type": "ingredient_spotlight", "name": "CAMPHOR",  "effect": "Soothes irritation","position": { "x": "72%", "y": "52%" } }
+    ],
+    "note": "Full bleed mist/mint video. Ingredient callouts with line connectors float over the visual."
+  },
+  {
+    "slide": 6,
+    "title": "HOW TO APPLY",
+    "layout": "HERO_TOP",
+    "visual": { "type": "video", "file": "generated/ikul-06.mp4" },
+    "elements": [
+      { "type": "step", "number": 1, "text": "Tilt head back" },
+      { "type": "step", "number": 2, "text": "Pull lower eyelid down" },
+      { "type": "step", "number": 3, "text": "Instil 1-2 drops" },
+      { "type": "step", "number": 4, "text": "Blink slowly" }
+    ],
+    "note": "Video of applying drops top 55%. Numbered step guide below in a clean 4-row list."
+  },
+  {
+    "slide": 7,
+    "title": "DOSAGE GUIDE",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/ikul-07.png" },
+    "elements": [
+      { "type": "stat_badge", "value": "1-2",   "unit": "DROPS",     "color": "#00b4d8" },
+      { "type": "stat_badge", "value": "2-4×",  "unit": "DAILY",     "color": "#06d6a0" },
+      { "type": "stat_badge", "value": "72H",   "unit": "MAX USE",   "color": "#ef476f", "highlight": true }
+    ],
+    "note": "Clock/calendar image top. 3 stat badges in a row below — 72H badge highlighted in red/warning."
+  },
+  {
+    "slide": 8,
+    "title": "PRECAUTIONS",
+    "layout": "HERO_TOP",
+    "visual": { "type": "image", "file": "generated/ikul-08.png" },
+    "elements": [
+      { "type": "warning_card", "icon": "👁️",  "text": "Remove contacts before use" },
+      { "type": "warning_card", "icon": "🚫",  "text": "Do not touch dropper to eye" },
+      { "type": "warning_card", "icon": "⚠️",  "text": "Not for glaucoma patients" }
+    ],
+    "note": "Precaution items image top. 3 warning cards stacked below with amber/red border."
+  },
+  {
+    "slide": 9,
+    "title": "WHEN TO SEE A DOCTOR",
+    "layout": "CINEMATIC",
+    "visual": { "type": "image", "file": "generated/ikul-09.png" },
+    "elements": [
+      { "type": "cta_badge",   "text": "IF SYMPTOMS PERSIST",  "position": { "x": "50%", "y": "52%" } },
+      { "type": "timer_badge", "text": "AFTER 72H",            "position": { "x": "50%", "y": "62%" } }
+    ],
+    "note": "Doctor/slit-lamp image full bleed. CTA badges float over the lower portion of the image."
+  }
+]

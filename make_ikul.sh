@@ -28,13 +28,13 @@ NEW_FRAMES=$(bash tts-slides.sh ikul-narration.txt ikul)
 sed -i '' "s/^const SLIDE_FRAMES = \[.*\];/const SLIDE_FRAMES = $NEW_FRAMES;/" ikul-education.tsx
 echo "    ✓ SLIDE_FRAMES → $NEW_FRAMES"
 
-# ── Step 2: Generate slide images (Imagen 3) ─────────────────────────────────
-# One Cartesia call per slide → exact per-slide duration → zero timing drift.
-# Uses ikul-prompts.txt (curated prompts) or falls back to narration text.
+# ── Step 2: Generate slide assets (Imagen 3 images + Veo 2 videos) ───────────
+# Reads ikul-manifest.json — generates images for static slides, Veo 2 videos
+# for motion slides. Skip-if-exists so reruns are fast.
 echo ""
-echo "2️⃣   Generating slide images (Imagen 3)..."
+echo "2️⃣   Generating slide assets (Imagen 3 + Veo 2)..."
 export PATH="$HOME/google-cloud-sdk/bin:$PATH"
-NEW_PATHS=$(bash gemini-assets.sh ikul-prompts.txt ikul)
+NEW_PATHS=$(bash generate-slide-assets.sh ikul ikul-prompts.txt)
 NEW_PATHS="$NEW_PATHS" python3 -c "
 import re, os
 content = open('ikul-education.tsx').read()
