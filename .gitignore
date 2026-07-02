@@ -18,6 +18,10 @@ linkedin-images/
 # Gemini-generated assets (regenerated each run by make_*.sh)
 public/generated/
 
+# Required render assets (VO + music beds) are checked in, unlike loose
+# experiment audio at repo root — override the *.aiff/*.wav/*.mp3/*.m4a rule above
+!public/audio/**
+
 # macOS
 .DS_Store
 
