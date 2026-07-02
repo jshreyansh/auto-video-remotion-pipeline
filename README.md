@@ -120,6 +120,15 @@ const fadeInOut = (sf, dur) =>
 
 ## Example Videos Built With This Pipeline
 
+> Everything in this section except #1 has been moved to `archive/legacy-2026-03-04/`
+> (root) and `archive/legacy-2026-03-04/src/` (src) — pre-v4 one-off experiments,
+> kept for reference but not part of the active pipeline. Paths below are historical;
+> prefix with the archive path to find them. For the current, live pipeline see
+> `src/explainer-blueprint.tsx` (built on the v4 `Engine.*` component library —
+> `docs/V4_COMPONENT_LIBRARY.md`, `docs/COMPONENT_GOVERNANCE.md`) and the
+> `atenopress-education.tsx` / `atenopress2-education.tsx` / `ikul-education.tsx`
+> productions still at repo root.
+
 ### 1. I-Kul Patient Education (`ikul-education.tsx`)
 **Brief:** Teach patients how to use I-Kul (Intas Pharmaceuticals) eye drops  
 **Scenes:** 10 · **Duration:** ~62s · **Style:** medical-blue  
@@ -189,37 +198,38 @@ Custom diagram components: `SupplyChainDiagram`, `FlaskDiagram`, `FactoryDiagram
 
 ```
 auto-video-remotion-pipeline/
-├── *.tsx                    # Root-level video compositions (render directly)
+├── VISION.md                # Agency-level philosophy, roadmap, tech stack decisions
+├── README.md                # This file — agent-facing pipeline mechanics
+├── docs/
+│   ├── PIPELINE_HLD.md          # v4 pipeline design (multi-model orchestration)
+│   ├── COMPONENT_GOVERNANCE.md  # Rules for adding to the Engine.* component library
+│   ├── V4_COMPONENT_LIBRARY.md  # Index of all Engine.* components
+│   └── GEMINI_ASSETS_PLAN.md    # Image/video generation architecture
+├── atenopress-education.tsx     # Active production: Atenopress HCP video
+├── atenopress2-education.tsx    # Active production: Atenopress v2
+├── ikul-education.tsx           # Active production: I-Kul patient education
+├── make_atenopress.sh / make_atenopress2.sh / make_ikul.sh
+│                                 # Per-production render pipelines (cd to repo root,
+│                                 # call sibling tool scripts below — do not move these
+│                                 # tsx/sh pairs without updating the hardcoded paths)
+├── cartesia-tts.sh, tts-slides.sh, gemini-assets.sh, generate-slide-assets.sh
+│                                 # Shared tool scripts called by the make_*.sh above
 ├── src/
-│   ├── *.tsx                # src-level compositions (some registered in index.tsx)
-│   ├── components/
-│   │   ├── engine.tsx       # Shared typography, animation primitives, TYPOGRAPHY const
-│   │   ├── animations.tsx   # Reusable animation components
-│   │   ├── primitives.tsx   # Low-level visual primitives
-│   │   ├── composition.tsx  # Composition layout helpers
-│   │   └── templates.tsx    # Scene templates
-│   ├── dls/
-│   │   ├── schema.ts        # Video DSL type definitions
-│   │   ├── parser.ts        # DSL parser
-│   │   └── resolver.ts      # DSL → Remotion resolver
-│   ├── manga/               # Manga-specific pipeline
-│   │   ├── extractor.ts     # PDF → PNG extraction
-│   │   ├── composer.ts      # Page composition
-│   │   └── templates/       # Panel layout templates
-│   └── index.tsx            # Root registration (MangaVideo, InferenceTutorial)
-├── public/
-│   ├── manga-images-latest/ # PNG pages for manga videos
-│   ├── assets/images/       # Static images for educational videos
-│   └── summer/              # Summer destinations image set
-├── scripts/
-│   ├── pexels-search.sh     # Search Pexels API for topic images
-│   ├── pexels-download.sh   # Download images from Pexels
-│   └── linkedin_image_pipeline.sh
-├── make_ikul.sh             # Full pipeline: TTS → render → merge (I-Kul)
-├── make_quote_video.sh      # Quote video pipeline
-├── make_nietzsche.sh        # Nietzsche quote pipeline
-├── ikul-narration.txt       # Narration text for I-Kul video
-├── IKUL_VIDEO_PLAN.md       # Scene-by-scene visual plan for I-Kul
+│   ├── index.tsx             # Root registration — the source of truth for what's "live"
+│   ├── explainer-blueprint.tsx  # Current blueprint: composes Engine.* components
+│   ├── db-pool-queue.tsx     # Standalone production (own registerRoot)
+│   ├── manga-video-pdf.tsx, inference-video.tsx, v4-library-demo.tsx,
+│   │   mcv2-demo.tsx, mcv3-demo.tsx   # Other compositions registered in index.tsx
+│   ├── components/          # The v4 component library ("Engine.*") — see docs/
+│   │   ├── engine.tsx, animations.tsx, primitives.tsx, composition.tsx, templates.tsx
+│   │   └── brand.tsx, data-viz.tsx, structures.tsx, fonts.ts, kinetic-captions.tsx, modcontv2.tsx
+│   ├── dls/                 # Video DSL (schema/parser/resolver) — used by cli/generate.js,
+│   │                          not by index.tsx compositions
+│   └── manga/                # Manga-specific pipeline (extractor, composer, OCR, templates)
+├── archive/legacy-2026-03-04/   # ~90 pre-v4 one-off video experiments, archived not
+│                                  deleted (git mv) — nothing here is imported by index.tsx
+├── public/                  # Static assets served via staticFile() — untouched in this pass
+├── scripts/                 # Pexels/news-image fetch scripts + per-production sidecar files
 ├── package.json             # Remotion + deps
 └── .gitignore               # Excludes: node_modules, out/, *.wav, *.mp4, *.aiff
 ```

@@ -1,5 +1,5 @@
 {
-  "name": "my-video",
+  "name": "contentforge-pipeline",
   "version": "1.0.0",
   "description": "Programmatic video generation with Remotion",
   "main": "cli-discovery-enhanced.js",
