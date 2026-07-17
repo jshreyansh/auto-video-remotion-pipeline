@@ -22,12 +22,15 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "lucide-react": "^1.23.0",
+    "prism-react-renderer": "^2.4.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "remotion": "^4.0.441",
     "typescript": "^5.9.3"
   },
   "devDependencies": {
-    "@remotion/cli": "^4.0.441"
+    "@remotion/cli": "^4.0.441",
+    "playwright": "^1.61.1"
   }
 }

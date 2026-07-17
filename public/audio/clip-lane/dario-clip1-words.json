@@ -1,0 +1,1162 @@
+[
+  {
+    "word": "It",
+    "start": 0.0,
+    "end": 0.54
+  },
+  {
+    "word": "is",
+    "start": 0.54,
+    "end": 0.72
+  },
+  {
+    "word": "all",
+    "start": 0.72,
+    "end": 0.92
+  },
+  {
+    "word": "moving",
+    "start": 0.92,
+    "end": 1.2
+  },
+  {
+    "word": "so",
+    "start": 1.2,
+    "end": 1.44
+  },
+  {
+    "word": "fast.",
+    "start": 1.44,
+    "end": 1.76
+  },
+  {
+    "word": "How",
+    "start": 1.92,
+    "end": 2.04
+  },
+  {
+    "word": "does",
+    "start": 2.04,
+    "end": 2.18
+  },
+  {
+    "word": "it",
+    "start": 2.18,
+    "end": 2.28
+  },
+  {
+    "word": "feel",
+    "start": 2.28,
+    "end": 2.44
+  },
+  {
+    "word": "on",
+    "start": 2.44,
+    "end": 2.6
+  },
+  {
+    "word": "the",
+    "start": 2.6,
+    "end": 2.7
+  },
+  {
+    "word": "inside?",
+    "start": 2.7,
+    "end": 3.0
+  },
+  {
+    "word": "It's",
+    "start": 4.2,
+    "end": 4.56
+  },
+  {
+    "word": "this",
+    "start": 4.56,
+    "end": 4.76
+  },
+  {
+    "word": "feeling",
+    "start": 4.76,
+    "end": 5.22
+  },
+  {
+    "word": "of",
+    "start": 5.22,
+    "end": 5.64
+  },
+  {
+    "word": "like",
+    "start": 5.64,
+    "end": 5.86
+  },
+  {
+    "word": "the",
+    "start": 5.86,
+    "end": 6.08
+  },
+  {
+    "word": "exponential,",
+    "start": 6.08,
+    "end": 6.44
+  },
+  {
+    "word": "like,",
+    "start": 7.0,
+    "end": 7.0
+  },
+  {
+    "word": "you",
+    "start": 7.2,
+    "end": 7.4
+  },
+  {
+    "word": "know,",
+    "start": 7.4,
+    "end": 7.46
+  },
+  {
+    "word": "suppose",
+    "start": 7.52,
+    "end": 7.68
+  },
+  {
+    "word": "you",
+    "start": 7.68,
+    "end": 7.96
+  },
+  {
+    "word": "were",
+    "start": 7.96,
+    "end": 8.06
+  },
+  {
+    "word": "to",
+    "start": 8.06,
+    "end": 8.2
+  },
+  {
+    "word": "accelerate",
+    "start": 8.2,
+    "end": 8.88
+  },
+  {
+    "word": "away",
+    "start": 8.88,
+    "end": 9.52
+  },
+  {
+    "word": "from",
+    "start": 9.52,
+    "end": 9.7
+  },
+  {
+    "word": "Earth",
+    "start": 9.7,
+    "end": 9.88
+  },
+  {
+    "word": "on",
+    "start": 9.88,
+    "end": 10.06
+  },
+  {
+    "word": "a",
+    "start": 10.06,
+    "end": 10.18
+  },
+  {
+    "word": "spaceship",
+    "start": 10.18,
+    "end": 10.62
+  },
+  {
+    "word": "at",
+    "start": 10.62,
+    "end": 10.86
+  },
+  {
+    "word": "relativistic",
+    "start": 10.86,
+    "end": 11.5
+  },
+  {
+    "word": "speed.",
+    "start": 11.5,
+    "end": 11.88
+  },
+  {
+    "word": "The",
+    "start": 12.32,
+    "end": 12.32
+  },
+  {
+    "word": "way",
+    "start": 12.32,
+    "end": 12.42
+  },
+  {
+    "word": "special",
+    "start": 12.42,
+    "end": 12.94
+  },
+  {
+    "word": "relativity",
+    "start": 12.94,
+    "end": 13.22
+  },
+  {
+    "word": "works",
+    "start": 13.22,
+    "end": 13.6
+  },
+  {
+    "word": "is,",
+    "start": 13.6,
+    "end": 13.8
+  },
+  {
+    "word": "you",
+    "start": 13.92,
+    "end": 14.02
+  },
+  {
+    "word": "know,",
+    "start": 14.02,
+    "end": 14.04
+  },
+  {
+    "word": "you",
+    "start": 14.08,
+    "end": 14.2
+  },
+  {
+    "word": "go",
+    "start": 14.2,
+    "end": 14.36
+  },
+  {
+    "word": "to",
+    "start": 14.36,
+    "end": 14.72
+  },
+  {
+    "word": "sleep",
+    "start": 14.72,
+    "end": 15.0
+  },
+  {
+    "word": "and",
+    "start": 15.0,
+    "end": 15.28
+  },
+  {
+    "word": "you",
+    "start": 15.28,
+    "end": 15.62
+  },
+  {
+    "word": "wake",
+    "start": 15.62,
+    "end": 15.78
+  },
+  {
+    "word": "up",
+    "start": 15.78,
+    "end": 15.98
+  },
+  {
+    "word": "and",
+    "start": 15.98,
+    "end": 16.12
+  },
+  {
+    "word": "two",
+    "start": 16.12,
+    "end": 16.3
+  },
+  {
+    "word": "days",
+    "start": 16.3,
+    "end": 16.48
+  },
+  {
+    "word": "have",
+    "start": 16.48,
+    "end": 16.64
+  },
+  {
+    "word": "gone",
+    "start": 16.64,
+    "end": 16.82
+  },
+  {
+    "word": "by",
+    "start": 16.82,
+    "end": 17.08
+  },
+  {
+    "word": "on",
+    "start": 17.08,
+    "end": 17.26
+  },
+  {
+    "word": "Earth,",
+    "start": 17.26,
+    "end": 17.44
+  },
+  {
+    "word": "and",
+    "start": 17.54,
+    "end": 17.64
+  },
+  {
+    "word": "so",
+    "start": 17.64,
+    "end": 17.82
+  },
+  {
+    "word": "you",
+    "start": 17.82,
+    "end": 17.92
+  },
+  {
+    "word": "have",
+    "start": 17.92,
+    "end": 18.02
+  },
+  {
+    "word": "to",
+    "start": 18.02,
+    "end": 18.1
+  },
+  {
+    "word": "deal",
+    "start": 18.1,
+    "end": 18.26
+  },
+  {
+    "word": "with",
+    "start": 18.26,
+    "end": 18.4
+  },
+  {
+    "word": "two",
+    "start": 18.4,
+    "end": 18.56
+  },
+  {
+    "word": "days",
+    "start": 18.56,
+    "end": 18.76
+  },
+  {
+    "word": "in",
+    "start": 18.76,
+    "end": 18.96
+  },
+  {
+    "word": "one",
+    "start": 18.96,
+    "end": 19.1
+  },
+  {
+    "word": "day,",
+    "start": 19.1,
+    "end": 19.3
+  },
+  {
+    "word": "and",
+    "start": 19.38,
+    "end": 19.48
+  },
+  {
+    "word": "then",
+    "start": 19.48,
+    "end": 19.64
+  },
+  {
+    "word": "you",
+    "start": 19.64,
+    "end": 20.2
+  },
+  {
+    "word": "go",
+    "start": 20.2,
+    "end": 20.74
+  },
+  {
+    "word": "to",
+    "start": 20.74,
+    "end": 20.84
+  },
+  {
+    "word": "sleep,",
+    "start": 20.84,
+    "end": 21.12
+  },
+  {
+    "word": "and",
+    "start": 21.22,
+    "end": 21.38
+  },
+  {
+    "word": "then",
+    "start": 21.38,
+    "end": 21.48
+  },
+  {
+    "word": "because",
+    "start": 21.48,
+    "end": 21.72
+  },
+  {
+    "word": "you've",
+    "start": 21.72,
+    "end": 21.94
+  },
+  {
+    "word": "continued",
+    "start": 21.94,
+    "end": 22.2
+  },
+  {
+    "word": "to",
+    "start": 22.2,
+    "end": 22.42
+  },
+  {
+    "word": "accelerate,",
+    "start": 22.42,
+    "end": 22.9
+  },
+  {
+    "word": "three",
+    "start": 23.2,
+    "end": 23.36
+  },
+  {
+    "word": "days",
+    "start": 23.36,
+    "end": 23.58
+  },
+  {
+    "word": "have",
+    "start": 23.58,
+    "end": 23.8
+  },
+  {
+    "word": "gone",
+    "start": 23.8,
+    "end": 23.98
+  },
+  {
+    "word": "by",
+    "start": 23.98,
+    "end": 24.24
+  },
+  {
+    "word": "on",
+    "start": 24.24,
+    "end": 24.54
+  },
+  {
+    "word": "Earth,",
+    "start": 24.54,
+    "end": 24.76
+  },
+  {
+    "word": "and",
+    "start": 25.04,
+    "end": 25.36
+  },
+  {
+    "word": "then",
+    "start": 25.36,
+    "end": 25.48
+  },
+  {
+    "word": "the",
+    "start": 25.48,
+    "end": 25.58
+  },
+  {
+    "word": "next",
+    "start": 25.58,
+    "end": 25.7
+  },
+  {
+    "word": "day",
+    "start": 25.7,
+    "end": 25.96
+  },
+  {
+    "word": "and",
+    "start": 25.96,
+    "end": 26.1
+  },
+  {
+    "word": "four",
+    "start": 26.1,
+    "end": 26.42
+  },
+  {
+    "word": "days",
+    "start": 26.42,
+    "end": 26.62
+  },
+  {
+    "word": "have",
+    "start": 26.62,
+    "end": 26.82
+  },
+  {
+    "word": "gone",
+    "start": 26.82,
+    "end": 26.98
+  },
+  {
+    "word": "by,",
+    "start": 26.98,
+    "end": 27.14
+  },
+  {
+    "word": "and",
+    "start": 27.18,
+    "end": 27.28
+  },
+  {
+    "word": "that's",
+    "start": 27.28,
+    "end": 27.54
+  },
+  {
+    "word": "a",
+    "start": 27.54,
+    "end": 27.64
+  },
+  {
+    "word": "little",
+    "start": 27.64,
+    "end": 27.86
+  },
+  {
+    "word": "bit",
+    "start": 27.86,
+    "end": 28.04
+  },
+  {
+    "word": "what",
+    "start": 28.04,
+    "end": 28.18
+  },
+  {
+    "word": "it",
+    "start": 28.18,
+    "end": 28.32
+  },
+  {
+    "word": "feels",
+    "start": 28.32,
+    "end": 28.48
+  },
+  {
+    "word": "like.",
+    "start": 28.48,
+    "end": 28.74
+  },
+  {
+    "word": "Certainly",
+    "start": 28.74,
+    "end": 29.54
+  },
+  {
+    "word": "the",
+    "start": 29.54,
+    "end": 29.72
+  },
+  {
+    "word": "whole",
+    "start": 29.72,
+    "end": 29.9
+  },
+  {
+    "word": "time",
+    "start": 29.9,
+    "end": 30.18
+  },
+  {
+    "word": "at",
+    "start": 30.18,
+    "end": 30.34
+  },
+  {
+    "word": "Anthropic",
+    "start": 30.34,
+    "end": 30.78
+  },
+  {
+    "word": "is",
+    "start": 30.78,
+    "end": 31.6
+  },
+  {
+    "word": "that",
+    "start": 31.6,
+    "end": 31.76
+  },
+  {
+    "word": "there's",
+    "start": 31.76,
+    "end": 31.96
+  },
+  {
+    "word": "this",
+    "start": 31.96,
+    "end": 32.12
+  },
+  {
+    "word": "kind",
+    "start": 32.12,
+    "end": 32.34
+  },
+  {
+    "word": "of",
+    "start": 32.34,
+    "end": 32.46
+  },
+  {
+    "word": "smooth",
+    "start": 32.46,
+    "end": 32.72
+  },
+  {
+    "word": "exponential,",
+    "start": 32.72,
+    "end": 32.94
+  },
+  {
+    "word": "and",
+    "start": 33.76,
+    "end": 33.86
+  },
+  {
+    "word": "the",
+    "start": 33.86,
+    "end": 33.96
+  },
+  {
+    "word": "experience",
+    "start": 33.96,
+    "end": 34.4
+  },
+  {
+    "word": "of",
+    "start": 34.4,
+    "end": 34.58
+  },
+  {
+    "word": "the",
+    "start": 34.58,
+    "end": 34.66
+  },
+  {
+    "word": "smooth",
+    "start": 34.66,
+    "end": 34.82
+  },
+  {
+    "word": "exponential",
+    "start": 34.82,
+    "end": 35.34
+  },
+  {
+    "word": "is",
+    "start": 35.34,
+    "end": 35.76
+  },
+  {
+    "word": "nothing's",
+    "start": 35.76,
+    "end": 36.5
+  },
+  {
+    "word": "happening,",
+    "start": 36.5,
+    "end": 36.76
+  },
+  {
+    "word": "nothing's",
+    "start": 36.94,
+    "end": 37.24
+  },
+  {
+    "word": "happening,",
+    "start": 37.24,
+    "end": 37.48
+  },
+  {
+    "word": "nothing's",
+    "start": 37.64,
+    "end": 37.94
+  },
+  {
+    "word": "happening,",
+    "start": 37.94,
+    "end": 38.24
+  },
+  {
+    "word": "little",
+    "start": 38.980000000000004,
+    "end": 39.42
+  },
+  {
+    "word": "things",
+    "start": 39.42,
+    "end": 39.86
+  },
+  {
+    "word": "happen",
+    "start": 39.86,
+    "end": 40.24
+  },
+  {
+    "word": "and",
+    "start": 40.24,
+    "end": 40.66
+  },
+  {
+    "word": "then",
+    "start": 40.66,
+    "end": 40.9
+  },
+  {
+    "word": "Zoom,",
+    "start": 40.9,
+    "end": 41.7
+  },
+  {
+    "word": "it",
+    "start": 41.82,
+    "end": 41.9
+  },
+  {
+    "word": "goes",
+    "start": 41.9,
+    "end": 42.1
+  },
+  {
+    "word": "crazy.",
+    "start": 42.1,
+    "end": 42.42
+  },
+  {
+    "word": "That's",
+    "start": 42.48,
+    "end": 42.7
+  },
+  {
+    "word": "the",
+    "start": 42.7,
+    "end": 42.82
+  },
+  {
+    "word": "experience",
+    "start": 42.82,
+    "end": 43.18
+  },
+  {
+    "word": "of",
+    "start": 43.18,
+    "end": 43.36
+  },
+  {
+    "word": "the",
+    "start": 43.36,
+    "end": 43.46
+  },
+  {
+    "word": "world.",
+    "start": 43.46,
+    "end": 43.76
+  },
+  {
+    "word": "That's",
+    "start": 44.08,
+    "end": 44.5
+  },
+  {
+    "word": "the",
+    "start": 44.5,
+    "end": 44.62
+  },
+  {
+    "word": "experience",
+    "start": 44.62,
+    "end": 45.18
+  },
+  {
+    "word": "of",
+    "start": 45.18,
+    "end": 45.48
+  },
+  {
+    "word": "the",
+    "start": 45.48,
+    "end": 45.64
+  },
+  {
+    "word": "scale",
+    "start": 45.64,
+    "end": 46.0
+  },
+  {
+    "word": "of",
+    "start": 46.0,
+    "end": 46.2
+  },
+  {
+    "word": "the",
+    "start": 46.2,
+    "end": 46.36
+  },
+  {
+    "word": "company",
+    "start": 46.36,
+    "end": 46.82
+  },
+  {
+    "word": "compared",
+    "start": 46.82,
+    "end": 47.22
+  },
+  {
+    "word": "to",
+    "start": 47.22,
+    "end": 47.72
+  },
+  {
+    "word": "the",
+    "start": 47.72,
+    "end": 48.28
+  },
+  {
+    "word": "other",
+    "start": 48.28,
+    "end": 48.48
+  },
+  {
+    "word": "companies",
+    "start": 48.48,
+    "end": 48.96
+  },
+  {
+    "word": "and",
+    "start": 48.96,
+    "end": 49.22
+  },
+  {
+    "word": "compared",
+    "start": 49.22,
+    "end": 49.56
+  },
+  {
+    "word": "to",
+    "start": 49.56,
+    "end": 49.8
+  },
+  {
+    "word": "the",
+    "start": 49.8,
+    "end": 49.92
+  },
+  {
+    "word": "world.",
+    "start": 49.92,
+    "end": 50.2
+  },
+  {
+    "word": "So,",
+    "start": 50.68,
+    "end": 50.98
+  },
+  {
+    "word": "you",
+    "start": 51.06,
+    "end": 51.14
+  },
+  {
+    "word": "know,",
+    "start": 51.14,
+    "end": 51.2
+  },
+  {
+    "word": "I",
+    "start": 51.26,
+    "end": 51.3
+  },
+  {
+    "word": "was",
+    "start": 51.3,
+    "end": 51.42
+  },
+  {
+    "word": "watching",
+    "start": 51.42,
+    "end": 51.72
+  },
+  {
+    "word": "this",
+    "start": 51.72,
+    "end": 51.9
+  },
+  {
+    "word": "graph",
+    "start": 51.9,
+    "end": 52.1
+  },
+  {
+    "word": "for",
+    "start": 52.1,
+    "end": 52.36
+  },
+  {
+    "word": "a",
+    "start": 52.36,
+    "end": 52.42
+  },
+  {
+    "word": "while",
+    "start": 52.42,
+    "end": 52.58
+  },
+  {
+    "word": "and",
+    "start": 52.58,
+    "end": 52.78
+  },
+  {
+    "word": "I",
+    "start": 52.78,
+    "end": 52.82
+  },
+  {
+    "word": "said,",
+    "start": 52.82,
+    "end": 52.96
+  },
+  {
+    "word": "oh",
+    "start": 53.02,
+    "end": 53.14
+  },
+  {
+    "word": "yeah,",
+    "start": 53.14,
+    "end": 53.28
+  },
+  {
+    "word": "we'll",
+    "start": 53.28,
+    "end": 53.46
+  },
+  {
+    "word": "probably",
+    "start": 53.46,
+    "end": 53.8
+  },
+  {
+    "word": "become",
+    "start": 53.8,
+    "end": 54.22
+  },
+  {
+    "word": "the",
+    "start": 54.22,
+    "end": 54.56
+  },
+  {
+    "word": "AI",
+    "start": 54.56,
+    "end": 55.16
+  },
+  {
+    "word": "company",
+    "start": 55.16,
+    "end": 55.62
+  },
+  {
+    "word": "with,",
+    "start": 55.62,
+    "end": 55.94
+  },
+  {
+    "word": "you",
+    "start": 56.04,
+    "end": 56.14
+  },
+  {
+    "word": "know,",
+    "start": 56.14,
+    "end": 56.26
+  },
+  {
+    "word": "the",
+    "start": 56.5,
+    "end": 56.5
+  },
+  {
+    "word": "most",
+    "start": 56.5,
+    "end": 56.88
+  },
+  {
+    "word": "revenue",
+    "start": 56.88,
+    "end": 57.54
+  },
+  {
+    "word": "and",
+    "start": 57.54,
+    "end": 57.74
+  },
+  {
+    "word": "the",
+    "start": 57.74,
+    "end": 57.8
+  },
+  {
+    "word": "most",
+    "start": 57.8,
+    "end": 57.96
+  },
+  {
+    "word": "valuation",
+    "start": 57.96,
+    "end": 58.34
+  },
+  {
+    "word": "sometime",
+    "start": 58.34,
+    "end": 59.16
+  },
+  {
+    "word": "around",
+    "start": 59.16,
+    "end": 59.82
+  },
+  {
+    "word": "this",
+    "start": 59.82,
+    "end": 60.22
+  },
+  {
+    "word": "time",
+    "start": 60.22,
+    "end": 60.58
+  },
+  {
+    "word": "and",
+    "start": 60.58,
+    "end": 60.88
+  },
+  {
+    "word": "indeed",
+    "start": 60.88,
+    "end": 61.36
+  },
+  {
+    "word": "it",
+    "start": 61.36,
+    "end": 62.28
+  },
+  {
+    "word": "has",
+    "start": 62.28,
+    "end": 62.48
+  },
+  {
+    "word": "happened,",
+    "start": 62.48,
+    "end": 63.0
+  },
+  {
+    "word": "so",
+    "start": 63.62,
+    "end": 64.48
+  },
+  {
+    "word": "in",
+    "start": 64.48,
+    "end": 64.58
+  },
+  {
+    "word": "one",
+    "start": 64.58,
+    "end": 64.74
+  },
+  {
+    "word": "sense",
+    "start": 64.74,
+    "end": 64.94
+  },
+  {
+    "word": "I'm",
+    "start": 64.94,
+    "end": 65.14
+  },
+  {
+    "word": "not",
+    "start": 65.14,
+    "end": 65.28
+  },
+  {
+    "word": "surprised",
+    "start": 65.28,
+    "end": 65.7
+  },
+  {
+    "word": "because",
+    "start": 65.7,
+    "end": 65.94
+  },
+  {
+    "word": "there's",
+    "start": 65.94,
+    "end": 66.2
+  },
+  {
+    "word": "just",
+    "start": 66.2,
+    "end": 66.38
+  },
+  {
+    "word": "a",
+    "start": 66.38,
+    "end": 66.6
+  },
+  {
+    "word": "smooth",
+    "start": 66.6,
+    "end": 66.86
+  },
+  {
+    "word": "line",
+    "start": 66.86,
+    "end": 67.1
+  },
+  {
+    "word": "on",
+    "start": 67.1,
+    "end": 67.28
+  },
+  {
+    "word": "the",
+    "start": 67.28,
+    "end": 67.38
+  },
+  {
+    "word": "graph.",
+    "start": 67.38,
+    "end": 67.64
+  }
+]

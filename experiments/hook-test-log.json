@@ -1,0 +1,58 @@
+{
+  "_comment": "Durable state for the recurring clip-lane hook-experiment loop. Read/updated by the daily launchd-triggered Claude Code run (see experiments/run-cycle.sh). Not memory - this is fast-changing operational state.",
+  "cycles": [
+    {
+      "cycle": 1,
+      "variable_under_test": "headline hook framing (number-led vs question-led vs contrarian-claim)",
+      "source": {
+        "video_url": "https://youtu.be/OxFyVcO1Yow",
+        "show": "20VC with Harry Stebbings (Aravind Srinivas, Perplexity CEO)",
+        "moment": "Jeff Dean analogy - hire 1 $1M genius engineer vs 5 $200k average engineers",
+        "start_timestamp": "00:21:05.0",
+        "duration_s": 34.6,
+        "raw_clip_path": "public/video/clip-lane/perplexity-jeff-dean.mp4",
+        "words_json_path": "public/audio/clip-lane/perplexity-jeff-dean-words.json"
+      },
+      "variants": [
+        {
+          "label": "A",
+          "hook_type": "number-led",
+          "tsx_file": "src/clip-perplexity-hook-test-a.tsx",
+          "composition_id": "ClipPerplexityHookTestA",
+          "status": "posted",
+          "media_id": "18089084711166492",
+          "posted_at": "2026-07-10T20:45:51+0000",
+          "rendered_out_file": "out/clip-perplexity-hook-test-a.mp4"
+        },
+        {
+          "label": "B",
+          "hook_type": "direct-question",
+          "tsx_file": "src/clip-perplexity-hook-test-b.tsx",
+          "composition_id": "ClipPerplexityHookTestB",
+          "status": "posted",
+          "media_id": "18276882766290940",
+          "posted_at": "2026-07-13T19:09:02+0000",
+          "rendered_out_file": "out/clip-perplexity-hook-test-b.mp4",
+          "publish_command": "./scripts/publish-clip.sh clip-perplexity-hook-test-b.mp4 \"Would you rather hire 5 engineers or 1 genius?\" \"Aravind Srinivas (Perplexity CEO) on 20VC with Harry Stebbings. Source: 20VC · YouTube | #shorts #reels [hook-test-B]\" \"Would you rather hire 5 engineers or 1 genius? 🤔\""
+        },
+        {
+          "label": "C",
+          "hook_type": "contrarian-claim",
+          "tsx_file": "src/clip-perplexity-hook-test-c.tsx",
+          "composition_id": "ClipPerplexityHookTestC",
+          "status": "built_not_posted",
+          "media_id": null,
+          "posted_at": null,
+          "rendered_out_file": "out/clip-perplexity-hook-test-c.mp4",
+          "publish_command": "./scripts/publish-clip.sh clip-perplexity-hook-test-c.mp4 \"Most companies are hiring engineers wrong\" \"Aravind Srinivas (Perplexity CEO) on 20VC with Harry Stebbings. Source: 20VC · YouTube | #shorts #reels [hook-test-C]\" \"Most companies are hiring engineers wrong 🚩\""
+        }
+      ],
+      "post_spacing_hours": 24,
+      "analyze_after_hours_from_last_post": 48,
+      "status": "in_progress",
+      "results": null,
+      "learnings": null
+    }
+  ],
+  "next_cycle_candidate_variable": null
+}

@@ -95,7 +95,7 @@ const SContext = () => (
     <KineticCaption
       lines={["Time keeps leaking through", "meetings, handoffs, and rework."]}
       startFrame={0}
-      perLineDuration={Math.floor(D.context / 2)}
+      totalDuration={D.context}
       position={{ x: 540, y: 1650 }}
       fontSize={34}
     />
@@ -119,7 +119,7 @@ const SExplain = () => (
     <KineticCaption
       lines={["Triaged automatically,", "routed, and tracked until it ships."]}
       startFrame={60}
-      perLineDuration={Math.floor((D.explain - 60) / 2)}
+      totalDuration={D.explain - 60}
       position={{ x: 540, y: 1650 }}
       fontSize={34}
     />
@@ -163,7 +163,7 @@ const SImpact = () => (
     <KineticCaption
       lines={["Cycle time down 63%.", "Team capacity up 4x."]}
       startFrame={0}
-      perLineDuration={Math.floor(D.impact / 2)}
+      totalDuration={D.impact}
       position={{ x: 540, y: 1680 }}
       fontSize={34}
     />

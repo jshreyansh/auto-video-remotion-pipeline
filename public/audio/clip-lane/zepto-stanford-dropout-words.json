@@ -1,0 +1,407 @@
+[
+  {
+    "word": "How",
+    "start": 0.0,
+    "end": 0.14
+  },
+  {
+    "word": "did",
+    "start": 0.14,
+    "end": 0.28
+  },
+  {
+    "word": "you",
+    "start": 0.28,
+    "end": 0.44
+  },
+  {
+    "word": "think",
+    "start": 0.44,
+    "end": 0.56
+  },
+  {
+    "word": "about",
+    "start": 0.56,
+    "end": 0.8
+  },
+  {
+    "word": "it?",
+    "start": 0.8,
+    "end": 0.94
+  },
+  {
+    "word": "How",
+    "start": 1.06,
+    "end": 1.14
+  },
+  {
+    "word": "did",
+    "start": 1.14,
+    "end": 1.26
+  },
+  {
+    "word": "you",
+    "start": 1.26,
+    "end": 1.4
+  },
+  {
+    "word": "end",
+    "start": 1.4,
+    "end": 1.5
+  },
+  {
+    "word": "up",
+    "start": 1.5,
+    "end": 1.62
+  },
+  {
+    "word": "deciding",
+    "start": 1.62,
+    "end": 1.9
+  },
+  {
+    "word": "to",
+    "start": 1.9,
+    "end": 2.12
+  },
+  {
+    "word": "start",
+    "start": 2.12,
+    "end": 2.32
+  },
+  {
+    "word": "Zupto",
+    "start": 2.32,
+    "end": 2.7
+  },
+  {
+    "word": "rather",
+    "start": 2.7,
+    "end": 2.88
+  },
+  {
+    "word": "than",
+    "start": 2.88,
+    "end": 3.12
+  },
+  {
+    "word": "going",
+    "start": 3.12,
+    "end": 3.28
+  },
+  {
+    "word": "to",
+    "start": 3.28,
+    "end": 3.46
+  },
+  {
+    "word": "Stanford?",
+    "start": 3.46,
+    "end": 3.66
+  },
+  {
+    "word": "Yeah,",
+    "start": 4.88,
+    "end": 4.92
+  },
+  {
+    "word": "that's",
+    "start": 5.06,
+    "end": 5.5
+  },
+  {
+    "word": "true,",
+    "start": 5.5,
+    "end": 5.72
+  },
+  {
+    "word": "Jared,",
+    "start": 5.9,
+    "end": 5.92
+  },
+  {
+    "word": "I",
+    "start": 6.06,
+    "end": 6.06
+  },
+  {
+    "word": "think.",
+    "start": 6.06,
+    "end": 6.18
+  },
+  {
+    "word": "And",
+    "start": 6.46,
+    "end": 6.46
+  },
+  {
+    "word": "by",
+    "start": 6.46,
+    "end": 6.56
+  },
+  {
+    "word": "the",
+    "start": 6.56,
+    "end": 6.66
+  },
+  {
+    "word": "way,",
+    "start": 6.66,
+    "end": 6.76
+  },
+  {
+    "word": "for",
+    "start": 6.8,
+    "end": 6.88
+  },
+  {
+    "word": "everyone",
+    "start": 6.88,
+    "end": 7.16
+  },
+  {
+    "word": "here,",
+    "start": 7.16,
+    "end": 7.4
+  },
+  {
+    "word": "Jared",
+    "start": 7.78,
+    "end": 7.98
+  },
+  {
+    "word": "has",
+    "start": 7.98,
+    "end": 8.16
+  },
+  {
+    "word": "been",
+    "start": 8.16,
+    "end": 8.34
+  },
+  {
+    "word": "pretty",
+    "start": 8.34,
+    "end": 8.66
+  },
+  {
+    "word": "instrumental",
+    "start": 8.66,
+    "end": 9.1
+  },
+  {
+    "word": "in",
+    "start": 9.1,
+    "end": 9.5
+  },
+  {
+    "word": "getting",
+    "start": 9.5,
+    "end": 10.12
+  },
+  {
+    "word": "us",
+    "start": 10.12,
+    "end": 10.3
+  },
+  {
+    "word": "off",
+    "start": 10.3,
+    "end": 10.44
+  },
+  {
+    "word": "the",
+    "start": 10.44,
+    "end": 10.6
+  },
+  {
+    "word": "ground.",
+    "start": 10.6,
+    "end": 10.76
+  },
+  {
+    "word": "He",
+    "start": 10.92,
+    "end": 10.92
+  },
+  {
+    "word": "was",
+    "start": 10.92,
+    "end": 11.04
+  },
+  {
+    "word": "a",
+    "start": 11.04,
+    "end": 11.16
+  },
+  {
+    "word": "group",
+    "start": 11.16,
+    "end": 11.34
+  },
+  {
+    "word": "partner",
+    "start": 11.34,
+    "end": 11.64
+  },
+  {
+    "word": "on",
+    "start": 11.64,
+    "end": 11.8
+  },
+  {
+    "word": "YC",
+    "start": 11.8,
+    "end": 12.14
+  },
+  {
+    "word": "and",
+    "start": 12.14,
+    "end": 12.4
+  },
+  {
+    "word": "he's",
+    "start": 12.4,
+    "end": 13.16
+  },
+  {
+    "word": "been...",
+    "start": 13.16,
+    "end": 13.58
+  },
+  {
+    "word": "Really,",
+    "start": 13.58,
+    "end": 13.82
+  },
+  {
+    "word": "the",
+    "start": 13.96,
+    "end": 14.02
+  },
+  {
+    "word": "only",
+    "start": 14.02,
+    "end": 14.16
+  },
+  {
+    "word": "thing",
+    "start": 14.16,
+    "end": 14.36
+  },
+  {
+    "word": "I",
+    "start": 14.36,
+    "end": 14.48
+  },
+  {
+    "word": "did",
+    "start": 14.48,
+    "end": 14.62
+  },
+  {
+    "word": "was",
+    "start": 14.62,
+    "end": 14.78
+  },
+  {
+    "word": "convinced",
+    "start": 14.78,
+    "end": 15.04
+  },
+  {
+    "word": "him",
+    "start": 15.04,
+    "end": 15.34
+  },
+  {
+    "word": "to",
+    "start": 15.34,
+    "end": 15.64
+  },
+  {
+    "word": "not",
+    "start": 15.64,
+    "end": 15.78
+  },
+  {
+    "word": "go",
+    "start": 15.78,
+    "end": 15.94
+  },
+  {
+    "word": "to",
+    "start": 15.94,
+    "end": 16.08
+  },
+  {
+    "word": "Stanford.",
+    "start": 16.08,
+    "end": 16.36
+  },
+  {
+    "word": "Everything",
+    "start": 16.54,
+    "end": 16.74
+  },
+  {
+    "word": "else",
+    "start": 16.74,
+    "end": 17.02
+  },
+  {
+    "word": "he's",
+    "start": 17.02,
+    "end": 17.28
+  },
+  {
+    "word": "done.",
+    "start": 17.28,
+    "end": 17.42
+  },
+  {
+    "word": "No,",
+    "start": 17.62,
+    "end": 17.84
+  },
+  {
+    "word": "no,",
+    "start": 17.96,
+    "end": 17.96
+  },
+  {
+    "word": "he",
+    "start": 18.46,
+    "end": 18.58
+  },
+  {
+    "word": "did",
+    "start": 18.58,
+    "end": 18.68
+  },
+  {
+    "word": "a",
+    "start": 18.68,
+    "end": 18.78
+  },
+  {
+    "word": "lot",
+    "start": 18.78,
+    "end": 18.88
+  },
+  {
+    "word": "more",
+    "start": 18.88,
+    "end": 19.02
+  },
+  {
+    "word": "than",
+    "start": 19.02,
+    "end": 19.18
+  },
+  {
+    "word": "that.",
+    "start": 19.18,
+    "end": 19.36
+  }
+]

@@ -1,6 +1,12 @@
 # Auto Video Remotion Pipeline
 
-> **For AI agents:** This is the complete context you need to generate, render, and extend videos in this repo. Read this fully before touching any file.
+> **For AI agents — start here, in this order, before touching any file:**
+> 1. **`docs/PRODUCTION_WORKFLOW.md`** — the actual stage-by-stage process (Brief → Script → Shot Plan → Generate → Build → Director Pass → Verify → Ship), the revision protocol (which stage a piece of feedback actually affects), and hard-won pitfalls (audio-Sequence duration bugs, hook-clip conventions, the Director Pass design-quality bar). **This is the current, authoritative process — read it before this README's older sections below.**
+> 2. **`docs/ASSET_SOURCING.md`** — the rule for real people/company logos/screenshots, plus B-roll and hook-clip vetting.
+> 3. **`LIBRARY/component-registry.json`** — every reusable visual component, searchable, with "when to use" guidance. Check it before building something new.
+> 4. This README covers repo setup, an older slide-based video style (still valid for that style, marked below), and shared code patterns. It is not the process doc — that's #1.
+>
+> None of this is Claude-specific. It's plain markdown/JSON any coding agent can read — follow it the same way regardless of what model is driving.
 
 A portrait-mode (1080×1920) video generation pipeline built on [Remotion](https://www.remotion.dev/). It converts structured TSX compositions + TTS narration into polished MP4 videos — the kind used for TikTok, Instagram Reels, and LinkedIn short-form content.
 
@@ -236,7 +242,16 @@ auto-video-remotion-pipeline/
 
 ---
 
-## How to Create a New Video (Agent Instructions)
+## How to Create a New Video — Legacy Slide Style (Agent Instructions)
+
+> **This section describes the older simple slide-deck style** (word-count-synced
+> `SLIDE_FRAMES`, one scene component per slide, `say`/basic-Cartesia narration).
+> It's still valid for that specific style of video. For anything with an
+> avatar (HeyGen), per-segment narration with word-level timestamps, or the
+> reusable component library, use **`docs/PRODUCTION_WORKFLOW.md`** instead —
+> that's the current process for the videos this repo actually produces now
+> (see e.g. `src/strix-blueprint.tsx`). Don't default to the pattern below
+> just because it's first in this file.
 
 ### Step 1 — Write the narration
 ```
@@ -327,9 +342,10 @@ External CLI tools required (must be on PATH):
 ## Permanent Rules
 
 1. **Portrait always:** `width={1080} height={1920}` — never landscape
-2. **Word-count sync:** Frame allocation must match narration word count — visuals stay in sync
-3. **TTS settings:** Cartesia `sonic-2` via `cartesia-tts.sh` — set `CARTESIA_API_KEY` + `CARTESIA_VOICE_ID` in `.env`
+2. **Word-count sync (legacy slide style only):** Frame allocation must match narration word count. The per-segment avatar/blueprint style (see `docs/PRODUCTION_WORKFLOW.md`) instead uses `scripts/generate-voiceover.sh`'s real measured duration + per-word timestamp JSON directly — don't estimate durations from word counts there, ffprobe/Cartesia's own timings are authoritative.
+3. **TTS settings:** Cartesia `sonic-2` via `cartesia-tts.sh`/`scripts/generate-voiceover.sh` — set `CARTESIA_API_KEY` + `CARTESIA_VOICE_ID` in `.env`
 4. **No letterboxing:** Images use `objectFit: "cover"`
-5. **Subtitle text = TTS text:** Subtitles in `SUBTITLES[]` must exactly match narration
-6. **Output goes to `out/`:** Never committed (gitignored)
-7. **Audio files not committed:** `.wav`, `.aiff`, `.mp3`, `.m4a` are gitignored — regenerate on each machine
+5. **Subtitle text = TTS text:** Subtitles (`SUBTITLES[]` or `KineticCaption`'s `wordTimings`) must exactly match the narration audio actually generated, not the script draft — if narration gets regenerated, re-derive captions from the new timing JSON, don't hand-edit stale ones.
+6. **`<Audio>` duration must span the full segment, never a shorter sub-Sequence:** nesting it inside a shorter visual Sequence silently truncates the narration — give it its own Sequence at the full segment duration. See `docs/PRODUCTION_WORKFLOW.md`'s Verify checklist; this exact bug shipped once and was caught late.
+7. **Output goes to `out/`:** Never committed (gitignored)
+8. **Audio files not committed:** `.wav`, `.aiff`, `.mp3`, `.m4a` are gitignored — regenerate on each machine

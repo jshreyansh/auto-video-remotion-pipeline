@@ -1,0 +1,452 @@
+[
+  {
+    "word": "building",
+    "start": 0.0,
+    "end": 0.26
+  },
+  {
+    "word": "co",
+    "start": 0.26,
+    "end": 0.92
+  },
+  {
+    "word": "-pilots,",
+    "start": 0.92,
+    "end": 1.34
+  },
+  {
+    "word": "that",
+    "start": 1.58,
+    "end": 1.68
+  },
+  {
+    "word": "was",
+    "start": 1.68,
+    "end": 1.86
+  },
+  {
+    "word": "the",
+    "start": 1.86,
+    "end": 1.98
+  },
+  {
+    "word": "fashion,",
+    "start": 1.98,
+    "end": 2.22
+  },
+  {
+    "word": "that",
+    "start": 2.38,
+    "end": 2.38
+  },
+  {
+    "word": "was",
+    "start": 2.38,
+    "end": 2.48
+  },
+  {
+    "word": "what",
+    "start": 2.48,
+    "end": 3.28
+  },
+  {
+    "word": "every",
+    "start": 3.28,
+    "end": 3.68
+  },
+  {
+    "word": "VC",
+    "start": 3.68,
+    "end": 3.96
+  },
+  {
+    "word": "wanted",
+    "start": 3.96,
+    "end": 5.22
+  },
+  {
+    "word": "to",
+    "start": 5.22,
+    "end": 5.4
+  },
+  {
+    "word": "hear.",
+    "start": 5.4,
+    "end": 5.58
+  },
+  {
+    "word": "We",
+    "start": 5.76,
+    "end": 5.78
+  },
+  {
+    "word": "in",
+    "start": 5.78,
+    "end": 5.88
+  },
+  {
+    "word": "fact",
+    "start": 5.88,
+    "end": 6.06
+  },
+  {
+    "word": "went",
+    "start": 6.06,
+    "end": 6.28
+  },
+  {
+    "word": "and",
+    "start": 6.28,
+    "end": 6.66
+  },
+  {
+    "word": "pitched",
+    "start": 6.66,
+    "end": 6.86
+  },
+  {
+    "word": "to",
+    "start": 6.86,
+    "end": 7.04
+  },
+  {
+    "word": "like",
+    "start": 7.04,
+    "end": 7.16
+  },
+  {
+    "word": "10,",
+    "start": 7.16,
+    "end": 7.82
+  },
+  {
+    "word": "12",
+    "start": 7.9,
+    "end": 8.06
+  },
+  {
+    "word": "VCs,",
+    "start": 8.06,
+    "end": 8.48
+  },
+  {
+    "word": "got",
+    "start": 8.48,
+    "end": 8.66
+  },
+  {
+    "word": "rejected",
+    "start": 8.66,
+    "end": 8.9
+  },
+  {
+    "word": "from",
+    "start": 8.9,
+    "end": 9.12
+  },
+  {
+    "word": "both",
+    "start": 9.12,
+    "end": 9.28
+  },
+  {
+    "word": "of",
+    "start": 9.28,
+    "end": 9.4
+  },
+  {
+    "word": "them.",
+    "start": 9.4,
+    "end": 9.64
+  },
+  {
+    "word": "And",
+    "start": 10.82,
+    "end": 10.82
+  },
+  {
+    "word": "this",
+    "start": 10.82,
+    "end": 11.0
+  },
+  {
+    "word": "is,",
+    "start": 11.0,
+    "end": 11.1
+  },
+  {
+    "word": "you",
+    "start": 11.32,
+    "end": 11.32
+  },
+  {
+    "word": "know,",
+    "start": 11.32,
+    "end": 11.46
+  },
+  {
+    "word": "a",
+    "start": 11.58,
+    "end": 11.58
+  },
+  {
+    "word": "tons",
+    "start": 11.58,
+    "end": 11.66
+  },
+  {
+    "word": "of",
+    "start": 11.66,
+    "end": 11.82
+  },
+  {
+    "word": "founder",
+    "start": 11.82,
+    "end": 12.06
+  },
+  {
+    "word": "who",
+    "start": 12.06,
+    "end": 12.22
+  },
+  {
+    "word": "was",
+    "start": 12.22,
+    "end": 12.3
+  },
+  {
+    "word": "just",
+    "start": 12.3,
+    "end": 12.46
+  },
+  {
+    "word": "at",
+    "start": 12.46,
+    "end": 12.66
+  },
+  {
+    "word": "a",
+    "start": 12.66,
+    "end": 12.78
+  },
+  {
+    "word": "big",
+    "start": 12.78,
+    "end": 12.94
+  },
+  {
+    "word": "company",
+    "start": 12.94,
+    "end": 13.32
+  },
+  {
+    "word": "coming",
+    "start": 13.32,
+    "end": 13.92
+  },
+  {
+    "word": "out,",
+    "start": 13.92,
+    "end": 14.22
+  },
+  {
+    "word": "getting",
+    "start": 14.34,
+    "end": 14.42
+  },
+  {
+    "word": "rejected",
+    "start": 14.42,
+    "end": 14.7
+  },
+  {
+    "word": "from",
+    "start": 14.7,
+    "end": 14.9
+  },
+  {
+    "word": "most",
+    "start": 14.9,
+    "end": 15.08
+  },
+  {
+    "word": "VCs",
+    "start": 15.08,
+    "end": 15.4
+  },
+  {
+    "word": "because",
+    "start": 15.4,
+    "end": 15.54
+  },
+  {
+    "word": "we",
+    "start": 15.54,
+    "end": 15.68
+  },
+  {
+    "word": "told",
+    "start": 15.68,
+    "end": 15.8
+  },
+  {
+    "word": "them,",
+    "start": 15.8,
+    "end": 15.98
+  },
+  {
+    "word": "hey,",
+    "start": 16.06,
+    "end": 16.08
+  },
+  {
+    "word": "we're",
+    "start": 16.18,
+    "end": 16.32
+  },
+  {
+    "word": "going",
+    "start": 16.32,
+    "end": 16.36
+  },
+  {
+    "word": "to",
+    "start": 16.36,
+    "end": 16.44
+  },
+  {
+    "word": "automate",
+    "start": 16.44,
+    "end": 16.76
+  },
+  {
+    "word": "software",
+    "start": 16.76,
+    "end": 17.06
+  },
+  {
+    "word": "engineering.",
+    "start": 17.06,
+    "end": 17.36
+  },
+  {
+    "word": "And",
+    "start": 17.86,
+    "end": 18.02
+  },
+  {
+    "word": "they",
+    "start": 18.02,
+    "end": 18.16
+  },
+  {
+    "word": "thought",
+    "start": 18.16,
+    "end": 18.3
+  },
+  {
+    "word": "it",
+    "start": 18.3,
+    "end": 18.4
+  },
+  {
+    "word": "was",
+    "start": 18.4,
+    "end": 18.52
+  },
+  {
+    "word": "crazy,",
+    "start": 18.52,
+    "end": 18.76
+  },
+  {
+    "word": "like",
+    "start": 18.98,
+    "end": 18.98
+  },
+  {
+    "word": "that,",
+    "start": 18.98,
+    "end": 19.2
+  },
+  {
+    "word": "you",
+    "start": 19.2,
+    "end": 19.34
+  },
+  {
+    "word": "know,",
+    "start": 19.34,
+    "end": 19.44
+  },
+  {
+    "word": "the",
+    "start": 19.66,
+    "end": 19.72
+  },
+  {
+    "word": "AI",
+    "start": 19.72,
+    "end": 19.94
+  },
+  {
+    "word": "is",
+    "start": 19.94,
+    "end": 20.04
+  },
+  {
+    "word": "not",
+    "start": 20.04,
+    "end": 20.18
+  },
+  {
+    "word": "there",
+    "start": 20.18,
+    "end": 20.36
+  },
+  {
+    "word": "yet.",
+    "start": 20.36,
+    "end": 20.64
+  },
+  {
+    "word": "But",
+    "start": 21.12,
+    "end": 21.38
+  },
+  {
+    "word": "we",
+    "start": 21.38,
+    "end": 21.54
+  },
+  {
+    "word": "could",
+    "start": 21.54,
+    "end": 21.64
+  },
+  {
+    "word": "see",
+    "start": 21.64,
+    "end": 21.84
+  },
+  {
+    "word": "the",
+    "start": 21.84,
+    "end": 22.34
+  },
+  {
+    "word": "model",
+    "start": 22.34,
+    "end": 22.56
+  },
+  {
+    "word": "are",
+    "start": 22.56,
+    "end": 22.74
+  },
+  {
+    "word": "capable.",
+    "start": 22.74,
+    "end": 22.94
+  }
+]

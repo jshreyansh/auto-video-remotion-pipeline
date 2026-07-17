@@ -1,0 +1,5 @@
+Ever wondered what happens when you type a URL and hit enter?
+Behind that simple action lies a chain of systems working together.
+DNS lookups, load balancers, CDNs, databases — all in milliseconds.
+Understanding this chain separates frontend tinkerers from system architects.
+Follow for more system deep-dives.

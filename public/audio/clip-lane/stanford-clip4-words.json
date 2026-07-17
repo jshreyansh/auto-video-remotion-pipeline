@@ -1,0 +1,792 @@
+[
+  {
+    "word": "There",
+    "start": 0.0,
+    "end": 0.4
+  },
+  {
+    "word": "are",
+    "start": 0.4,
+    "end": 0.48
+  },
+  {
+    "word": "questions",
+    "start": 0.48,
+    "end": 0.72
+  },
+  {
+    "word": "about",
+    "start": 0.72,
+    "end": 1.06
+  },
+  {
+    "word": "your",
+    "start": 1.06,
+    "end": 1.42
+  },
+  {
+    "word": "views",
+    "start": 1.42,
+    "end": 1.68
+  },
+  {
+    "word": "on",
+    "start": 1.68,
+    "end": 1.96
+  },
+  {
+    "word": "Yann",
+    "start": 1.96,
+    "end": 2.38
+  },
+  {
+    "word": "LeCun's",
+    "start": 2.38,
+    "end": 2.7
+  },
+  {
+    "word": "view",
+    "start": 2.7,
+    "end": 2.82
+  },
+  {
+    "word": "that",
+    "start": 2.82,
+    "end": 3.08
+  },
+  {
+    "word": "LLMs",
+    "start": 3.08,
+    "end": 3.6
+  },
+  {
+    "word": "are",
+    "start": 3.6,
+    "end": 3.7
+  },
+  {
+    "word": "dead-end.",
+    "start": 3.7,
+    "end": 4.06
+  },
+  {
+    "word": "Um,",
+    "start": 4.859999999999998,
+    "end": 5.42
+  },
+  {
+    "word": "first",
+    "start": 7.68,
+    "end": 7.96
+  },
+  {
+    "word": "of",
+    "start": 7.96,
+    "end": 8.12
+  },
+  {
+    "word": "all,",
+    "start": 8.12,
+    "end": 8.28
+  },
+  {
+    "word": "in",
+    "start": 8.56,
+    "end": 8.7
+  },
+  {
+    "word": "terms",
+    "start": 8.7,
+    "end": 8.84
+  },
+  {
+    "word": "of",
+    "start": 8.84,
+    "end": 9.0
+  },
+  {
+    "word": "achieving",
+    "start": 9.0,
+    "end": 9.48
+  },
+  {
+    "word": "human",
+    "start": 9.48,
+    "end": 9.78
+  },
+  {
+    "word": "level",
+    "start": 9.78,
+    "end": 10.0
+  },
+  {
+    "word": "intelligence,",
+    "start": 10.0,
+    "end": 10.54
+  },
+  {
+    "word": "these",
+    "start": 11.16,
+    "end": 11.34
+  },
+  {
+    "word": "models",
+    "start": 11.34,
+    "end": 11.52
+  },
+  {
+    "word": "have",
+    "start": 11.52,
+    "end": 11.7
+  },
+  {
+    "word": "already",
+    "start": 11.7,
+    "end": 12.06
+  },
+  {
+    "word": "far",
+    "start": 12.06,
+    "end": 12.8
+  },
+  {
+    "word": "surpassed",
+    "start": 12.8,
+    "end": 13.44
+  },
+  {
+    "word": "human",
+    "start": 13.44,
+    "end": 13.72
+  },
+  {
+    "word": "intelligence",
+    "start": 13.72,
+    "end": 14.12
+  },
+  {
+    "word": "in",
+    "start": 14.12,
+    "end": 14.4
+  },
+  {
+    "word": "some",
+    "start": 14.4,
+    "end": 14.58
+  },
+  {
+    "word": "ways,",
+    "start": 14.58,
+    "end": 14.84
+  },
+  {
+    "word": "and",
+    "start": 14.94,
+    "end": 15.08
+  },
+  {
+    "word": "then",
+    "start": 15.08,
+    "end": 15.2
+  },
+  {
+    "word": "they're",
+    "start": 15.2,
+    "end": 15.34
+  },
+  {
+    "word": "wildly",
+    "start": 15.34,
+    "end": 15.62
+  },
+  {
+    "word": "worse",
+    "start": 15.62,
+    "end": 15.96
+  },
+  {
+    "word": "than",
+    "start": 15.96,
+    "end": 16.12
+  },
+  {
+    "word": "others.",
+    "start": 16.12,
+    "end": 16.38
+  },
+  {
+    "word": "Like,",
+    "start": 16.9,
+    "end": 17.14
+  },
+  {
+    "word": "for",
+    "start": 17.22,
+    "end": 17.42
+  },
+  {
+    "word": "example,",
+    "start": 17.42,
+    "end": 17.78
+  },
+  {
+    "word": "they",
+    "start": 17.9,
+    "end": 18.02
+  },
+  {
+    "word": "seem",
+    "start": 18.02,
+    "end": 18.28
+  },
+  {
+    "word": "much",
+    "start": 18.28,
+    "end": 18.7
+  },
+  {
+    "word": "worse",
+    "start": 18.7,
+    "end": 18.98
+  },
+  {
+    "word": "than",
+    "start": 18.98,
+    "end": 19.26
+  },
+  {
+    "word": "people",
+    "start": 19.26,
+    "end": 19.7
+  },
+  {
+    "word": "are",
+    "start": 19.7,
+    "end": 19.98
+  },
+  {
+    "word": "at",
+    "start": 19.98,
+    "end": 20.6
+  },
+  {
+    "word": "very",
+    "start": 20.6,
+    "end": 21.36
+  },
+  {
+    "word": "long",
+    "start": 21.36,
+    "end": 22.0
+  },
+  {
+    "word": "horizon",
+    "start": 22.0,
+    "end": 22.9
+  },
+  {
+    "word": "kind",
+    "start": 23.959999999999997,
+    "end": 24.52
+  },
+  {
+    "word": "of",
+    "start": 24.52,
+    "end": 24.76
+  },
+  {
+    "word": "high",
+    "start": 24.76,
+    "end": 25.42
+  },
+  {
+    "word": "judgment",
+    "start": 25.42,
+    "end": 25.9
+  },
+  {
+    "word": "signal",
+    "start": 25.9,
+    "end": 27.28
+  },
+  {
+    "word": "and",
+    "start": 27.28,
+    "end": 27.5
+  },
+  {
+    "word": "tasks.",
+    "start": 27.5,
+    "end": 27.86
+  },
+  {
+    "word": "On",
+    "start": 28.96,
+    "end": 29.32
+  },
+  {
+    "word": "the",
+    "start": 29.32,
+    "end": 29.68
+  },
+  {
+    "word": "other",
+    "start": 29.68,
+    "end": 29.82
+  },
+  {
+    "word": "hand,",
+    "start": 29.82,
+    "end": 30.14
+  },
+  {
+    "word": "yesterday,",
+    "start": 30.22,
+    "end": 30.66
+  },
+  {
+    "word": "we",
+    "start": 31.2,
+    "end": 31.54
+  },
+  {
+    "word": "had",
+    "start": 31.54,
+    "end": 32.04
+  },
+  {
+    "word": "one",
+    "start": 32.04,
+    "end": 32.5
+  },
+  {
+    "word": "of",
+    "start": 32.5,
+    "end": 32.62
+  },
+  {
+    "word": "our",
+    "start": 32.62,
+    "end": 32.7
+  },
+  {
+    "word": "models",
+    "start": 32.7,
+    "end": 33.04
+  },
+  {
+    "word": "discover,",
+    "start": 33.04,
+    "end": 34.18
+  },
+  {
+    "word": "disprove",
+    "start": 34.68,
+    "end": 35.4
+  },
+  {
+    "word": "a",
+    "start": 35.4,
+    "end": 35.54
+  },
+  {
+    "word": "conjecture,",
+    "start": 35.54,
+    "end": 36.08
+  },
+  {
+    "word": "one",
+    "start": 36.38,
+    "end": 36.54
+  },
+  {
+    "word": "of",
+    "start": 36.54,
+    "end": 36.62
+  },
+  {
+    "word": "the",
+    "start": 36.62,
+    "end": 36.72
+  },
+  {
+    "word": "Airdish",
+    "start": 36.72,
+    "end": 36.92
+  },
+  {
+    "word": "problems",
+    "start": 36.92,
+    "end": 37.26
+  },
+  {
+    "word": "that",
+    "start": 37.26,
+    "end": 37.48
+  },
+  {
+    "word": "smart",
+    "start": 37.48,
+    "end": 37.88
+  },
+  {
+    "word": "people",
+    "start": 37.88,
+    "end": 39.06
+  },
+  {
+    "word": "had",
+    "start": 39.06,
+    "end": 39.16
+  },
+  {
+    "word": "worked",
+    "start": 39.16,
+    "end": 39.28
+  },
+  {
+    "word": "on",
+    "start": 39.28,
+    "end": 39.4
+  },
+  {
+    "word": "for",
+    "start": 39.4,
+    "end": 39.56
+  },
+  {
+    "word": "a",
+    "start": 39.56,
+    "end": 39.66
+  },
+  {
+    "word": "long",
+    "start": 39.66,
+    "end": 39.82
+  },
+  {
+    "word": "time.",
+    "start": 39.82,
+    "end": 40.14
+  },
+  {
+    "word": "And",
+    "start": 40.74,
+    "end": 41.0
+  },
+  {
+    "word": "a",
+    "start": 41.0,
+    "end": 41.34
+  },
+  {
+    "word": "lot",
+    "start": 41.34,
+    "end": 41.6
+  },
+  {
+    "word": "of",
+    "start": 41.6,
+    "end": 41.72
+  },
+  {
+    "word": "people,",
+    "start": 41.72,
+    "end": 41.92
+  },
+  {
+    "word": "a",
+    "start": 42.08,
+    "end": 42.16
+  },
+  {
+    "word": "lot",
+    "start": 42.16,
+    "end": 42.32
+  },
+  {
+    "word": "of",
+    "start": 42.32,
+    "end": 42.4
+  },
+  {
+    "word": "smart",
+    "start": 42.4,
+    "end": 42.58
+  },
+  {
+    "word": "scientists,",
+    "start": 42.58,
+    "end": 42.9
+  },
+  {
+    "word": "I",
+    "start": 43.08,
+    "end": 43.1
+  },
+  {
+    "word": "don't",
+    "start": 43.1,
+    "end": 43.16
+  },
+  {
+    "word": "know",
+    "start": 43.16,
+    "end": 43.3
+  },
+  {
+    "word": "if",
+    "start": 43.3,
+    "end": 43.4
+  },
+  {
+    "word": "LeCun",
+    "start": 43.4,
+    "end": 43.56
+  },
+  {
+    "word": "was",
+    "start": 43.56,
+    "end": 43.7
+  },
+  {
+    "word": "one",
+    "start": 43.7,
+    "end": 43.82
+  },
+  {
+    "word": "of",
+    "start": 43.82,
+    "end": 43.92
+  },
+  {
+    "word": "them",
+    "start": 43.92,
+    "end": 44.04
+  },
+  {
+    "word": "or",
+    "start": 44.04,
+    "end": 44.12
+  },
+  {
+    "word": "not,",
+    "start": 44.12,
+    "end": 44.34
+  },
+  {
+    "word": "had",
+    "start": 44.7,
+    "end": 44.88
+  },
+  {
+    "word": "even",
+    "start": 44.88,
+    "end": 45.94
+  },
+  {
+    "word": "quite",
+    "start": 45.94,
+    "end": 46.2
+  },
+  {
+    "word": "recently",
+    "start": 46.2,
+    "end": 46.52
+  },
+  {
+    "word": "said",
+    "start": 46.52,
+    "end": 46.78
+  },
+  {
+    "word": "something",
+    "start": 46.78,
+    "end": 46.98
+  },
+  {
+    "word": "like",
+    "start": 46.98,
+    "end": 47.14
+  },
+  {
+    "word": "that",
+    "start": 47.14,
+    "end": 47.26
+  },
+  {
+    "word": "was",
+    "start": 47.26,
+    "end": 47.4
+  },
+  {
+    "word": "not",
+    "start": 47.4,
+    "end": 47.58
+  },
+  {
+    "word": "going",
+    "start": 47.58,
+    "end": 47.74
+  },
+  {
+    "word": "to",
+    "start": 47.74,
+    "end": 47.9
+  },
+  {
+    "word": "happen.",
+    "start": 47.9,
+    "end": 48.12
+  },
+  {
+    "word": "And",
+    "start": 49.2,
+    "end": 49.56
+  },
+  {
+    "word": "then,",
+    "start": 49.56,
+    "end": 49.78
+  },
+  {
+    "word": "like,",
+    "start": 49.82,
+    "end": 50.02
+  },
+  {
+    "word": "the",
+    "start": 50.14,
+    "end": 50.2
+  },
+  {
+    "word": "model",
+    "start": 50.2,
+    "end": 50.4
+  },
+  {
+    "word": "just",
+    "start": 50.4,
+    "end": 50.64
+  },
+  {
+    "word": "did",
+    "start": 50.64,
+    "end": 50.82
+  },
+  {
+    "word": "it.",
+    "start": 50.82,
+    "end": 50.96
+  },
+  {
+    "word": "And,",
+    "start": 51.1,
+    "end": 51.3
+  },
+  {
+    "word": "you",
+    "start": 51.42,
+    "end": 51.56
+  },
+  {
+    "word": "know,",
+    "start": 51.56,
+    "end": 51.66
+  },
+  {
+    "word": "now",
+    "start": 51.76,
+    "end": 51.94
+  },
+  {
+    "word": "you",
+    "start": 51.94,
+    "end": 52.1
+  },
+  {
+    "word": "have",
+    "start": 52.1,
+    "end": 52.2
+  },
+  {
+    "word": "all",
+    "start": 52.2,
+    "end": 52.3
+  },
+  {
+    "word": "these",
+    "start": 52.3,
+    "end": 52.36
+  },
+  {
+    "word": "mathematicians",
+    "start": 52.36,
+    "end": 52.84
+  },
+  {
+    "word": "saying,",
+    "start": 52.84,
+    "end": 53.14
+  },
+  {
+    "word": "like,",
+    "start": 53.14,
+    "end": 53.4
+  },
+  {
+    "word": "is",
+    "start": 53.94,
+    "end": 54.04
+  },
+  {
+    "word": "math",
+    "start": 54.04,
+    "end": 54.22
+  },
+  {
+    "word": "over",
+    "start": 54.22,
+    "end": 54.42
+  },
+  {
+    "word": "what",
+    "start": 54.42,
+    "end": 54.6
+  },
+  {
+    "word": "does",
+    "start": 54.6,
+    "end": 54.72
+  },
+  {
+    "word": "this",
+    "start": 54.72,
+    "end": 54.84
+  },
+  {
+    "word": "mean",
+    "start": 54.84,
+    "end": 54.96
+  },
+  {
+    "word": "for",
+    "start": 54.96,
+    "end": 55.14
+  },
+  {
+    "word": "our",
+    "start": 55.14,
+    "end": 55.24
+  },
+  {
+    "word": "field?",
+    "start": 55.24,
+    "end": 55.48
+  },
+  {
+    "word": "So...",
+    "start": 55.48,
+    "end": 55.74
+  }
+]

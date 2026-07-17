@@ -1,0 +1,172 @@
+[
+  {
+    "word": "He",
+    "start": 0.395,
+    "end": 0.488
+  },
+  {
+    "word": "was",
+    "start": 0.488,
+    "end": 0.65
+  },
+  {
+    "word": "a",
+    "start": 0.65,
+    "end": 0.72
+  },
+  {
+    "word": "chess",
+    "start": 0.72,
+    "end": 1.115
+  },
+  {
+    "word": "master",
+    "start": 1.115,
+    "end": 1.486
+  },
+  {
+    "word": "by",
+    "start": 1.486,
+    "end": 1.672
+  },
+  {
+    "word": "13,",
+    "start": 1.672,
+    "end": 2.368
+  },
+  {
+    "word": "a",
+    "start": 3.042,
+    "end": 3.111
+  },
+  {
+    "word": "game",
+    "start": 3.111,
+    "end": 3.413
+  },
+  {
+    "word": "designer",
+    "start": 3.413,
+    "end": 3.785
+  },
+  {
+    "word": "by",
+    "start": 3.785,
+    "end": 3.971
+  },
+  {
+    "word": "17,",
+    "start": 3.971,
+    "end": 4.807
+  },
+  {
+    "word": "then",
+    "start": 5.537,
+    "end": 5.816
+  },
+  {
+    "word": "built",
+    "start": 5.816,
+    "end": 6.048
+  },
+  {
+    "word": "an",
+    "start": 6.048,
+    "end": 6.141
+  },
+  {
+    "word": "AI",
+    "start": 6.187,
+    "end": 6.675
+  },
+  {
+    "word": "that",
+    "start": 6.675,
+    "end": 6.814
+  },
+  {
+    "word": "cracked",
+    "start": 6.814,
+    "end": 7.209
+  },
+  {
+    "word": "a",
+    "start": 7.209,
+    "end": 7.279
+  },
+  {
+    "word": "50",
+    "start": 7.279,
+    "end": 7.627
+  },
+  {
+    "word": "year",
+    "start": 7.627,
+    "end": 7.836
+  },
+  {
+    "word": "challenge",
+    "start": 7.836,
+    "end": 8.347
+  },
+  {
+    "word": "and",
+    "start": 8.347,
+    "end": 8.463
+  },
+  {
+    "word": "won",
+    "start": 8.463,
+    "end": 8.648
+  },
+  {
+    "word": "the",
+    "start": 8.648,
+    "end": 8.765
+  },
+  {
+    "word": "Nobel",
+    "start": 8.765,
+    "end": 9.136
+  },
+  {
+    "word": "Prize.",
+    "start": 9.136,
+    "end": 9.647
+  },
+  {
+    "word": "And",
+    "start": 10.39,
+    "end": 10.483
+  },
+  {
+    "word": "he's",
+    "start": 10.483,
+    "end": 10.669
+  },
+  {
+    "word": "now",
+    "start": 10.669,
+    "end": 10.901
+  },
+  {
+    "word": "CEO",
+    "start": 10.901,
+    "end": 11.574
+  },
+  {
+    "word": "of",
+    "start": 11.574,
+    "end": 11.783
+  },
+  {
+    "word": "Google",
+    "start": 11.783,
+    "end": 12.085
+  },
+  {
+    "word": "DeepMind.",
+    "start": 12.085,
+    "end": 12.735
+  }
+]

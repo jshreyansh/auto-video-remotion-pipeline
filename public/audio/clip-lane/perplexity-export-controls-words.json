@@ -1,0 +1,737 @@
+[
+  {
+    "word": "because",
+    "start": 0.0,
+    "end": 0.18
+  },
+  {
+    "word": "making.",
+    "start": 0.18,
+    "end": 0.62
+  },
+  {
+    "word": "Do",
+    "start": 0.94,
+    "end": 1.06
+  },
+  {
+    "word": "you",
+    "start": 1.06,
+    "end": 1.16
+  },
+  {
+    "word": "think",
+    "start": 1.16,
+    "end": 1.24
+  },
+  {
+    "word": "the",
+    "start": 1.24,
+    "end": 1.4
+  },
+  {
+    "word": "export",
+    "start": 1.4,
+    "end": 1.76
+  },
+  {
+    "word": "controls",
+    "start": 1.76,
+    "end": 2.28
+  },
+  {
+    "word": "have",
+    "start": 2.28,
+    "end": 2.56
+  },
+  {
+    "word": "helped",
+    "start": 2.56,
+    "end": 2.96
+  },
+  {
+    "word": "or",
+    "start": 2.96,
+    "end": 3.2
+  },
+  {
+    "word": "hurt",
+    "start": 3.2,
+    "end": 3.44
+  },
+  {
+    "word": "us?",
+    "start": 3.44,
+    "end": 3.88
+  },
+  {
+    "word": "Jury's",
+    "start": 4.72,
+    "end": 4.98
+  },
+  {
+    "word": "still",
+    "start": 4.98,
+    "end": 5.1
+  },
+  {
+    "word": "out.",
+    "start": 5.1,
+    "end": 5.34
+  },
+  {
+    "word": "Short",
+    "start": 6.72,
+    "end": 6.76
+  },
+  {
+    "word": "term",
+    "start": 6.76,
+    "end": 6.96
+  },
+  {
+    "word": "is",
+    "start": 6.96,
+    "end": 7.12
+  },
+  {
+    "word": "helping",
+    "start": 7.12,
+    "end": 7.48
+  },
+  {
+    "word": "because",
+    "start": 7.48,
+    "end": 8.68
+  },
+  {
+    "word": "the",
+    "start": 8.68,
+    "end": 9.04
+  },
+  {
+    "word": "only",
+    "start": 9.04,
+    "end": 9.18
+  },
+  {
+    "word": "reason,",
+    "start": 9.18,
+    "end": 9.48
+  },
+  {
+    "word": "my",
+    "start": 9.84,
+    "end": 10.14
+  },
+  {
+    "word": "belief,",
+    "start": 10.14,
+    "end": 10.48
+  },
+  {
+    "word": "the",
+    "start": 10.68,
+    "end": 10.68
+  },
+  {
+    "word": "only",
+    "start": 10.68,
+    "end": 11.0
+  },
+  {
+    "word": "reason",
+    "start": 11.0,
+    "end": 11.44
+  },
+  {
+    "word": "why",
+    "start": 11.44,
+    "end": 12.64
+  },
+  {
+    "word": "there's",
+    "start": 12.64,
+    "end": 13.58
+  },
+  {
+    "word": "even",
+    "start": 13.58,
+    "end": 13.78
+  },
+  {
+    "word": "like",
+    "start": 13.78,
+    "end": 14.0
+  },
+  {
+    "word": "a",
+    "start": 14.0,
+    "end": 14.58
+  },
+  {
+    "word": "development",
+    "start": 14.58,
+    "end": 15.58
+  },
+  {
+    "word": "gap",
+    "start": 15.58,
+    "end": 16.1
+  },
+  {
+    "word": "between",
+    "start": 16.1,
+    "end": 16.84
+  },
+  {
+    "word": "open",
+    "start": 16.84,
+    "end": 17.16
+  },
+  {
+    "word": "source",
+    "start": 17.16,
+    "end": 17.38
+  },
+  {
+    "word": "and",
+    "start": 17.38,
+    "end": 17.58
+  },
+  {
+    "word": "frontier",
+    "start": 17.58,
+    "end": 18.0
+  },
+  {
+    "word": "is",
+    "start": 18.0,
+    "end": 19.14
+  },
+  {
+    "word": "export",
+    "start": 19.14,
+    "end": 19.44
+  },
+  {
+    "word": "controls.",
+    "start": 19.44,
+    "end": 19.9
+  },
+  {
+    "word": "It's",
+    "start": 20.26,
+    "end": 20.54
+  },
+  {
+    "word": "definitely",
+    "start": 20.54,
+    "end": 20.78
+  },
+  {
+    "word": "helped",
+    "start": 20.78,
+    "end": 21.14
+  },
+  {
+    "word": "and",
+    "start": 21.14,
+    "end": 21.82
+  },
+  {
+    "word": "definitely",
+    "start": 21.82,
+    "end": 22.48
+  },
+  {
+    "word": "companies",
+    "start": 22.48,
+    "end": 23.04
+  },
+  {
+    "word": "like",
+    "start": 23.04,
+    "end": 23.26
+  },
+  {
+    "word": "Entropic",
+    "start": 23.26,
+    "end": 23.76
+  },
+  {
+    "word": "lobbied",
+    "start": 23.76,
+    "end": 24.5
+  },
+  {
+    "word": "very",
+    "start": 24.5,
+    "end": 24.8
+  },
+  {
+    "word": "hard",
+    "start": 24.8,
+    "end": 25.06
+  },
+  {
+    "word": "for",
+    "start": 25.06,
+    "end": 25.24
+  },
+  {
+    "word": "it.",
+    "start": 25.24,
+    "end": 25.7
+  },
+  {
+    "word": "But",
+    "start": 25.7,
+    "end": 26.38
+  },
+  {
+    "word": "there",
+    "start": 26.38,
+    "end": 27.86
+  },
+  {
+    "word": "is",
+    "start": 27.86,
+    "end": 28.06
+  },
+  {
+    "word": "a",
+    "start": 28.06,
+    "end": 28.22
+  },
+  {
+    "word": "chance",
+    "start": 28.22,
+    "end": 28.62
+  },
+  {
+    "word": "that",
+    "start": 28.62,
+    "end": 29.32
+  },
+  {
+    "word": "because",
+    "start": 29.32,
+    "end": 29.74
+  },
+  {
+    "word": "of",
+    "start": 29.74,
+    "end": 29.94
+  },
+  {
+    "word": "that,",
+    "start": 29.94,
+    "end": 30.2
+  },
+  {
+    "word": "they",
+    "start": 30.2,
+    "end": 30.5
+  },
+  {
+    "word": "now",
+    "start": 30.5,
+    "end": 30.82
+  },
+  {
+    "word": "get",
+    "start": 30.82,
+    "end": 31.04
+  },
+  {
+    "word": "really",
+    "start": 31.04,
+    "end": 31.28
+  },
+  {
+    "word": "good",
+    "start": 31.28,
+    "end": 31.48
+  },
+  {
+    "word": "at",
+    "start": 31.48,
+    "end": 31.58
+  },
+  {
+    "word": "the",
+    "start": 31.58,
+    "end": 31.74
+  },
+  {
+    "word": "physical",
+    "start": 31.74,
+    "end": 32.08
+  },
+  {
+    "word": "layer.",
+    "start": 32.08,
+    "end": 32.38
+  },
+  {
+    "word": "And",
+    "start": 33.66,
+    "end": 33.84
+  },
+  {
+    "word": "one",
+    "start": 33.84,
+    "end": 34.2
+  },
+  {
+    "word": "advantage",
+    "start": 34.2,
+    "end": 34.58
+  },
+  {
+    "word": "they",
+    "start": 34.58,
+    "end": 34.82
+  },
+  {
+    "word": "have",
+    "start": 34.82,
+    "end": 35.14
+  },
+  {
+    "word": "is",
+    "start": 35.14,
+    "end": 36.04
+  },
+  {
+    "word": "they",
+    "start": 36.04,
+    "end": 36.18
+  },
+  {
+    "word": "can",
+    "start": 36.18,
+    "end": 36.3
+  },
+  {
+    "word": "actually",
+    "start": 36.3,
+    "end": 36.66
+  },
+  {
+    "word": "build",
+    "start": 36.66,
+    "end": 36.96
+  },
+  {
+    "word": "data",
+    "start": 36.96,
+    "end": 37.2
+  },
+  {
+    "word": "centers",
+    "start": 37.2,
+    "end": 37.56
+  },
+  {
+    "word": "a",
+    "start": 37.56,
+    "end": 38.26
+  },
+  {
+    "word": "lot,",
+    "start": 38.26,
+    "end": 39.42
+  },
+  {
+    "word": "a",
+    "start": 39.42,
+    "end": 39.5
+  },
+  {
+    "word": "lot",
+    "start": 39.5,
+    "end": 39.62
+  },
+  {
+    "word": "faster.",
+    "start": 39.62,
+    "end": 40.02
+  },
+  {
+    "word": "Power",
+    "start": 40.82,
+    "end": 40.96
+  },
+  {
+    "word": "is",
+    "start": 40.96,
+    "end": 41.16
+  },
+  {
+    "word": "not",
+    "start": 41.16,
+    "end": 41.32
+  },
+  {
+    "word": "a",
+    "start": 41.32,
+    "end": 41.42
+  },
+  {
+    "word": "problem.",
+    "start": 41.42,
+    "end": 41.74
+  },
+  {
+    "word": "Permits",
+    "start": 42.38,
+    "end": 42.52
+  },
+  {
+    "word": "are",
+    "start": 42.52,
+    "end": 42.7
+  },
+  {
+    "word": "not",
+    "start": 42.7,
+    "end": 42.84
+  },
+  {
+    "word": "a",
+    "start": 42.84,
+    "end": 42.94
+  },
+  {
+    "word": "problem.",
+    "start": 42.94,
+    "end": 43.22
+  },
+  {
+    "word": "People",
+    "start": 43.84,
+    "end": 44.1
+  },
+  {
+    "word": "are",
+    "start": 44.1,
+    "end": 44.3
+  },
+  {
+    "word": "not",
+    "start": 44.3,
+    "end": 44.42
+  },
+  {
+    "word": "a",
+    "start": 44.42,
+    "end": 44.52
+  },
+  {
+    "word": "problem.",
+    "start": 44.52,
+    "end": 44.74
+  },
+  {
+    "word": "Labor",
+    "start": 45.02,
+    "end": 45.02
+  },
+  {
+    "word": "is",
+    "start": 45.02,
+    "end": 45.22
+  },
+  {
+    "word": "not",
+    "start": 45.22,
+    "end": 45.34
+  },
+  {
+    "word": "a",
+    "start": 45.34,
+    "end": 45.42
+  },
+  {
+    "word": "problem.",
+    "start": 45.42,
+    "end": 45.72
+  },
+  {
+    "word": "Expertise",
+    "start": 46.22,
+    "end": 46.48
+  },
+  {
+    "word": "is",
+    "start": 46.48,
+    "end": 46.64
+  },
+  {
+    "word": "not",
+    "start": 46.64,
+    "end": 46.78
+  },
+  {
+    "word": "a",
+    "start": 46.78,
+    "end": 46.88
+  },
+  {
+    "word": "problem.",
+    "start": 46.88,
+    "end": 47.2
+  },
+  {
+    "word": "And",
+    "start": 47.84,
+    "end": 47.96
+  },
+  {
+    "word": "so",
+    "start": 47.96,
+    "end": 48.3
+  },
+  {
+    "word": "by",
+    "start": 48.3,
+    "end": 49.24
+  },
+  {
+    "word": "forcing",
+    "start": 49.24,
+    "end": 49.64
+  },
+  {
+    "word": "them",
+    "start": 49.64,
+    "end": 49.9
+  },
+  {
+    "word": "to",
+    "start": 49.9,
+    "end": 50.04
+  },
+  {
+    "word": "go",
+    "start": 50.04,
+    "end": 50.22
+  },
+  {
+    "word": "out",
+    "start": 50.22,
+    "end": 50.42
+  },
+  {
+    "word": "there",
+    "start": 50.42,
+    "end": 50.64
+  },
+  {
+    "word": "and",
+    "start": 50.64,
+    "end": 50.78
+  },
+  {
+    "word": "build",
+    "start": 50.78,
+    "end": 50.96
+  },
+  {
+    "word": "all",
+    "start": 50.96,
+    "end": 51.16
+  },
+  {
+    "word": "this,",
+    "start": 51.16,
+    "end": 51.48
+  },
+  {
+    "word": "you're",
+    "start": 51.48,
+    "end": 51.96
+  },
+  {
+    "word": "converting",
+    "start": 51.96,
+    "end": 52.28
+  },
+  {
+    "word": "them",
+    "start": 52.28,
+    "end": 52.5
+  },
+  {
+    "word": "into",
+    "start": 52.5,
+    "end": 52.72
+  },
+  {
+    "word": "a",
+    "start": 52.72,
+    "end": 52.88
+  },
+  {
+    "word": "far",
+    "start": 52.88,
+    "end": 53.16
+  },
+  {
+    "word": "more",
+    "start": 53.16,
+    "end": 53.58
+  },
+  {
+    "word": "like",
+    "start": 53.58,
+    "end": 55.36
+  },
+  {
+    "word": "potent",
+    "start": 55.36,
+    "end": 55.76
+  },
+  {
+    "word": "competitor.",
+    "start": 55.76,
+    "end": 56.6
+  },
+  {
+    "word": "Do",
+    "start": 57.34,
+    "end": 57.44
+  },
+  {
+    "word": "you",
+    "start": 57.44,
+    "end": 57.52
+  },
+  {
+    "word": "think",
+    "start": 57.52,
+    "end": 57.6
+  },
+  {
+    "word": "we",
+    "start": 57.6,
+    "end": 57.76
+  },
+  {
+    "word": "still",
+    "start": 57.76,
+    "end": 57.98
+  },
+  {
+    "word": "dramatically",
+    "start": 57.98,
+    "end": 58.42
+  },
+  {
+    "word": "underestimate?",
+    "start": 58.42,
+    "end": 58.86
+  }
+]

@@ -1,0 +1,552 @@
+[
+  {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.66
+  },
+  {
+    "word": "in",
+    "start": 0.66,
+    "end": 0.84
+  },
+  {
+    "word": "fact,",
+    "start": 0.84,
+    "end": 1.1
+  },
+  {
+    "word": "it's",
+    "start": 1.44,
+    "end": 2.02
+  },
+  {
+    "word": "now",
+    "start": 2.02,
+    "end": 2.22
+  },
+  {
+    "word": "coming",
+    "start": 2.22,
+    "end": 2.52
+  },
+  {
+    "word": "out,",
+    "start": 2.52,
+    "end": 2.82
+  },
+  {
+    "word": "which",
+    "start": 2.98,
+    "end": 3.1
+  },
+  {
+    "word": "many",
+    "start": 3.1,
+    "end": 3.4
+  },
+  {
+    "word": "of",
+    "start": 3.4,
+    "end": 3.58
+  },
+  {
+    "word": "us",
+    "start": 3.58,
+    "end": 3.66
+  },
+  {
+    "word": "already",
+    "start": 3.66,
+    "end": 3.88
+  },
+  {
+    "word": "knew",
+    "start": 3.88,
+    "end": 4.12
+  },
+  {
+    "word": "and",
+    "start": 4.12,
+    "end": 4.24
+  },
+  {
+    "word": "been",
+    "start": 4.24,
+    "end": 4.38
+  },
+  {
+    "word": "saying",
+    "start": 4.38,
+    "end": 4.56
+  },
+  {
+    "word": "for",
+    "start": 4.56,
+    "end": 4.74
+  },
+  {
+    "word": "years",
+    "start": 4.74,
+    "end": 4.98
+  },
+  {
+    "word": "that",
+    "start": 4.98,
+    "end": 5.26
+  },
+  {
+    "word": "the",
+    "start": 5.26,
+    "end": 5.58
+  },
+  {
+    "word": "funder",
+    "start": 5.58,
+    "end": 6.04
+  },
+  {
+    "word": "and",
+    "start": 6.04,
+    "end": 6.64
+  },
+  {
+    "word": "creators",
+    "start": 6.64,
+    "end": 7.16
+  },
+  {
+    "word": "of",
+    "start": 7.16,
+    "end": 7.64
+  },
+  {
+    "word": "the",
+    "start": 7.64,
+    "end": 8.36
+  },
+  {
+    "word": "coronavirus,",
+    "start": 8.36,
+    "end": 10.8
+  },
+  {
+    "word": "COVID",
+    "start": 11.04,
+    "end": 11.3
+  },
+  {
+    "word": "-19,",
+    "start": 11.3,
+    "end": 11.78
+  },
+  {
+    "word": "were",
+    "start": 12.14,
+    "end": 12.3
+  },
+  {
+    "word": "basically",
+    "start": 12.3,
+    "end": 12.54
+  },
+  {
+    "word": "the",
+    "start": 12.54,
+    "end": 12.7
+  },
+  {
+    "word": "US",
+    "start": 12.7,
+    "end": 12.86
+  },
+  {
+    "word": "government",
+    "start": 12.86,
+    "end": 13.22
+  },
+  {
+    "word": "and",
+    "start": 13.22,
+    "end": 13.52
+  },
+  {
+    "word": "the",
+    "start": 13.52,
+    "end": 13.64
+  },
+  {
+    "word": "Chinese",
+    "start": 13.64,
+    "end": 13.88
+  },
+  {
+    "word": "government",
+    "start": 13.88,
+    "end": 14.22
+  },
+  {
+    "word": "working",
+    "start": 14.22,
+    "end": 14.52
+  },
+  {
+    "word": "in",
+    "start": 14.52,
+    "end": 14.78
+  },
+  {
+    "word": "cahoots,",
+    "start": 14.78,
+    "end": 15.02
+  },
+  {
+    "word": "right?",
+    "start": 15.68,
+    "end": 15.88
+  },
+  {
+    "word": "It",
+    "start": 16.06,
+    "end": 16.14
+  },
+  {
+    "word": "was",
+    "start": 16.14,
+    "end": 16.26
+  },
+  {
+    "word": "basically",
+    "start": 16.26,
+    "end": 16.58
+  },
+  {
+    "word": "a",
+    "start": 16.58,
+    "end": 16.9
+  },
+  {
+    "word": "Fauci",
+    "start": 16.9,
+    "end": 17.26
+  },
+  {
+    "word": "and",
+    "start": 17.26,
+    "end": 17.46
+  },
+  {
+    "word": "crew",
+    "start": 17.46,
+    "end": 17.68
+  },
+  {
+    "word": "in",
+    "start": 17.68,
+    "end": 18.14
+  },
+  {
+    "word": "North",
+    "start": 18.14,
+    "end": 18.42
+  },
+  {
+    "word": "Carolina.",
+    "start": 18.42,
+    "end": 18.86
+  },
+  {
+    "word": "So",
+    "start": 19.1,
+    "end": 19.14
+  },
+  {
+    "word": "the",
+    "start": 19.14,
+    "end": 19.32
+  },
+  {
+    "word": "joke",
+    "start": 19.32,
+    "end": 19.52
+  },
+  {
+    "word": "I",
+    "start": 19.52,
+    "end": 19.68
+  },
+  {
+    "word": "tweeted",
+    "start": 19.68,
+    "end": 19.92
+  },
+  {
+    "word": "was",
+    "start": 19.92,
+    "end": 20.14
+  },
+  {
+    "word": "like,",
+    "start": 20.14,
+    "end": 20.42
+  },
+  {
+    "word": "designed",
+    "start": 20.78,
+    "end": 21.16
+  },
+  {
+    "word": "by",
+    "start": 21.16,
+    "end": 21.52
+  },
+  {
+    "word": "NIH",
+    "start": 21.52,
+    "end": 22.08
+  },
+  {
+    "word": "in",
+    "start": 22.08,
+    "end": 22.3
+  },
+  {
+    "word": "North",
+    "start": 22.3,
+    "end": 22.48
+  },
+  {
+    "word": "Carolina,",
+    "start": 22.48,
+    "end": 23.0
+  },
+  {
+    "word": "assembled",
+    "start": 23.28,
+    "end": 23.68
+  },
+  {
+    "word": "in",
+    "start": 23.68,
+    "end": 23.92
+  },
+  {
+    "word": "China,",
+    "start": 23.92,
+    "end": 24.26
+  },
+  {
+    "word": "right?",
+    "start": 24.46,
+    "end": 24.82
+  },
+  {
+    "word": "Because",
+    "start": 24.94,
+    "end": 25.02
+  },
+  {
+    "word": "it's",
+    "start": 25.02,
+    "end": 25.16
+  },
+  {
+    "word": "like",
+    "start": 25.16,
+    "end": 25.26
+  },
+  {
+    "word": "the",
+    "start": 25.26,
+    "end": 25.4
+  },
+  {
+    "word": "old",
+    "start": 25.4,
+    "end": 25.58
+  },
+  {
+    "word": "Apple",
+    "start": 25.58,
+    "end": 25.82
+  },
+  {
+    "word": "line",
+    "start": 25.82,
+    "end": 26.1
+  },
+  {
+    "word": "designed",
+    "start": 26.1,
+    "end": 26.46
+  },
+  {
+    "word": "by",
+    "start": 26.46,
+    "end": 26.7
+  },
+  {
+    "word": "Apple",
+    "start": 26.7,
+    "end": 26.94
+  },
+  {
+    "word": "in",
+    "start": 26.94,
+    "end": 27.06
+  },
+  {
+    "word": "California,",
+    "start": 27.06,
+    "end": 27.52
+  },
+  {
+    "word": "assembled",
+    "start": 27.52,
+    "end": 27.94
+  },
+  {
+    "word": "in",
+    "start": 27.94,
+    "end": 28.16
+  },
+  {
+    "word": "China.",
+    "start": 28.16,
+    "end": 28.36
+  },
+  {
+    "word": "But",
+    "start": 28.36,
+    "end": 28.72
+  },
+  {
+    "word": "that's",
+    "start": 28.72,
+    "end": 29.0
+  },
+  {
+    "word": "basically",
+    "start": 29.0,
+    "end": 29.22
+  },
+  {
+    "word": "what",
+    "start": 29.22,
+    "end": 29.38
+  },
+  {
+    "word": "happened",
+    "start": 29.38,
+    "end": 29.54
+  },
+  {
+    "word": "with",
+    "start": 29.54,
+    "end": 29.72
+  },
+  {
+    "word": "the",
+    "start": 29.72,
+    "end": 29.78
+  },
+  {
+    "word": "coronavirus.",
+    "start": 29.78,
+    "end": 30.34
+  },
+  {
+    "word": "They",
+    "start": 30.34,
+    "end": 30.7
+  },
+  {
+    "word": "were",
+    "start": 30.7,
+    "end": 30.74
+  },
+  {
+    "word": "doing",
+    "start": 30.74,
+    "end": 30.92
+  },
+  {
+    "word": "gain",
+    "start": 30.92,
+    "end": 31.12
+  },
+  {
+    "word": "of",
+    "start": 31.12,
+    "end": 31.22
+  },
+  {
+    "word": "function",
+    "start": 31.22,
+    "end": 31.44
+  },
+  {
+    "word": "research",
+    "start": 31.44,
+    "end": 31.82
+  },
+  {
+    "word": "to",
+    "start": 31.82,
+    "end": 32.02
+  },
+  {
+    "word": "build",
+    "start": 32.02,
+    "end": 32.18
+  },
+  {
+    "word": "a",
+    "start": 32.18,
+    "end": 32.3
+  },
+  {
+    "word": "vaccine.",
+    "start": 32.3,
+    "end": 32.72
+  },
+  {
+    "word": "They",
+    "start": 33.14,
+    "end": 33.24
+  },
+  {
+    "word": "were",
+    "start": 33.24,
+    "end": 33.28
+  },
+  {
+    "word": "being",
+    "start": 33.28,
+    "end": 33.44
+  },
+  {
+    "word": "total",
+    "start": 33.44,
+    "end": 33.68
+  },
+  {
+    "word": "cowboys.",
+    "start": 33.68,
+    "end": 34.22
+  },
+  {
+    "word": "This",
+    "start": 34.76,
+    "end": 34.86
+  },
+  {
+    "word": "is",
+    "start": 34.86,
+    "end": 35.32
+  },
+  {
+    "word": "crazy.",
+    "start": 35.32,
+    "end": 35.36
+  }
+]

@@ -1,0 +1,932 @@
+[
+  {
+    "word": "in",
+    "start": 0.0,
+    "end": 0.22
+  },
+  {
+    "word": "our",
+    "start": 0.22,
+    "end": 0.38
+  },
+  {
+    "word": "world,",
+    "start": 0.38,
+    "end": 0.8
+  },
+  {
+    "word": "like,",
+    "start": 0.98,
+    "end": 1.02
+  },
+  {
+    "word": "you",
+    "start": 1.1,
+    "end": 1.26
+  },
+  {
+    "word": "know,",
+    "start": 1.26,
+    "end": 1.38
+  },
+  {
+    "word": "I",
+    "start": 1.5,
+    "end": 1.6
+  },
+  {
+    "word": "call",
+    "start": 1.6,
+    "end": 1.82
+  },
+  {
+    "word": "internet",
+    "start": 1.82,
+    "end": 2.24
+  },
+  {
+    "word": "world",
+    "start": 2.24,
+    "end": 2.54
+  },
+  {
+    "word": "as",
+    "start": 2.54,
+    "end": 2.8
+  },
+  {
+    "word": "like",
+    "start": 2.8,
+    "end": 3.22
+  },
+  {
+    "word": "past",
+    "start": 3.22,
+    "end": 3.62
+  },
+  {
+    "word": "world,",
+    "start": 3.62,
+    "end": 3.94
+  },
+  {
+    "word": "our",
+    "start": 3.96,
+    "end": 4.12
+  },
+  {
+    "word": "world,",
+    "start": 4.12,
+    "end": 4.44
+  },
+  {
+    "word": "how,",
+    "start": 4.56,
+    "end": 4.8
+  },
+  {
+    "word": "how",
+    "start": 5.08,
+    "end": 5.36
+  },
+  {
+    "word": "would",
+    "start": 5.36,
+    "end": 5.54
+  },
+  {
+    "word": "you",
+    "start": 5.54,
+    "end": 5.66
+  },
+  {
+    "word": "build",
+    "start": 5.66,
+    "end": 5.84
+  },
+  {
+    "word": "a",
+    "start": 5.84,
+    "end": 5.96
+  },
+  {
+    "word": "product,",
+    "start": 5.96,
+    "end": 6.34
+  },
+  {
+    "word": "you",
+    "start": 6.94,
+    "end": 7.16
+  },
+  {
+    "word": "would",
+    "start": 7.16,
+    "end": 7.26
+  },
+  {
+    "word": "hire",
+    "start": 7.26,
+    "end": 7.52
+  },
+  {
+    "word": "maybe",
+    "start": 7.52,
+    "end": 7.92
+  },
+  {
+    "word": "engineers,",
+    "start": 7.92,
+    "end": 8.62
+  },
+  {
+    "word": "let's",
+    "start": 8.92,
+    "end": 9.04
+  },
+  {
+    "word": "say",
+    "start": 9.04,
+    "end": 9.14
+  },
+  {
+    "word": "three",
+    "start": 9.14,
+    "end": 9.34
+  },
+  {
+    "word": "engineers,",
+    "start": 9.34,
+    "end": 9.76
+  },
+  {
+    "word": "then",
+    "start": 10.06,
+    "end": 10.2
+  },
+  {
+    "word": "you",
+    "start": 10.2,
+    "end": 10.34
+  },
+  {
+    "word": "will",
+    "start": 10.34,
+    "end": 10.46
+  },
+  {
+    "word": "hire",
+    "start": 10.46,
+    "end": 10.66
+  },
+  {
+    "word": "a",
+    "start": 10.66,
+    "end": 10.8
+  },
+  {
+    "word": "product",
+    "start": 10.8,
+    "end": 11.14
+  },
+  {
+    "word": "manager",
+    "start": 11.14,
+    "end": 11.48
+  },
+  {
+    "word": "who",
+    "start": 11.48,
+    "end": 11.8
+  },
+  {
+    "word": "will",
+    "start": 11.8,
+    "end": 11.94
+  },
+  {
+    "word": "tell",
+    "start": 11.94,
+    "end": 12.12
+  },
+  {
+    "word": "engineers",
+    "start": 12.12,
+    "end": 12.48
+  },
+  {
+    "word": "what",
+    "start": 12.48,
+    "end": 12.74
+  },
+  {
+    "word": "to",
+    "start": 12.74,
+    "end": 12.9
+  },
+  {
+    "word": "do.",
+    "start": 12.9,
+    "end": 13.28
+  },
+  {
+    "word": "And",
+    "start": 13.64,
+    "end": 13.88
+  },
+  {
+    "word": "then",
+    "start": 13.88,
+    "end": 14.18
+  },
+  {
+    "word": "you",
+    "start": 14.18,
+    "end": 14.8
+  },
+  {
+    "word": "have",
+    "start": 14.8,
+    "end": 14.9
+  },
+  {
+    "word": "to",
+    "start": 14.9,
+    "end": 15.0
+  },
+  {
+    "word": "tell,",
+    "start": 15.0,
+    "end": 15.18
+  },
+  {
+    "word": "okay,",
+    "start": 15.26,
+    "end": 15.4
+  },
+  {
+    "word": "how",
+    "start": 15.74,
+    "end": 15.9
+  },
+  {
+    "word": "should",
+    "start": 15.9,
+    "end": 16.04
+  },
+  {
+    "word": "be",
+    "start": 16.04,
+    "end": 16.16
+  },
+  {
+    "word": "the",
+    "start": 16.16,
+    "end": 16.28
+  },
+  {
+    "word": "design,",
+    "start": 16.28,
+    "end": 16.62
+  },
+  {
+    "word": "so",
+    "start": 16.9,
+    "end": 17.06
+  },
+  {
+    "word": "you",
+    "start": 17.06,
+    "end": 17.18
+  },
+  {
+    "word": "will",
+    "start": 17.18,
+    "end": 17.24
+  },
+  {
+    "word": "hire",
+    "start": 17.24,
+    "end": 17.46
+  },
+  {
+    "word": "a",
+    "start": 17.46,
+    "end": 17.6
+  },
+  {
+    "word": "designer,",
+    "start": 17.6,
+    "end": 17.9
+  },
+  {
+    "word": "right?",
+    "start": 18.08,
+    "end": 18.3
+  },
+  {
+    "word": "And",
+    "start": 18.88,
+    "end": 19.08
+  },
+  {
+    "word": "then",
+    "start": 19.08,
+    "end": 19.38
+  },
+  {
+    "word": "if",
+    "start": 19.38,
+    "end": 19.9
+  },
+  {
+    "word": "it",
+    "start": 19.9,
+    "end": 20.04
+  },
+  {
+    "word": "is",
+    "start": 20.04,
+    "end": 20.34
+  },
+  {
+    "word": "some",
+    "start": 20.34,
+    "end": 20.68
+  },
+  {
+    "word": "operation",
+    "start": 20.68,
+    "end": 21.08
+  },
+  {
+    "word": "involved,",
+    "start": 21.08,
+    "end": 21.56
+  },
+  {
+    "word": "then",
+    "start": 21.72,
+    "end": 21.78
+  },
+  {
+    "word": "you",
+    "start": 21.78,
+    "end": 21.9
+  },
+  {
+    "word": "will",
+    "start": 21.9,
+    "end": 22.02
+  },
+  {
+    "word": "hire",
+    "start": 22.02,
+    "end": 22.28
+  },
+  {
+    "word": "operations",
+    "start": 22.28,
+    "end": 22.78
+  },
+  {
+    "word": "folks.",
+    "start": 22.78,
+    "end": 23.1
+  },
+  {
+    "word": "And",
+    "start": 23.62,
+    "end": 23.7
+  },
+  {
+    "word": "then,",
+    "start": 23.7,
+    "end": 23.86
+  },
+  {
+    "word": "oh,",
+    "start": 23.86,
+    "end": 24.0
+  },
+  {
+    "word": "who",
+    "start": 24.08,
+    "end": 24.18
+  },
+  {
+    "word": "will",
+    "start": 24.18,
+    "end": 24.28
+  },
+  {
+    "word": "look",
+    "start": 24.28,
+    "end": 24.42
+  },
+  {
+    "word": "at",
+    "start": 24.42,
+    "end": 24.52
+  },
+  {
+    "word": "the",
+    "start": 24.52,
+    "end": 24.64
+  },
+  {
+    "word": "P",
+    "start": 24.64,
+    "end": 24.8
+  },
+  {
+    "word": "&L",
+    "start": 24.8,
+    "end": 25.42
+  },
+  {
+    "word": "revenue",
+    "start": 25.42,
+    "end": 26.06
+  },
+  {
+    "word": "cost",
+    "start": 26.06,
+    "end": 26.8
+  },
+  {
+    "word": "and",
+    "start": 26.8,
+    "end": 27.08
+  },
+  {
+    "word": "so",
+    "start": 27.08,
+    "end": 27.22
+  },
+  {
+    "word": "on,",
+    "start": 27.22,
+    "end": 27.32
+  },
+  {
+    "word": "so",
+    "start": 27.32,
+    "end": 27.42
+  },
+  {
+    "word": "let's",
+    "start": 27.42,
+    "end": 27.62
+  },
+  {
+    "word": "have",
+    "start": 27.62,
+    "end": 27.76
+  },
+  {
+    "word": "a",
+    "start": 27.76,
+    "end": 27.88
+  },
+  {
+    "word": "business",
+    "start": 27.88,
+    "end": 28.14
+  },
+  {
+    "word": "guy",
+    "start": 28.14,
+    "end": 28.46
+  },
+  {
+    "word": "and",
+    "start": 28.46,
+    "end": 29.04
+  },
+  {
+    "word": "so",
+    "start": 29.04,
+    "end": 29.22
+  },
+  {
+    "word": "on.",
+    "start": 29.22,
+    "end": 29.4
+  },
+  {
+    "word": "So",
+    "start": 29.52,
+    "end": 29.54
+  },
+  {
+    "word": "by",
+    "start": 29.54,
+    "end": 29.72
+  },
+  {
+    "word": "the,",
+    "start": 29.72,
+    "end": 29.9
+  },
+  {
+    "word": "like,",
+    "start": 30.66,
+    "end": 30.66
+  },
+  {
+    "word": "to",
+    "start": 31.12,
+    "end": 31.2
+  },
+  {
+    "word": "just",
+    "start": 31.2,
+    "end": 31.38
+  },
+  {
+    "word": "to",
+    "start": 31.38,
+    "end": 31.58
+  },
+  {
+    "word": "build",
+    "start": 31.58,
+    "end": 31.76
+  },
+  {
+    "word": "like",
+    "start": 31.76,
+    "end": 31.92
+  },
+  {
+    "word": "a",
+    "start": 31.92,
+    "end": 32.08
+  },
+  {
+    "word": "startup,",
+    "start": 32.08,
+    "end": 32.4
+  },
+  {
+    "word": "you",
+    "start": 32.66,
+    "end": 32.68
+  },
+  {
+    "word": "have",
+    "start": 32.68,
+    "end": 32.84
+  },
+  {
+    "word": "like",
+    "start": 32.84,
+    "end": 33.06
+  },
+  {
+    "word": "10,",
+    "start": 33.06,
+    "end": 33.38
+  },
+  {
+    "word": "15",
+    "start": 33.54,
+    "end": 33.8
+  },
+  {
+    "word": "people",
+    "start": 33.8,
+    "end": 34.16
+  },
+  {
+    "word": "and",
+    "start": 34.16,
+    "end": 34.38
+  },
+  {
+    "word": "so",
+    "start": 34.38,
+    "end": 34.6
+  },
+  {
+    "word": "on,",
+    "start": 34.6,
+    "end": 34.82
+  },
+  {
+    "word": "right?",
+    "start": 34.82,
+    "end": 35.02
+  },
+  {
+    "word": "But",
+    "start": 35.62,
+    "end": 35.88
+  },
+  {
+    "word": "now",
+    "start": 35.88,
+    "end": 36.22
+  },
+  {
+    "word": "what",
+    "start": 36.22,
+    "end": 36.7
+  },
+  {
+    "word": "happens?",
+    "start": 36.7,
+    "end": 37.12
+  },
+  {
+    "word": "Like,",
+    "start": 37.5,
+    "end": 37.62
+  },
+  {
+    "word": "now",
+    "start": 37.98,
+    "end": 38.4
+  },
+  {
+    "word": "one",
+    "start": 38.4,
+    "end": 39.24
+  },
+  {
+    "word": "person",
+    "start": 39.24,
+    "end": 39.64
+  },
+  {
+    "word": "who",
+    "start": 39.64,
+    "end": 40.02
+  },
+  {
+    "word": "thought",
+    "start": 40.02,
+    "end": 40.36
+  },
+  {
+    "word": "about",
+    "start": 40.36,
+    "end": 40.66
+  },
+  {
+    "word": "what",
+    "start": 40.66,
+    "end": 41.02
+  },
+  {
+    "word": "needs",
+    "start": 41.02,
+    "end": 41.28
+  },
+  {
+    "word": "to",
+    "start": 41.28,
+    "end": 41.46
+  },
+  {
+    "word": "be",
+    "start": 41.46,
+    "end": 41.56
+  },
+  {
+    "word": "built,",
+    "start": 41.56,
+    "end": 41.92
+  },
+  {
+    "word": "he",
+    "start": 42.12,
+    "end": 42.18
+  },
+  {
+    "word": "can",
+    "start": 42.18,
+    "end": 42.34
+  },
+  {
+    "word": "sit",
+    "start": 42.34,
+    "end": 42.56
+  },
+  {
+    "word": "down",
+    "start": 42.56,
+    "end": 42.92
+  },
+  {
+    "word": "with",
+    "start": 42.92,
+    "end": 43.72
+  },
+  {
+    "word": "some",
+    "start": 43.72,
+    "end": 44.08
+  },
+  {
+    "word": "free",
+    "start": 44.08,
+    "end": 44.68
+  },
+  {
+    "word": "credits,",
+    "start": 44.68,
+    "end": 45.28
+  },
+  {
+    "word": "and",
+    "start": 46.0,
+    "end": 46.06
+  },
+  {
+    "word": "then,",
+    "start": 46.06,
+    "end": 46.52
+  },
+  {
+    "word": "you",
+    "start": 46.52,
+    "end": 47.3
+  },
+  {
+    "word": "know,",
+    "start": 47.3,
+    "end": 47.44
+  },
+  {
+    "word": "on",
+    "start": 47.64,
+    "end": 47.64
+  },
+  {
+    "word": "Florence,",
+    "start": 47.64,
+    "end": 47.94
+  },
+  {
+    "word": "like",
+    "start": 48.44,
+    "end": 48.68
+  },
+  {
+    "word": "design,",
+    "start": 48.68,
+    "end": 49.2
+  },
+  {
+    "word": "do",
+    "start": 50.1,
+    "end": 50.34
+  },
+  {
+    "word": "product",
+    "start": 50.34,
+    "end": 51.16
+  },
+  {
+    "word": "management,",
+    "start": 51.16,
+    "end": 51.76
+  },
+  {
+    "word": "coding,",
+    "start": 52.16,
+    "end": 52.56
+  },
+  {
+    "word": "and",
+    "start": 53.5,
+    "end": 53.7
+  },
+  {
+    "word": "write",
+    "start": 53.7,
+    "end": 54.08
+  },
+  {
+    "word": "some",
+    "start": 54.08,
+    "end": 54.3
+  },
+  {
+    "word": "automation",
+    "start": 54.3,
+    "end": 54.8
+  },
+  {
+    "word": "tasks",
+    "start": 54.8,
+    "end": 55.22
+  },
+  {
+    "word": "for",
+    "start": 55.22,
+    "end": 55.42
+  },
+  {
+    "word": "operations,",
+    "start": 55.42,
+    "end": 55.98
+  },
+  {
+    "word": "and",
+    "start": 56.32,
+    "end": 56.38
+  },
+  {
+    "word": "you",
+    "start": 56.38,
+    "end": 56.54
+  },
+  {
+    "word": "are",
+    "start": 56.54,
+    "end": 56.66
+  },
+  {
+    "word": "like,",
+    "start": 56.66,
+    "end": 57.32
+  },
+  {
+    "word": "you",
+    "start": 57.32,
+    "end": 57.62
+  },
+  {
+    "word": "know,",
+    "start": 57.62,
+    "end": 57.76
+  },
+  {
+    "word": "the",
+    "start": 57.9,
+    "end": 58.06
+  },
+  {
+    "word": "barrier",
+    "start": 58.06,
+    "end": 58.62
+  },
+  {
+    "word": "to",
+    "start": 58.62,
+    "end": 58.88
+  },
+  {
+    "word": "kind",
+    "start": 58.88,
+    "end": 59.06
+  },
+  {
+    "word": "of",
+    "start": 59.06,
+    "end": 59.26
+  },
+  {
+    "word": "doing",
+    "start": 59.26,
+    "end": 59.52
+  },
+  {
+    "word": "something",
+    "start": 59.52,
+    "end": 59.9
+  },
+  {
+    "word": "has",
+    "start": 59.9,
+    "end": 60.12
+  },
+  {
+    "word": "just",
+    "start": 60.12,
+    "end": 60.36
+  },
+  {
+    "word": "gone",
+    "start": 60.36,
+    "end": 60.7
+  },
+  {
+    "word": "down",
+    "start": 60.7,
+    "end": 60.94
+  },
+  {
+    "word": "so",
+    "start": 60.94,
+    "end": 61.18
+  },
+  {
+    "word": "significantly.",
+    "start": 61.18,
+    "end": 61.74
+  }
+]

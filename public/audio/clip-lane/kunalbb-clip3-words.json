@@ -1,0 +1,532 @@
+[
+  {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.62
+  },
+  {
+    "word": "therefore,",
+    "start": 0.62,
+    "end": 0.9
+  },
+  {
+    "word": "the",
+    "start": 1.0,
+    "end": 1.06
+  },
+  {
+    "word": "motivation",
+    "start": 1.06,
+    "end": 1.62
+  },
+  {
+    "word": "and",
+    "start": 1.62,
+    "end": 2.1
+  },
+  {
+    "word": "margins",
+    "start": 2.1,
+    "end": 2.42
+  },
+  {
+    "word": "exist",
+    "start": 2.42,
+    "end": 2.82
+  },
+  {
+    "word": "in",
+    "start": 2.82,
+    "end": 3.18
+  },
+  {
+    "word": "about",
+    "start": 3.18,
+    "end": 3.4
+  },
+  {
+    "word": "status.",
+    "start": 3.4,
+    "end": 4.12
+  },
+  {
+    "word": "Like,",
+    "start": 5.78,
+    "end": 6.32
+  },
+  {
+    "word": "think",
+    "start": 6.42,
+    "end": 6.52
+  },
+  {
+    "word": "about",
+    "start": 6.52,
+    "end": 6.68
+  },
+  {
+    "word": "all",
+    "start": 6.68,
+    "end": 6.94
+  },
+  {
+    "word": "your",
+    "start": 6.94,
+    "end": 7.04
+  },
+  {
+    "word": "relatives.",
+    "start": 7.04,
+    "end": 7.36
+  },
+  {
+    "word": "Am",
+    "start": 7.94,
+    "end": 8.1
+  },
+  {
+    "word": "I",
+    "start": 8.1,
+    "end": 8.22
+  },
+  {
+    "word": "likely",
+    "start": 8.22,
+    "end": 8.54
+  },
+  {
+    "word": "to",
+    "start": 8.54,
+    "end": 8.74
+  },
+  {
+    "word": "make",
+    "start": 8.74,
+    "end": 8.96
+  },
+  {
+    "word": "money",
+    "start": 8.96,
+    "end": 9.26
+  },
+  {
+    "word": "from",
+    "start": 9.26,
+    "end": 9.54
+  },
+  {
+    "word": "them",
+    "start": 9.54,
+    "end": 9.8
+  },
+  {
+    "word": "if",
+    "start": 9.8,
+    "end": 10.08
+  },
+  {
+    "word": "I",
+    "start": 10.08,
+    "end": 10.2
+  },
+  {
+    "word": "offer",
+    "start": 10.2,
+    "end": 10.44
+  },
+  {
+    "word": "them",
+    "start": 10.44,
+    "end": 10.62
+  },
+  {
+    "word": "status",
+    "start": 10.62,
+    "end": 11.04
+  },
+  {
+    "word": "or",
+    "start": 11.04,
+    "end": 11.36
+  },
+  {
+    "word": "convenience?",
+    "start": 11.36,
+    "end": 11.72
+  },
+  {
+    "word": "Think",
+    "start": 12.2,
+    "end": 12.3
+  },
+  {
+    "word": "about",
+    "start": 12.3,
+    "end": 12.54
+  },
+  {
+    "word": "it.",
+    "start": 12.54,
+    "end": 12.7
+  },
+  {
+    "word": "The",
+    "start": 12.82,
+    "end": 12.88
+  },
+  {
+    "word": "answer",
+    "start": 12.88,
+    "end": 13.06
+  },
+  {
+    "word": "is",
+    "start": 13.06,
+    "end": 13.26
+  },
+  {
+    "word": "almost",
+    "start": 13.26,
+    "end": 13.86
+  },
+  {
+    "word": "instant.",
+    "start": 13.86,
+    "end": 14.42
+  },
+  {
+    "word": "What",
+    "start": 16.820000000000004,
+    "end": 17.380000000000003
+  },
+  {
+    "word": "would",
+    "start": 17.380000000000003,
+    "end": 17.94
+  },
+  {
+    "word": "be",
+    "start": 17.94,
+    "end": 18.2
+  },
+  {
+    "word": "examples",
+    "start": 18.2,
+    "end": 18.82
+  },
+  {
+    "word": "of",
+    "start": 18.82,
+    "end": 19.26
+  },
+  {
+    "word": "status-driven",
+    "start": 19.26,
+    "end": 19.94
+  },
+  {
+    "word": "businesses",
+    "start": 19.94,
+    "end": 20.54
+  },
+  {
+    "word": "that",
+    "start": 20.54,
+    "end": 21.16
+  },
+  {
+    "word": "have",
+    "start": 21.16,
+    "end": 21.42
+  },
+  {
+    "word": "this",
+    "start": 21.42,
+    "end": 21.76
+  },
+  {
+    "word": "status",
+    "start": 21.76,
+    "end": 22.4
+  },
+  {
+    "word": "game",
+    "start": 22.4,
+    "end": 22.68
+  },
+  {
+    "word": "at",
+    "start": 22.68,
+    "end": 22.88
+  },
+  {
+    "word": "their",
+    "start": 22.88,
+    "end": 23.04
+  },
+  {
+    "word": "core?",
+    "start": 23.04,
+    "end": 23.26
+  },
+  {
+    "word": "Like,",
+    "start": 23.26,
+    "end": 23.72
+  },
+  {
+    "word": "think",
+    "start": 23.8,
+    "end": 23.92
+  },
+  {
+    "word": "about",
+    "start": 23.92,
+    "end": 24.1
+  },
+  {
+    "word": "Maal",
+    "start": 24.1,
+    "end": 24.44
+  },
+  {
+    "word": "Yaar,",
+    "start": 24.44,
+    "end": 24.66
+  },
+  {
+    "word": "Shadi's",
+    "start": 25.46,
+    "end": 25.94
+  },
+  {
+    "word": "clothes,",
+    "start": 25.94,
+    "end": 26.14
+  },
+  {
+    "word": "right?",
+    "start": 27.66,
+    "end": 27.9
+  },
+  {
+    "word": "iPhone,",
+    "start": 28.719999999999995,
+    "end": 29.2
+  },
+  {
+    "word": "Audi,",
+    "start": 30.2,
+    "end": 30.6
+  },
+  {
+    "word": "Cheshma.",
+    "start": 32.08,
+    "end": 34.26
+  },
+  {
+    "word": "You'll",
+    "start": 34.94,
+    "end": 35.26
+  },
+  {
+    "word": "be",
+    "start": 35.26,
+    "end": 35.34
+  },
+  {
+    "word": "surprised,",
+    "start": 35.34,
+    "end": 35.58
+  },
+  {
+    "word": "these",
+    "start": 35.82,
+    "end": 35.92
+  },
+  {
+    "word": "have",
+    "start": 35.92,
+    "end": 36.2
+  },
+  {
+    "word": "70-80%",
+    "start": 36.2,
+    "end": 37.62
+  },
+  {
+    "word": "gross",
+    "start": 37.62,
+    "end": 37.88
+  },
+  {
+    "word": "margin",
+    "start": 37.88,
+    "end": 38.28
+  },
+  {
+    "word": "because",
+    "start": 38.28,
+    "end": 38.68
+  },
+  {
+    "word": "they",
+    "start": 38.68,
+    "end": 38.84
+  },
+  {
+    "word": "make",
+    "start": 38.84,
+    "end": 39.0
+  },
+  {
+    "word": "you",
+    "start": 39.0,
+    "end": 39.12
+  },
+  {
+    "word": "look",
+    "start": 39.12,
+    "end": 39.24
+  },
+  {
+    "word": "cool,",
+    "start": 39.24,
+    "end": 39.52
+  },
+  {
+    "word": "right?",
+    "start": 39.66,
+    "end": 40.48
+  },
+  {
+    "word": "The",
+    "start": 41.52,
+    "end": 41.66
+  },
+  {
+    "word": "material",
+    "start": 41.66,
+    "end": 42.02
+  },
+  {
+    "word": "cost",
+    "start": 42.02,
+    "end": 42.34
+  },
+  {
+    "word": "is",
+    "start": 42.34,
+    "end": 42.52
+  },
+  {
+    "word": "nothing.",
+    "start": 42.52,
+    "end": 42.7
+  },
+  {
+    "word": "It'll",
+    "start": 42.9,
+    "end": 43.0
+  },
+  {
+    "word": "probably",
+    "start": 43.0,
+    "end": 43.22
+  },
+  {
+    "word": "be",
+    "start": 43.22,
+    "end": 43.4
+  },
+  {
+    "word": "30-40",
+    "start": 43.4,
+    "end": 44.08
+  },
+  {
+    "word": "rupees.",
+    "start": 44.08,
+    "end": 44.32
+  },
+  {
+    "word": "But",
+    "start": 44.56,
+    "end": 44.56
+  },
+  {
+    "word": "if",
+    "start": 44.56,
+    "end": 45.34
+  },
+  {
+    "word": "you",
+    "start": 45.34,
+    "end": 46.26
+  },
+  {
+    "word": "put",
+    "start": 46.26,
+    "end": 46.38
+  },
+  {
+    "word": "a",
+    "start": 46.38,
+    "end": 46.46
+  },
+  {
+    "word": "Gucci",
+    "start": 46.46,
+    "end": 46.7
+  },
+  {
+    "word": "next",
+    "start": 46.7,
+    "end": 47.02
+  },
+  {
+    "word": "to",
+    "start": 47.02,
+    "end": 47.22
+  },
+  {
+    "word": "it,",
+    "start": 47.22,
+    "end": 47.34
+  },
+  {
+    "word": "it'll",
+    "start": 47.7,
+    "end": 47.88
+  },
+  {
+    "word": "probably",
+    "start": 47.88,
+    "end": 48.1
+  },
+  {
+    "word": "sell",
+    "start": 48.1,
+    "end": 48.3
+  },
+  {
+    "word": "for",
+    "start": 48.3,
+    "end": 48.48
+  },
+  {
+    "word": "5000,",
+    "start": 48.48,
+    "end": 48.98
+  },
+  {
+    "word": "25,000,",
+    "start": 49.12,
+    "end": 49.92
+  },
+  {
+    "word": "60,000.",
+    "start": 50.0,
+    "end": 50.66
+  }
+]

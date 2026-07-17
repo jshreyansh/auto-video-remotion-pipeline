@@ -1,0 +1,8 @@
+Meta just shipped a brand new app, and told absolutely no one.
+It's called Pocket. Live June twenty ninth, App Store, Google Play. Zero announcement. Zero press.
+It took three days for anyone to even notice. A reverse engineer, Alessandro Paluzzi, found it.
+Here's what it does. Type a prompt, and Pocket builds you a playable mini game. They call them gizmos. No code. Then it drops into a scrollable feed for anyone to play.
+But Meta didn't build this from scratch. Earlier this year they quietly bought an app called Gizmo, made by ex Snapchat engineers. Six hundred thirty five thousand installs. Ninety eight percent positive. Pocket is that app, rebuilt inside Meta.
+And here's the real story. This is the fourth AI app Meta has launched in total silence. Meta AI. Vibes. Edits. Now Pocket.
+Launch quiet. Grow quiet. Say nothing.
+Meta isn't announcing its AI strategy. It's smuggling it.

@@ -1,0 +1,837 @@
+[
+  {
+    "word": " What's",
+    "start": 0.0,
+    "end": 0.3
+  },
+  {
+    "word": " something",
+    "start": 0.3,
+    "end": 0.54
+  },
+  {
+    "word": " that",
+    "start": 0.54,
+    "end": 0.98
+  },
+  {
+    "word": " the",
+    "start": 0.98,
+    "end": 1.32
+  },
+  {
+    "word": " Instagram",
+    "start": 1.32,
+    "end": 1.74
+  },
+  {
+    "word": " algorithm",
+    "start": 1.74,
+    "end": 2.68
+  },
+  {
+    "word": " knows",
+    "start": 2.68,
+    "end": 3.84
+  },
+  {
+    "word": " about",
+    "start": 3.84,
+    "end": 4.16
+  },
+  {
+    "word": " human",
+    "start": 4.16,
+    "end": 4.42
+  },
+  {
+    "word": " behavior",
+    "start": 4.42,
+    "end": 4.94
+  },
+  {
+    "word": " that",
+    "start": 4.94,
+    "end": 6.28
+  },
+  {
+    "word": " people",
+    "start": 6.28,
+    "end": 7.02
+  },
+  {
+    "word": " may",
+    "start": 7.02,
+    "end": 7.24
+  },
+  {
+    "word": " not",
+    "start": 7.24,
+    "end": 7.4
+  },
+  {
+    "word": " realize?",
+    "start": 7.4,
+    "end": 7.86
+  },
+  {
+    "word": " One",
+    "start": 8.2,
+    "end": 8.42
+  },
+  {
+    "word": " of",
+    "start": 8.42,
+    "end": 8.56
+  },
+  {
+    "word": " the",
+    "start": 8.56,
+    "end": 8.68
+  },
+  {
+    "word": " most",
+    "start": 8.68,
+    "end": 9.06
+  },
+  {
+    "word": " common",
+    "start": 9.06,
+    "end": 9.44
+  },
+  {
+    "word": " misconceptions",
+    "start": 9.44,
+    "end": 9.62
+  },
+  {
+    "word": " is",
+    "start": 9.62,
+    "end": 10.2
+  },
+  {
+    "word": " actually",
+    "start": 10.2,
+    "end": 10.58
+  },
+  {
+    "word": " in",
+    "start": 10.58,
+    "end": 10.74
+  },
+  {
+    "word": " the",
+    "start": 10.74,
+    "end": 10.82
+  },
+  {
+    "word": " opposite",
+    "start": 10.82,
+    "end": 11.06
+  },
+  {
+    "word": " direction.",
+    "start": 11.06,
+    "end": 11.52
+  },
+  {
+    "word": " I",
+    "start": 11.78,
+    "end": 11.86
+  },
+  {
+    "word": " think",
+    "start": 11.86,
+    "end": 12.04
+  },
+  {
+    "word": " people",
+    "start": 12.04,
+    "end": 12.6
+  },
+  {
+    "word": " assume",
+    "start": 12.6,
+    "end": 13.26
+  },
+  {
+    "word": " that",
+    "start": 13.26,
+    "end": 13.58
+  },
+  {
+    "word": " there's",
+    "start": 13.58,
+    "end": 13.78
+  },
+  {
+    "word": " a",
+    "start": 13.78,
+    "end": 13.84
+  },
+  {
+    "word": " much",
+    "start": 13.84,
+    "end": 14.12
+  },
+  {
+    "word": " more",
+    "start": 14.12,
+    "end": 14.48
+  },
+  {
+    "word": " detailed",
+    "start": 14.48,
+    "end": 15.02
+  },
+  {
+    "word": " semantic",
+    "start": 15.02,
+    "end": 15.46
+  },
+  {
+    "word": " understanding",
+    "start": 15.46,
+    "end": 16.2
+  },
+  {
+    "word": " of",
+    "start": 16.2,
+    "end": 16.42
+  },
+  {
+    "word": " everybody's",
+    "start": 16.42,
+    "end": 16.86
+  },
+  {
+    "word": " interests",
+    "start": 16.86,
+    "end": 17.22
+  },
+  {
+    "word": " and",
+    "start": 17.22,
+    "end": 17.5
+  },
+  {
+    "word": " preferences",
+    "start": 17.5,
+    "end": 17.94
+  },
+  {
+    "word": " in",
+    "start": 17.94,
+    "end": 18.34
+  },
+  {
+    "word": " the",
+    "start": 18.34,
+    "end": 18.44
+  },
+  {
+    "word": " algorithm",
+    "start": 18.44,
+    "end": 18.64
+  },
+  {
+    "word": " than",
+    "start": 18.64,
+    "end": 18.94
+  },
+  {
+    "word": " there",
+    "start": 18.94,
+    "end": 19.08
+  },
+  {
+    "word": " is.",
+    "start": 19.08,
+    "end": 19.34
+  },
+  {
+    "word": " Most",
+    "start": 19.94,
+    "end": 20.46
+  },
+  {
+    "word": " of",
+    "start": 20.46,
+    "end": 20.7
+  },
+  {
+    "word": " what's",
+    "start": 20.7,
+    "end": 20.92
+  },
+  {
+    "word": " really",
+    "start": 20.92,
+    "end": 21.1
+  },
+  {
+    "word": " driven",
+    "start": 21.1,
+    "end": 21.44
+  },
+  {
+    "word": " the",
+    "start": 21.44,
+    "end": 22.28
+  },
+  {
+    "word": " progress",
+    "start": 22.28,
+    "end": 22.74
+  },
+  {
+    "word": " in",
+    "start": 22.74,
+    "end": 23.16
+  },
+  {
+    "word": " the",
+    "start": 23.16,
+    "end": 23.26
+  },
+  {
+    "word": " world",
+    "start": 23.26,
+    "end": 23.42
+  },
+  {
+    "word": " of",
+    "start": 23.42,
+    "end": 23.56
+  },
+  {
+    "word": " recommenders",
+    "start": 23.56,
+    "end": 24.14
+  },
+  {
+    "word": " over",
+    "start": 24.14,
+    "end": 24.44
+  },
+  {
+    "word": " the",
+    "start": 24.44,
+    "end": 24.6
+  },
+  {
+    "word": " last",
+    "start": 24.6,
+    "end": 25.0
+  },
+  {
+    "word": " five,",
+    "start": 25.0,
+    "end": 25.58
+  },
+  {
+    "word": " 10",
+    "start": 25.64,
+    "end": 25.96
+  },
+  {
+    "word": " years",
+    "start": 25.96,
+    "end": 26.32
+  },
+  {
+    "word": " have",
+    "start": 26.32,
+    "end": 26.62
+  },
+  {
+    "word": " been,",
+    "start": 26.62,
+    "end": 26.98
+  },
+  {
+    "word": " you",
+    "start": 27.2,
+    "end": 28.4
+  },
+  {
+    "word": " know,",
+    "start": 28.4,
+    "end": 28.52
+  },
+  {
+    "word": " these",
+    "start": 28.56,
+    "end": 28.72
+  },
+  {
+    "word": " large",
+    "start": 28.72,
+    "end": 29.08
+  },
+  {
+    "word": " embedding",
+    "start": 29.08,
+    "end": 29.54
+  },
+  {
+    "word": " models",
+    "start": 29.54,
+    "end": 29.96
+  },
+  {
+    "word": " and",
+    "start": 29.96,
+    "end": 30.68
+  },
+  {
+    "word": " these",
+    "start": 30.68,
+    "end": 30.82
+  },
+  {
+    "word": " other",
+    "start": 30.82,
+    "end": 30.94
+  },
+  {
+    "word": " techniques",
+    "start": 30.94,
+    "end": 31.36
+  },
+  {
+    "word": " that",
+    "start": 31.36,
+    "end": 31.66
+  },
+  {
+    "word": " basically",
+    "start": 31.66,
+    "end": 32.04
+  },
+  {
+    "word": " produce",
+    "start": 32.04,
+    "end": 32.56
+  },
+  {
+    "word": " artifacts",
+    "start": 32.56,
+    "end": 33.02
+  },
+  {
+    "word": " that",
+    "start": 33.02,
+    "end": 33.32
+  },
+  {
+    "word": " cannot",
+    "start": 33.32,
+    "end": 33.7
+  },
+  {
+    "word": " be",
+    "start": 33.7,
+    "end": 33.98
+  },
+  {
+    "word": " read",
+    "start": 33.98,
+    "end": 34.32
+  },
+  {
+    "word": " by",
+    "start": 34.32,
+    "end": 34.52
+  },
+  {
+    "word": " people.",
+    "start": 34.52,
+    "end": 34.86
+  },
+  {
+    "word": " They're",
+    "start": 35.24,
+    "end": 35.28
+  },
+  {
+    "word": " not",
+    "start": 35.28,
+    "end": 35.44
+  },
+  {
+    "word": " legible.",
+    "start": 35.44,
+    "end": 36.08
+  },
+  {
+    "word": " They're",
+    "start": 36.32,
+    "end": 36.48
+  },
+  {
+    "word": " like",
+    "start": 36.48,
+    "end": 36.58
+  },
+  {
+    "word": " giant",
+    "start": 36.58,
+    "end": 36.94
+  },
+  {
+    "word": " vectors.",
+    "start": 36.94,
+    "end": 37.46
+  },
+  {
+    "word": " It's",
+    "start": 37.86,
+    "end": 37.86
+  },
+  {
+    "word": " like,",
+    "start": 37.86,
+    "end": 37.98
+  },
+  {
+    "word": " sure,",
+    "start": 38.04,
+    "end": 38.16
+  },
+  {
+    "word": " I",
+    "start": 38.2,
+    "end": 38.26
+  },
+  {
+    "word": " can",
+    "start": 38.26,
+    "end": 38.36
+  },
+  {
+    "word": " show",
+    "start": 38.36,
+    "end": 38.72
+  },
+  {
+    "word": " you",
+    "start": 38.72,
+    "end": 38.94
+  },
+  {
+    "word": " the",
+    "start": 38.94,
+    "end": 39.14
+  },
+  {
+    "word": " vector,",
+    "start": 39.14,
+    "end": 39.9
+  },
+  {
+    "word": " but",
+    "start": 40.02,
+    "end": 40.14
+  },
+  {
+    "word": " it's",
+    "start": 40.14,
+    "end": 40.28
+  },
+  {
+    "word": " just",
+    "start": 40.28,
+    "end": 40.38
+  },
+  {
+    "word": " going",
+    "start": 40.38,
+    "end": 40.5
+  },
+  {
+    "word": " to",
+    "start": 40.5,
+    "end": 40.52
+  },
+  {
+    "word": " be",
+    "start": 40.52,
+    "end": 40.64
+  },
+  {
+    "word": " a",
+    "start": 40.64,
+    "end": 40.7
+  },
+  {
+    "word": " bunch",
+    "start": 40.7,
+    "end": 40.98
+  },
+  {
+    "word": " of",
+    "start": 40.98,
+    "end": 41.12
+  },
+  {
+    "word": " numbers",
+    "start": 41.12,
+    "end": 41.52
+  },
+  {
+    "word": " and",
+    "start": 41.52,
+    "end": 41.74
+  },
+  {
+    "word": " like",
+    "start": 41.74,
+    "end": 41.92
+  },
+  {
+    "word": " a",
+    "start": 41.92,
+    "end": 42.04
+  },
+  {
+    "word": " seven",
+    "start": 42.04,
+    "end": 42.66
+  },
+  {
+    "word": " dimensional",
+    "start": 42.66,
+    "end": 43.02
+  },
+  {
+    "word": " space.",
+    "start": 43.02,
+    "end": 43.46
+  },
+  {
+    "word": " It's",
+    "start": 43.74,
+    "end": 43.74
+  },
+  {
+    "word": " like.",
+    "start": 43.74,
+    "end": 43.92
+  },
+  {
+    "word": " And",
+    "start": 45.1,
+    "end": 45.4
+  },
+  {
+    "word": " so",
+    "start": 45.4,
+    "end": 45.76
+  },
+  {
+    "word": " when",
+    "start": 45.76,
+    "end": 46.62
+  },
+  {
+    "word": " when",
+    "start": 46.62,
+    "end": 47.74
+  },
+  {
+    "word": " we",
+    "start": 47.74,
+    "end": 47.88
+  },
+  {
+    "word": " talk",
+    "start": 47.88,
+    "end": 48.18
+  },
+  {
+    "word": " about",
+    "start": 48.18,
+    "end": 48.48
+  },
+  {
+    "word": " does",
+    "start": 48.48,
+    "end": 48.8
+  },
+  {
+    "word": " the",
+    "start": 48.8,
+    "end": 48.96
+  },
+  {
+    "word": " algorithm",
+    "start": 48.96,
+    "end": 49.16
+  },
+  {
+    "word": " know",
+    "start": 49.16,
+    "end": 49.62
+  },
+  {
+    "word": " something",
+    "start": 49.62,
+    "end": 50.04
+  },
+  {
+    "word": " usually",
+    "start": 50.04,
+    "end": 50.54
+  },
+  {
+    "word": " we",
+    "start": 50.54,
+    "end": 50.78
+  },
+  {
+    "word": " think",
+    "start": 50.78,
+    "end": 51.04
+  },
+  {
+    "word": " in",
+    "start": 51.04,
+    "end": 51.16
+  },
+  {
+    "word": " these",
+    "start": 51.16,
+    "end": 51.26
+  },
+  {
+    "word": " more",
+    "start": 51.26,
+    "end": 51.44
+  },
+  {
+    "word": " semantic",
+    "start": 51.44,
+    "end": 51.68
+  },
+  {
+    "word": " terms.",
+    "start": 51.68,
+    "end": 52.06
+  },
+  {
+    "word": " It",
+    "start": 52.18,
+    "end": 52.22
+  },
+  {
+    "word": " knows",
+    "start": 52.22,
+    "end": 52.54
+  },
+  {
+    "word": " I",
+    "start": 52.54,
+    "end": 52.74
+  },
+  {
+    "word": " like",
+    "start": 52.74,
+    "end": 53.04
+  },
+  {
+    "word": " surfing",
+    "start": 53.04,
+    "end": 53.46
+  },
+  {
+    "word": " and",
+    "start": 53.46,
+    "end": 53.92
+  },
+  {
+    "word": " it's",
+    "start": 53.92,
+    "end": 54.1
+  },
+  {
+    "word": " like",
+    "start": 54.1,
+    "end": 54.32
+  },
+  {
+    "word": " it",
+    "start": 54.32,
+    "end": 54.82
+  },
+  {
+    "word": " doesn't.",
+    "start": 54.82,
+    "end": 56.18
+  },
+  {
+    "word": " It",
+    "start": 56.18,
+    "end": 56.28
+  },
+  {
+    "word": " just",
+    "start": 56.28,
+    "end": 56.4
+  },
+  {
+    "word": " has",
+    "start": 56.4,
+    "end": 56.54
+  },
+  {
+    "word": " this",
+    "start": 56.54,
+    "end": 56.74
+  },
+  {
+    "word": " big",
+    "start": 56.74,
+    "end": 56.94
+  },
+  {
+    "word": " ass",
+    "start": 56.94,
+    "end": 57.08
+  },
+  {
+    "word": " number",
+    "start": 57.08,
+    "end": 57.38
+  },
+  {
+    "word": " that",
+    "start": 57.38,
+    "end": 57.54
+  },
+  {
+    "word": " happens",
+    "start": 57.54,
+    "end": 57.82
+  },
+  {
+    "word": " to",
+    "start": 57.82,
+    "end": 58.02
+  },
+  {
+    "word": " correlate",
+    "start": 58.02,
+    "end": 58.32
+  },
+  {
+    "word": " with",
+    "start": 58.32,
+    "end": 58.52
+  },
+  {
+    "word": " surfing.",
+    "start": 58.52,
+    "end": 58.78
+  }
+]

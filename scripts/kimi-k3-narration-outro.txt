@@ -1,0 +1,5 @@
+That's not even the wildest part. In a single 48 hour run, it designed its own computer chip, one fast enough to run 8,700 tokens a second.
+It reproduced a real physics research paper, cross-checking 20 papers and 300 equations, in about two hours. That's a one to two week job for a human researcher.
+And on raw coding benchmarks, it out-raced Claude and GPT to the finish line.
+It's open. Full weights land July 27th. Try it today on the app, or build on the API.
+The open source ecosystem is the future.

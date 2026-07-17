@@ -1,0 +1,62 @@
+[
+  {
+    "word": "The",
+    "start": 0.302,
+    "end": 0.395
+  },
+  {
+    "word": "lesson?",
+    "start": 0.395,
+    "end": 0.859
+  },
+  {
+    "word": "Be",
+    "start": 1.416,
+    "end": 1.579
+  },
+  {
+    "word": "rigid",
+    "start": 1.579,
+    "end": 1.858
+  },
+  {
+    "word": "about",
+    "start": 1.858,
+    "end": 2.09
+  },
+  {
+    "word": "the",
+    "start": 2.09,
+    "end": 2.183
+  },
+  {
+    "word": "problem.",
+    "start": 2.183,
+    "end": 2.531
+  },
+  {
+    "word": "Stay",
+    "start": 3.088,
+    "end": 3.297
+  },
+  {
+    "word": "flexible",
+    "start": 3.297,
+    "end": 3.808
+  },
+  {
+    "word": "about",
+    "start": 3.808,
+    "end": 3.971
+  },
+  {
+    "word": "the",
+    "start": 3.971,
+    "end": 4.087
+  },
+  {
+    "word": "solution.",
+    "start": 4.087,
+    "end": 4.574
+  }
+]

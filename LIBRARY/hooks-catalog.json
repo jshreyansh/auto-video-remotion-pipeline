@@ -1,0 +1,109 @@
+{
+  "$schema": "Reusable 'attention hook' clips for the opening of a video - a deliberate pattern-interrupt, not necessarily topically related to the video's content (that's the point of this format). Length varies (short 1-3s pattern-interrupts, or longer ~7s cinematic ones meant to play in full) - always use the clip's FULL native duration, don't trim it, unless told otherwise. Plays with its OWN native audio, our music/narration only start once it ends, with a real transition (not a hard cut) into the main content - see docs/PRODUCTION_WORKFLOW.md. Expand this list as more hooks are added to public/video/hooks/.",
+  "hooks": [
+    {
+      "file": "public/video/hooks/treasure-chest-cave.mov",
+      "durationSeconds": 7.07,
+      "reviewed": true,
+      "safe": true,
+      "description": "Custom AI-generated cinematic clip (portrait 368x816) - the presenter's likeness walking through a torch-lit cave/temple to a glowing treasure chest. Real ambient audio (footsteps/cave ambience), not silent.",
+      "notes": "User-provided, personalized/custom content (not scraped) - verified via real frame extraction 2026-07-05. Use the full clip, no trimming."
+    },
+    {
+      "file": "public/video/hooks/low-battery.mp4",
+      "durationSeconds": 4.67,
+      "reviewed": true,
+      "safe": true,
+      "description": "Cheeseburgers cooking on a griddle - oddly-satisfying food footage. Filename doesn't match content (common across this batch - treat filenames as unreliable, always preview before using a new one).",
+      "notes": "Verified via real frame extraction 2026-07-05. Safe default choice."
+    },
+    {
+      "file": "public/video/hooks/one-thing.mp4",
+      "durationSeconds": 1.33,
+      "reviewed": true,
+      "safe": false,
+      "description": "Suggestive/thirst-trap-style close-up clip with a visible third-party watermark in the corner, indicating scraped/unlicensed content.",
+      "notes": "DO NOT USE. Flagged 2026-07-05 - likely unlicensed and inappropriate as engagement bait. Kept in the folder for the record, not for use."
+    },
+    {
+      "file": "public/video/hooks/bike-crash.mp4",
+      "durationSeconds": null,
+      "reviewed": false,
+      "safe": null,
+      "description": "Unreviewed - name suggests possible real accident/injury footage. Preview before using.",
+      "notes": ""
+    },
+    {
+      "file": "public/video/hooks/dog-kick.mp4",
+      "durationSeconds": null,
+      "reviewed": true,
+      "safe": false,
+      "description": "Woman exercising with leg swings, small puppy right behind her feet - clip name implies the puppy gets accidentally hit.",
+      "notes": "AVOID: even accidental contact with a puppy reads as animal harm in a brand context. Previewed 2026-07-05."
+    },
+    {
+      "file": "public/video/hooks/gorilla-butt.mp4",
+      "durationSeconds": null,
+      "reviewed": true,
+      "safe": true,
+      "description": "Gorilla walks up to enclosure glass and presses its butt against it - startling then funny, classic viral animal humor. Loud real audio (max -2.8dB).",
+      "notes": "Verified via 3 real frame extractions + volumedetect 2026-07-05. Top pick for 'most viral' hooks."
+    },
+    {
+      "file": "public/video/hooks/knife-fall.mp4",
+      "durationSeconds": null,
+      "reviewed": false,
+      "safe": null,
+      "description": "Unreviewed - name suggests possible real accident/injury footage. Preview before using.",
+      "notes": ""
+    },
+    {
+      "file": "public/video/hooks/motorcycle-crash.mp4",
+      "durationSeconds": null,
+      "reviewed": false,
+      "safe": null,
+      "description": "Unreviewed - name suggests possible real accident/injury footage. Preview before using.",
+      "notes": ""
+    },
+    {
+      "file": "public/video/hooks/motorcycle-flip.mp4",
+      "durationSeconds": null,
+      "reviewed": false,
+      "safe": null,
+      "description": "Unreviewed - name suggests possible real accident/injury footage. Preview before using.",
+      "notes": ""
+    },
+    {
+      "file": "public/video/hooks/no-pants-workout.mp4",
+      "durationSeconds": null,
+      "reviewed": false,
+      "safe": null,
+      "description": "Unreviewed - name suggests possible suggestive content, similar to one-thing.mp4. Preview carefully before using.",
+      "notes": ""
+    },
+    {
+      "file": "public/video/hooks/slap-flower.mp4",
+      "durationSeconds": null,
+      "reviewed": true,
+      "safe": null,
+      "description": "Wedding reception - playful moment where someone touches a woman's face (flower involved per name). Tone ambiguous from frames; 7.9s is also long for a hook.",
+      "notes": "Half-reviewed 2026-07-05 - watch fully before using."
+    },
+    {
+      "file": "public/video/hooks/softball-scream.mp4",
+      "durationSeconds": null,
+      "reviewed": true,
+      "safe": true,
+      "description": "Batting cage - girl swings, presumably a funny scream/reaction moment. Safe but mid-tier as a pattern interrupt.",
+      "notes": "Previewed 2026-07-05."
+    },
+    {
+      "file": "public/video/hooks/tree-jump.mp4",
+      "durationSeconds": null,
+      "reviewed": false,
+      "safe": null,
+      "description": "Unreviewed.",
+      "notes": ""
+    }
+  ]
+}

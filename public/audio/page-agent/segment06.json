@@ -1,0 +1,122 @@
+[
+  {
+    "word": "Need",
+    "start": 0,
+    "end": 0.23219955
+  },
+  {
+    "word": "to",
+    "start": 0.23219955,
+    "end": 0.32507935
+  },
+  {
+    "word": "go",
+    "start": 0.32507935,
+    "end": 0.48761904
+  },
+  {
+    "word": "beyond",
+    "start": 0.48761904,
+    "end": 0.998458
+  },
+  {
+    "word": "one",
+    "start": 1.0681179,
+    "end": 1.3699774
+  },
+  {
+    "word": "page?",
+    "start": 1.3699774,
+    "end": 1.7414966
+  },
+  {
+    "word": "Optional",
+    "start": 2.3219955,
+    "end": 2.7399547
+  },
+  {
+    "word": "Chrome",
+    "start": 2.7399547,
+    "end": 2.9489343
+  },
+  {
+    "word": "extension",
+    "start": 2.9489343,
+    "end": 3.575873
+  },
+  {
+    "word": "turns",
+    "start": 3.575873,
+    "end": 3.9009523
+  },
+  {
+    "word": "it",
+    "start": 3.9009523,
+    "end": 4.040272
+  },
+  {
+    "word": "into",
+    "start": 4.040272,
+    "end": 4.3421316
+  },
+  {
+    "word": "a",
+    "start": 4.3421316,
+    "end": 4.4350114
+  },
+  {
+    "word": "full",
+    "start": 4.4350114,
+    "end": 4.783311
+  },
+  {
+    "word": "browser",
+    "start": 4.783311,
+    "end": 5.2244897
+  },
+  {
+    "word": "agent",
+    "start": 5.2244897,
+    "end": 5.9036736
+  },
+  {
+    "word": "\u2014",
+    "start": 5.9036736,
+    "end": 6.582857
+  },
+  {
+    "word": "cross-tab,",
+    "start": 6.582857,
+    "end": 7.2620406
+  },
+  {
+    "word": "cross-site,",
+    "start": 7.2620406,
+    "end": 7.9412246
+  },
+  {
+    "word": "with",
+    "start": 8.335963,
+    "end": 8.521724
+  },
+  {
+    "word": "user",
+    "start": 8.521724,
+    "end": 8.846803
+  },
+  {
+    "word": "authorization",
+    "start": 8.846803,
+    "end": 9.543402
+  },
+  {
+    "word": "built",
+    "start": 9.543402,
+    "end": 9.7756
+  },
+  {
+    "word": "in.",
+    "start": 9.7756,
+    "end": 9.938141
+  }
+]

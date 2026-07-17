@@ -1,0 +1,5 @@
+When you call someone two minutes away, your voice might still travel to a switching center hundreds of miles away first. Even for a call across the street.
+It feels like your phone just connects to theirs. It doesn't. There's no direct line between two phones. There's never been one.
+Your phone talks to the nearest cell tower over radio. That tower hands the call to the core network, which looks up exactly where the other phone is registered, which tower, which region. Only then does it get paged, ring, and pick up.
+On modern networks, that entire call isn't even really a phone call anymore. It's voice broken into data packets, routed over the same kind of network your internet uses, reassembled in real time, under half a second, edge to edge.
+Five systems, one ring. Follow for the next build breakdown.

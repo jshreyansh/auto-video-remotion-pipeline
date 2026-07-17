@@ -1,0 +1,9 @@
+American AI labs are burning $700 billion this year. But the thing your AI agent was actually missing? A solo dev from China just shipped it, for free.
+Your agent can write code, but ask it to read the internet and it goes blind. Twitter's API wants $200 a month. Reddit blocks server IPs. YouTube won't even hand over transcripts.
+Agent Reach. One command, and your agent reads and searches Twitter, Reddit, YouTube, GitHub, Bilibili — 16 platforms, zero API fees. 51,000 stars in 4 months.
+And it's not from a lab. It's one indie builder from China. Sound familiar? DeepSeek, Kimi, GLM — China keeps shipping free what American labs sell. This is that story again, one solo dev at a time.
+It's not another wrapper. It picks, installs, and health-checks the best free backend for every platform. When Bilibili blocked yt-dlp in June, they swapped backends. Users did nothing.
+Top 3 ways people use it. 1: market research, ask your agent what Twitter and Reddit actually think. 2: paste any YouTube link, get the full summary. 3: your agent monitors competitors across every platform, daily.
+The internet noticed. Viral threads, reviewers calling it the lowest-friction way to give an agent internet eyes, #1 on GitHub trending, and stars doubled in the last month.
+The labs are selling you smarter models. Builders like this are handing agents the internet. Guess which one your agent needed more.
+Want tools like this before they trend? Follow The Missing Context, and join our WhatsApp, Discord, and Telegram.

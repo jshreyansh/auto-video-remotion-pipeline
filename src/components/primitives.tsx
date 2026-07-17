@@ -24,7 +24,7 @@ export const THEMES = {
     accent: "#ff00ff",
     secondary: "#3498db",
     font: "Inter",
-    fontCode: "Fira Code",
+    fontCode: "JetBrains Mono",
   },
   startup: {
     background: "#ffffff",

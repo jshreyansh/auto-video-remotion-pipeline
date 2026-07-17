@@ -2,6 +2,9 @@ node_modules/
 out/
 dist/
 
+# Secrets — never commit
+.env
+
 # Audio files
 *.aiff
 *.wav

@@ -1,0 +1,387 @@
+[
+  {
+    "word": "prepared",
+    "start": 0.0,
+    "end": 0.3
+  },
+  {
+    "word": "for",
+    "start": 0.3,
+    "end": 0.74
+  },
+  {
+    "word": "anything.",
+    "start": 0.74,
+    "end": 1.08
+  },
+  {
+    "word": "I",
+    "start": 1.46,
+    "end": 1.52
+  },
+  {
+    "word": "mean",
+    "start": 1.52,
+    "end": 1.52
+  },
+  {
+    "word": "I",
+    "start": 1.52,
+    "end": 1.64
+  },
+  {
+    "word": "prepped",
+    "start": 1.64,
+    "end": 1.88
+  },
+  {
+    "word": "so",
+    "start": 1.88,
+    "end": 2.1
+  },
+  {
+    "word": "much",
+    "start": 2.1,
+    "end": 2.26
+  },
+  {
+    "word": "for",
+    "start": 2.26,
+    "end": 2.42
+  },
+  {
+    "word": "the",
+    "start": 2.42,
+    "end": 2.52
+  },
+  {
+    "word": "interview",
+    "start": 2.52,
+    "end": 2.86
+  },
+  {
+    "word": "that",
+    "start": 2.86,
+    "end": 3.26
+  },
+  {
+    "word": "I",
+    "start": 3.26,
+    "end": 3.52
+  },
+  {
+    "word": "chatted",
+    "start": 3.52,
+    "end": 3.74
+  },
+  {
+    "word": "with",
+    "start": 3.74,
+    "end": 3.9
+  },
+  {
+    "word": "a",
+    "start": 3.9,
+    "end": 3.92
+  },
+  {
+    "word": "lot",
+    "start": 3.92,
+    "end": 4.12
+  },
+  {
+    "word": "of",
+    "start": 4.12,
+    "end": 4.34
+  },
+  {
+    "word": "XYZ",
+    "start": 4.34,
+    "end": 5.0
+  },
+  {
+    "word": "interview",
+    "start": 5.0,
+    "end": 5.16
+  },
+  {
+    "word": "founders",
+    "start": 5.16,
+    "end": 5.76
+  },
+  {
+    "word": "etc",
+    "start": 5.76,
+    "end": 6.06
+  },
+  {
+    "word": "they",
+    "start": 6.06,
+    "end": 6.78
+  },
+  {
+    "word": "all",
+    "start": 6.78,
+    "end": 6.9
+  },
+  {
+    "word": "told",
+    "start": 6.9,
+    "end": 7.02
+  },
+  {
+    "word": "me",
+    "start": 7.02,
+    "end": 7.18
+  },
+  {
+    "word": "what's",
+    "start": 7.18,
+    "end": 7.46
+  },
+  {
+    "word": "your",
+    "start": 7.46,
+    "end": 7.58
+  },
+  {
+    "word": "idea",
+    "start": 7.58,
+    "end": 7.86
+  },
+  {
+    "word": "what's",
+    "start": 7.86,
+    "end": 8.24
+  },
+  {
+    "word": "your",
+    "start": 8.24,
+    "end": 8.36
+  },
+  {
+    "word": "time",
+    "start": 8.36,
+    "end": 8.62
+  },
+  {
+    "word": "and",
+    "start": 8.62,
+    "end": 8.78
+  },
+  {
+    "word": "everything",
+    "start": 8.78,
+    "end": 9.18
+  },
+  {
+    "word": "but",
+    "start": 9.18,
+    "end": 9.72
+  },
+  {
+    "word": "Hudge",
+    "start": 9.72,
+    "end": 9.94
+  },
+  {
+    "word": "didn't",
+    "start": 9.94,
+    "end": 10.68
+  },
+  {
+    "word": "ask",
+    "start": 10.68,
+    "end": 10.84
+  },
+  {
+    "word": "about",
+    "start": 10.84,
+    "end": 11.04
+  },
+  {
+    "word": "any",
+    "start": 11.04,
+    "end": 11.28
+  },
+  {
+    "word": "of",
+    "start": 11.28,
+    "end": 11.44
+  },
+  {
+    "word": "those",
+    "start": 11.44,
+    "end": 11.58
+  },
+  {
+    "word": "things",
+    "start": 11.58,
+    "end": 11.86
+  },
+  {
+    "word": "and",
+    "start": 11.86,
+    "end": 12.54
+  },
+  {
+    "word": "I",
+    "start": 12.54,
+    "end": 12.7
+  },
+  {
+    "word": "thought",
+    "start": 12.7,
+    "end": 12.96
+  },
+  {
+    "word": "genuinely",
+    "start": 12.96,
+    "end": 13.48
+  },
+  {
+    "word": "interview",
+    "start": 13.48,
+    "end": 13.8
+  },
+  {
+    "word": "went",
+    "start": 13.8,
+    "end": 14.04
+  },
+  {
+    "word": "like",
+    "start": 14.04,
+    "end": 14.2
+  },
+  {
+    "word": "so",
+    "start": 14.2,
+    "end": 14.66
+  },
+  {
+    "word": "horrible",
+    "start": 14.66,
+    "end": 15.0
+  },
+  {
+    "word": "that",
+    "start": 15.0,
+    "end": 15.22
+  },
+  {
+    "word": "we",
+    "start": 15.22,
+    "end": 15.34
+  },
+  {
+    "word": "are",
+    "start": 15.34,
+    "end": 15.38
+  },
+  {
+    "word": "not",
+    "start": 15.38,
+    "end": 15.5
+  },
+  {
+    "word": "gonna",
+    "start": 15.5,
+    "end": 15.66
+  },
+  {
+    "word": "get",
+    "start": 15.66,
+    "end": 15.82
+  },
+  {
+    "word": "him.",
+    "start": 15.82,
+    "end": 16.06
+  },
+  {
+    "word": "Hudge",
+    "start": 16.5,
+    "end": 16.72
+  },
+  {
+    "word": "told",
+    "start": 16.72,
+    "end": 17.18
+  },
+  {
+    "word": "us",
+    "start": 17.18,
+    "end": 17.5
+  },
+  {
+    "word": "you",
+    "start": 17.5,
+    "end": 17.92
+  },
+  {
+    "word": "guys",
+    "start": 17.92,
+    "end": 18.02
+  },
+  {
+    "word": "are",
+    "start": 18.02,
+    "end": 18.14
+  },
+  {
+    "word": "really",
+    "start": 18.14,
+    "end": 18.66
+  },
+  {
+    "word": "good",
+    "start": 18.66,
+    "end": 18.86
+  },
+  {
+    "word": "engineers",
+    "start": 18.86,
+    "end": 19.2
+  },
+  {
+    "word": "just",
+    "start": 19.2,
+    "end": 19.82
+  },
+  {
+    "word": "pick",
+    "start": 19.82,
+    "end": 20.02
+  },
+  {
+    "word": "something",
+    "start": 20.02,
+    "end": 20.3
+  },
+  {
+    "word": "else",
+    "start": 20.3,
+    "end": 20.52
+  },
+  {
+    "word": "and",
+    "start": 20.52,
+    "end": 20.7
+  },
+  {
+    "word": "work",
+    "start": 20.7,
+    "end": 20.84
+  },
+  {
+    "word": "on",
+    "start": 20.84,
+    "end": 21.02
+  },
+  {
+    "word": "it.",
+    "start": 21.02,
+    "end": 21.28
+  }
+]

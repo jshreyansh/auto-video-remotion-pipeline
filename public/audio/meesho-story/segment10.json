@@ -1,0 +1,97 @@
+[
+  {
+    "word": "10",
+    "start": 0.186,
+    "end": 0.418
+  },
+  {
+    "word": "million",
+    "start": 0.418,
+    "end": 0.697
+  },
+  {
+    "word": "users",
+    "start": 0.697,
+    "end": 1.022
+  },
+  {
+    "word": "became",
+    "start": 1.022,
+    "end": 1.347
+  },
+  {
+    "word": "100",
+    "start": 1.347,
+    "end": 1.695
+  },
+  {
+    "word": "million,",
+    "start": 1.695,
+    "end": 2.113
+  },
+  {
+    "word": "in",
+    "start": 2.392,
+    "end": 2.508
+  },
+  {
+    "word": "5",
+    "start": 2.508,
+    "end": 2.81
+  },
+  {
+    "word": "months.",
+    "start": 2.81,
+    "end": 3.181
+  },
+  {
+    "word": "Today?",
+    "start": 3.878,
+    "end": 4.203
+  },
+  {
+    "word": "234",
+    "start": 4.714,
+    "end": 5.55
+  },
+  {
+    "word": "million",
+    "start": 5.55,
+    "end": 5.875
+  },
+  {
+    "word": "buyers,",
+    "start": 5.875,
+    "end": 6.223
+  },
+  {
+    "word": "and",
+    "start": 6.293,
+    "end": 6.594
+  },
+  {
+    "word": "an",
+    "start": 6.641,
+    "end": 6.803
+  },
+  {
+    "word": "8",
+    "start": 6.85,
+    "end": 7.105
+  },
+  {
+    "word": "billion",
+    "start": 7.105,
+    "end": 7.361
+  },
+  {
+    "word": "dollar",
+    "start": 7.361,
+    "end": 7.686
+  },
+  {
+    "word": "IPO.",
+    "start": 7.686,
+    "end": 8.034
+  }
+]

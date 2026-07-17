@@ -1,0 +1,82 @@
+[
+  {
+    "word": "For",
+    "start": 0.29,
+    "end": 0.383
+  },
+  {
+    "word": "the",
+    "start": 0.383,
+    "end": 0.476
+  },
+  {
+    "word": "next",
+    "start": 0.476,
+    "end": 0.731
+  },
+  {
+    "word": "10",
+    "start": 0.731,
+    "end": 0.94
+  },
+  {
+    "word": "months,",
+    "start": 0.94,
+    "end": 1.312
+  },
+  {
+    "word": "they",
+    "start": 1.382,
+    "end": 1.498
+  },
+  {
+    "word": "spent",
+    "start": 1.498,
+    "end": 1.846
+  },
+  {
+    "word": "zero",
+    "start": 1.846,
+    "end": 2.241
+  },
+  {
+    "word": "rupees",
+    "start": 2.241,
+    "end": 2.543
+  },
+  {
+    "word": "on",
+    "start": 2.543,
+    "end": 2.682
+  },
+  {
+    "word": "marketing,",
+    "start": 2.682,
+    "end": 3.17
+  },
+  {
+    "word": "and",
+    "start": 3.541,
+    "end": 3.68
+  },
+  {
+    "word": "doubled",
+    "start": 3.68,
+    "end": 4.075
+  },
+  {
+    "word": "every",
+    "start": 4.098,
+    "end": 4.331
+  },
+  {
+    "word": "single",
+    "start": 4.331,
+    "end": 4.656
+  },
+  {
+    "word": "month.",
+    "start": 4.656,
+    "end": 5.05
+  }
+]

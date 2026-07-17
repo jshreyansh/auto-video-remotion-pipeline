@@ -1,0 +1,952 @@
+[
+  {
+    "word": "while",
+    "start": 0.0,
+    "end": 0.1
+  },
+  {
+    "word": "complaining",
+    "start": 0.1,
+    "end": 0.48
+  },
+  {
+    "word": "about",
+    "start": 0.48,
+    "end": 0.74
+  },
+  {
+    "word": "running",
+    "start": 0.74,
+    "end": 0.98
+  },
+  {
+    "word": "out",
+    "start": 0.98,
+    "end": 1.16
+  },
+  {
+    "word": "of",
+    "start": 1.16,
+    "end": 1.26
+  },
+  {
+    "word": "tokens.",
+    "start": 1.26,
+    "end": 1.52
+  },
+  {
+    "word": "You",
+    "start": 1.92,
+    "end": 2.08
+  },
+  {
+    "word": "said",
+    "start": 2.08,
+    "end": 2.24
+  },
+  {
+    "word": "other",
+    "start": 2.24,
+    "end": 2.46
+  },
+  {
+    "word": "companies",
+    "start": 2.46,
+    "end": 2.9
+  },
+  {
+    "word": "are",
+    "start": 2.9,
+    "end": 3.12
+  },
+  {
+    "word": "yoloing",
+    "start": 3.12,
+    "end": 3.6
+  },
+  {
+    "word": "on",
+    "start": 3.6,
+    "end": 3.7
+  },
+  {
+    "word": "infrastructure.",
+    "start": 3.7,
+    "end": 4.08
+  },
+  {
+    "word": "Do",
+    "start": 5.06,
+    "end": 5.32
+  },
+  {
+    "word": "you",
+    "start": 5.32,
+    "end": 5.48
+  },
+  {
+    "word": "actually",
+    "start": 5.48,
+    "end": 5.8
+  },
+  {
+    "word": "have",
+    "start": 5.8,
+    "end": 6.12
+  },
+  {
+    "word": "what",
+    "start": 6.12,
+    "end": 6.3
+  },
+  {
+    "word": "you",
+    "start": 6.3,
+    "end": 6.44
+  },
+  {
+    "word": "need",
+    "start": 6.44,
+    "end": 6.84
+  },
+  {
+    "word": "or",
+    "start": 6.84,
+    "end": 7.4
+  },
+  {
+    "word": "are",
+    "start": 7.4,
+    "end": 7.6
+  },
+  {
+    "word": "you",
+    "start": 7.6,
+    "end": 7.72
+  },
+  {
+    "word": "playing",
+    "start": 7.72,
+    "end": 7.94
+  },
+  {
+    "word": "catch",
+    "start": 7.94,
+    "end": 8.2
+  },
+  {
+    "word": "up?",
+    "start": 8.2,
+    "end": 8.36
+  },
+  {
+    "word": "So",
+    "start": 8.6,
+    "end": 8.86
+  },
+  {
+    "word": "one",
+    "start": 8.86,
+    "end": 9.4
+  },
+  {
+    "word": "of",
+    "start": 9.4,
+    "end": 9.48
+  },
+  {
+    "word": "these",
+    "start": 9.48,
+    "end": 9.62
+  },
+  {
+    "word": "things",
+    "start": 9.62,
+    "end": 9.86
+  },
+  {
+    "word": "about",
+    "start": 9.86,
+    "end": 10.08
+  },
+  {
+    "word": "compute",
+    "start": 10.08,
+    "end": 10.4
+  },
+  {
+    "word": "is",
+    "start": 10.4,
+    "end": 10.6
+  },
+  {
+    "word": "there's",
+    "start": 10.6,
+    "end": 10.8
+  },
+  {
+    "word": "a",
+    "start": 10.8,
+    "end": 10.88
+  },
+  {
+    "word": "market",
+    "start": 10.88,
+    "end": 11.14
+  },
+  {
+    "word": "compute,",
+    "start": 11.14,
+    "end": 11.54
+  },
+  {
+    "word": "right?",
+    "start": 11.74,
+    "end": 11.86
+  },
+  {
+    "word": "So,",
+    "start": 12.2,
+    "end": 12.2
+  },
+  {
+    "word": "you",
+    "start": 12.32,
+    "end": 12.42
+  },
+  {
+    "word": "know,",
+    "start": 12.42,
+    "end": 12.54
+  },
+  {
+    "word": "my",
+    "start": 12.84,
+    "end": 13.2
+  },
+  {
+    "word": "view",
+    "start": 13.2,
+    "end": 13.62
+  },
+  {
+    "word": "is",
+    "start": 13.62,
+    "end": 14.1
+  },
+  {
+    "word": "that",
+    "start": 14.1,
+    "end": 14.38
+  },
+  {
+    "word": "over",
+    "start": 14.38,
+    "end": 14.74
+  },
+  {
+    "word": "a",
+    "start": 14.74,
+    "end": 14.92
+  },
+  {
+    "word": "period",
+    "start": 14.92,
+    "end": 15.1
+  },
+  {
+    "word": "of",
+    "start": 15.1,
+    "end": 15.24
+  },
+  {
+    "word": "time,",
+    "start": 15.24,
+    "end": 15.5
+  },
+  {
+    "word": "even",
+    "start": 15.58,
+    "end": 15.78
+  },
+  {
+    "word": "longer",
+    "start": 15.78,
+    "end": 16.18
+  },
+  {
+    "word": "than",
+    "start": 16.18,
+    "end": 16.36
+  },
+  {
+    "word": "a",
+    "start": 16.36,
+    "end": 16.48
+  },
+  {
+    "word": "couple",
+    "start": 16.48,
+    "end": 16.66
+  },
+  {
+    "word": "months,",
+    "start": 16.66,
+    "end": 17.08
+  },
+  {
+    "word": "like,",
+    "start": 17.54,
+    "end": 17.84
+  },
+  {
+    "word": "you",
+    "start": 18.02,
+    "end": 18.44
+  },
+  {
+    "word": "know,",
+    "start": 18.44,
+    "end": 18.56
+  },
+  {
+    "word": "we",
+    "start": 18.76,
+    "end": 19.1
+  },
+  {
+    "word": "can",
+    "start": 19.1,
+    "end": 19.32
+  },
+  {
+    "word": "get",
+    "start": 19.32,
+    "end": 19.54
+  },
+  {
+    "word": "large",
+    "start": 19.54,
+    "end": 20.1
+  },
+  {
+    "word": "amounts",
+    "start": 20.1,
+    "end": 20.42
+  },
+  {
+    "word": "of",
+    "start": 20.42,
+    "end": 20.66
+  },
+  {
+    "word": "compute.",
+    "start": 20.66,
+    "end": 21.0
+  },
+  {
+    "word": "One",
+    "start": 21.5,
+    "end": 21.72
+  },
+  {
+    "word": "thing",
+    "start": 21.72,
+    "end": 22.2
+  },
+  {
+    "word": "that's",
+    "start": 22.2,
+    "end": 22.44
+  },
+  {
+    "word": "worth",
+    "start": 22.44,
+    "end": 22.64
+  },
+  {
+    "word": "saying",
+    "start": 22.64,
+    "end": 23.1
+  },
+  {
+    "word": "here",
+    "start": 23.1,
+    "end": 23.58
+  },
+  {
+    "word": "is,",
+    "start": 23.58,
+    "end": 24.04
+  },
+  {
+    "word": "you",
+    "start": 24.36,
+    "end": 24.52
+  },
+  {
+    "word": "know,",
+    "start": 24.52,
+    "end": 24.62
+  },
+  {
+    "word": "I",
+    "start": 24.78,
+    "end": 24.88
+  },
+  {
+    "word": "don't",
+    "start": 24.88,
+    "end": 25.08
+  },
+  {
+    "word": "think",
+    "start": 25.08,
+    "end": 25.26
+  },
+  {
+    "word": "we",
+    "start": 25.26,
+    "end": 25.46
+  },
+  {
+    "word": "bought",
+    "start": 25.46,
+    "end": 25.8
+  },
+  {
+    "word": "too",
+    "start": 25.8,
+    "end": 26.08
+  },
+  {
+    "word": "little",
+    "start": 26.08,
+    "end": 26.28
+  },
+  {
+    "word": "compute",
+    "start": 26.28,
+    "end": 26.74
+  },
+  {
+    "word": "by",
+    "start": 26.74,
+    "end": 27.06
+  },
+  {
+    "word": "any",
+    "start": 27.06,
+    "end": 27.22
+  },
+  {
+    "word": "reasonable",
+    "start": 27.22,
+    "end": 27.64
+  },
+  {
+    "word": "standard.",
+    "start": 27.64,
+    "end": 28.1
+  },
+  {
+    "word": "So,",
+    "start": 28.1,
+    "end": 28.42
+  },
+  {
+    "word": "you",
+    "start": 28.6,
+    "end": 28.92
+  },
+  {
+    "word": "know,",
+    "start": 28.92,
+    "end": 29.0
+  },
+  {
+    "word": "we",
+    "start": 29.08,
+    "end": 29.22
+  },
+  {
+    "word": "were",
+    "start": 29.22,
+    "end": 29.4
+  },
+  {
+    "word": "planning",
+    "start": 29.4,
+    "end": 29.84
+  },
+  {
+    "word": "for",
+    "start": 29.84,
+    "end": 30.3
+  },
+  {
+    "word": "a",
+    "start": 30.3,
+    "end": 30.56
+  },
+  {
+    "word": "10x",
+    "start": 30.56,
+    "end": 31.14
+  },
+  {
+    "word": "a",
+    "start": 31.14,
+    "end": 31.62
+  },
+  {
+    "word": "year",
+    "start": 31.62,
+    "end": 31.9
+  },
+  {
+    "word": "growth",
+    "start": 31.9,
+    "end": 32.36
+  },
+  {
+    "word": "in",
+    "start": 32.36,
+    "end": 32.54
+  },
+  {
+    "word": "compute.",
+    "start": 32.54,
+    "end": 32.9
+  },
+  {
+    "word": "10x",
+    "start": 33.2,
+    "end": 33.52
+  },
+  {
+    "word": "a",
+    "start": 33.52,
+    "end": 33.62
+  },
+  {
+    "word": "year",
+    "start": 33.62,
+    "end": 33.82
+  },
+  {
+    "word": "is",
+    "start": 33.82,
+    "end": 33.94
+  },
+  {
+    "word": "what",
+    "start": 33.94,
+    "end": 34.06
+  },
+  {
+    "word": "we",
+    "start": 34.06,
+    "end": 34.2
+  },
+  {
+    "word": "expect.",
+    "start": 34.2,
+    "end": 34.58
+  },
+  {
+    "word": "That",
+    "start": 35.260000000000005,
+    "end": 35.84
+  },
+  {
+    "word": "isn't",
+    "start": 35.84,
+    "end": 36.12
+  },
+  {
+    "word": "what",
+    "start": 36.12,
+    "end": 36.32
+  },
+  {
+    "word": "we've",
+    "start": 36.32,
+    "end": 36.56
+  },
+  {
+    "word": "seen.",
+    "start": 36.56,
+    "end": 36.82
+  },
+  {
+    "word": "Over",
+    "start": 37.24,
+    "end": 37.52
+  },
+  {
+    "word": "the",
+    "start": 37.52,
+    "end": 37.76
+  },
+  {
+    "word": "first",
+    "start": 37.76,
+    "end": 38.02
+  },
+  {
+    "word": "quarter",
+    "start": 38.02,
+    "end": 38.5
+  },
+  {
+    "word": "of",
+    "start": 38.5,
+    "end": 39.26
+  },
+  {
+    "word": "2026,",
+    "start": 39.26,
+    "end": 40.2
+  },
+  {
+    "word": "we",
+    "start": 40.74,
+    "end": 40.98
+  },
+  {
+    "word": "saw",
+    "start": 40.98,
+    "end": 41.34
+  },
+  {
+    "word": "a",
+    "start": 41.34,
+    "end": 41.56
+  },
+  {
+    "word": "greater",
+    "start": 41.56,
+    "end": 41.96
+  },
+  {
+    "word": "than",
+    "start": 41.96,
+    "end": 42.26
+  },
+  {
+    "word": "3x",
+    "start": 42.26,
+    "end": 42.94
+  },
+  {
+    "word": "growth",
+    "start": 42.94,
+    "end": 43.22
+  },
+  {
+    "word": "in",
+    "start": 43.22,
+    "end": 43.44
+  },
+  {
+    "word": "revenue",
+    "start": 43.44,
+    "end": 43.9
+  },
+  {
+    "word": "quarterly,",
+    "start": 43.9,
+    "end": 44.9
+  },
+  {
+    "word": "just",
+    "start": 45.26,
+    "end": 45.38
+  },
+  {
+    "word": "not",
+    "start": 45.38,
+    "end": 45.56
+  },
+  {
+    "word": "annualized,",
+    "start": 45.56,
+    "end": 46.48
+  },
+  {
+    "word": "3x",
+    "start": 46.58,
+    "end": 46.98
+  },
+  {
+    "word": "in",
+    "start": 46.98,
+    "end": 47.26
+  },
+  {
+    "word": "the",
+    "start": 47.26,
+    "end": 47.36
+  },
+  {
+    "word": "quarter,",
+    "start": 47.36,
+    "end": 47.68
+  },
+  {
+    "word": "which",
+    "start": 48.02,
+    "end": 48.32
+  },
+  {
+    "word": "of",
+    "start": 48.32,
+    "end": 48.46
+  },
+  {
+    "word": "course,",
+    "start": 48.46,
+    "end": 48.68
+  },
+  {
+    "word": "three",
+    "start": 48.8,
+    "end": 49.14
+  },
+  {
+    "word": "to",
+    "start": 49.14,
+    "end": 49.28
+  },
+  {
+    "word": "the",
+    "start": 49.28,
+    "end": 49.38
+  },
+  {
+    "word": "fourth",
+    "start": 49.38,
+    "end": 49.58
+  },
+  {
+    "word": "power",
+    "start": 49.58,
+    "end": 49.98
+  },
+  {
+    "word": "is",
+    "start": 49.98,
+    "end": 50.44
+  },
+  {
+    "word": "80x",
+    "start": 50.44,
+    "end": 51.48
+  },
+  {
+    "word": "over",
+    "start": 51.48,
+    "end": 52.06
+  },
+  {
+    "word": "the",
+    "start": 52.06,
+    "end": 52.24
+  },
+  {
+    "word": "course",
+    "start": 52.24,
+    "end": 52.46
+  },
+  {
+    "word": "of",
+    "start": 52.46,
+    "end": 52.62
+  },
+  {
+    "word": "the",
+    "start": 52.62,
+    "end": 52.68
+  },
+  {
+    "word": "year.",
+    "start": 52.68,
+    "end": 52.9
+  },
+  {
+    "word": "We",
+    "start": 53.36,
+    "end": 53.94
+  },
+  {
+    "word": "didn't",
+    "start": 53.94,
+    "end": 54.2
+  },
+  {
+    "word": "plan",
+    "start": 54.2,
+    "end": 54.56
+  },
+  {
+    "word": "for",
+    "start": 54.56,
+    "end": 54.94
+  },
+  {
+    "word": "80x",
+    "start": 54.94,
+    "end": 55.66
+  },
+  {
+    "word": "annualized",
+    "start": 55.66,
+    "end": 56.32
+  },
+  {
+    "word": "growth.",
+    "start": 56.32,
+    "end": 56.56
+  },
+  {
+    "word": "It",
+    "start": 56.56,
+    "end": 57.3
+  },
+  {
+    "word": "would",
+    "start": 57.3,
+    "end": 57.64
+  },
+  {
+    "word": "not",
+    "start": 57.64,
+    "end": 57.9
+  },
+  {
+    "word": "have",
+    "start": 57.9,
+    "end": 58.08
+  },
+  {
+    "word": "been",
+    "start": 58.08,
+    "end": 58.22
+  },
+  {
+    "word": "rational",
+    "start": 58.22,
+    "end": 58.66
+  },
+  {
+    "word": "to",
+    "start": 58.66,
+    "end": 58.9
+  },
+  {
+    "word": "plan",
+    "start": 58.9,
+    "end": 59.24
+  },
+  {
+    "word": "for",
+    "start": 59.24,
+    "end": 59.56
+  },
+  {
+    "word": "80x",
+    "start": 59.56,
+    "end": 60.3
+  },
+  {
+    "word": "annualized",
+    "start": 60.3,
+    "end": 61.04
+  },
+  {
+    "word": "growth",
+    "start": 61.04,
+    "end": 61.22
+  },
+  {
+    "word": "because",
+    "start": 61.22,
+    "end": 61.46
+  },
+  {
+    "word": "that",
+    "start": 61.46,
+    "end": 61.68
+  },
+  {
+    "word": "means",
+    "start": 61.68,
+    "end": 61.9
+  },
+  {
+    "word": "if",
+    "start": 61.9,
+    "end": 62.06
+  },
+  {
+    "word": "you",
+    "start": 62.06,
+    "end": 62.16
+  },
+  {
+    "word": "only",
+    "start": 62.16,
+    "end": 62.36
+  },
+  {
+    "word": "get",
+    "start": 62.36,
+    "end": 62.52
+  },
+  {
+    "word": "10x,",
+    "start": 62.52,
+    "end": 62.92
+  },
+  {
+    "word": "you",
+    "start": 63.46,
+    "end": 63.46
+  },
+  {
+    "word": "know,",
+    "start": 63.46,
+    "end": 63.54
+  },
+  {
+    "word": "that",
+    "start": 63.62,
+    "end": 63.72
+  },
+  {
+    "word": "you",
+    "start": 63.72,
+    "end": 63.9
+  },
+  {
+    "word": "have",
+    "start": 63.9,
+    "end": 64.22
+  },
+  {
+    "word": "eight",
+    "start": 64.22,
+    "end": 64.46
+  },
+  {
+    "word": "times",
+    "start": 64.46,
+    "end": 64.82
+  },
+  {
+    "word": "less.",
+    "start": 64.82,
+    "end": 65.0
+  }
+]

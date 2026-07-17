@@ -1,0 +1,102 @@
+[
+  {
+    "word": "Moonshot",
+    "start": 0.29,
+    "end": 0.662
+  },
+  {
+    "word": "has",
+    "start": 0.662,
+    "end": 0.824
+  },
+  {
+    "word": "now",
+    "start": 0.824,
+    "end": 1.01
+  },
+  {
+    "word": "raised",
+    "start": 1.01,
+    "end": 1.335
+  },
+  {
+    "word": "over",
+    "start": 1.335,
+    "end": 1.498
+  },
+  {
+    "word": "4.4",
+    "start": 1.498,
+    "end": 2.357
+  },
+  {
+    "word": "billion",
+    "start": 2.357,
+    "end": 2.659
+  },
+  {
+    "word": "dollars,",
+    "start": 2.659,
+    "end": 3.077
+  },
+  {
+    "word": "backed",
+    "start": 3.495,
+    "end": 3.796
+  },
+  {
+    "word": "by",
+    "start": 3.796,
+    "end": 3.959
+  },
+  {
+    "word": "Alibaba",
+    "start": 3.959,
+    "end": 4.586
+  },
+  {
+    "word": "and",
+    "start": 4.586,
+    "end": 4.772
+  },
+  {
+    "word": "Tencent,",
+    "start": 4.772,
+    "end": 5.259
+  },
+  {
+    "word": "and",
+    "start": 5.677,
+    "end": 5.817
+  },
+  {
+    "word": "is",
+    "start": 5.817,
+    "end": 5.933
+  },
+  {
+    "word": "valued",
+    "start": 5.933,
+    "end": 6.281
+  },
+  {
+    "word": "at",
+    "start": 6.281,
+    "end": 6.467
+  },
+  {
+    "word": "20",
+    "start": 6.467,
+    "end": 6.769
+  },
+  {
+    "word": "billion",
+    "start": 6.769,
+    "end": 7.07
+  },
+  {
+    "word": "dollars.",
+    "start": 7.07,
+    "end": 7.512
+  }
+]

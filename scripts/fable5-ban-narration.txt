@@ -1,0 +1,11 @@
+Everyone heard Anthropic's AI got banned by the US government. Almost nobody knows the real reason why.
+It started on June 9th — Anthropic launched Fable 5, its most capable model ever.
+3 days later, Amazon's own researchers found something they weren't supposed to find.
+One trick: tell the model it's handling a "high-security task." That alone was enough to make it write real exploit code.
+Amazon's CEO didn't file a quiet report. He took it straight to the White House. What happened next had never happened to a commercial AI model before.
+On June 12th, the US government ordered Anthropic to cut off every foreign user on Earth — including its own employees.
+The letter behind it was blunt: this could end up in the hands of Chinese or Russian military intelligence.
+Anthropic couldn't verify who was American in real time. So it shut Fable 5 down completely. Everywhere. For everyone.
+19 days later, access came back — new safety classifiers, usage limits, and a bounty for the next person who finds a way in.
+This was the first time a government treated a commercial AI model like a weapon export. It won't be the last.
+Follow for the AI stories nobody's actually explaining right.

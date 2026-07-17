@@ -93,11 +93,11 @@ for i in $(seq 0 $((TOTAL - 1))); do
     echo "      slide $((i+1))/$TOTAL: ${PROMPTS[$i]:0:60}..." >&2
 
     # Write prompt to temp file — avoids all shell quoting/escaping issues
-    PROMPT_TMP=$(mktemp /tmp/imgprompt-XXXXXX.txt)
+    PROMPT_TMP=$(mktemp /tmp/imgprompt-XXXXXX)
     printf '%s' "$FULL_PROMPT" > "$PROMPT_TMP"
 
     # Write python caller to a temp script (avoids heredoc-in-if bash issues)
-    PY_SCRIPT=$(mktemp /tmp/imagen-XXXXXX.py)
+    PY_SCRIPT=$(mktemp /tmp/imagen-XXXXXX)
     cat > "$PY_SCRIPT" <<'PYEOF'
 import json, base64, os, sys
 import urllib.request, urllib.error

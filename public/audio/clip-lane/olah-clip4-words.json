@@ -1,0 +1,757 @@
+[
+  {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.4
+  },
+  {
+    "word": "it",
+    "start": 0.4,
+    "end": 0.78
+  },
+  {
+    "word": "turns",
+    "start": 0.78,
+    "end": 0.96
+  },
+  {
+    "word": "out",
+    "start": 0.96,
+    "end": 1.12
+  },
+  {
+    "word": "those",
+    "start": 1.12,
+    "end": 1.24
+  },
+  {
+    "word": "correspond",
+    "start": 1.24,
+    "end": 1.56
+  },
+  {
+    "word": "to",
+    "start": 1.56,
+    "end": 1.9
+  },
+  {
+    "word": "a",
+    "start": 1.9,
+    "end": 2.06
+  },
+  {
+    "word": "particular",
+    "start": 2.06,
+    "end": 2.26
+  },
+  {
+    "word": "type",
+    "start": 2.26,
+    "end": 2.5
+  },
+  {
+    "word": "of",
+    "start": 2.5,
+    "end": 2.6
+  },
+  {
+    "word": "attention",
+    "start": 2.6,
+    "end": 2.82
+  },
+  {
+    "word": "head",
+    "start": 2.82,
+    "end": 3.1
+  },
+  {
+    "word": "called",
+    "start": 3.1,
+    "end": 3.8
+  },
+  {
+    "word": "an",
+    "start": 3.8,
+    "end": 4.0
+  },
+  {
+    "word": "induction",
+    "start": 4.0,
+    "end": 4.36
+  },
+  {
+    "word": "head,",
+    "start": 4.36,
+    "end": 4.7
+  },
+  {
+    "word": "which",
+    "start": 4.98,
+    "end": 5.4
+  },
+  {
+    "word": "searches",
+    "start": 5.4,
+    "end": 5.8
+  },
+  {
+    "word": "through",
+    "start": 5.8,
+    "end": 6.2
+  },
+  {
+    "word": "for",
+    "start": 6.2,
+    "end": 6.44
+  },
+  {
+    "word": "previous",
+    "start": 6.44,
+    "end": 6.7
+  },
+  {
+    "word": "cases",
+    "start": 6.7,
+    "end": 7.06
+  },
+  {
+    "word": "where",
+    "start": 7.06,
+    "end": 7.24
+  },
+  {
+    "word": "something",
+    "start": 7.24,
+    "end": 7.4
+  },
+  {
+    "word": "happens",
+    "start": 7.4,
+    "end": 7.74
+  },
+  {
+    "word": "and",
+    "start": 7.74,
+    "end": 8.24
+  },
+  {
+    "word": "then",
+    "start": 8.24,
+    "end": 8.34
+  },
+  {
+    "word": "looks",
+    "start": 8.34,
+    "end": 8.58
+  },
+  {
+    "word": "forward",
+    "start": 8.58,
+    "end": 9.0
+  },
+  {
+    "word": "one",
+    "start": 9.0,
+    "end": 9.48
+  },
+  {
+    "word": "step",
+    "start": 9.48,
+    "end": 9.68
+  },
+  {
+    "word": "and",
+    "start": 9.68,
+    "end": 9.9
+  },
+  {
+    "word": "then",
+    "start": 9.9,
+    "end": 9.98
+  },
+  {
+    "word": "goes",
+    "start": 9.98,
+    "end": 10.12
+  },
+  {
+    "word": "and",
+    "start": 10.12,
+    "end": 10.22
+  },
+  {
+    "word": "copies",
+    "start": 10.22,
+    "end": 10.5
+  },
+  {
+    "word": "that",
+    "start": 10.5,
+    "end": 10.76
+  },
+  {
+    "word": "and",
+    "start": 10.76,
+    "end": 11.32
+  },
+  {
+    "word": "goes",
+    "start": 11.32,
+    "end": 11.48
+  },
+  {
+    "word": "and",
+    "start": 11.48,
+    "end": 11.58
+  },
+  {
+    "word": "outputs",
+    "start": 11.58,
+    "end": 11.78
+  },
+  {
+    "word": "that.",
+    "start": 11.78,
+    "end": 12.04
+  },
+  {
+    "word": "So",
+    "start": 12.92,
+    "end": 13.32
+  },
+  {
+    "word": "this",
+    "start": 13.32,
+    "end": 13.4
+  },
+  {
+    "word": "allows",
+    "start": 13.4,
+    "end": 13.6
+  },
+  {
+    "word": "the",
+    "start": 13.6,
+    "end": 13.76
+  },
+  {
+    "word": "model",
+    "start": 13.76,
+    "end": 13.96
+  },
+  {
+    "word": "to",
+    "start": 13.96,
+    "end": 14.12
+  },
+  {
+    "word": "sort",
+    "start": 14.12,
+    "end": 14.2
+  },
+  {
+    "word": "of",
+    "start": 14.2,
+    "end": 14.3
+  },
+  {
+    "word": "do",
+    "start": 14.3,
+    "end": 14.44
+  },
+  {
+    "word": "in-context",
+    "start": 14.44,
+    "end": 15.16
+  },
+  {
+    "word": "learning",
+    "start": 15.16,
+    "end": 16.06
+  },
+  {
+    "word": "of",
+    "start": 16.06,
+    "end": 16.38
+  },
+  {
+    "word": "a",
+    "start": 16.38,
+    "end": 16.7
+  },
+  {
+    "word": "kind.",
+    "start": 16.7,
+    "end": 16.88
+  },
+  {
+    "word": "And",
+    "start": 17.02,
+    "end": 17.04
+  },
+  {
+    "word": "in",
+    "start": 17.04,
+    "end": 17.1
+  },
+  {
+    "word": "fact,",
+    "start": 17.1,
+    "end": 17.22
+  },
+  {
+    "word": "it",
+    "start": 17.26,
+    "end": 17.32
+  },
+  {
+    "word": "turns",
+    "start": 17.32,
+    "end": 17.46
+  },
+  {
+    "word": "out",
+    "start": 17.46,
+    "end": 17.64
+  },
+  {
+    "word": "that",
+    "start": 17.64,
+    "end": 17.8
+  },
+  {
+    "word": "sort",
+    "start": 17.8,
+    "end": 18.04
+  },
+  {
+    "word": "of",
+    "start": 18.04,
+    "end": 18.1
+  },
+  {
+    "word": "generalized",
+    "start": 18.1,
+    "end": 18.48
+  },
+  {
+    "word": "version",
+    "start": 18.48,
+    "end": 18.84
+  },
+  {
+    "word": "that",
+    "start": 18.84,
+    "end": 18.94
+  },
+  {
+    "word": "seems",
+    "start": 18.94,
+    "end": 19.12
+  },
+  {
+    "word": "to",
+    "start": 19.12,
+    "end": 19.26
+  },
+  {
+    "word": "be",
+    "start": 19.26,
+    "end": 19.32
+  },
+  {
+    "word": "the",
+    "start": 19.32,
+    "end": 19.44
+  },
+  {
+    "word": "driver",
+    "start": 19.44,
+    "end": 19.96
+  },
+  {
+    "word": "of",
+    "start": 19.96,
+    "end": 20.34
+  },
+  {
+    "word": "in-context",
+    "start": 20.34,
+    "end": 20.86
+  },
+  {
+    "word": "learning,",
+    "start": 20.86,
+    "end": 21.16
+  },
+  {
+    "word": "or",
+    "start": 21.72,
+    "end": 22.08
+  },
+  {
+    "word": "at",
+    "start": 22.08,
+    "end": 22.16
+  },
+  {
+    "word": "least",
+    "start": 22.16,
+    "end": 22.24
+  },
+  {
+    "word": "there's",
+    "start": 22.24,
+    "end": 22.72
+  },
+  {
+    "word": "a",
+    "start": 22.72,
+    "end": 22.76
+  },
+  {
+    "word": "non-true",
+    "start": 22.76,
+    "end": 23.08
+  },
+  {
+    "word": "amount",
+    "start": 23.08,
+    "end": 23.24
+  },
+  {
+    "word": "of",
+    "start": 23.24,
+    "end": 23.34
+  },
+  {
+    "word": "evidence",
+    "start": 23.34,
+    "end": 23.56
+  },
+  {
+    "word": "for",
+    "start": 23.56,
+    "end": 23.8
+  },
+  {
+    "word": "that",
+    "start": 23.8,
+    "end": 23.94
+  },
+  {
+    "word": "hypothesis.",
+    "start": 23.94,
+    "end": 24.36
+  },
+  {
+    "word": "In",
+    "start": 25.74,
+    "end": 26.14
+  },
+  {
+    "word": "fact,",
+    "start": 26.14,
+    "end": 26.32
+  },
+  {
+    "word": "these",
+    "start": 26.36,
+    "end": 26.48
+  },
+  {
+    "word": "are",
+    "start": 26.48,
+    "end": 26.58
+  },
+  {
+    "word": "so",
+    "start": 26.58,
+    "end": 26.8
+  },
+  {
+    "word": "important",
+    "start": 26.8,
+    "end": 27.14
+  },
+  {
+    "word": "that",
+    "start": 27.14,
+    "end": 27.62
+  },
+  {
+    "word": "they",
+    "start": 27.62,
+    "end": 27.76
+  },
+  {
+    "word": "correspond",
+    "start": 27.76,
+    "end": 28.3
+  },
+  {
+    "word": "and",
+    "start": 28.3,
+    "end": 28.64
+  },
+  {
+    "word": "they",
+    "start": 28.64,
+    "end": 28.8
+  },
+  {
+    "word": "create",
+    "start": 28.8,
+    "end": 29.0
+  },
+  {
+    "word": "a",
+    "start": 29.0,
+    "end": 29.18
+  },
+  {
+    "word": "bump",
+    "start": 29.18,
+    "end": 29.48
+  },
+  {
+    "word": "in",
+    "start": 29.48,
+    "end": 29.68
+  },
+  {
+    "word": "the",
+    "start": 29.68,
+    "end": 29.76
+  },
+  {
+    "word": "loss",
+    "start": 29.76,
+    "end": 29.96
+  },
+  {
+    "word": "curve",
+    "start": 29.96,
+    "end": 30.24
+  },
+  {
+    "word": "when",
+    "start": 30.24,
+    "end": 30.64
+  },
+  {
+    "word": "you",
+    "start": 30.64,
+    "end": 30.72
+  },
+  {
+    "word": "train",
+    "start": 30.72,
+    "end": 30.94
+  },
+  {
+    "word": "transformers.",
+    "start": 30.94,
+    "end": 31.48
+  },
+  {
+    "word": "It's",
+    "start": 31.5,
+    "end": 31.62
+  },
+  {
+    "word": "just",
+    "start": 31.62,
+    "end": 31.7
+  },
+  {
+    "word": "a",
+    "start": 31.7,
+    "end": 31.82
+  },
+  {
+    "word": "visual",
+    "start": 31.82,
+    "end": 32.18
+  },
+  {
+    "word": "bump",
+    "start": 32.18,
+    "end": 33.3
+  },
+  {
+    "word": "in",
+    "start": 33.3,
+    "end": 33.6
+  },
+  {
+    "word": "every",
+    "start": 33.6,
+    "end": 33.96
+  },
+  {
+    "word": "transformer",
+    "start": 33.96,
+    "end": 34.28
+  },
+  {
+    "word": "loss",
+    "start": 34.28,
+    "end": 34.54
+  },
+  {
+    "word": "curve",
+    "start": 34.54,
+    "end": 34.7
+  },
+  {
+    "word": "that",
+    "start": 34.7,
+    "end": 34.84
+  },
+  {
+    "word": "I've",
+    "start": 34.84,
+    "end": 34.94
+  },
+  {
+    "word": "seen.",
+    "start": 34.94,
+    "end": 35.06
+  },
+  {
+    "word": "If",
+    "start": 35.12,
+    "end": 35.18
+  },
+  {
+    "word": "you",
+    "start": 35.18,
+    "end": 35.26
+  },
+  {
+    "word": "have",
+    "start": 35.26,
+    "end": 35.34
+  },
+  {
+    "word": "more",
+    "start": 35.34,
+    "end": 35.46
+  },
+  {
+    "word": "than",
+    "start": 35.46,
+    "end": 35.58
+  },
+  {
+    "word": "two",
+    "start": 35.58,
+    "end": 35.72
+  },
+  {
+    "word": "layers,",
+    "start": 35.72,
+    "end": 35.92
+  },
+  {
+    "word": "because",
+    "start": 36.26,
+    "end": 36.38
+  },
+  {
+    "word": "that's",
+    "start": 36.38,
+    "end": 36.58
+  },
+  {
+    "word": "what's",
+    "start": 36.58,
+    "end": 37.16
+  },
+  {
+    "word": "necessary",
+    "start": 37.16,
+    "end": 37.16
+  },
+  {
+    "word": "for",
+    "start": 37.16,
+    "end": 37.36
+  },
+  {
+    "word": "induction,",
+    "start": 37.36,
+    "end": 37.58
+  },
+  {
+    "word": "it's",
+    "start": 37.72,
+    "end": 37.76
+  },
+  {
+    "word": "to",
+    "start": 37.76,
+    "end": 37.84
+  },
+  {
+    "word": "form",
+    "start": 37.84,
+    "end": 38.04
+  },
+  {
+    "word": "them.",
+    "start": 38.04,
+    "end": 38.22
+  },
+  {
+    "word": "They",
+    "start": 38.42,
+    "end": 38.56
+  },
+  {
+    "word": "also",
+    "start": 38.56,
+    "end": 38.76
+  },
+  {
+    "word": "cause",
+    "start": 38.76,
+    "end": 39.08
+  },
+  {
+    "word": "actually",
+    "start": 39.08,
+    "end": 39.34
+  },
+  {
+    "word": "a",
+    "start": 39.34,
+    "end": 39.42
+  },
+  {
+    "word": "deviation",
+    "start": 39.42,
+    "end": 39.76
+  },
+  {
+    "word": "in",
+    "start": 39.76,
+    "end": 40.04
+  },
+  {
+    "word": "the",
+    "start": 40.04,
+    "end": 40.12
+  },
+  {
+    "word": "scaling",
+    "start": 40.12,
+    "end": 40.4
+  },
+  {
+    "word": "laws.",
+    "start": 40.4,
+    "end": 40.7
+  }
+]

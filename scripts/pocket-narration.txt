@@ -1,0 +1,5 @@
+Meta launched a new app three days ago. They didn't announce it. A reverse engineer found it first.
+It's called Pocket. Generate a playable mini game from a text prompt, no code, then share it in a scrollable feed.
+Not built from scratch. Meta acquired the team behind Gizmo, ex Snapchat engineers, earlier this year. Gizmo already had 635,000 installs and 98% positive sentiment. Pocket is that same idea, rebuilt under Meta's roof.
+This is the fourth AI creation app Meta's shipped this way, after Meta AI, Vibes, and Edits. Quietly launch, no fanfare, let it find its audience.
+A Meta app goes live, and most people won't notice until someone reverse engineers it. Follow for the next one.

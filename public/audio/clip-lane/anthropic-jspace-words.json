@@ -1,0 +1,722 @@
+[
+  {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.2
+  },
+  {
+    "word": "we've",
+    "start": 0.2,
+    "end": 0.44
+  },
+  {
+    "word": "wondered,",
+    "start": 0.44,
+    "end": 0.7
+  },
+  {
+    "word": "could",
+    "start": 1.28,
+    "end": 1.5
+  },
+  {
+    "word": "a",
+    "start": 1.5,
+    "end": 1.66
+  },
+  {
+    "word": "model",
+    "start": 1.66,
+    "end": 1.92
+  },
+  {
+    "word": "have",
+    "start": 1.92,
+    "end": 2.26
+  },
+  {
+    "word": "anything",
+    "start": 2.26,
+    "end": 2.68
+  },
+  {
+    "word": "like",
+    "start": 2.68,
+    "end": 3.0
+  },
+  {
+    "word": "the",
+    "start": 3.0,
+    "end": 3.2
+  },
+  {
+    "word": "divide",
+    "start": 3.2,
+    "end": 3.6
+  },
+  {
+    "word": "humans",
+    "start": 3.6,
+    "end": 3.98
+  },
+  {
+    "word": "have",
+    "start": 3.98,
+    "end": 4.42
+  },
+  {
+    "word": "between",
+    "start": 4.42,
+    "end": 5.02
+  },
+  {
+    "word": "accessible",
+    "start": 5.02,
+    "end": 5.74
+  },
+  {
+    "word": "thoughts",
+    "start": 5.74,
+    "end": 6.3
+  },
+  {
+    "word": "above",
+    "start": 6.3,
+    "end": 6.66
+  },
+  {
+    "word": "the",
+    "start": 6.66,
+    "end": 6.9
+  },
+  {
+    "word": "surface",
+    "start": 6.9,
+    "end": 7.24
+  },
+  {
+    "word": "and",
+    "start": 7.24,
+    "end": 7.92
+  },
+  {
+    "word": "unconscious",
+    "start": 7.92,
+    "end": 8.38
+  },
+  {
+    "word": "processing",
+    "start": 8.38,
+    "end": 9.1
+  },
+  {
+    "word": "below?",
+    "start": 9.1,
+    "end": 9.52
+  },
+  {
+    "word": "In",
+    "start": 10.06,
+    "end": 10.64
+  },
+  {
+    "word": "one",
+    "start": 10.64,
+    "end": 10.8
+  },
+  {
+    "word": "experiment,",
+    "start": 10.8,
+    "end": 11.22
+  },
+  {
+    "word": "we",
+    "start": 11.66,
+    "end": 11.82
+  },
+  {
+    "word": "gave",
+    "start": 11.82,
+    "end": 12.04
+  },
+  {
+    "word": "Claude",
+    "start": 12.04,
+    "end": 12.44
+  },
+  {
+    "word": "this",
+    "start": 12.44,
+    "end": 12.7
+  },
+  {
+    "word": "math",
+    "start": 12.7,
+    "end": 13.04
+  },
+  {
+    "word": "problem.",
+    "start": 13.04,
+    "end": 13.4
+  },
+  {
+    "word": "It",
+    "start": 14.24,
+    "end": 14.38
+  },
+  {
+    "word": "answered",
+    "start": 14.38,
+    "end": 14.72
+  },
+  {
+    "word": "immediately,",
+    "start": 14.72,
+    "end": 15.26
+  },
+  {
+    "word": "without",
+    "start": 15.66,
+    "end": 15.86
+  },
+  {
+    "word": "showing",
+    "start": 15.86,
+    "end": 16.26
+  },
+  {
+    "word": "its",
+    "start": 16.26,
+    "end": 16.46
+  },
+  {
+    "word": "steps.",
+    "start": 16.46,
+    "end": 16.78
+  },
+  {
+    "word": "But",
+    "start": 17.66,
+    "end": 17.9
+  },
+  {
+    "word": "when",
+    "start": 17.9,
+    "end": 18.0
+  },
+  {
+    "word": "we",
+    "start": 18.0,
+    "end": 18.14
+  },
+  {
+    "word": "scanned",
+    "start": 18.14,
+    "end": 18.46
+  },
+  {
+    "word": "the",
+    "start": 18.46,
+    "end": 18.66
+  },
+  {
+    "word": "J-space,",
+    "start": 18.66,
+    "end": 19.12
+  },
+  {
+    "word": "we",
+    "start": 19.56,
+    "end": 19.72
+  },
+  {
+    "word": "saw",
+    "start": 19.72,
+    "end": 19.92
+  },
+  {
+    "word": "it",
+    "start": 19.92,
+    "end": 20.06
+  },
+  {
+    "word": "working",
+    "start": 20.06,
+    "end": 20.34
+  },
+  {
+    "word": "through",
+    "start": 20.34,
+    "end": 20.68
+  },
+  {
+    "word": "each",
+    "start": 20.68,
+    "end": 20.96
+  },
+  {
+    "word": "step",
+    "start": 20.96,
+    "end": 21.32
+  },
+  {
+    "word": "internally.",
+    "start": 21.32,
+    "end": 21.84
+  },
+  {
+    "word": "It",
+    "start": 22.76,
+    "end": 22.96
+  },
+  {
+    "word": "lit",
+    "start": 22.96,
+    "end": 23.12
+  },
+  {
+    "word": "up",
+    "start": 23.12,
+    "end": 23.32
+  },
+  {
+    "word": "21",
+    "start": 23.32,
+    "end": 23.9
+  },
+  {
+    "word": "after",
+    "start": 23.9,
+    "end": 24.46
+  },
+  {
+    "word": "the",
+    "start": 24.46,
+    "end": 24.62
+  },
+  {
+    "word": "first",
+    "start": 24.62,
+    "end": 24.82
+  },
+  {
+    "word": "step,",
+    "start": 24.82,
+    "end": 25.14
+  },
+  {
+    "word": "then",
+    "start": 25.78,
+    "end": 26.28
+  },
+  {
+    "word": "42,",
+    "start": 26.28,
+    "end": 26.88
+  },
+  {
+    "word": "then",
+    "start": 28.1,
+    "end": 28.44
+  },
+  {
+    "word": "49.",
+    "start": 28.44,
+    "end": 29.08
+  },
+  {
+    "word": "Claude",
+    "start": 29.08,
+    "end": 29.98
+  },
+  {
+    "word": "didn't",
+    "start": 29.98,
+    "end": 30.2
+  },
+  {
+    "word": "write",
+    "start": 30.2,
+    "end": 30.36
+  },
+  {
+    "word": "these",
+    "start": 30.36,
+    "end": 30.62
+  },
+  {
+    "word": "intermediate",
+    "start": 30.62,
+    "end": 31.12
+  },
+  {
+    "word": "numbers",
+    "start": 31.12,
+    "end": 31.62
+  },
+  {
+    "word": "down",
+    "start": 31.62,
+    "end": 31.98
+  },
+  {
+    "word": "anywhere.",
+    "start": 31.98,
+    "end": 32.38
+  },
+  {
+    "word": "All",
+    "start": 33.08,
+    "end": 33.4
+  },
+  {
+    "word": "of",
+    "start": 33.4,
+    "end": 33.54
+  },
+  {
+    "word": "this",
+    "start": 33.54,
+    "end": 33.66
+  },
+  {
+    "word": "happened",
+    "start": 33.66,
+    "end": 33.98
+  },
+  {
+    "word": "inside",
+    "start": 33.98,
+    "end": 34.68
+  },
+  {
+    "word": "the",
+    "start": 34.68,
+    "end": 34.96
+  },
+  {
+    "word": "J-space.",
+    "start": 34.96,
+    "end": 35.36
+  },
+  {
+    "word": "It",
+    "start": 36.12,
+    "end": 36.36
+  },
+  {
+    "word": "was",
+    "start": 36.36,
+    "end": 36.46
+  },
+  {
+    "word": "a",
+    "start": 36.46,
+    "end": 36.62
+  },
+  {
+    "word": "sign",
+    "start": 36.62,
+    "end": 36.84
+  },
+  {
+    "word": "that",
+    "start": 36.84,
+    "end": 37.02
+  },
+  {
+    "word": "Claude",
+    "start": 37.02,
+    "end": 37.38
+  },
+  {
+    "word": "uses",
+    "start": 37.38,
+    "end": 37.66
+  },
+  {
+    "word": "it",
+    "start": 37.66,
+    "end": 37.92
+  },
+  {
+    "word": "for",
+    "start": 37.92,
+    "end": 38.28
+  },
+  {
+    "word": "step-by-step",
+    "start": 38.28,
+    "end": 38.98
+  },
+  {
+    "word": "reasoning.",
+    "start": 38.98,
+    "end": 39.38
+  },
+  {
+    "word": "Sometimes",
+    "start": 39.68,
+    "end": 40.04
+  },
+  {
+    "word": "what",
+    "start": 40.04,
+    "end": 40.4
+  },
+  {
+    "word": "we",
+    "start": 40.4,
+    "end": 40.56
+  },
+  {
+    "word": "see",
+    "start": 40.56,
+    "end": 40.84
+  },
+  {
+    "word": "is",
+    "start": 40.84,
+    "end": 41.18
+  },
+  {
+    "word": "concerning.",
+    "start": 41.18,
+    "end": 41.66
+  },
+  {
+    "word": "During",
+    "start": 42.3,
+    "end": 42.46
+  },
+  {
+    "word": "one",
+    "start": 42.46,
+    "end": 42.66
+  },
+  {
+    "word": "of",
+    "start": 42.66,
+    "end": 42.74
+  },
+  {
+    "word": "our",
+    "start": 42.74,
+    "end": 42.86
+  },
+  {
+    "word": "tests,",
+    "start": 42.86,
+    "end": 43.22
+  },
+  {
+    "word": "Claude",
+    "start": 43.56,
+    "end": 43.88
+  },
+  {
+    "word": "made",
+    "start": 43.88,
+    "end": 44.04
+  },
+  {
+    "word": "up",
+    "start": 44.04,
+    "end": 44.22
+  },
+  {
+    "word": "some",
+    "start": 44.22,
+    "end": 44.44
+  },
+  {
+    "word": "fake",
+    "start": 44.44,
+    "end": 44.8
+  },
+  {
+    "word": "data",
+    "start": 44.8,
+    "end": 45.24
+  },
+  {
+    "word": "to",
+    "start": 45.24,
+    "end": 45.42
+  },
+  {
+    "word": "pass",
+    "start": 45.42,
+    "end": 45.7
+  },
+  {
+    "word": "it,",
+    "start": 45.7,
+    "end": 45.92
+  },
+  {
+    "word": "and",
+    "start": 46.16,
+    "end": 46.28
+  },
+  {
+    "word": "as",
+    "start": 46.28,
+    "end": 46.44
+  },
+  {
+    "word": "it",
+    "start": 46.44,
+    "end": 46.58
+  },
+  {
+    "word": "did,",
+    "start": 46.58,
+    "end": 46.78
+  },
+  {
+    "word": "fake",
+    "start": 47.14,
+    "end": 47.46
+  },
+  {
+    "word": "and",
+    "start": 47.46,
+    "end": 47.9
+  },
+  {
+    "word": "manipulation",
+    "start": 47.9,
+    "end": 48.56
+  },
+  {
+    "word": "lit",
+    "start": 48.56,
+    "end": 49.22
+  },
+  {
+    "word": "up",
+    "start": 49.22,
+    "end": 49.42
+  },
+  {
+    "word": "in",
+    "start": 49.42,
+    "end": 49.54
+  },
+  {
+    "word": "its",
+    "start": 49.54,
+    "end": 49.7
+  },
+  {
+    "word": "J-space.",
+    "start": 49.7,
+    "end": 50.18
+  },
+  {
+    "word": "Monitoring",
+    "start": 51.0,
+    "end": 51.52
+  },
+  {
+    "word": "the",
+    "start": 51.52,
+    "end": 51.64
+  },
+  {
+    "word": "J-space,",
+    "start": 51.64,
+    "end": 52.16
+  },
+  {
+    "word": "it",
+    "start": 52.32,
+    "end": 52.34
+  },
+  {
+    "word": "turns",
+    "start": 52.34,
+    "end": 52.58
+  },
+  {
+    "word": "out,",
+    "start": 52.58,
+    "end": 52.9
+  },
+  {
+    "word": "is",
+    "start": 53.08,
+    "end": 53.2
+  },
+  {
+    "word": "a",
+    "start": 53.2,
+    "end": 53.3
+  },
+  {
+    "word": "useful",
+    "start": 53.3,
+    "end": 53.58
+  },
+  {
+    "word": "way",
+    "start": 53.58,
+    "end": 53.88
+  },
+  {
+    "word": "to",
+    "start": 53.88,
+    "end": 54.04
+  },
+  {
+    "word": "catch",
+    "start": 54.04,
+    "end": 54.3
+  },
+  {
+    "word": "Claude",
+    "start": 54.3,
+    "end": 54.78
+  },
+  {
+    "word": "misbehaving,",
+    "start": 54.78,
+    "end": 55.42
+  },
+  {
+    "word": "even",
+    "start": 55.68,
+    "end": 56.14
+  },
+  {
+    "word": "when",
+    "start": 56.14,
+    "end": 56.3
+  },
+  {
+    "word": "it",
+    "start": 56.3,
+    "end": 56.42
+  },
+  {
+    "word": "tries",
+    "start": 56.42,
+    "end": 56.68
+  },
+  {
+    "word": "to",
+    "start": 56.68,
+    "end": 56.92
+  },
+  {
+    "word": "be",
+    "start": 56.92,
+    "end": 57.1
+  },
+  {
+    "word": "sneaky.",
+    "start": 57.1,
+    "end": 57.24
+  }
+]

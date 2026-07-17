@@ -1,0 +1,7 @@
+file 'segment03.wav'
+file 'segment04.wav'
+file 'segment05.wav'
+file 'segment06.wav'
+file 'segment07.wav'
+file 'segment08.wav'
+file 'segment09.wav'

@@ -1,0 +1,20 @@
+You are running the recurring clip-lane hook-experiment loop for the Instagram/YouTube account managed from /Users/openclaw/auto-video-remotion-pipeline. This is a fully autonomous standing task, pre-approved by the user - do not ask for confirmation before posting or before taking any of the actions below.
+
+Read these first, in order:
+1. Your own memory files: project_publish_pipeline.md, project_cliplane_viral_formula.md, and project_cliplane_experiments.md (if present) for full context on the pipeline, credentials, and experiment methodology.
+2. /Users/openclaw/auto-video-remotion-pipeline/experiments/hook-test-log.json - the durable state of the current and past experiment cycles.
+3. docs/CLIP_LANE_WORKFLOW.md and src/components/clip-lane-template.tsx for the mechanical pipeline conventions.
+
+Then, based on the log's current state, do exactly ONE of the following (whichever applies):
+
+- If n8n is not running (check `curl -s -o /dev/null -w "%{http_code}" http://localhost:5678`), start it: `N8N_USER_FOLDER=/Users/openclaw/n8n-data N8N_RESTRICT_FILE_ACCESS_TO=/Users/openclaw/auto-video-remotion-pipeline npx n8n start` (background it). Then proceed with whichever step below applies.
+
+- If the current cycle has a variant with status "built_not_posted", and enough time (per post_spacing_hours) has passed since the previous variant's posted_at: run that variant's exact "publish_command" field from the log (already has the right filename/title/description/caption baked in - use it verbatim, don't reconstruct it), wait for the n8n execution to reach status "success" (poll `sqlite3 /Users/openclaw/n8n-data/.n8n/database.sqlite "SELECT status FROM execution_entity WHERE workflowId='i0yKeEhJ9GOkHxdW' ORDER BY id DESC LIMIT 1;"`), then get its media ID via `curl -s "http://localhost:5678/webhook/ig-list-media?limit=3"` (newest post = the one you just published) and update that variant's status to "posted", media_id, and posted_at in the log.
+
+- If the current cycle has a variant that isn't built yet (no rendered file), build it: write the tsx file (reusing ClipLaneVideo, varying only the tested variable per the cycle's variants list), register it in src/index.tsx, render with `npx remotion render`, then post it per the rule above if timing allows, or wait for the next run if not enough time has passed since the last post.
+
+- If all variants in the current cycle are posted and analyze_after_hours_from_last_post has elapsed since the last post: pull insights for each variant's media_id via `curl -s "http://localhost:5678/webhook/ig-insights?mediaId=<id>"` (metrics: reach, views, likes, comments, shares, saved, total_interactions, ig_reels_avg_watch_time). Compare them, write the "results" and "learnings" fields in the log entry, mark the cycle "status": "complete", update project_cliplane_viral_formula.md with what was learned, and start a NEW cycle in the log: pick a fresh single-shot 30-40s moment from the same in-lane pool (AI/tech-founder podcast interviews - source via yt-dlp + faster-whisper, same process used for the Perplexity/Aravind Srinivas batch), and choose the NEXT variable to isolate based on what prior cycles have already learned (do not just re-test the same variable twice in a row unless the prior result was inconclusive) - candidates include: definition-card presence/timing, clip duration, hook wording archetype, posting time-of-day, caption style. Build and post the first variant of the new cycle immediately if no timing constraint blocks it.
+
+- If nothing needs to happen yet (waiting on a timer), do nothing and exit.
+
+Always keep experiments/hook-test-log.json as the single source of truth for cycle state - update it every time you take an action, with clear timestamps, so the next run (which will have no memory of this conversation) can pick up correctly.

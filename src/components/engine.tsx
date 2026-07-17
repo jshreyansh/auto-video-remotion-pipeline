@@ -1,13 +1,45 @@
 import React from "react";
 import { useCurrentFrame, useVideoConfig, spring, interpolate, Sequence, AbsoluteFill } from "remotion";
 
+// ContentForge v4 — Import new component modules
+import {
+  Pool,
+  Queue,
+  LoadBalancer,
+  Database as DbComponent,
+  Cache as CacheComponent,
+  SystemBox,
+} from "./structures";
+import {
+  Gauge,
+  Counter,
+  StackChart,
+  ProgressBar,
+} from "./data-viz";
+import {
+  IntroCard,
+  OutroCard,
+  HookSlide,
+  SectionDivider,
+  AttributionBar,
+  BrandTheme,
+  DEFAULT_BRAND,
+} from "./brand";
+import {
+  FlowLine,
+  CounterUp,
+  FillUp,
+  CycleColors,
+  StaggerIn,
+} from "./animations";
+
 // ============================================
-// PREMIUM TYPOGRAPHY (Geist-based, Apple-style)
+// PREMIUM TYPOGRAPHY (Inter + JetBrains Mono)
 // ============================================
 
 export const TYPOGRAPHY = {
-  fontFamily: '"Geist Sans", "Geist Mono", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
-  fontMono: '"Geist Mono", "SF Mono", "Fira Code", monospace',
+  fontFamily: '"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+  fontMono: '"JetBrains Mono", "SF Mono", "Fira Code", monospace',
   letterSpacing: {
     tight: "-0.03em",
     tighter: "-0.04em",
@@ -1904,4 +1936,32 @@ export const Engine = {
   // Pexels Image Component
   PexelsImage: PexelsImageComponent,
   
+  // =============== v4 STRUCTURAL COMPONENTS ===============
+  Pool,
+  Queue,
+  LoadBalancer,
+  Database: DbComponent,
+  Cache: CacheComponent,
+  SystemBox,
+  
+  // =============== v4 DATA VISUALIZATION ===============
+  Gauge,
+  Counter,
+  StackChart,
+  ProgressBar,
+  
+  // =============== v4 BRAND COMPONENTS ===============
+  IntroCard,
+  OutroCard,
+  HookSlide,
+  SectionDivider,
+  AttributionBar,
+  DEFAULT_BRAND,
+  
+  // =============== v4 ANIMATION PRIMITIVES ===============
+  FlowLine,
+  CounterUp,
+  FillUp,
+  CycleColors,
+  StaggerIn,
 };

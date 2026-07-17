@@ -1,0 +1,10 @@
+The CEO of Google DeepMind has just released the most important AI essay of 2026 — and the labs aren't ready for it.
+He was a chess master by 13, a game designer by 17, <break time="150ms"/> then built an AI that cracked a 50 year challenge and won the Nobel Prize. And he's now CEO of Google DeepMind.
+In his own words: <break time="200ms"/> "We are standing in the foothills of the singularity." We've found a way to make sand think, and it's miraculous.
+He says this could be 10 times the Industrial Revolution, at 10 times the speed, curing disease, powering clean energy, and ushering in an age of abundance.
+But he's warning us too, about cybersecurity threats, bio risks, and systems that could recursively improve themselves faster than we control.
+Right now, we're locked in an intense global race between labs and nations, and nobody knows for sure what happens next.
+His proposal: a Frontier AI Standards Body, modeled on FINRA, with an independent board funded by industry — and any lab that passes becomes a Frontier Lab.
+Before release, models get tested for 30 days, for cybersecurity and bioweapon risk, then updated regularly, until it becomes a global standard.
+But the hardest questions aren't technical. What happens to an economy with no scarcity? That's not a question for engineers alone.
+In his own words: <break time="300ms"/> "The future is not yet written." We have a narrow window to build a golden age of human flourishing.

@@ -1,0 +1,462 @@
+[
+  {
+    "word": "I",
+    "start": 0.0,
+    "end": 0.56
+  },
+  {
+    "word": "like",
+    "start": 0.56,
+    "end": 0.8
+  },
+  {
+    "word": "to",
+    "start": 0.8,
+    "end": 1.06
+  },
+  {
+    "word": "ask",
+    "start": 1.06,
+    "end": 1.36
+  },
+  {
+    "word": "a",
+    "start": 1.36,
+    "end": 1.62
+  },
+  {
+    "word": "hypothetical",
+    "start": 1.62,
+    "end": 2.04
+  },
+  {
+    "word": "second",
+    "start": 2.04,
+    "end": 2.4
+  },
+  {
+    "word": "order",
+    "start": 2.4,
+    "end": 2.62
+  },
+  {
+    "word": "of",
+    "start": 2.62,
+    "end": 2.74
+  },
+  {
+    "word": "thinking",
+    "start": 2.74,
+    "end": 3.4
+  },
+  {
+    "word": "question.",
+    "start": 3.4,
+    "end": 3.82
+  },
+  {
+    "word": "For",
+    "start": 4.32,
+    "end": 4.46
+  },
+  {
+    "word": "example,",
+    "start": 4.46,
+    "end": 4.84
+  },
+  {
+    "word": "if",
+    "start": 5.44,
+    "end": 5.94
+  },
+  {
+    "word": "everybody",
+    "start": 5.94,
+    "end": 6.48
+  },
+  {
+    "word": "who",
+    "start": 6.48,
+    "end": 6.92
+  },
+  {
+    "word": "has",
+    "start": 6.92,
+    "end": 7.04
+  },
+  {
+    "word": "taken",
+    "start": 7.04,
+    "end": 7.26
+  },
+  {
+    "word": "a",
+    "start": 7.26,
+    "end": 7.44
+  },
+  {
+    "word": "COVID",
+    "start": 7.44,
+    "end": 7.66
+  },
+  {
+    "word": "vaccine",
+    "start": 7.66,
+    "end": 8.2
+  },
+  {
+    "word": "dies",
+    "start": 8.2,
+    "end": 8.54
+  },
+  {
+    "word": "tonight,",
+    "start": 8.54,
+    "end": 8.88
+  },
+  {
+    "word": "what",
+    "start": 9.08,
+    "end": 9.16
+  },
+  {
+    "word": "happens",
+    "start": 9.16,
+    "end": 9.48
+  },
+  {
+    "word": "in",
+    "start": 9.48,
+    "end": 9.66
+  },
+  {
+    "word": "12",
+    "start": 9.66,
+    "end": 9.8
+  },
+  {
+    "word": "months",
+    "start": 9.8,
+    "end": 10.02
+  },
+  {
+    "word": "from",
+    "start": 10.02,
+    "end": 10.2
+  },
+  {
+    "word": "now?",
+    "start": 10.2,
+    "end": 10.48
+  },
+  {
+    "word": "Can",
+    "start": 12.44,
+    "end": 12.9
+  },
+  {
+    "word": "you",
+    "start": 12.9,
+    "end": 13.04
+  },
+  {
+    "word": "explain",
+    "start": 13.04,
+    "end": 13.56
+  },
+  {
+    "word": "the",
+    "start": 13.56,
+    "end": 13.72
+  },
+  {
+    "word": "world",
+    "start": 13.72,
+    "end": 13.92
+  },
+  {
+    "word": "from",
+    "start": 13.92,
+    "end": 14.3
+  },
+  {
+    "word": "what",
+    "start": 14.3,
+    "end": 15.18
+  },
+  {
+    "word": "happens",
+    "start": 15.18,
+    "end": 15.44
+  },
+  {
+    "word": "to",
+    "start": 15.44,
+    "end": 15.64
+  },
+  {
+    "word": "money,",
+    "start": 15.64,
+    "end": 15.94
+  },
+  {
+    "word": "what",
+    "start": 16.2,
+    "end": 16.3
+  },
+  {
+    "word": "happens",
+    "start": 16.3,
+    "end": 16.58
+  },
+  {
+    "word": "to",
+    "start": 16.58,
+    "end": 16.8
+  },
+  {
+    "word": "law,",
+    "start": 16.8,
+    "end": 17.16
+  },
+  {
+    "word": "what",
+    "start": 17.34,
+    "end": 17.42
+  },
+  {
+    "word": "happens",
+    "start": 17.42,
+    "end": 17.68
+  },
+  {
+    "word": "to",
+    "start": 17.68,
+    "end": 17.84
+  },
+  {
+    "word": "countries,",
+    "start": 17.84,
+    "end": 18.3
+  },
+  {
+    "word": "what",
+    "start": 18.48,
+    "end": 18.54
+  },
+  {
+    "word": "happens",
+    "start": 18.54,
+    "end": 18.78
+  },
+  {
+    "word": "to",
+    "start": 18.78,
+    "end": 18.96
+  },
+  {
+    "word": "military,",
+    "start": 18.96,
+    "end": 19.3
+  },
+  {
+    "word": "what",
+    "start": 19.62,
+    "end": 19.7
+  },
+  {
+    "word": "happens",
+    "start": 19.7,
+    "end": 19.98
+  },
+  {
+    "word": "to",
+    "start": 19.98,
+    "end": 20.26
+  },
+  {
+    "word": "stock",
+    "start": 20.26,
+    "end": 21.22
+  },
+  {
+    "word": "market,",
+    "start": 21.22,
+    "end": 21.66
+  },
+  {
+    "word": "what",
+    "start": 21.92,
+    "end": 22.04
+  },
+  {
+    "word": "happens",
+    "start": 22.04,
+    "end": 22.36
+  },
+  {
+    "word": "to",
+    "start": 22.36,
+    "end": 22.64
+  },
+  {
+    "word": "order",
+    "start": 22.64,
+    "end": 23.16
+  },
+  {
+    "word": "of",
+    "start": 23.16,
+    "end": 23.38
+  },
+  {
+    "word": "things,",
+    "start": 23.38,
+    "end": 23.7
+  },
+  {
+    "word": "and",
+    "start": 23.7,
+    "end": 24.42
+  },
+  {
+    "word": "I",
+    "start": 24.42,
+    "end": 25.9
+  },
+  {
+    "word": "would",
+    "start": 25.9,
+    "end": 27.24
+  },
+  {
+    "word": "say",
+    "start": 27.24,
+    "end": 27.38
+  },
+  {
+    "word": "less",
+    "start": 27.38,
+    "end": 27.9
+  },
+  {
+    "word": "than",
+    "start": 27.9,
+    "end": 28.18
+  },
+  {
+    "word": "10%",
+    "start": 28.18,
+    "end": 28.72
+  },
+  {
+    "word": "of",
+    "start": 28.72,
+    "end": 28.92
+  },
+  {
+    "word": "really",
+    "start": 28.92,
+    "end": 29.22
+  },
+  {
+    "word": "smart",
+    "start": 29.22,
+    "end": 29.48
+  },
+  {
+    "word": "people",
+    "start": 29.48,
+    "end": 29.78
+  },
+  {
+    "word": "can",
+    "start": 29.78,
+    "end": 29.98
+  },
+  {
+    "word": "really",
+    "start": 29.98,
+    "end": 30.44
+  },
+  {
+    "word": "have",
+    "start": 30.44,
+    "end": 30.68
+  },
+  {
+    "word": "good",
+    "start": 30.68,
+    "end": 30.84
+  },
+  {
+    "word": "answers.",
+    "start": 30.84,
+    "end": 31.16
+  },
+  {
+    "word": "So",
+    "start": 32.14,
+    "end": 32.38
+  },
+  {
+    "word": "it",
+    "start": 32.38,
+    "end": 32.56
+  },
+  {
+    "word": "tells",
+    "start": 32.56,
+    "end": 32.96
+  },
+  {
+    "word": "you",
+    "start": 32.96,
+    "end": 33.24
+  },
+  {
+    "word": "how",
+    "start": 33.24,
+    "end": 33.6
+  },
+  {
+    "word": "good",
+    "start": 33.6,
+    "end": 33.98
+  },
+  {
+    "word": "they",
+    "start": 33.98,
+    "end": 34.14
+  },
+  {
+    "word": "are",
+    "start": 34.14,
+    "end": 34.3
+  },
+  {
+    "word": "in",
+    "start": 34.3,
+    "end": 34.4
+  },
+  {
+    "word": "second",
+    "start": 34.4,
+    "end": 34.58
+  },
+  {
+    "word": "order",
+    "start": 34.58,
+    "end": 34.76
+  },
+  {
+    "word": "of",
+    "start": 34.76,
+    "end": 34.84
+  },
+  {
+    "word": "thinking.",
+    "start": 34.84,
+    "end": 34.98
+  }
+]

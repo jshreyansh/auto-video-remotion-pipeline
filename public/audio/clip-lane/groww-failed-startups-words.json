@@ -1,0 +1,362 @@
+[
+  {
+    "word": "you",
+    "start": 0.0,
+    "end": 0.14
+  },
+  {
+    "word": "kind",
+    "start": 0.14,
+    "end": 0.34
+  },
+  {
+    "word": "of",
+    "start": 0.34,
+    "end": 1.12
+  },
+  {
+    "word": "arrive",
+    "start": 1.12,
+    "end": 1.56
+  },
+  {
+    "word": "at",
+    "start": 1.56,
+    "end": 1.82
+  },
+  {
+    "word": "that.",
+    "start": 1.82,
+    "end": 2.06
+  },
+  {
+    "word": "By",
+    "start": 2.18,
+    "end": 2.24
+  },
+  {
+    "word": "the",
+    "start": 2.24,
+    "end": 2.38
+  },
+  {
+    "word": "way,",
+    "start": 2.38,
+    "end": 2.58
+  },
+  {
+    "word": "Grow",
+    "start": 2.58,
+    "end": 2.6
+  },
+  {
+    "word": "is",
+    "start": 2.6,
+    "end": 2.74
+  },
+  {
+    "word": "not",
+    "start": 2.74,
+    "end": 2.88
+  },
+  {
+    "word": "my",
+    "start": 2.88,
+    "end": 3.04
+  },
+  {
+    "word": "first",
+    "start": 3.04,
+    "end": 3.28
+  },
+  {
+    "word": "startup.",
+    "start": 3.28,
+    "end": 3.6
+  },
+  {
+    "word": "It",
+    "start": 4.24,
+    "end": 4.42
+  },
+  {
+    "word": "is",
+    "start": 4.42,
+    "end": 4.54
+  },
+  {
+    "word": "my",
+    "start": 4.54,
+    "end": 4.86
+  },
+  {
+    "word": "second",
+    "start": 4.86,
+    "end": 5.3
+  },
+  {
+    "word": "startup.",
+    "start": 5.3,
+    "end": 5.72
+  },
+  {
+    "word": "And",
+    "start": 5.88,
+    "end": 5.9
+  },
+  {
+    "word": "if",
+    "start": 5.9,
+    "end": 6.06
+  },
+  {
+    "word": "you",
+    "start": 6.06,
+    "end": 6.22
+  },
+  {
+    "word": "count",
+    "start": 6.22,
+    "end": 6.56
+  },
+  {
+    "word": "my",
+    "start": 6.56,
+    "end": 6.76
+  },
+  {
+    "word": "student",
+    "start": 6.76,
+    "end": 7.08
+  },
+  {
+    "word": "startup,",
+    "start": 7.08,
+    "end": 7.46
+  },
+  {
+    "word": "it",
+    "start": 7.52,
+    "end": 7.64
+  },
+  {
+    "word": "will",
+    "start": 7.64,
+    "end": 7.76
+  },
+  {
+    "word": "be",
+    "start": 7.76,
+    "end": 7.86
+  },
+  {
+    "word": "like",
+    "start": 7.86,
+    "end": 8.0
+  },
+  {
+    "word": "a",
+    "start": 8.0,
+    "end": 8.1
+  },
+  {
+    "word": "third",
+    "start": 8.1,
+    "end": 8.3
+  },
+  {
+    "word": "startup,",
+    "start": 8.3,
+    "end": 8.68
+  },
+  {
+    "word": "right?",
+    "start": 8.72,
+    "end": 8.94
+  },
+  {
+    "word": "And",
+    "start": 9.1,
+    "end": 9.36
+  },
+  {
+    "word": "all",
+    "start": 9.36,
+    "end": 9.66
+  },
+  {
+    "word": "of",
+    "start": 9.66,
+    "end": 9.78
+  },
+  {
+    "word": "them",
+    "start": 9.78,
+    "end": 9.94
+  },
+  {
+    "word": "failed",
+    "start": 9.94,
+    "end": 10.18
+  },
+  {
+    "word": "before.",
+    "start": 10.18,
+    "end": 10.56
+  },
+  {
+    "word": "Even",
+    "start": 11.24,
+    "end": 11.44
+  },
+  {
+    "word": "Grow,",
+    "start": 11.44,
+    "end": 11.78
+  },
+  {
+    "word": "the",
+    "start": 11.92,
+    "end": 12.08
+  },
+  {
+    "word": "first",
+    "start": 12.08,
+    "end": 12.54
+  },
+  {
+    "word": "idea",
+    "start": 12.54,
+    "end": 13.48
+  },
+  {
+    "word": "that",
+    "start": 13.48,
+    "end": 13.7
+  },
+  {
+    "word": "we",
+    "start": 13.7,
+    "end": 13.84
+  },
+  {
+    "word": "started",
+    "start": 13.84,
+    "end": 14.16
+  },
+  {
+    "word": "with",
+    "start": 14.16,
+    "end": 14.46
+  },
+  {
+    "word": "actually",
+    "start": 14.46,
+    "end": 14.78
+  },
+  {
+    "word": "failed,",
+    "start": 14.78,
+    "end": 15.22
+  },
+  {
+    "word": "which",
+    "start": 15.44,
+    "end": 15.64
+  },
+  {
+    "word": "was",
+    "start": 15.64,
+    "end": 16.04
+  },
+  {
+    "word": "something",
+    "start": 16.04,
+    "end": 17.02
+  },
+  {
+    "word": "very",
+    "start": 17.02,
+    "end": 17.32
+  },
+  {
+    "word": "different",
+    "start": 17.32,
+    "end": 17.7
+  },
+  {
+    "word": "from",
+    "start": 17.7,
+    "end": 17.98
+  },
+  {
+    "word": "what",
+    "start": 17.98,
+    "end": 18.16
+  },
+  {
+    "word": "you",
+    "start": 18.16,
+    "end": 18.32
+  },
+  {
+    "word": "see",
+    "start": 18.32,
+    "end": 18.5
+  },
+  {
+    "word": "grow",
+    "start": 18.5,
+    "end": 18.72
+  },
+  {
+    "word": "today,",
+    "start": 18.72,
+    "end": 19.04
+  },
+  {
+    "word": "right?",
+    "start": 19.18,
+    "end": 19.46
+  },
+  {
+    "word": "And",
+    "start": 20.04,
+    "end": 20.08
+  },
+  {
+    "word": "what",
+    "start": 20.08,
+    "end": 21.18
+  },
+  {
+    "word": "we",
+    "start": 21.18,
+    "end": 21.38
+  },
+  {
+    "word": "started",
+    "start": 21.38,
+    "end": 21.72
+  },
+  {
+    "word": "with",
+    "start": 21.72,
+    "end": 21.96
+  },
+  {
+    "word": "was",
+    "start": 21.96,
+    "end": 22.22
+  },
+  {
+    "word": "like",
+    "start": 22.22,
+    "end": 22.48
+  },
+  {
+    "word": "a",
+    "start": 22.48,
+    "end": 22.48
+  }
+]

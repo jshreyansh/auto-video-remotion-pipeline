@@ -1,0 +1,597 @@
+[
+  {
+    "word": "we",
+    "start": 0.0,
+    "end": 0.0
+  },
+  {
+    "word": "are",
+    "start": 0.0,
+    "end": 0.12
+  },
+  {
+    "word": "observing",
+    "start": 0.12,
+    "end": 0.4
+  },
+  {
+    "word": "is",
+    "start": 0.4,
+    "end": 0.6
+  },
+  {
+    "word": "that",
+    "start": 0.6,
+    "end": 0.76
+  },
+  {
+    "word": "every",
+    "start": 0.76,
+    "end": 1.0
+  },
+  {
+    "word": "time",
+    "start": 1.0,
+    "end": 1.2
+  },
+  {
+    "word": "a",
+    "start": 1.2,
+    "end": 1.36
+  },
+  {
+    "word": "new",
+    "start": 1.36,
+    "end": 1.5
+  },
+  {
+    "word": "model",
+    "start": 1.5,
+    "end": 1.72
+  },
+  {
+    "word": "comes",
+    "start": 1.72,
+    "end": 2.02
+  },
+  {
+    "word": "out,",
+    "start": 2.02,
+    "end": 2.66
+  },
+  {
+    "word": "like",
+    "start": 2.66,
+    "end": 2.92
+  },
+  {
+    "word": "for",
+    "start": 2.92,
+    "end": 3.06
+  },
+  {
+    "word": "example,",
+    "start": 3.06,
+    "end": 3.24
+  },
+  {
+    "word": "a",
+    "start": 3.4,
+    "end": 3.42
+  },
+  {
+    "word": "new",
+    "start": 3.42,
+    "end": 3.56
+  },
+  {
+    "word": "class",
+    "start": 3.56,
+    "end": 3.76
+  },
+  {
+    "word": "of",
+    "start": 3.76,
+    "end": 3.92
+  },
+  {
+    "word": "model,",
+    "start": 3.92,
+    "end": 4.1
+  },
+  {
+    "word": "for",
+    "start": 4.22,
+    "end": 4.22
+  },
+  {
+    "word": "example,",
+    "start": 4.22,
+    "end": 4.52
+  },
+  {
+    "word": "Opus",
+    "start": 5.04,
+    "end": 5.22
+  },
+  {
+    "word": "is",
+    "start": 5.22,
+    "end": 5.32
+  },
+  {
+    "word": "a",
+    "start": 5.32,
+    "end": 5.4
+  },
+  {
+    "word": "new",
+    "start": 5.4,
+    "end": 5.48
+  },
+  {
+    "word": "class",
+    "start": 5.48,
+    "end": 5.68
+  },
+  {
+    "word": "of",
+    "start": 5.68,
+    "end": 5.82
+  },
+  {
+    "word": "model,",
+    "start": 5.82,
+    "end": 6.06
+  },
+  {
+    "word": "like",
+    "start": 6.64,
+    "end": 6.74
+  },
+  {
+    "word": "you",
+    "start": 6.74,
+    "end": 6.9
+  },
+  {
+    "word": "have",
+    "start": 6.9,
+    "end": 7.1
+  },
+  {
+    "word": "to",
+    "start": 7.1,
+    "end": 7.22
+  },
+  {
+    "word": "actually",
+    "start": 7.22,
+    "end": 7.48
+  },
+  {
+    "word": "delete",
+    "start": 7.48,
+    "end": 7.84
+  },
+  {
+    "word": "whatever",
+    "start": 7.84,
+    "end": 8.24
+  },
+  {
+    "word": "you",
+    "start": 8.24,
+    "end": 8.44
+  },
+  {
+    "word": "have",
+    "start": 8.44,
+    "end": 8.52
+  },
+  {
+    "word": "learned",
+    "start": 8.52,
+    "end": 8.68
+  },
+  {
+    "word": "so",
+    "start": 8.68,
+    "end": 8.88
+  },
+  {
+    "word": "far",
+    "start": 8.88,
+    "end": 9.1
+  },
+  {
+    "word": "and",
+    "start": 9.1,
+    "end": 9.36
+  },
+  {
+    "word": "sort",
+    "start": 9.36,
+    "end": 9.48
+  },
+  {
+    "word": "of",
+    "start": 9.48,
+    "end": 9.56
+  },
+  {
+    "word": "reimagine",
+    "start": 9.56,
+    "end": 9.96
+  },
+  {
+    "word": "the",
+    "start": 9.96,
+    "end": 10.1
+  },
+  {
+    "word": "world",
+    "start": 10.1,
+    "end": 10.24
+  },
+  {
+    "word": "from",
+    "start": 10.24,
+    "end": 10.4
+  },
+  {
+    "word": "the",
+    "start": 10.4,
+    "end": 10.5
+  },
+  {
+    "word": "lens",
+    "start": 10.5,
+    "end": 10.62
+  },
+  {
+    "word": "of",
+    "start": 10.62,
+    "end": 10.74
+  },
+  {
+    "word": "this",
+    "start": 10.74,
+    "end": 10.86
+  },
+  {
+    "word": "new",
+    "start": 10.86,
+    "end": 11.0
+  },
+  {
+    "word": "model.",
+    "start": 11.0,
+    "end": 11.26
+  },
+  {
+    "word": "So,",
+    "start": 12.2,
+    "end": 12.2
+  },
+  {
+    "word": "so",
+    "start": 12.2,
+    "end": 12.64
+  },
+  {
+    "word": "far,",
+    "start": 12.64,
+    "end": 12.78
+  },
+  {
+    "word": "like,",
+    "start": 12.88,
+    "end": 12.94
+  },
+  {
+    "word": "you",
+    "start": 13.12,
+    "end": 13.28
+  },
+  {
+    "word": "know,",
+    "start": 13.28,
+    "end": 13.36
+  },
+  {
+    "word": "in",
+    "start": 13.38,
+    "end": 13.46
+  },
+  {
+    "word": "nine",
+    "start": 13.46,
+    "end": 13.64
+  },
+  {
+    "word": "months,",
+    "start": 13.64,
+    "end": 13.84
+  },
+  {
+    "word": "we",
+    "start": 13.9,
+    "end": 13.98
+  },
+  {
+    "word": "have",
+    "start": 13.98,
+    "end": 14.02
+  },
+  {
+    "word": "already",
+    "start": 14.02,
+    "end": 14.24
+  },
+  {
+    "word": "rewritten",
+    "start": 14.24,
+    "end": 14.58
+  },
+  {
+    "word": "our",
+    "start": 14.58,
+    "end": 14.76
+  },
+  {
+    "word": "system",
+    "start": 14.76,
+    "end": 15.02
+  },
+  {
+    "word": "three",
+    "start": 15.02,
+    "end": 15.22
+  },
+  {
+    "word": "times.",
+    "start": 15.22,
+    "end": 15.6
+  },
+  {
+    "word": "And,",
+    "start": 16.82,
+    "end": 16.82
+  },
+  {
+    "word": "and",
+    "start": 17.16,
+    "end": 17.16
+  },
+  {
+    "word": "just,",
+    "start": 17.16,
+    "end": 17.36
+  },
+  {
+    "word": "just",
+    "start": 17.48,
+    "end": 17.62
+  },
+  {
+    "word": "when",
+    "start": 17.62,
+    "end": 17.8
+  },
+  {
+    "word": "a",
+    "start": 17.8,
+    "end": 18.08
+  },
+  {
+    "word": "new",
+    "start": 18.08,
+    "end": 18.18
+  },
+  {
+    "word": "model",
+    "start": 18.18,
+    "end": 18.34
+  },
+  {
+    "word": "comes",
+    "start": 18.34,
+    "end": 18.54
+  },
+  {
+    "word": "out,",
+    "start": 18.54,
+    "end": 18.66
+  },
+  {
+    "word": "we",
+    "start": 18.76,
+    "end": 18.76
+  },
+  {
+    "word": "have",
+    "start": 18.76,
+    "end": 18.84
+  },
+  {
+    "word": "to",
+    "start": 18.84,
+    "end": 18.96
+  },
+  {
+    "word": "sort",
+    "start": 18.96,
+    "end": 19.1
+  },
+  {
+    "word": "of",
+    "start": 19.1,
+    "end": 19.34
+  },
+  {
+    "word": "start",
+    "start": 19.34,
+    "end": 19.62
+  },
+  {
+    "word": "rethinking",
+    "start": 19.62,
+    "end": 19.94
+  },
+  {
+    "word": "that,",
+    "start": 19.94,
+    "end": 20.14
+  },
+  {
+    "word": "okay,",
+    "start": 20.22,
+    "end": 20.36
+  },
+  {
+    "word": "what",
+    "start": 20.72,
+    "end": 20.86
+  },
+  {
+    "word": "are",
+    "start": 20.86,
+    "end": 20.96
+  },
+  {
+    "word": "the",
+    "start": 20.96,
+    "end": 21.06
+  },
+  {
+    "word": "new",
+    "start": 21.06,
+    "end": 21.24
+  },
+  {
+    "word": "possibilities",
+    "start": 21.24,
+    "end": 21.52
+  },
+  {
+    "word": "that's",
+    "start": 21.52,
+    "end": 21.76
+  },
+  {
+    "word": "going",
+    "start": 21.76,
+    "end": 21.82
+  },
+  {
+    "word": "to",
+    "start": 21.82,
+    "end": 21.9
+  },
+  {
+    "word": "open",
+    "start": 21.9,
+    "end": 22.08
+  },
+  {
+    "word": "up",
+    "start": 22.08,
+    "end": 22.3
+  },
+  {
+    "word": "and",
+    "start": 22.3,
+    "end": 22.66
+  },
+  {
+    "word": "what,",
+    "start": 22.66,
+    "end": 22.86
+  },
+  {
+    "word": "what,",
+    "start": 22.88,
+    "end": 23.08
+  },
+  {
+    "word": "where",
+    "start": 23.12,
+    "end": 23.24
+  },
+  {
+    "word": "this",
+    "start": 23.24,
+    "end": 23.38
+  },
+  {
+    "word": "model",
+    "start": 23.38,
+    "end": 23.56
+  },
+  {
+    "word": "is",
+    "start": 23.56,
+    "end": 23.68
+  },
+  {
+    "word": "going",
+    "start": 23.68,
+    "end": 23.76
+  },
+  {
+    "word": "to",
+    "start": 23.76,
+    "end": 23.82
+  },
+  {
+    "word": "be",
+    "start": 23.82,
+    "end": 23.92
+  },
+  {
+    "word": "in",
+    "start": 23.92,
+    "end": 24.02
+  },
+  {
+    "word": "six",
+    "start": 24.02,
+    "end": 24.18
+  },
+  {
+    "word": "months.",
+    "start": 24.18,
+    "end": 24.54
+  },
+  {
+    "word": "And,",
+    "start": 25.94,
+    "end": 26.26
+  },
+  {
+    "word": "and",
+    "start": 26.26,
+    "end": 26.58
+  },
+  {
+    "word": "I'm",
+    "start": 26.58,
+    "end": 26.74
+  },
+  {
+    "word": "not",
+    "start": 26.74,
+    "end": 26.82
+  },
+  {
+    "word": "going",
+    "start": 26.82,
+    "end": 26.98
+  },
+  {
+    "word": "to,",
+    "start": 26.98,
+    "end": 26.98
+  }
+]

@@ -1,0 +1,417 @@
+[
+  {
+    "word": "you",
+    "start": 0.0,
+    "end": 0.04
+  },
+  {
+    "word": "know,",
+    "start": 0.04,
+    "end": 0.16
+  },
+  {
+    "word": "millions",
+    "start": 0.38,
+    "end": 0.4
+  },
+  {
+    "word": "of",
+    "start": 0.4,
+    "end": 0.56
+  },
+  {
+    "word": "units",
+    "start": 0.56,
+    "end": 0.8
+  },
+  {
+    "word": "per",
+    "start": 0.8,
+    "end": 1.06
+  },
+  {
+    "word": "week",
+    "start": 1.06,
+    "end": 1.28
+  },
+  {
+    "word": "from",
+    "start": 1.28,
+    "end": 1.58
+  },
+  {
+    "word": "farmers",
+    "start": 1.58,
+    "end": 2.08
+  },
+  {
+    "word": "across",
+    "start": 2.08,
+    "end": 2.36
+  },
+  {
+    "word": "the",
+    "start": 2.36,
+    "end": 2.58
+  },
+  {
+    "word": "country.",
+    "start": 2.58,
+    "end": 2.8
+  },
+  {
+    "word": "Everybody",
+    "start": 2.86,
+    "end": 3.06
+  },
+  {
+    "word": "from",
+    "start": 3.06,
+    "end": 3.52
+  },
+  {
+    "word": "Mahabaleshwar",
+    "start": 3.52,
+    "end": 4.64
+  },
+  {
+    "word": "for",
+    "start": 4.64,
+    "end": 5.0
+  },
+  {
+    "word": "strawberries,",
+    "start": 5.0,
+    "end": 5.46
+  },
+  {
+    "word": "or",
+    "start": 6.14,
+    "end": 6.14
+  },
+  {
+    "word": "let's",
+    "start": 6.14,
+    "end": 6.32
+  },
+  {
+    "word": "say",
+    "start": 6.32,
+    "end": 6.42
+  },
+  {
+    "word": "outskirts",
+    "start": 6.42,
+    "end": 6.72
+  },
+  {
+    "word": "of",
+    "start": 6.72,
+    "end": 7.04
+  },
+  {
+    "word": "Karnataka",
+    "start": 7.04,
+    "end": 7.4
+  },
+  {
+    "word": "if",
+    "start": 7.4,
+    "end": 7.66
+  },
+  {
+    "word": "you,",
+    "start": 7.66,
+    "end": 7.76
+  },
+  {
+    "word": "outskirts",
+    "start": 8.3,
+    "end": 8.48
+  },
+  {
+    "word": "of",
+    "start": 8.48,
+    "end": 8.72
+  },
+  {
+    "word": "Bangalore",
+    "start": 8.72,
+    "end": 9.0
+  },
+  {
+    "word": "and",
+    "start": 9.0,
+    "end": 9.18
+  },
+  {
+    "word": "Khoskote",
+    "start": 9.18,
+    "end": 9.64
+  },
+  {
+    "word": "are",
+    "start": 9.64,
+    "end": 9.88
+  },
+  {
+    "word": "beyond.",
+    "start": 9.88,
+    "end": 10.66
+  },
+  {
+    "word": "Can",
+    "start": 11.24,
+    "end": 11.44
+  },
+  {
+    "word": "you",
+    "start": 11.44,
+    "end": 11.64
+  },
+  {
+    "word": "give",
+    "start": 11.64,
+    "end": 11.82
+  },
+  {
+    "word": "people",
+    "start": 11.82,
+    "end": 12.14
+  },
+  {
+    "word": "a",
+    "start": 12.14,
+    "end": 12.36
+  },
+  {
+    "word": "sense",
+    "start": 12.36,
+    "end": 12.62
+  },
+  {
+    "word": "of",
+    "start": 12.62,
+    "end": 13.08
+  },
+  {
+    "word": "the",
+    "start": 13.08,
+    "end": 13.24
+  },
+  {
+    "word": "scale",
+    "start": 13.24,
+    "end": 13.62
+  },
+  {
+    "word": "that",
+    "start": 13.62,
+    "end": 14.14
+  },
+  {
+    "word": "you're",
+    "start": 14.14,
+    "end": 14.3
+  },
+  {
+    "word": "operating",
+    "start": 14.3,
+    "end": 14.7
+  },
+  {
+    "word": "Zaptowat?",
+    "start": 14.7,
+    "end": 15.16
+  },
+  {
+    "word": "I",
+    "start": 15.26,
+    "end": 15.34
+  },
+  {
+    "word": "mean,",
+    "start": 15.34,
+    "end": 15.46
+  },
+  {
+    "word": "the",
+    "start": 15.48,
+    "end": 15.62
+  },
+  {
+    "word": "numbers",
+    "start": 15.62,
+    "end": 15.84
+  },
+  {
+    "word": "are",
+    "start": 15.84,
+    "end": 16.04
+  },
+  {
+    "word": "just",
+    "start": 16.04,
+    "end": 16.26
+  },
+  {
+    "word": "jaw",
+    "start": 16.26,
+    "end": 16.5
+  },
+  {
+    "word": "-dropping.",
+    "start": 16.5,
+    "end": 16.7
+  },
+  {
+    "word": "I",
+    "start": 17.02,
+    "end": 17.1
+  },
+  {
+    "word": "just",
+    "start": 17.1,
+    "end": 17.36
+  },
+  {
+    "word": "learned",
+    "start": 17.36,
+    "end": 17.58
+  },
+  {
+    "word": "today",
+    "start": 17.58,
+    "end": 17.94
+  },
+  {
+    "word": "that",
+    "start": 17.94,
+    "end": 18.44
+  },
+  {
+    "word": "Adit,",
+    "start": 18.44,
+    "end": 18.92
+  },
+  {
+    "word": "at",
+    "start": 19.32,
+    "end": 19.56
+  },
+  {
+    "word": "23",
+    "start": 19.56,
+    "end": 20.28
+  },
+  {
+    "word": "years",
+    "start": 20.28,
+    "end": 20.58
+  },
+  {
+    "word": "old,",
+    "start": 20.58,
+    "end": 20.9
+  },
+  {
+    "word": "is",
+    "start": 20.9,
+    "end": 21.22
+  },
+  {
+    "word": "the",
+    "start": 21.22,
+    "end": 21.4
+  },
+  {
+    "word": "largest",
+    "start": 21.4,
+    "end": 21.82
+  },
+  {
+    "word": "seller",
+    "start": 21.82,
+    "end": 22.24
+  },
+  {
+    "word": "of",
+    "start": 22.24,
+    "end": 22.58
+  },
+  {
+    "word": "fruits",
+    "start": 22.58,
+    "end": 22.8
+  },
+  {
+    "word": "and",
+    "start": 22.8,
+    "end": 23.06
+  },
+  {
+    "word": "vegetables",
+    "start": 23.06,
+    "end": 23.44
+  },
+  {
+    "word": "in",
+    "start": 23.44,
+    "end": 23.8
+  },
+  {
+    "word": "all",
+    "start": 23.8,
+    "end": 24.0
+  },
+  {
+    "word": "of",
+    "start": 24.0,
+    "end": 24.16
+  },
+  {
+    "word": "India.",
+    "start": 24.16,
+    "end": 24.48
+  },
+  {
+    "word": "Yeah,",
+    "start": 24.48,
+    "end": 24.58
+  },
+  {
+    "word": "on",
+    "start": 24.58,
+    "end": 27.76
+  },
+  {
+    "word": "the",
+    "start": 27.76,
+    "end": 27.9
+  },
+  {
+    "word": "platform,",
+    "start": 27.9,
+    "end": 28.3
+  },
+  {
+    "word": "on",
+    "start": 28.38,
+    "end": 28.62
+  },
+  {
+    "word": "the",
+    "start": 28.62,
+    "end": 28.72
+  },
+  {
+    "word": "platform,",
+    "start": 28.72,
+    "end": 29.06
+  },
+  {
+    "word": "yeah.",
+    "start": 29.34,
+    "end": 29.34
+  }
+]

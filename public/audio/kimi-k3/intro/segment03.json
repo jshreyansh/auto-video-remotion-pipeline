@@ -1,0 +1,112 @@
+[
+  {
+    "word": "It's",
+    "start": 0.267,
+    "end": 0.406
+  },
+  {
+    "word": "a",
+    "start": 0.406,
+    "end": 0.476
+  },
+  {
+    "word": "2.8",
+    "start": 0.476,
+    "end": 1.335
+  },
+  {
+    "word": "trillion",
+    "start": 1.382,
+    "end": 1.8
+  },
+  {
+    "word": "parameter",
+    "start": 1.8,
+    "end": 2.241
+  },
+  {
+    "word": "model,",
+    "start": 2.241,
+    "end": 2.566
+  },
+  {
+    "word": "the",
+    "start": 2.868,
+    "end": 2.961
+  },
+  {
+    "word": "first",
+    "start": 2.961,
+    "end": 3.332
+  },
+  {
+    "word": "ever",
+    "start": 3.332,
+    "end": 3.564
+  },
+  {
+    "word": "open-weight",
+    "start": 3.564,
+    "end": 4.029
+  },
+  {
+    "word": "model",
+    "start": 4.029,
+    "end": 4.377
+  },
+  {
+    "word": "at",
+    "start": 4.4,
+    "end": 4.563
+  },
+  {
+    "word": "this",
+    "start": 4.563,
+    "end": 4.702
+  },
+  {
+    "word": "scale,",
+    "start": 4.702,
+    "end": 5.143
+  },
+  {
+    "word": "bigger",
+    "start": 5.329,
+    "end": 5.561
+  },
+  {
+    "word": "than",
+    "start": 5.561,
+    "end": 5.677
+  },
+  {
+    "word": "every",
+    "start": 5.677,
+    "end": 5.886
+  },
+  {
+    "word": "other",
+    "start": 5.886,
+    "end": 6.095
+  },
+  {
+    "word": "open",
+    "start": 6.095,
+    "end": 6.327
+  },
+  {
+    "word": "model",
+    "start": 6.327,
+    "end": 6.606
+  },
+  {
+    "word": "on",
+    "start": 6.606,
+    "end": 6.815
+  },
+  {
+    "word": "Earth.",
+    "start": 6.838,
+    "end": 7.163
+  }
+]

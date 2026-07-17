@@ -413,3 +413,368 @@ export const Wiggle: React.FC<WiggleProps> = ({
     </div>
   );
 };
+
+// ============================================
+// v4 — NEW ANIMATION PRIMITIVES
+// ============================================
+
+// ============================================
+// FLOW LINE — Animated dots moving along a path
+// ============================================
+
+interface FlowLineProps {
+  length?: number;
+  direction?: "left-to-right" | "right-to-left" | "top-to-bottom" | "bottom-to-top";
+  color?: string;
+  dotCount?: number;
+  dotSize?: number;
+  thickness?: number;
+  speed?: number;
+  delay?: number;
+  style?: React.CSSProperties;
+}
+
+/**
+ * Animated flow of dots along a line — data flowing through a pipe
+ * Usage: <FlowLine direction="left-to-right" color="#00ff88" />
+ */
+export const FlowLine: React.FC<FlowLineProps> = ({
+  length = 300,
+  direction = "left-to-right",
+  color = "#00ff88",
+  dotCount = 5,
+  dotSize = 8,
+  thickness = 3,
+  speed = 1,
+  delay = 0,
+  style = {},
+}) => {
+  const frame = useCurrentFrame();
+  const adjustedFrame = Math.max(0, frame - delay);
+
+  const isHorizontal = direction === "left-to-right" || direction === "right-to-left";
+  const isReversed = direction === "right-to-left" || direction === "bottom-to-top";
+
+  const lineStyle: React.CSSProperties = {
+    position: "relative",
+    width: isHorizontal ? length : thickness,
+    height: isHorizontal ? thickness : length,
+    background: `${color}30`,
+    borderRadius: thickness / 2,
+    overflow: "visible",
+    ...style,
+  };
+
+  return (
+    <div style={lineStyle}>
+      {Array.from({ length: dotCount }, (_, i) => {
+        const cycleDuration = 60 / speed;
+        const offset = (i / dotCount) * cycleDuration;
+        const rawPos = ((adjustedFrame + offset) % cycleDuration) / cycleDuration;
+        const pos = isReversed ? 1 - rawPos : rawPos;
+
+        // Dot opacity — brighter at center
+        const opacity = 1 - Math.abs(pos - 0.5) * 1.2;
+
+        // Trail effect
+        const trailOpacity = Math.max(0, opacity);
+
+        return (
+          <div
+            key={i}
+            style={{
+              position: "absolute",
+              [isHorizontal ? "left" : "top"]: `${pos * 100}%`,
+              [isHorizontal ? "top" : "left"]: "50%",
+              transform: "translate(-50%, -50%)",
+              width: dotSize,
+              height: dotSize,
+              borderRadius: "50%",
+              backgroundColor: color,
+              boxShadow: `0 0 ${dotSize * 2}px ${color}80`,
+              opacity: Math.max(0, trailOpacity),
+            }}
+          />
+        );
+      })}
+
+      {/* Arrow head at end */}
+      <div
+        style={{
+          position: "absolute",
+          [isHorizontal ? "left" : "top"]: isReversed ? 0 : "100%",
+          [isHorizontal ? "top" : "left"]: "50%",
+          transform: `translate(-50%, -50%) rotate(${isHorizontal ? (isReversed ? 180 : 0) : (isReversed ? -90 : 90)}deg)`,
+          color,
+          fontSize: 20,
+          opacity: 0.5,
+        }}
+      >
+        ▶
+      </div>
+    </div>
+  );
+};
+
+// ============================================
+// COUNTER UP — Animated number counting
+// ============================================
+
+interface CounterUpProps {
+  to: number;
+  from?: number;
+  duration?: number;
+  delay?: number;
+  prefix?: string;
+  suffix?: string;
+  decimals?: number;
+  style?: React.CSSProperties;
+  easing?: "linear" | "spring";
+}
+
+/**
+ * Animates a number from `from` to `to` over `duration` frames
+ * Usage: <CounterUp to={100} suffix="%" duration={60} />
+ */
+export const CounterUp: React.FC<CounterUpProps> = ({
+  to,
+  from = 0,
+  duration = 60,
+  delay = 0,
+  prefix = "",
+  suffix = "",
+  decimals = 0,
+  style = {},
+  easing = "spring",
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+
+  let progress: number;
+  if (easing === "spring") {
+    progress = spring({ frame: frame - delay, fps, config: { damping: 18 } });
+  } else {
+    progress = Math.max(0, Math.min(1, (frame - delay) / duration));
+  }
+
+  const value = interpolate(progress, [0, 1], [from, to], { extrapolateRight: "clamp" });
+  const display = value.toFixed(decimals);
+
+  return (
+    <span
+      style={{
+        fontVariantNumeric: "tabular-nums",
+        ...style,
+      }}
+    >
+      {prefix}{display}{suffix}
+    </span>
+  );
+};
+
+// ============================================
+// FILL UP — Animated container/bar fill
+// ============================================
+
+interface FillUpProps {
+  children?: React.ReactNode;
+  progress: number;
+  direction?: "up" | "down" | "left" | "right";
+  color?: string;
+  backgroundColor?: string;
+  duration?: number;
+  delay?: number;
+  width?: number;
+  height?: number;
+  borderRadius?: number;
+  style?: React.CSSProperties;
+}
+
+/**
+ * Fills a container from 0 to progress over time
+ * Usage: <FillUp progress={0.75} direction="up" color="#00ff88" height={200} width={80} />
+ */
+export const FillUp: React.FC<FillUpProps> = ({
+  children,
+  progress,
+  direction = "up",
+  color = "#00ff88",
+  backgroundColor = "rgba(255,255,255,0.08)",
+  duration = 60,
+  delay = 0,
+  width = 80,
+  height = 200,
+  borderRadius = 12,
+  style = {},
+}) => {
+  const frame = useCurrentFrame();
+  const animProgress = Math.max(0, Math.min(1, (frame - delay) / duration));
+  const fillLevel = progress * animProgress;
+
+  const isVertical = direction === "up" || direction === "down";
+  const isReversed = direction === "down" || direction === "left";
+
+  const fillSize = isVertical ? height * fillLevel : width * fillLevel;
+  const fillPosition = isReversed ? 0 : isVertical ? height - fillSize : width - fillSize;
+
+  return (
+    <div
+      style={{
+        width,
+        height,
+        background: backgroundColor,
+        borderRadius,
+        overflow: "hidden",
+        position: "relative",
+        ...style,
+      }}
+    >
+      {/* Fill layer */}
+      <div
+        style={{
+          position: "absolute",
+          [isVertical ? "height" : "width"]: fillSize,
+          [isVertical ? "top" : "left"]: fillPosition,
+          ...(isVertical ? { left: 0, right: 0 } : { top: 0, bottom: 0 }),
+          background: `linear-gradient(${
+            direction === "up"
+              ? "to top"
+              : direction === "down"
+              ? "to bottom"
+              : direction === "left"
+              ? "to left"
+              : "to right"
+          }, ${color}, ${color}60)`,
+          boxShadow: `0 0 20px ${color}40`,
+          borderRadius,
+          transition: "width 0.1s, height 0.1s",
+        }}
+      />
+
+      {/* Children on top */}
+      {children && (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+          }}
+        >
+          {children}
+        </div>
+      )}
+    </div>
+  );
+};
+
+// ============================================
+// CYCLE COLORS — State cycling animation
+// ============================================
+
+interface CycleColorsProps {
+  children: React.ReactNode;
+  colors?: string[];
+  cycleDuration?: number;
+  delay?: number;
+}
+
+/**
+ * Cycles through colors over time — useful for state indicators
+ * Usage: <CycleColors colors={["#f39c12", "#2ecc71", "#e74c3c"]}>{children}</CycleColors>
+ */
+export const CycleColors: React.FC<CycleColorsProps> = ({
+  children,
+  colors = ["#2ecc71", "#f39c12", "#e74c3c", "#f39c12"],
+  cycleDuration = 120,
+  delay = 0,
+}) => {
+  const frame = useCurrentFrame();
+  const adjustedFrame = Math.max(0, frame - delay);
+
+  const cycleIndex = Math.floor((adjustedFrame % cycleDuration) / (cycleDuration / colors.length));
+  const currentColor = colors[Math.min(cycleIndex, colors.length - 1)];
+
+  // Smooth transition between colors
+  const phaseInCycle = (adjustedFrame % (cycleDuration / colors.length)) / (cycleDuration / colors.length);
+
+  return (
+    <div
+      style={{
+        color: currentColor,
+        transition: "color 0.3s ease",
+      }}
+    >
+      {children}
+    </div>
+  );
+};
+
+// ============================================
+// STAGGER IN — Items appear one by one
+// ============================================
+
+interface StaggerInProps {
+  children: React.ReactNode[] | React.ReactNode;
+  stagger?: number;
+  animation?: "fade" | "slide" | "scale" | "blur";
+  direction?: "left" | "right" | "up" | "down";
+  delay?: number;
+  duration?: number;
+}
+
+/**
+ * Items appear one by one with staggered delay
+ * Usage: <StaggerIn stagger={10} animation="slide">{items}</StaggerIn>
+ */
+export const StaggerIn: React.FC<StaggerInProps> = ({
+  children,
+  stagger = 10,
+  animation = "fade",
+  direction = "up",
+  delay = 0,
+  duration = 20,
+}) => {
+  const frame = useCurrentFrame();
+  const childArray = React.Children.toArray(children);
+
+  const getStyle = (index: number): React.CSSProperties => {
+    const itemDelay = delay + index * stagger;
+    const progress = Math.max(0, Math.min(1, (frame - itemDelay) / duration));
+
+    let opacity = progress;
+    let transform = "";
+
+    switch (animation) {
+      case "slide":
+        const dist = 30;
+        if (direction === "up") transform = `translateY(${dist * (1 - progress)}px)`;
+        else if (direction === "down") transform = `translateY(${-dist * (1 - progress)}px)`;
+        else if (direction === "left") transform = `translateX(${dist * (1 - progress)}px)`;
+        else transform = `translateX(${-dist * (1 - progress)}px)`;
+        break;
+      case "scale":
+        transform = `scale(${0.3 + 0.7 * progress})`;
+        break;
+      case "blur":
+        const blur = interpolate(progress, [0, 1], [8, 0]);
+        return { opacity, filter: `blur(${blur}px)` };
+      default:
+        // fade only
+        break;
+    }
+
+    return { opacity, transform };
+  };
+
+  return (
+    <>
+      {childArray.map((child, index) => (
+        <div key={index} style={getStyle(index)}>
+          {child}
+        </div>
+      ))}
+    </>
+  );
+};

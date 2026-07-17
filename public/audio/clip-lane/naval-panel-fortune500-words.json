@@ -1,0 +1,507 @@
+[
+  {
+    "word": "So",
+    "start": 0.0,
+    "end": 0.28
+  },
+  {
+    "word": "I",
+    "start": 0.28,
+    "end": 0.44
+  },
+  {
+    "word": "have",
+    "start": 0.44,
+    "end": 0.62
+  },
+  {
+    "word": "good",
+    "start": 0.62,
+    "end": 0.76
+  },
+  {
+    "word": "news",
+    "start": 0.76,
+    "end": 0.9
+  },
+  {
+    "word": "for",
+    "start": 0.9,
+    "end": 1.06
+  },
+  {
+    "word": "you",
+    "start": 1.06,
+    "end": 1.22
+  },
+  {
+    "word": "guys.",
+    "start": 1.22,
+    "end": 1.42
+  },
+  {
+    "word": "Have",
+    "start": 1.8,
+    "end": 1.96
+  },
+  {
+    "word": "you",
+    "start": 1.96,
+    "end": 2.08
+  },
+  {
+    "word": "ever",
+    "start": 2.08,
+    "end": 2.26
+  },
+  {
+    "word": "worked",
+    "start": 2.26,
+    "end": 2.5
+  },
+  {
+    "word": "at",
+    "start": 2.5,
+    "end": 2.62
+  },
+  {
+    "word": "a",
+    "start": 2.62,
+    "end": 2.78
+  },
+  {
+    "word": "Fortune",
+    "start": 2.78,
+    "end": 2.98
+  },
+  {
+    "word": "500",
+    "start": 2.98,
+    "end": 3.36
+  },
+  {
+    "word": "company?",
+    "start": 3.36,
+    "end": 3.78
+  },
+  {
+    "word": "Those",
+    "start": 4.28,
+    "end": 4.44
+  },
+  {
+    "word": "things",
+    "start": 4.44,
+    "end": 4.64
+  },
+  {
+    "word": "are",
+    "start": 4.64,
+    "end": 4.8
+  },
+  {
+    "word": "so",
+    "start": 4.8,
+    "end": 5.14
+  },
+  {
+    "word": "stupid.",
+    "start": 5.14,
+    "end": 5.6
+  },
+  {
+    "word": "Nobody",
+    "start": 5.66,
+    "end": 5.82
+  },
+  {
+    "word": "has.",
+    "start": 5.82,
+    "end": 6.08
+  },
+  {
+    "word": "Oh",
+    "start": 6.76,
+    "end": 6.9
+  },
+  {
+    "word": "yes.",
+    "start": 6.9,
+    "end": 7.08
+  },
+  {
+    "word": "I",
+    "start": 7.54,
+    "end": 7.68
+  },
+  {
+    "word": "worked",
+    "start": 7.68,
+    "end": 7.84
+  },
+  {
+    "word": "at",
+    "start": 7.84,
+    "end": 7.98
+  },
+  {
+    "word": "Microsoft.",
+    "start": 7.98,
+    "end": 8.32
+  },
+  {
+    "word": "Nobody",
+    "start": 8.68,
+    "end": 8.68
+  },
+  {
+    "word": "has",
+    "start": 8.68,
+    "end": 8.68
+  },
+  {
+    "word": "a",
+    "start": 8.68,
+    "end": 8.68
+  },
+  {
+    "word": "table.",
+    "start": 8.68,
+    "end": 8.88
+  },
+  {
+    "word": "No,",
+    "start": 9.28,
+    "end": 9.3
+  },
+  {
+    "word": "no,",
+    "start": 9.3,
+    "end": 9.42
+  },
+  {
+    "word": "no.",
+    "start": 9.5,
+    "end": 9.56
+  },
+  {
+    "word": "I",
+    "start": 9.58,
+    "end": 9.58
+  },
+  {
+    "word": "mean",
+    "start": 9.58,
+    "end": 9.68
+  },
+  {
+    "word": "like",
+    "start": 9.68,
+    "end": 9.82
+  },
+  {
+    "word": "nobody",
+    "start": 9.82,
+    "end": 10.04
+  },
+  {
+    "word": "there",
+    "start": 10.04,
+    "end": 10.24
+  },
+  {
+    "word": "works.",
+    "start": 10.24,
+    "end": 10.52
+  },
+  {
+    "word": "Yes,",
+    "start": 11.12,
+    "end": 11.28
+  },
+  {
+    "word": "exactly.",
+    "start": 11.42,
+    "end": 11.68
+  },
+  {
+    "word": "It's",
+    "start": 11.92,
+    "end": 11.94
+  },
+  {
+    "word": "already",
+    "start": 11.94,
+    "end": 12.16
+  },
+  {
+    "word": "all",
+    "start": 12.16,
+    "end": 12.34
+  },
+  {
+    "word": "make",
+    "start": 12.34,
+    "end": 12.52
+  },
+  {
+    "word": "work",
+    "start": 12.52,
+    "end": 12.66
+  },
+  {
+    "word": "jobs",
+    "start": 12.66,
+    "end": 12.94
+  },
+  {
+    "word": "anyway.",
+    "start": 12.94,
+    "end": 13.3
+  },
+  {
+    "word": "It's",
+    "start": 13.88,
+    "end": 13.96
+  },
+  {
+    "word": "like",
+    "start": 13.96,
+    "end": 14.14
+  },
+  {
+    "word": "how",
+    "start": 14.14,
+    "end": 14.54
+  },
+  {
+    "word": "much",
+    "start": 14.54,
+    "end": 14.66
+  },
+  {
+    "word": "of",
+    "start": 14.66,
+    "end": 14.76
+  },
+  {
+    "word": "the",
+    "start": 14.76,
+    "end": 14.86
+  },
+  {
+    "word": "population",
+    "start": 14.86,
+    "end": 15.14
+  },
+  {
+    "word": "is",
+    "start": 15.14,
+    "end": 15.42
+  },
+  {
+    "word": "working",
+    "start": 15.42,
+    "end": 15.74
+  },
+  {
+    "word": "and",
+    "start": 15.74,
+    "end": 16.08
+  },
+  {
+    "word": "then",
+    "start": 16.08,
+    "end": 16.2
+  },
+  {
+    "word": "how",
+    "start": 16.2,
+    "end": 16.36
+  },
+  {
+    "word": "much",
+    "start": 16.36,
+    "end": 16.48
+  },
+  {
+    "word": "of",
+    "start": 16.48,
+    "end": 16.6
+  },
+  {
+    "word": "that",
+    "start": 16.6,
+    "end": 16.74
+  },
+  {
+    "word": "is",
+    "start": 16.74,
+    "end": 16.86
+  },
+  {
+    "word": "working",
+    "start": 16.86,
+    "end": 17.0
+  },
+  {
+    "word": "for",
+    "start": 17.0,
+    "end": 17.16
+  },
+  {
+    "word": "the",
+    "start": 17.16,
+    "end": 17.24
+  },
+  {
+    "word": "private",
+    "start": 17.24,
+    "end": 17.46
+  },
+  {
+    "word": "sector",
+    "start": 17.46,
+    "end": 17.9
+  },
+  {
+    "word": "and",
+    "start": 17.9,
+    "end": 18.16
+  },
+  {
+    "word": "then",
+    "start": 18.16,
+    "end": 18.26
+  },
+  {
+    "word": "how",
+    "start": 18.26,
+    "end": 18.42
+  },
+  {
+    "word": "much",
+    "start": 18.42,
+    "end": 18.56
+  },
+  {
+    "word": "of",
+    "start": 18.56,
+    "end": 18.66
+  },
+  {
+    "word": "that",
+    "start": 18.66,
+    "end": 18.82
+  },
+  {
+    "word": "is",
+    "start": 18.82,
+    "end": 19.0
+  },
+  {
+    "word": "not",
+    "start": 19.0,
+    "end": 19.44
+  },
+  {
+    "word": "working",
+    "start": 19.44,
+    "end": 19.72
+  },
+  {
+    "word": "in",
+    "start": 19.72,
+    "end": 19.94
+  },
+  {
+    "word": "some",
+    "start": 19.94,
+    "end": 20.14
+  },
+  {
+    "word": "bullshit",
+    "start": 20.14,
+    "end": 20.4
+  },
+  {
+    "word": "job",
+    "start": 20.4,
+    "end": 20.74
+  },
+  {
+    "word": "anyway.",
+    "start": 20.74,
+    "end": 20.98
+  },
+  {
+    "word": "But",
+    "start": 21.22,
+    "end": 21.22
+  },
+  {
+    "word": "Graber",
+    "start": 21.22,
+    "end": 21.28
+  },
+  {
+    "word": "was",
+    "start": 21.28,
+    "end": 21.46
+  },
+  {
+    "word": "right.",
+    "start": 21.46,
+    "end": 21.68
+  },
+  {
+    "word": "Graber",
+    "start": 22.0,
+    "end": 22.1
+  },
+  {
+    "word": "was",
+    "start": 22.1,
+    "end": 22.24
+  },
+  {
+    "word": "always",
+    "start": 22.24,
+    "end": 22.66
+  },
+  {
+    "word": "right.",
+    "start": 22.66,
+    "end": 22.8
+  },
+  {
+    "word": "Very",
+    "start": 22.8,
+    "end": 22.8
+  },
+  {
+    "word": "few",
+    "start": 22.8,
+    "end": 22.9
+  },
+  {
+    "word": "people",
+    "start": 22.9,
+    "end": 23.1
+  },
+  {
+    "word": "are",
+    "start": 23.1,
+    "end": 23.2
+  },
+  {
+    "word": "actually",
+    "start": 23.2,
+    "end": 23.4
+  },
+  {
+    "word": "working.",
+    "start": 23.4,
+    "end": 23.68
+  }
+]

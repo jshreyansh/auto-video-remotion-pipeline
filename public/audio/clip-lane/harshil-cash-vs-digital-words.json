@@ -1,0 +1,427 @@
+[
+  {
+    "word": "And",
+    "start": 0.0,
+    "end": 0.64
+  },
+  {
+    "word": "I",
+    "start": 0.64,
+    "end": 1.5
+  },
+  {
+    "word": "started",
+    "start": 1.5,
+    "end": 1.8
+  },
+  {
+    "word": "spending",
+    "start": 1.8,
+    "end": 2.04
+  },
+  {
+    "word": "on",
+    "start": 2.04,
+    "end": 2.26
+  },
+  {
+    "word": "my",
+    "start": 2.26,
+    "end": 2.4
+  },
+  {
+    "word": "time,",
+    "start": 2.4,
+    "end": 2.68
+  },
+  {
+    "word": "figuring",
+    "start": 2.8,
+    "end": 2.92
+  },
+  {
+    "word": "out",
+    "start": 2.92,
+    "end": 3.24
+  },
+  {
+    "word": "what",
+    "start": 3.24,
+    "end": 3.64
+  },
+  {
+    "word": "other",
+    "start": 3.64,
+    "end": 3.82
+  },
+  {
+    "word": "people",
+    "start": 3.82,
+    "end": 3.94
+  },
+  {
+    "word": "are",
+    "start": 3.94,
+    "end": 4.12
+  },
+  {
+    "word": "doing.",
+    "start": 4.12,
+    "end": 4.4
+  },
+  {
+    "word": "Facebook",
+    "start": 5.56,
+    "end": 5.7
+  },
+  {
+    "word": "was",
+    "start": 5.7,
+    "end": 5.92
+  },
+  {
+    "word": "very",
+    "start": 5.92,
+    "end": 6.08
+  },
+  {
+    "word": "popular",
+    "start": 6.08,
+    "end": 6.34
+  },
+  {
+    "word": "then,",
+    "start": 6.34,
+    "end": 6.58
+  },
+  {
+    "word": "so",
+    "start": 6.8,
+    "end": 6.8
+  },
+  {
+    "word": "I",
+    "start": 6.8,
+    "end": 6.9
+  },
+  {
+    "word": "would",
+    "start": 6.9,
+    "end": 7.16
+  },
+  {
+    "word": "go",
+    "start": 7.16,
+    "end": 7.58
+  },
+  {
+    "word": "to",
+    "start": 7.58,
+    "end": 8.04
+  },
+  {
+    "word": "Bangalore",
+    "start": 8.04,
+    "end": 8.04
+  },
+  {
+    "word": "startups,",
+    "start": 8.04,
+    "end": 8.28
+  },
+  {
+    "word": "one",
+    "start": 8.48,
+    "end": 8.56
+  },
+  {
+    "word": "of",
+    "start": 8.56,
+    "end": 8.68
+  },
+  {
+    "word": "the",
+    "start": 8.68,
+    "end": 8.68
+  },
+  {
+    "word": "startups",
+    "start": 8.68,
+    "end": 8.86
+  },
+  {
+    "word": "Facebook",
+    "start": 8.86,
+    "end": 9.22
+  },
+  {
+    "word": "groups,",
+    "start": 9.22,
+    "end": 9.52
+  },
+  {
+    "word": "and",
+    "start": 9.98,
+    "end": 10.32
+  },
+  {
+    "word": "see",
+    "start": 10.32,
+    "end": 10.58
+  },
+  {
+    "word": "what",
+    "start": 10.58,
+    "end": 10.78
+  },
+  {
+    "word": "other",
+    "start": 10.78,
+    "end": 10.94
+  },
+  {
+    "word": "people",
+    "start": 10.94,
+    "end": 11.04
+  },
+  {
+    "word": "are",
+    "start": 11.04,
+    "end": 11.18
+  },
+  {
+    "word": "doing.",
+    "start": 11.18,
+    "end": 11.34
+  },
+  {
+    "word": "And",
+    "start": 11.44,
+    "end": 11.44
+  },
+  {
+    "word": "I",
+    "start": 11.44,
+    "end": 11.56
+  },
+  {
+    "word": "saw",
+    "start": 11.56,
+    "end": 11.66
+  },
+  {
+    "word": "almost",
+    "start": 11.66,
+    "end": 11.84
+  },
+  {
+    "word": "everyone",
+    "start": 11.84,
+    "end": 12.04
+  },
+  {
+    "word": "had",
+    "start": 12.04,
+    "end": 12.26
+  },
+  {
+    "word": "the",
+    "start": 12.26,
+    "end": 12.4
+  },
+  {
+    "word": "same",
+    "start": 12.4,
+    "end": 12.52
+  },
+  {
+    "word": "problem",
+    "start": 12.52,
+    "end": 12.76
+  },
+  {
+    "word": "when",
+    "start": 12.76,
+    "end": 12.9
+  },
+  {
+    "word": "they",
+    "start": 12.9,
+    "end": 12.96
+  },
+  {
+    "word": "were",
+    "start": 12.96,
+    "end": 13.06
+  },
+  {
+    "word": "starting",
+    "start": 13.06,
+    "end": 13.28
+  },
+  {
+    "word": "out,",
+    "start": 13.28,
+    "end": 13.46
+  },
+  {
+    "word": "that",
+    "start": 13.54,
+    "end": 13.58
+  },
+  {
+    "word": "payments",
+    "start": 13.58,
+    "end": 13.82
+  },
+  {
+    "word": "is",
+    "start": 13.82,
+    "end": 14.0
+  },
+  {
+    "word": "extremely",
+    "start": 14.0,
+    "end": 14.22
+  },
+  {
+    "word": "hard",
+    "start": 14.22,
+    "end": 14.46
+  },
+  {
+    "word": "in",
+    "start": 14.46,
+    "end": 14.56
+  },
+  {
+    "word": "India.",
+    "start": 14.56,
+    "end": 14.66
+  },
+  {
+    "word": "In",
+    "start": 14.78,
+    "end": 14.78
+  },
+  {
+    "word": "fact,",
+    "start": 14.78,
+    "end": 14.92
+  },
+  {
+    "word": "it",
+    "start": 15.38,
+    "end": 15.54
+  },
+  {
+    "word": "was",
+    "start": 15.54,
+    "end": 15.64
+  },
+  {
+    "word": "easier",
+    "start": 15.64,
+    "end": 15.96
+  },
+  {
+    "word": "to",
+    "start": 15.96,
+    "end": 16.08
+  },
+  {
+    "word": "accept",
+    "start": 16.08,
+    "end": 16.28
+  },
+  {
+    "word": "cash",
+    "start": 16.28,
+    "end": 16.56
+  },
+  {
+    "word": "in",
+    "start": 16.56,
+    "end": 16.72
+  },
+  {
+    "word": "India",
+    "start": 16.72,
+    "end": 16.94
+  },
+  {
+    "word": "than",
+    "start": 16.94,
+    "end": 17.12
+  },
+  {
+    "word": "to",
+    "start": 17.12,
+    "end": 17.24
+  },
+  {
+    "word": "accept",
+    "start": 17.24,
+    "end": 17.42
+  },
+  {
+    "word": "digital",
+    "start": 17.42,
+    "end": 17.6
+  },
+  {
+    "word": "payments,",
+    "start": 17.6,
+    "end": 17.92
+  },
+  {
+    "word": "and",
+    "start": 18.5,
+    "end": 18.72
+  },
+  {
+    "word": "which",
+    "start": 18.72,
+    "end": 18.9
+  },
+  {
+    "word": "as",
+    "start": 18.9,
+    "end": 19.04
+  },
+  {
+    "word": "a",
+    "start": 19.04,
+    "end": 19.18
+  },
+  {
+    "word": "techy",
+    "start": 19.18,
+    "end": 19.44
+  },
+  {
+    "word": "made",
+    "start": 19.44,
+    "end": 19.56
+  },
+  {
+    "word": "no",
+    "start": 19.56,
+    "end": 19.72
+  },
+  {
+    "word": "sense",
+    "start": 19.72,
+    "end": 19.84
+  },
+  {
+    "word": "to",
+    "start": 19.84,
+    "end": 20.02
+  },
+  {
+    "word": "me.",
+    "start": 20.02,
+    "end": 20.12
+  }
+]

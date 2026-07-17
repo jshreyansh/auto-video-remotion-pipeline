@@ -1,0 +1,37 @@
+[
+  {
+    "word": "The",
+    "start": 0.0,
+    "end": 0.093
+  },
+  {
+    "word": "open",
+    "start": 0.093,
+    "end": 0.302
+  },
+  {
+    "word": "source",
+    "start": 0.302,
+    "end": 0.604
+  },
+  {
+    "word": "ecosystem",
+    "start": 0.651,
+    "end": 1.208
+  },
+  {
+    "word": "is",
+    "start": 1.208,
+    "end": 1.301
+  },
+  {
+    "word": "the",
+    "start": 1.301,
+    "end": 1.394
+  },
+  {
+    "word": "future.",
+    "start": 1.394,
+    "end": 1.858
+  }
+]

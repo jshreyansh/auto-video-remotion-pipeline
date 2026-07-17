@@ -1,0 +1,747 @@
+[
+  {
+    "word": "but",
+    "start": 0.16,
+    "end": 0.4
+  },
+  {
+    "word": "you",
+    "start": 0.4,
+    "end": 0.559
+  },
+  {
+    "word": "didn't",
+    "start": 0.559,
+    "end": 0.8
+  },
+  {
+    "word": "answer",
+    "start": 0.8,
+    "end": 0.96
+  },
+  {
+    "word": "my",
+    "start": 0.96,
+    "end": 1.2
+  },
+  {
+    "word": "question,",
+    "start": 1.2,
+    "end": 1.44
+  },
+  {
+    "word": "bro.",
+    "start": 1.44,
+    "end": 1.76
+  },
+  {
+    "word": "Which",
+    "start": 1.76,
+    "end": 1.92
+  },
+  {
+    "word": "part?",
+    "start": 1.92,
+    "end": 2.639
+  },
+  {
+    "word": "What",
+    "start": 2.639,
+    "end": 2.8
+  },
+  {
+    "word": "is",
+    "start": 2.8,
+    "end": 2.96
+  },
+  {
+    "word": "the",
+    "start": 2.96,
+    "end": 3.119
+  },
+  {
+    "word": "one",
+    "start": 3.119,
+    "end": 3.28
+  },
+  {
+    "word": "thing",
+    "start": 3.28,
+    "end": 3.44
+  },
+  {
+    "word": "I",
+    "start": 3.44,
+    "end": 3.68
+  },
+  {
+    "word": "should",
+    "start": 3.68,
+    "end": 3.84
+  },
+  {
+    "word": "take?",
+    "start": 3.84,
+    "end": 4.24
+  },
+  {
+    "word": "Oh,",
+    "start": 4.24,
+    "end": 4.48
+  },
+  {
+    "word": "the",
+    "start": 4.48,
+    "end": 4.639
+  },
+  {
+    "word": "part",
+    "start": 4.639,
+    "end": 4.72
+  },
+  {
+    "word": "you",
+    "start": 4.72,
+    "end": 4.8
+  },
+  {
+    "word": "should",
+    "start": 4.8,
+    "end": 4.88
+  },
+  {
+    "word": "take,",
+    "start": 4.88,
+    "end": 5.119
+  },
+  {
+    "word": "eat,",
+    "start": 5.119,
+    "end": 5.519
+  },
+  {
+    "word": "ingest.",
+    "start": 5.519,
+    "end": 6.559
+  },
+  {
+    "word": "Um,",
+    "start": 6.559,
+    "end": 7.68
+  },
+  {
+    "word": "well,",
+    "start": 7.68,
+    "end": 7.999
+  },
+  {
+    "word": "okay.",
+    "start": 7.999,
+    "end": 8.32
+  },
+  {
+    "word": "So,",
+    "start": 8.32,
+    "end": 8.48
+  },
+  {
+    "word": "I'm",
+    "start": 8.48,
+    "end": 8.559
+  },
+  {
+    "word": "not",
+    "start": 8.559,
+    "end": 8.72
+  },
+  {
+    "word": "I'm",
+    "start": 8.72,
+    "end": 8.96
+  },
+  {
+    "word": "not",
+    "start": 8.96,
+    "end": 9.039
+  },
+  {
+    "word": "a",
+    "start": 9.039,
+    "end": 9.28
+  },
+  {
+    "word": "doctor,",
+    "start": 9.28,
+    "end": 9.44
+  },
+  {
+    "word": "but",
+    "start": 9.44,
+    "end": 9.68
+  },
+  {
+    "word": "I",
+    "start": 9.68,
+    "end": 9.999
+  },
+  {
+    "word": "the",
+    "start": 9.999,
+    "end": 10.16
+  },
+  {
+    "word": "the",
+    "start": 10.16,
+    "end": 10.4
+  },
+  {
+    "word": "general",
+    "start": 10.4,
+    "end": 10.72
+  },
+  {
+    "word": "ones",
+    "start": 10.72,
+    "end": 11.039
+  },
+  {
+    "word": "are",
+    "start": 11.039,
+    "end": 11.76
+  },
+  {
+    "word": "I",
+    "start": 11.76,
+    "end": 11.999
+  },
+  {
+    "word": "actually",
+    "start": 11.999,
+    "end": 12.24
+  },
+  {
+    "word": "think",
+    "start": 12.24,
+    "end": 12.4
+  },
+  {
+    "word": "like,",
+    "start": 12.4,
+    "end": 13.2
+  },
+  {
+    "word": "you",
+    "start": 13.2,
+    "end": 13.44
+  },
+  {
+    "word": "know,",
+    "start": 13.44,
+    "end": 13.599
+  },
+  {
+    "word": "sleep",
+    "start": 13.599,
+    "end": 14.16
+  },
+  {
+    "word": "if",
+    "start": 14.16,
+    "end": 14.32
+  },
+  {
+    "word": "if",
+    "start": 14.32,
+    "end": 14.72
+  },
+  {
+    "word": "sleep",
+    "start": 14.72,
+    "end": 15.039
+  },
+  {
+    "word": "was",
+    "start": 15.039,
+    "end": 15.999
+  },
+  {
+    "word": "a",
+    "start": 15.999,
+    "end": 16.32
+  },
+  {
+    "word": "drug",
+    "start": 16.32,
+    "end": 16.48
+  },
+  {
+    "word": "on",
+    "start": 16.48,
+    "end": 16.72
+  },
+  {
+    "word": "the",
+    "start": 16.72,
+    "end": 16.8
+  },
+  {
+    "word": "market,",
+    "start": 16.8,
+    "end": 17.119
+  },
+  {
+    "word": "it",
+    "start": 17.119,
+    "end": 17.36
+  },
+  {
+    "word": "would",
+    "start": 17.36,
+    "end": 17.44
+  },
+  {
+    "word": "be",
+    "start": 17.44,
+    "end": 17.599
+  },
+  {
+    "word": "like",
+    "start": 17.599,
+    "end": 17.76
+  },
+  {
+    "word": "the",
+    "start": 17.76,
+    "end": 17.999
+  },
+  {
+    "word": "most",
+    "start": 17.999,
+    "end": 18.16
+  },
+  {
+    "word": "effective",
+    "start": 18.16,
+    "end": 18.639
+  },
+  {
+    "word": "drug",
+    "start": 18.639,
+    "end": 19.039
+  },
+  {
+    "word": "on",
+    "start": 19.039,
+    "end": 19.28
+  },
+  {
+    "word": "the",
+    "start": 19.28,
+    "end": 19.44
+  },
+  {
+    "word": "market",
+    "start": 19.44,
+    "end": 20.079
+  },
+  {
+    "word": "and",
+    "start": 20.079,
+    "end": 20.32
+  },
+  {
+    "word": "it's",
+    "start": 20.32,
+    "end": 20.48
+  },
+  {
+    "word": "free.",
+    "start": 20.48,
+    "end": 21.039
+  },
+  {
+    "word": "So,",
+    "start": 21.039,
+    "end": 21.2
+  },
+  {
+    "word": "it's",
+    "start": 21.2,
+    "end": 21.44
+  },
+  {
+    "word": "nice.",
+    "start": 21.44,
+    "end": 21.68
+  },
+  {
+    "word": "Everyone",
+    "start": 21.68,
+    "end": 21.999
+  },
+  {
+    "word": "should",
+    "start": 21.999,
+    "end": 22.24
+  },
+  {
+    "word": "probably",
+    "start": 22.24,
+    "end": 22.88
+  },
+  {
+    "word": "get",
+    "start": 22.88,
+    "end": 23.119
+  },
+  {
+    "word": "better",
+    "start": 23.119,
+    "end": 23.36
+  },
+  {
+    "word": "sleep,",
+    "start": 23.36,
+    "end": 23.76
+  },
+  {
+    "word": "track",
+    "start": 23.76,
+    "end": 23.999
+  },
+  {
+    "word": "that.",
+    "start": 23.999,
+    "end": 24.32
+  },
+  {
+    "word": "Um,",
+    "start": 24.32,
+    "end": 24.72
+  },
+  {
+    "word": "so",
+    "start": 24.72,
+    "end": 24.96
+  },
+  {
+    "word": "I",
+    "start": 24.96,
+    "end": 25.119
+  },
+  {
+    "word": "love",
+    "start": 25.119,
+    "end": 25.44
+  },
+  {
+    "word": "supermarkets.",
+    "start": 25.44,
+    "end": 26.4
+  },
+  {
+    "word": "Wherever",
+    "start": 26.4,
+    "end": 26.88
+  },
+  {
+    "word": "whenever",
+    "start": 26.88,
+    "end": 27.28
+  },
+  {
+    "word": "I",
+    "start": 27.28,
+    "end": 27.519
+  },
+  {
+    "word": "travel,",
+    "start": 27.519,
+    "end": 27.84
+  },
+  {
+    "word": "the",
+    "start": 27.84,
+    "end": 28.079
+  },
+  {
+    "word": "first",
+    "start": 28.079,
+    "end": 28.16
+  },
+  {
+    "word": "thing",
+    "start": 28.16,
+    "end": 28.32
+  },
+  {
+    "word": "I",
+    "start": 28.32,
+    "end": 28.48
+  },
+  {
+    "word": "do",
+    "start": 28.48,
+    "end": 28.639
+  },
+  {
+    "word": "is",
+    "start": 28.639,
+    "end": 28.8
+  },
+  {
+    "word": "go",
+    "start": 28.8,
+    "end": 28.88
+  },
+  {
+    "word": "to",
+    "start": 28.88,
+    "end": 29.039
+  },
+  {
+    "word": "a",
+    "start": 29.039,
+    "end": 29.2
+  },
+  {
+    "word": "supermarket.",
+    "start": 29.2,
+    "end": 29.92
+  },
+  {
+    "word": "Yeah.",
+    "start": 29.92,
+    "end": 30.559
+  },
+  {
+    "word": "I",
+    "start": 30.559,
+    "end": 30.72
+  },
+  {
+    "word": "went",
+    "start": 30.72,
+    "end": 30.88
+  },
+  {
+    "word": "to",
+    "start": 30.88,
+    "end": 31.039
+  },
+  {
+    "word": "Awan",
+    "start": 31.039,
+    "end": 32.079
+  },
+  {
+    "word": "and",
+    "start": 32.079,
+    "end": 32.32
+  },
+  {
+    "word": "they",
+    "start": 32.32,
+    "end": 32.559
+  },
+  {
+    "word": "had",
+    "start": 32.559,
+    "end": 32.8
+  },
+  {
+    "word": "these",
+    "start": 32.8,
+    "end": 33.2
+  },
+  {
+    "word": "like",
+    "start": 33.2,
+    "end": 33.92
+  },
+  {
+    "word": "jellies",
+    "start": 33.92,
+    "end": 34.559
+  },
+  {
+    "word": "called",
+    "start": 34.559,
+    "end": 34.96
+  },
+  {
+    "word": "sleep.",
+    "start": 34.96,
+    "end": 35.519
+  },
+  {
+    "word": "They",
+    "start": 35.519,
+    "end": 35.84
+  },
+  {
+    "word": "have",
+    "start": 35.84,
+    "end": 36.639
+  },
+  {
+    "word": "melatonin,",
+    "start": 36.639,
+    "end": 37.36
+  },
+  {
+    "word": "theanine,",
+    "start": 37.36,
+    "end": 37.92
+  },
+  {
+    "word": "and",
+    "start": 37.92,
+    "end": 38.079
+  },
+  {
+    "word": "GABA.",
+    "start": 38.079,
+    "end": 38.72
+  },
+  {
+    "word": "Yeah.",
+    "start": 38.72,
+    "end": 39.2
+  },
+  {
+    "word": "So,",
+    "start": 39.2,
+    "end": 39.36
+  },
+  {
+    "word": "you",
+    "start": 39.36,
+    "end": 39.76
+  },
+  {
+    "word": "meant",
+    "start": 39.76,
+    "end": 39.92
+  },
+  {
+    "word": "to",
+    "start": 39.92,
+    "end": 40.079
+  },
+  {
+    "word": "take",
+    "start": 40.079,
+    "end": 40.24
+  },
+  {
+    "word": "one.",
+    "start": 40.24,
+    "end": 40.88
+  },
+  {
+    "word": "I've",
+    "start": 40.88,
+    "end": 41.2
+  },
+  {
+    "word": "been",
+    "start": 41.2,
+    "end": 41.36
+  },
+  {
+    "word": "taking",
+    "start": 41.36,
+    "end": 41.76
+  },
+  {
+    "word": "four,",
+    "start": 41.76,
+    "end": 42.24
+  },
+  {
+    "word": "five,",
+    "start": 42.24,
+    "end": 42.8
+  },
+  {
+    "word": "six.",
+    "start": 42.8,
+    "end": 43.599
+  },
+  {
+    "word": "Okay.",
+    "start": 43.599,
+    "end": 43.999
+  },
+  {
+    "word": "And",
+    "start": 43.999,
+    "end": 44.24
+  },
+  {
+    "word": "sleep",
+    "start": 44.24,
+    "end": 44.559
+  },
+  {
+    "word": "is",
+    "start": 44.559,
+    "end": 44.72
+  },
+  {
+    "word": "solved.",
+    "start": 44.72,
+    "end": 45.92
+  },
+  {
+    "word": "Okay.",
+    "start": 45.92,
+    "end": 46.4
+  },
+  {
+    "word": "Even",
+    "start": 46.4,
+    "end": 46.639
+  },
+  {
+    "word": "with",
+    "start": 46.639,
+    "end": 46.8
+  },
+  {
+    "word": "the",
+    "start": 46.8,
+    "end": 46.96
+  },
+  {
+    "word": "jet",
+    "start": 46.96,
+    "end": 47.2
+  },
+  {
+    "word": "lag",
+    "start": 47.2,
+    "end": 47.519
+  },
+  {
+    "word": "and",
+    "start": 47.519,
+    "end": 48.639
+  },
+  {
+    "word": "don't",
+    "start": 48.639,
+    "end": 48.8
+  },
+  {
+    "word": "overdo",
+    "start": 48.8,
+    "end": 49.119
+  },
+  {
+    "word": "it.",
+    "start": 49.119,
+    "end": 49.36
+  }
+]

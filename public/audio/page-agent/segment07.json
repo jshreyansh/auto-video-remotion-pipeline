@@ -1,0 +1,167 @@
+[
+  {
+    "word": "The",
+    "start": 0.023219954,
+    "end": 0.116099775
+  },
+  {
+    "word": "West",
+    "start": 0.116099775,
+    "end": 0.4643991
+  },
+  {
+    "word": "is",
+    "start": 0.4643991,
+    "end": 0.6037188
+  },
+  {
+    "word": "building",
+    "start": 0.6037188,
+    "end": 1.0448979
+  },
+  {
+    "word": "infrastructure",
+    "start": 1.0448979,
+    "end": 1.7182766
+  },
+  {
+    "word": "to",
+    "start": 1.7182766,
+    "end": 1.8111565
+  },
+  {
+    "word": "control",
+    "start": 1.8111565,
+    "end": 2.1826758
+  },
+  {
+    "word": "the",
+    "start": 2.1826758,
+    "end": 2.2755556
+  },
+  {
+    "word": "web.",
+    "start": 2.2755556,
+    "end": 2.6238549
+  },
+  {
+    "word": "Alibaba",
+    "start": 2.647075,
+    "end": 3.1811337
+  },
+  {
+    "word": "built",
+    "start": 3.1811337,
+    "end": 3.529433
+  },
+  {
+    "word": "something",
+    "start": 3.529433,
+    "end": 3.993832
+  },
+  {
+    "word": "that",
+    "start": 3.993832,
+    "end": 4.2724714
+  },
+  {
+    "word": "lives",
+    "start": 4.3189116,
+    "end": 4.5743313
+  },
+  {
+    "word": "in",
+    "start": 4.5743313,
+    "end": 4.667211
+  },
+  {
+    "word": "it.",
+    "start": 4.667211,
+    "end": 4.8529706
+  },
+  {
+    "word": "Same",
+    "start": 5.526349,
+    "end": 5.804989
+  },
+  {
+    "word": "capability.",
+    "start": 5.804989,
+    "end": 6.4551473
+  },
+  {
+    "word": "Zero",
+    "start": 7.151746,
+    "end": 7.476825
+  },
+  {
+    "word": "infrastructure.",
+    "start": 7.476825,
+    "end": 8.173424
+  },
+  {
+    "word": "Your",
+    "start": 8.823583,
+    "end": 8.986122
+  },
+  {
+    "word": "web",
+    "start": 8.986122,
+    "end": 9.264762
+  },
+  {
+    "word": "app",
+    "start": 9.264762,
+    "end": 9.473742
+  },
+  {
+    "word": "doesn't",
+    "start": 9.473742,
+    "end": 9.7988205
+  },
+  {
+    "word": "need",
+    "start": 9.7988205,
+    "end": 9.961361
+  },
+  {
+    "word": "an",
+    "start": 9.961361,
+    "end": 10.07746
+  },
+  {
+    "word": "extension",
+    "start": 10.07746,
+    "end": 10.472199
+  },
+  {
+    "word": "\u2014",
+    "start": 10.472199,
+    "end": 10.866939
+  },
+  {
+    "word": "it",
+    "start": 11.749297,
+    "end": 11.958277
+  },
+  {
+    "word": "just",
+    "start": 11.958277,
+    "end": 12.190476
+  },
+  {
+    "word": "needs",
+    "start": 12.190476,
+    "end": 12.399456
+  },
+  {
+    "word": "a",
+    "start": 12.399456,
+    "end": 12.492335
+  },
+  {
+    "word": "voice.",
+    "start": 12.492335,
+    "end": 12.910295
+  }
+]

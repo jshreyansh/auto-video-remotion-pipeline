@@ -1,0 +1,8 @@
+Moonshot AI just dropped Kimi K3, and it's already the number one coding model in the world, ahead of Claude and GPT.
+It's a 2.8 trillion parameter model, the first ever open-weight model at this scale, bigger than every other open model on Earth.
+So what can it actually do? Moonshot let it build its own launch video.
+That's not even the wildest part. In a single 48 hour run, it designed its own computer chip, one fast enough to run 8,700 tokens a second.
+It reproduced a real physics research paper, cross-checking 20 papers and 300 equations, in about two hours. That's a one to two week job for a human researcher.
+And on raw coding benchmarks, it out-raced Claude and GPT to the finish line.
+It's open. Full weights land July 27th. Try it today on the app, or build on the API.
+Kimi K3 is the future.

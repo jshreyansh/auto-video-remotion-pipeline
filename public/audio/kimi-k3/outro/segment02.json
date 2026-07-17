@@ -1,0 +1,72 @@
+[
+  {
+    "word": "And",
+    "start": 0.267,
+    "end": 0.383
+  },
+  {
+    "word": "on",
+    "start": 0.383,
+    "end": 0.592
+  },
+  {
+    "word": "raw",
+    "start": 0.592,
+    "end": 0.801
+  },
+  {
+    "word": "coding",
+    "start": 0.801,
+    "end": 1.126
+  },
+  {
+    "word": "benchmarks,",
+    "start": 1.126,
+    "end": 1.683
+  },
+  {
+    "word": "it",
+    "start": 1.869,
+    "end": 1.962
+  },
+  {
+    "word": "out-raced",
+    "start": 1.962,
+    "end": 2.496
+  },
+  {
+    "word": "Claude",
+    "start": 2.496,
+    "end": 2.844
+  },
+  {
+    "word": "and",
+    "start": 2.844,
+    "end": 2.984
+  },
+  {
+    "word": "GPT",
+    "start": 2.984,
+    "end": 3.495
+  },
+  {
+    "word": "to",
+    "start": 3.495,
+    "end": 3.634
+  },
+  {
+    "word": "the",
+    "start": 3.634,
+    "end": 3.727
+  },
+  {
+    "word": "finish",
+    "start": 3.727,
+    "end": 4.075
+  },
+  {
+    "word": "line.",
+    "start": 4.075,
+    "end": 4.377
+  }
+]

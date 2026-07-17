@@ -1,0 +1,327 @@
+[
+  {
+    "word": "If",
+    "start": 0.0,
+    "end": 0.24
+  },
+  {
+    "word": "you",
+    "start": 0.24,
+    "end": 0.38
+  },
+  {
+    "word": "look",
+    "start": 0.38,
+    "end": 0.52
+  },
+  {
+    "word": "at",
+    "start": 0.52,
+    "end": 0.76
+  },
+  {
+    "word": "like",
+    "start": 0.76,
+    "end": 0.98
+  },
+  {
+    "word": "all",
+    "start": 0.98,
+    "end": 1.6
+  },
+  {
+    "word": "these",
+    "start": 1.6,
+    "end": 1.88
+  },
+  {
+    "word": "crazy",
+    "start": 1.88,
+    "end": 2.58
+  },
+  {
+    "word": "stories",
+    "start": 2.58,
+    "end": 3.04
+  },
+  {
+    "word": "of",
+    "start": 3.04,
+    "end": 3.24
+  },
+  {
+    "word": "how",
+    "start": 3.24,
+    "end": 3.34
+  },
+  {
+    "word": "there's",
+    "start": 3.34,
+    "end": 3.56
+  },
+  {
+    "word": "this",
+    "start": 3.56,
+    "end": 3.64
+  },
+  {
+    "word": "one",
+    "start": 3.64,
+    "end": 3.88
+  },
+  {
+    "word": "engineer",
+    "start": 3.88,
+    "end": 4.26
+  },
+  {
+    "word": "who",
+    "start": 4.26,
+    "end": 5.0
+  },
+  {
+    "word": "got",
+    "start": 5.0,
+    "end": 5.14
+  },
+  {
+    "word": "Amazon",
+    "start": 5.14,
+    "end": 5.58
+  },
+  {
+    "word": "spend",
+    "start": 5.58,
+    "end": 5.92
+  },
+  {
+    "word": "like",
+    "start": 5.92,
+    "end": 6.1
+  },
+  {
+    "word": "half",
+    "start": 6.1,
+    "end": 6.3
+  },
+  {
+    "word": "a",
+    "start": 6.3,
+    "end": 6.44
+  },
+  {
+    "word": "billion",
+    "start": 6.44,
+    "end": 6.62
+  },
+  {
+    "word": "dollars",
+    "start": 6.62,
+    "end": 6.88
+  },
+  {
+    "word": "a",
+    "start": 6.88,
+    "end": 7.04
+  },
+  {
+    "word": "month",
+    "start": 7.04,
+    "end": 7.32
+  },
+  {
+    "word": "because",
+    "start": 7.32,
+    "end": 7.98
+  },
+  {
+    "word": "of",
+    "start": 7.98,
+    "end": 8.16
+  },
+  {
+    "word": "some",
+    "start": 8.16,
+    "end": 8.34
+  },
+  {
+    "word": "stupid",
+    "start": 8.34,
+    "end": 8.7
+  },
+  {
+    "word": "way",
+    "start": 8.7,
+    "end": 8.94
+  },
+  {
+    "word": "they",
+    "start": 8.94,
+    "end": 9.06
+  },
+  {
+    "word": "set",
+    "start": 9.06,
+    "end": 9.24
+  },
+  {
+    "word": "up",
+    "start": 9.24,
+    "end": 9.42
+  },
+  {
+    "word": "like",
+    "start": 9.42,
+    "end": 9.64
+  },
+  {
+    "word": "agent",
+    "start": 9.64,
+    "end": 9.92
+  },
+  {
+    "word": "loop",
+    "start": 9.92,
+    "end": 10.12
+  },
+  {
+    "word": "inside",
+    "start": 10.12,
+    "end": 10.44
+  },
+  {
+    "word": "cloud",
+    "start": 10.44,
+    "end": 10.72
+  },
+  {
+    "word": "code.",
+    "start": 10.72,
+    "end": 11.08
+  },
+  {
+    "word": "Okay",
+    "start": 11.52,
+    "end": 11.76
+  },
+  {
+    "word": "maybe",
+    "start": 11.76,
+    "end": 12.02
+  },
+  {
+    "word": "that's",
+    "start": 12.02,
+    "end": 12.26
+  },
+  {
+    "word": "a",
+    "start": 12.26,
+    "end": 12.34
+  },
+  {
+    "word": "mistake",
+    "start": 12.34,
+    "end": 12.64
+  },
+  {
+    "word": "but",
+    "start": 12.64,
+    "end": 12.84
+  },
+  {
+    "word": "there",
+    "start": 12.84,
+    "end": 13.0
+  },
+  {
+    "word": "are",
+    "start": 13.0,
+    "end": 13.12
+  },
+  {
+    "word": "real",
+    "start": 13.12,
+    "end": 13.4
+  },
+  {
+    "word": "engineers",
+    "start": 13.4,
+    "end": 13.84
+  },
+  {
+    "word": "in",
+    "start": 13.84,
+    "end": 14.14
+  },
+  {
+    "word": "meta",
+    "start": 14.14,
+    "end": 14.36
+  },
+  {
+    "word": "in",
+    "start": 14.96,
+    "end": 15.44
+  },
+  {
+    "word": "other",
+    "start": 15.44,
+    "end": 15.7
+  },
+  {
+    "word": "companies",
+    "start": 15.7,
+    "end": 16.14
+  },
+  {
+    "word": "spending",
+    "start": 16.14,
+    "end": 16.48
+  },
+  {
+    "word": "like",
+    "start": 16.48,
+    "end": 16.86
+  },
+  {
+    "word": "10",
+    "start": 16.86,
+    "end": 17.42
+  },
+  {
+    "word": "million",
+    "start": 17.42,
+    "end": 17.66
+  },
+  {
+    "word": "a",
+    "start": 17.66,
+    "end": 17.86
+  },
+  {
+    "word": "year",
+    "start": 17.86,
+    "end": 18.02
+  },
+  {
+    "word": "per",
+    "start": 18.02,
+    "end": 18.3
+  },
+  {
+    "word": "engineer",
+    "start": 18.3,
+    "end": 18.62
+  },
+  {
+    "word": "on",
+    "start": 18.62,
+    "end": 19.4
+  },
+  {
+    "word": "these.",
+    "start": 19.4,
+    "end": 20.24
+  }
+]

@@ -1,0 +1,477 @@
+[
+  {
+    "word": "didn't",
+    "start": 0.0,
+    "end": 0.16
+  },
+  {
+    "word": "exist,",
+    "start": 0.16,
+    "end": 0.54
+  },
+  {
+    "word": "how",
+    "start": 1.22,
+    "end": 1.36
+  },
+  {
+    "word": "many",
+    "start": 1.36,
+    "end": 1.62
+  },
+  {
+    "word": "engineers",
+    "start": 1.62,
+    "end": 2.12
+  },
+  {
+    "word": "do",
+    "start": 2.12,
+    "end": 2.46
+  },
+  {
+    "word": "you",
+    "start": 2.46,
+    "end": 2.54
+  },
+  {
+    "word": "think",
+    "start": 2.54,
+    "end": 2.68
+  },
+  {
+    "word": "would",
+    "start": 2.68,
+    "end": 2.84
+  },
+  {
+    "word": "be",
+    "start": 2.84,
+    "end": 2.98
+  },
+  {
+    "word": "at",
+    "start": 2.98,
+    "end": 3.12
+  },
+  {
+    "word": "your",
+    "start": 3.12,
+    "end": 3.3
+  },
+  {
+    "word": "company",
+    "start": 3.3,
+    "end": 3.64
+  },
+  {
+    "word": "versus",
+    "start": 3.64,
+    "end": 3.94
+  },
+  {
+    "word": "what",
+    "start": 3.94,
+    "end": 4.26
+  },
+  {
+    "word": "it",
+    "start": 4.26,
+    "end": 4.38
+  },
+  {
+    "word": "currently",
+    "start": 4.38,
+    "end": 4.62
+  },
+  {
+    "word": "is?",
+    "start": 4.62,
+    "end": 4.92
+  },
+  {
+    "word": "Like",
+    "start": 5.1,
+    "end": 5.1
+  },
+  {
+    "word": "how",
+    "start": 5.1,
+    "end": 5.2
+  },
+  {
+    "word": "much,",
+    "start": 5.2,
+    "end": 5.34
+  },
+  {
+    "word": "what",
+    "start": 5.56,
+    "end": 5.92
+  },
+  {
+    "word": "would",
+    "start": 5.92,
+    "end": 6.06
+  },
+  {
+    "word": "the",
+    "start": 6.06,
+    "end": 6.2
+  },
+  {
+    "word": "company",
+    "start": 6.2,
+    "end": 6.4
+  },
+  {
+    "word": "look",
+    "start": 6.4,
+    "end": 6.6
+  },
+  {
+    "word": "like",
+    "start": 6.6,
+    "end": 6.76
+  },
+  {
+    "word": "without",
+    "start": 6.76,
+    "end": 7.06
+  },
+  {
+    "word": "all",
+    "start": 7.06,
+    "end": 7.3
+  },
+  {
+    "word": "of",
+    "start": 7.3,
+    "end": 7.42
+  },
+  {
+    "word": "that?",
+    "start": 7.42,
+    "end": 7.6
+  },
+  {
+    "word": "I",
+    "start": 8.02,
+    "end": 8.12
+  },
+  {
+    "word": "think",
+    "start": 8.12,
+    "end": 8.24
+  },
+  {
+    "word": "they",
+    "start": 8.24,
+    "end": 8.36
+  },
+  {
+    "word": "should",
+    "start": 8.36,
+    "end": 8.48
+  },
+  {
+    "word": "be",
+    "start": 8.48,
+    "end": 8.58
+  },
+  {
+    "word": "at",
+    "start": 8.58,
+    "end": 8.68
+  },
+  {
+    "word": "least",
+    "start": 8.68,
+    "end": 8.82
+  },
+  {
+    "word": "like",
+    "start": 8.82,
+    "end": 9.04
+  },
+  {
+    "word": "six",
+    "start": 9.04,
+    "end": 9.62
+  },
+  {
+    "word": "to",
+    "start": 9.62,
+    "end": 9.86
+  },
+  {
+    "word": "seven",
+    "start": 9.86,
+    "end": 10.12
+  },
+  {
+    "word": "times",
+    "start": 10.12,
+    "end": 10.4
+  },
+  {
+    "word": "more",
+    "start": 10.4,
+    "end": 10.88
+  },
+  {
+    "word": "compatible",
+    "start": 10.88,
+    "end": 11.42
+  },
+  {
+    "word": "now.",
+    "start": 11.42,
+    "end": 11.66
+  },
+  {
+    "word": "We're",
+    "start": 11.8,
+    "end": 11.88
+  },
+  {
+    "word": "relatively",
+    "start": 11.88,
+    "end": 12.2
+  },
+  {
+    "word": "like",
+    "start": 12.2,
+    "end": 12.5
+  },
+  {
+    "word": "a",
+    "start": 12.5,
+    "end": 12.58
+  },
+  {
+    "word": "very",
+    "start": 12.58,
+    "end": 12.9
+  },
+  {
+    "word": "small",
+    "start": 12.9,
+    "end": 13.5
+  },
+  {
+    "word": "engineering",
+    "start": 13.5,
+    "end": 13.92
+  },
+  {
+    "word": "team,",
+    "start": 13.92,
+    "end": 14.32
+  },
+  {
+    "word": "it's",
+    "start": 14.66,
+    "end": 14.74
+  },
+  {
+    "word": "like",
+    "start": 14.74,
+    "end": 14.82
+  },
+  {
+    "word": "a",
+    "start": 14.82,
+    "end": 14.92
+  },
+  {
+    "word": "very",
+    "start": 14.92,
+    "end": 15.08
+  },
+  {
+    "word": "strong",
+    "start": 15.08,
+    "end": 15.54
+  },
+  {
+    "word": "talent",
+    "start": 15.54,
+    "end": 15.9
+  },
+  {
+    "word": "and",
+    "start": 15.9,
+    "end": 16.08
+  },
+  {
+    "word": "very",
+    "start": 16.08,
+    "end": 16.38
+  },
+  {
+    "word": "small",
+    "start": 16.38,
+    "end": 16.66
+  },
+  {
+    "word": "engineering",
+    "start": 16.66,
+    "end": 16.94
+  },
+  {
+    "word": "team.",
+    "start": 16.94,
+    "end": 17.22
+  },
+  {
+    "word": "That's",
+    "start": 17.24,
+    "end": 17.24
+  },
+  {
+    "word": "crazy,",
+    "start": 17.24,
+    "end": 17.62
+  },
+  {
+    "word": "right?",
+    "start": 17.94,
+    "end": 17.96
+  },
+  {
+    "word": "Like",
+    "start": 18.14,
+    "end": 18.14
+  },
+  {
+    "word": "7x",
+    "start": 18.14,
+    "end": 18.7
+  },
+  {
+    "word": "the",
+    "start": 18.7,
+    "end": 18.88
+  },
+  {
+    "word": "number",
+    "start": 18.88,
+    "end": 19.0
+  },
+  {
+    "word": "of",
+    "start": 19.0,
+    "end": 19.16
+  },
+  {
+    "word": "engineers",
+    "start": 19.16,
+    "end": 19.48
+  },
+  {
+    "word": "you",
+    "start": 19.48,
+    "end": 19.78
+  },
+  {
+    "word": "would",
+    "start": 19.78,
+    "end": 19.86
+  },
+  {
+    "word": "need",
+    "start": 19.86,
+    "end": 20.12
+  },
+  {
+    "word": "if",
+    "start": 20.12,
+    "end": 20.68
+  },
+  {
+    "word": "you",
+    "start": 20.68,
+    "end": 20.76
+  },
+  {
+    "word": "didn't",
+    "start": 20.76,
+    "end": 20.92
+  },
+  {
+    "word": "have",
+    "start": 20.92,
+    "end": 21.1
+  },
+  {
+    "word": "one",
+    "start": 21.1,
+    "end": 21.3
+  },
+  {
+    "word": "tool,",
+    "start": 21.3,
+    "end": 21.8
+  },
+  {
+    "word": "it",
+    "start": 22.16,
+    "end": 22.28
+  },
+  {
+    "word": "probably",
+    "start": 22.28,
+    "end": 22.52
+  },
+  {
+    "word": "costs",
+    "start": 22.52,
+    "end": 22.86
+  },
+  {
+    "word": "you",
+    "start": 22.86,
+    "end": 23.06
+  },
+  {
+    "word": "much",
+    "start": 23.06,
+    "end": 23.24
+  },
+  {
+    "word": "less",
+    "start": 23.24,
+    "end": 23.5
+  },
+  {
+    "word": "than",
+    "start": 23.5,
+    "end": 23.78
+  },
+  {
+    "word": "seven",
+    "start": 23.78,
+    "end": 24.08
+  },
+  {
+    "word": "times",
+    "start": 24.08,
+    "end": 24.38
+  },
+  {
+    "word": "your",
+    "start": 24.38,
+    "end": 24.54
+  },
+  {
+    "word": "engineering",
+    "start": 24.54,
+    "end": 24.92
+  },
+  {
+    "word": "team.",
+    "start": 24.92,
+    "end": 25.22
+  }
+]

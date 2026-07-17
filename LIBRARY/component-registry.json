@@ -1,0 +1,1890 @@
+{
+  "$schema": "Search this file before building a new animation/component from scratch. Match by `tags` or `category` first, then check `whenToUse`. Every new component added to src/components/*.tsx must get an entry here in the same commit \u2014 see docs/COMPONENT_REGISTRY.md.",
+  "themes": [
+    {
+      "name": "GLASS_THEME",
+      "file": "src/components/modcontv2.tsx",
+      "status": "legacy \u2014 superseded by TERMINAL_THEME as the default, still valid for its own components",
+      "look": "glassmorphism, indigo/teal/pink multi-accent, backdrop-blur cards, bouncy springs"
+    },
+    {
+      "name": "SIGNAL_THEME",
+      "file": "src/components/signal.tsx",
+      "status": "explored, not chosen \u2014 Apple HIG-inspired minimal direction, kept for reference/reuse",
+      "look": "true black, single system-blue accent, SF Pro, critically-damped restrained motion"
+    },
+    {
+      "name": "TERMINAL_THEME",
+      "file": "src/components/terminal.tsx",
+      "status": "explored, chosen then un-chosen \u2014 Bloomberg-terminal direction ended up not reading well on review, kept for reference/reuse",
+      "look": "true black, monospace (JetBrains Mono), functional green/amber/red signal colors, precise linear motion, scanlines"
+    },
+    {
+      "name": "CINEMATIC_THEME",
+      "file": "src/components/cinematic.tsx",
+      "status": "DEFAULT \u2014 chosen unified brand system (design/brand-system-options-v2.html Direction 4, revised per feedback: flat Y Combinator orange #ff4000 + white + black, NO gradients on text/backgrounds \u2014 the only gradient anywhere is a plain black photo-vignette for caption legibility, same technique as every Scrim already in the pipeline)",
+      "look": "true black, flat orange accent (no gradients), real photos as first-class citizens (CinematicPhotoCard), Libre Franklin typography"
+    },
+    {
+      "name": "PAPER_THEME",
+      "file": "src/components/paper.tsx",
+      "status": "NEW (2026-07-12) \u2014 Vox-style paper-collage explainer system, built from a real moodboard (4 collage-style ads + 2 authentic Vox explainers, frames in session scratchpad). Coexists with CINEMATIC_THEME: paper is for editorial explainer beats, cinematic stays the dark punchy default.",
+      "look": "warm cream paper with procedural grain, white sticker-border cutouts with drop shadows, torn-paper label chips in condensed uppercase (Anton), serif display emphasis (Playfair Display), tape strips, torn section dividers, hatched map-region overlays"
+    }
+  ],
+  "components": [
+    {
+      "name": "Intro",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "structure",
+      "tags": [
+        "title-card",
+        "opening",
+        "intro"
+      ],
+      "description": "Full-screen title + subtitle opening card.",
+      "whenToUse": "First beat of a glass-themed video."
+    },
+    {
+      "name": "Hook",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "structure",
+      "tags": [
+        "hook",
+        "opening-line",
+        "text"
+      ],
+      "description": "Large centered hook statement + smaller context line.",
+      "whenToUse": "Spoken hook beat, glass theme."
+    },
+    {
+      "name": "Outro",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "any (theme-driven)",
+      "category": "structure",
+      "tags": [
+        "outro",
+        "cta",
+        "takeaway",
+        "closing"
+      ],
+      "description": "Key-takeaway + CTA closing card. Fully theme-driven (font/colors from theme prop) \u2014 reused as-is across GLASS, SIGNAL, and TERMINAL videos without modification.",
+      "whenToUse": "Last beat of any video, any theme \u2014 just pass the active theme object."
+    },
+    {
+      "name": "Section",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "structure",
+      "tags": [
+        "divider",
+        "chapter",
+        "transition"
+      ],
+      "description": "Numbered section-divider card (title + number).",
+      "whenToUse": "Silent chapter break between narrated beats, glass theme."
+    },
+    {
+      "name": "AttrBar",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "chrome",
+      "tags": [
+        "attribution",
+        "footer",
+        "watermark"
+      ],
+      "description": "Small bottom attribution bar text.",
+      "whenToUse": "Optional branding footer, glass theme."
+    },
+    {
+      "name": "Label",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "text",
+      "tags": [
+        "heading",
+        "label"
+      ],
+      "description": "Simple positioned fading-in text label.",
+      "whenToUse": "One-off headings inside a glass scene."
+    },
+    {
+      "name": "GlassCard",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "container",
+      "tags": [
+        "card",
+        "container",
+        "glass"
+      ],
+      "description": "Generic glassmorphism container for arbitrary children.",
+      "whenToUse": "Need a frosted card to hold custom content, glass theme."
+    },
+    {
+      "name": "Counter",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "any (theme-driven)",
+      "category": "data-viz",
+      "tags": [
+        "stat",
+        "number",
+        "counter",
+        "metric",
+        "count-up"
+      ],
+      "description": "Animated count-up number with suffix + label, comma-formatted (toLocaleString). Theme-driven font/color. Typography pass 2026-07-06: numerals now in the 900-weight display face with tight tracking + tabular figures (was mono), kicker-style label, growing accent rule underneath - editorial stat-block anatomy.",
+      "whenToUse": "Any single numeric stat callout (installs, %, ms, etc.) in any theme \u2014 the most reused component in the library."
+    },
+    {
+      "name": "GlassProgress",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "data-viz",
+      "tags": [
+        "progress-bar",
+        "percentage"
+      ],
+      "description": "Horizontal progress bar with shimmer.",
+      "whenToUse": "Percentage/completion visual, glass theme."
+    },
+    {
+      "name": "GlassSlots",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "data-viz",
+      "tags": [
+        "grid",
+        "slots",
+        "resource-pool"
+      ],
+      "description": "Grid of occupancy slots.",
+      "whenToUse": "Visualizing N discrete resource slots, glass theme."
+    },
+    {
+      "name": "GlassServers",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "diagram",
+      "tags": [
+        "servers",
+        "row",
+        "infrastructure"
+      ],
+      "description": "Row of server boxes with load indicators.",
+      "whenToUse": "Simple server-row visual, glass theme."
+    },
+    {
+      "name": "GlassStack",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "data-viz",
+      "tags": [
+        "stacked-bar",
+        "allocation",
+        "breakdown"
+      ],
+      "description": "Stacked horizontal bar chart with legend.",
+      "whenToUse": "Showing proportional breakdown of a whole, glass theme."
+    },
+    {
+      "name": "GlassGauge",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "data-viz",
+      "tags": [
+        "gauge",
+        "meter",
+        "percentage",
+        "semicircle"
+      ],
+      "description": "Semicircular gauge meter.",
+      "whenToUse": "Single percentage as a dial/gauge, glass theme."
+    },
+    {
+      "name": "GlassBullets",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "text",
+      "tags": [
+        "checklist",
+        "bullets",
+        "list"
+      ],
+      "description": "Staggered checkmark bullet list.",
+      "whenToUse": "Enumerated list of points/requirements, glass theme."
+    },
+    {
+      "name": "GlassFlow",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "diagram",
+      "tags": [
+        "flow",
+        "arrow",
+        "two-node",
+        "process"
+      ],
+      "description": "Two-box 'from -> to' flow with an animated traveling dot.",
+      "whenToUse": "Simple two-step process arrow, glass theme. For 3+ nodes see TerminalPath/SignalPath instead."
+    },
+    {
+      "name": "GlassOverlay",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "container",
+      "tags": [
+        "overlay",
+        "text-box"
+      ],
+      "description": "Generic fading text overlay container.",
+      "whenToUse": "Freeform text overlay, glass theme."
+    },
+    {
+      "name": "GlassSysBox",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "container",
+      "tags": [
+        "system-box",
+        "container"
+      ],
+      "description": "Titled container box for nesting other components.",
+      "whenToUse": "Grouping several elements under one labeled system, glass theme."
+    },
+    {
+      "name": "GlassStat",
+      "file": "src/components/modcontv2.tsx",
+      "theme": "GLASS_THEME",
+      "category": "data-viz",
+      "tags": [
+        "stat-card",
+        "icon-stat"
+      ],
+      "description": "Icon + value + label stat card (needs a lucide-react icon).",
+      "whenToUse": "Stat callout that wants an icon, glass theme."
+    },
+    {
+      "name": "Pool",
+      "file": "src/components/structures.tsx",
+      "theme": "structural (theme-agnostic colors)",
+      "category": "diagram",
+      "tags": [
+        "pool",
+        "resources",
+        "occupancy",
+        "db-pool",
+        "worker-pool"
+      ],
+      "description": "N identical resource slots with occupancy animation, arranged in a near-square grid (cols = ceil(sqrt(poolSize)), not a fixed row) with real box-shadow elevation on each tile and dashed SVG connector lines between active nodes (a literal 'graph,' not just a row of chips) -- redesigned after feedback that a flat row read as thin. Tiles use the same static glass treatment as CommunityOutro (backdrop blur+saturate, layered inset highlights) instead of a flat single-color fill. When used for an abstract 'agents/workers' concept, pair with a heavily dimmed (~0.3 opacity + dark scrim) real relevant background video/photo behind it rather than a flat color -- see src/strix-blueprint.tsx SEG 04. Phase 2 touch-up (2026-07-07): utilization stat is now a 900-weight display numeral + mono uppercase 'utilised' label, matching the display-face convention used everywhere else in the library.",
+      "whenToUse": "Explaining connection pools, worker pools, any 'N identical resources' concept."
+    },
+    {
+      "name": "Queue",
+      "file": "src/components/structures.tsx",
+      "theme": "structural",
+      "category": "diagram",
+      "tags": [
+        "queue",
+        "fifo",
+        "status"
+      ],
+      "description": "Conveyor-belt queue: a glass belt housing with scrolling diagonal hazard-stripe ticks underneath (the belt itself reads as a moving surface, not a static outlined strip), glass item chips with per-status glow, and a real dequeue animation -- 'done' items pop/bounce off the head of the belt and fall away with a fade rather than just changing color in place. Direction 'horizontal'|'vertical' both size the belt so the travel axis grows with item count and the perpendicular axis stays fixed (fixed at Phase 2, 2026-07-07: the two were previously swapped, clipping items in vertical mode). Stats bar uses mono uppercase labels.",
+      "whenToUse": "Explaining a queue/job processing concept."
+    },
+    {
+      "name": "LoadBalancer",
+      "file": "src/components/structures.tsx",
+      "theme": "structural",
+      "category": "diagram",
+      "tags": [
+        "load-balancer",
+        "routing",
+        "servers",
+        "globe",
+        "round-robin",
+        "health-check"
+      ],
+      "description": "Incoming traffic (Globe icon) distributed to glass backend server tiles (Monitor icon) with animated flow. Phase 2 (2026-07-07): the LB hub is now a small ring of dots that steps one-at-a-time in sequence -- the round-robin algorithm made visible as its own motif, not just implied by which server glows. Each server tile has a live health dot (green/red, independent of 'is this the current target') and a proper vertical load gauge with a 900-weight numeral readout, not a translucent fill overlay. Backends accept an optional `healthy` flag. Uses lucide-react Globe/Monitor \u2014 no emoji.",
+      "whenToUse": "Explaining load balancing / traffic routing. Used in InternetBlueprint."
+    },
+    {
+      "name": "Database",
+      "file": "src/components/structures.tsx",
+      "theme": "structural",
+      "category": "diagram",
+      "tags": [
+        "database",
+        "cylinder",
+        "read-write",
+        "query-pulse"
+      ],
+      "description": "Phase 2 redesign (2026-07-07): a real disk-platter stack silhouette (three stacked ellipse 'platters' with specular rim highlights, not a flat gradient rectangle between two ellipses), plus a discrete horizontal pulse ring that fires around the cylinder waist on a cadence while status='active' -- the 'query pulse' is now a visible event, not an ambient breathing scale. Read/write ops render as 900-weight tabular numerals with mono unit labels.",
+      "whenToUse": "Explaining a database concept. Used in InternetBlueprint."
+    },
+    {
+      "name": "Cache",
+      "file": "src/components/structures.tsx",
+      "theme": "structural",
+      "category": "diagram",
+      "tags": [
+        "cache",
+        "cdn",
+        "hit-rate",
+        "zap",
+        "hit-miss"
+      ],
+      "description": "Phase 2 redesign (2026-07-07): hit/miss is now the component's core visual story, not just a static percentage -- a row of request pips arrives and resolves green (hit, absorbed instantly) or red (miss, falls through a dashed 'origin fetch' line below) in a deterministic pattern. The hit-rate is the payoff readout underneath that story: a 900-weight display numeral in a glass card, with lightning-bolt (lucide Zap) flash on the label.",
+      "whenToUse": "Explaining caching/CDN. Used in InternetBlueprint."
+    },
+    {
+      "name": "SystemBox",
+      "file": "src/components/structures.tsx",
+      "theme": "structural",
+      "category": "container",
+      "tags": [
+        "system-box",
+        "container",
+        "titled-box",
+        "glass"
+      ],
+      "description": "Phase 2 redesign (2026-07-07): the title is now a floating pill chip that sits on top of the boundary (same chip idiom as NeonNode/StagePill elsewhere in the library) instead of a flat header bar fused to the box, and the body is a proper glass pane (blur+saturate, inner highlight, glow) with a faint dot-grid floor (radial-fade masked, same pattern as FlowScene) instead of a bare radial haze.",
+      "whenToUse": "Generic labeled system container (e.g. 'DNS Lookup', 'Your Browser')."
+    },
+    {
+      "name": "ElevatedImage",
+      "file": "src/components/media.tsx",
+      "theme": "any (theme-agnostic)",
+      "category": "media",
+      "tags": [
+        "image",
+        "logo",
+        "badge",
+        "screenshot",
+        "downloaded-asset",
+        "elevation",
+        "rounded-corners",
+        "shadow"
+      ],
+      "description": "Wraps any downloaded image (logo/badge/screenshot) with rounded corners + drop shadow so it reads as an intentional card, not a pasted screenshot. Has its own entrance animation (scale+fade).",
+      "whenToUse": "ALWAYS use this instead of a raw <Img> for any internet-sourced image (logos, store badges, screenshots) in any video."
+    },
+    {
+      "name": "CinematicPhotoCard",
+      "file": "src/components/cinematic.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "photo",
+        "person",
+        "headshot",
+        "real-image",
+        "name-card",
+        "vignette"
+      ],
+      "description": "Real photo framed with rounded corners, plain black vignette (not a brand-color gradient) for legibility, name + title baked into the frame like a broadcast lower-third. Built specifically so real people (e.g. Zuckerberg) are first-class, not text callouts.",
+      "whenToUse": "Any time a real named person is discussed \u2014 show their actual photo via this, not a text label."
+    },
+    {
+      "name": "CinematicBox",
+      "file": "src/components/cinematic.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "diagram",
+      "tags": [
+        "box",
+        "app-grid",
+        "labeled-box",
+        "highlight"
+      ],
+      "description": "Flat-orange labeled box, optional highlight state.",
+      "whenToUse": "App/product grids, generic labeled callouts, Cinematic theme."
+    },
+    {
+      "name": "CinematicPath",
+      "file": "src/components/cinematic.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "diagram",
+      "tags": [
+        "path",
+        "timeline",
+        "multi-hop",
+        "chain"
+      ],
+      "description": "Simple flat-orange node line with a traveling dot \u2014 no terminal tick marks/monospace, cleaner editorial look. Supports progressOverride to drive from real word timestamps (same pattern as TerminalPath).",
+      "whenToUse": "Multi-step chain or timeline, Cinematic theme."
+    },
+    {
+      "name": "StampFlash",
+      "file": "src/components/editfx.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "editfx",
+      "tags": [
+        "flash-frame",
+        "stamp",
+        "emphasis",
+        "fast-cut",
+        "full-bleed",
+        "chip",
+        "lower-third"
+      ],
+      "description": "Two modes via the `mode` prop. `mode=\"full\"` (default): full-bleed flash-frame stamp \u2014 solid orange-or-black background takeover, one huge word/number punches in (115%->100%) with a 1-frame shake. Occludes everything behind it, captions included \u2014 reserve for true section dividers, at most 1-2 per video. `mode=\"chip\"`: same punch-in text but as a compact pill positioned in the upper third, compositing on top of whatever else is on screen (footage, other components, captions) instead of replacing it \u2014 the default choice for most single-beat emphasis moments. CONSTRAINT (caught in real render 2026-07-06): chip-mode text does NOT wrap (whiteSpace nowrap) - a long line runs off the canvas edge. Keep chip text to a few punchy words and move longer phrasing into the kicker.",
+      "whenToUse": "Any single-beat emphasis moment in a fast-cut news edit \u2014 numbers, one-word slams, stat reveals. Use `mode=\"chip\"` unless the moment is a deliberate full-screen section break with no caption competing for the frame."
+    },
+    {
+      "name": "RedactedReveal",
+      "file": "src/components/editfx.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "editfx",
+      "tags": [
+        "redaction",
+        "censor",
+        "reveal",
+        "text-effect",
+        "fast-cut"
+      ],
+      "description": "Text with solid black bars that slide on (censor mode) or off (declassify mode) per word, staggered ~2 frames apart.",
+      "whenToUse": "Secrecy/leak/reveal narrative beats \u2014 'quietly launched', 'didn't announce', etc."
+    },
+    {
+      "name": "TallyBoard",
+      "file": "src/components/editfx.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "editfx",
+      "tags": [
+        "tally",
+        "list",
+        "grid",
+        "counter",
+        "pattern"
+      ],
+      "description": "A grid (default 2x2) of icon+label+one-line-definition tiles that fill in one at a time. Redesigned from a single row of bare text chips after direct feedback that it just repeated words already in the caption instead of explaining anything visually -- now each tile carries a real symbol (caller-supplied, e.g. lucide-react) plus a short definition of the jargon being named. Generic -- built for any 'here are N things' enumeration, not just this one. CONSTRAINT (caught 2026-07-06): tiles pre-render faintly before their per-slot delay fires, so they ghost through any element sharing their screen area earlier in the segment - wrap the TallyBoard in its own <Sequence from={...}> (re-basing slot delays) when something else occupies that space first.",
+      "whenToUse": "Enumerating N named concepts, especially jargon/acronyms the narration doesn't have time to fully explain out loud -- always pass an icon and a one-line definition, that's the point of this component now."
+    },
+    {
+      "name": "DateStamp",
+      "file": "src/components/editfx.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "editfx",
+      "tags": [
+        "stamp",
+        "date",
+        "rubber-stamp",
+        "fast-cut"
+      ],
+      "description": "Rotated rubber-stamp text box that slams in (130%->100%) with a shake, fixed rotation angle.",
+      "whenToUse": "Dates, status labels ('LIVE', 'ACQUIRED', 'FOUND') styled as an official stamp."
+    },
+    {
+      "name": "SealStamp",
+      "file": "src/components/editfx.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "editfx",
+      "tags": [
+        "stamp",
+        "seal",
+        "government",
+        "ban",
+        "flag",
+        "fast-cut"
+      ],
+      "description": "Added 2026-07-07: DateStamp's rubber-stamp slam physicality (oversized-to-normal + shake) reshaped as a circular seal \u2014 solid outer ring, dashed inner ring, optional flag-image badge, bold uppercase text + mono subtext. For 'an authority officially stamped this' beats (bans, export-control orders, sanctions) where DateStamp's plain rectangle reads too generic \u2014 the circular seal + flag reads as an official mark, not a label.",
+      "whenToUse": "A government/authority action landing on something (a ban, an order, an approval) \u2014 pair with a real flag asset when the authority is a specific country."
+    },
+    {
+      "name": "PromptToGame",
+      "file": "src/components/editfx.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "editfx",
+      "tags": [
+        "prompt",
+        "typing",
+        "product-demo",
+        "transform"
+      ],
+      "description": "Typed prompt bar (character-by-character with blinking cursor) that collapses and pops out a game/product tile with scale overshoot.",
+      "whenToUse": "Demonstrating a 'type X, get Y' product mechanic in one motion."
+    },
+    {
+      "name": "PhoneFeedMock",
+      "file": "src/components/editfx.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "editfx",
+      "tags": [
+        "phone",
+        "feed",
+        "mockup",
+        "scroll"
+      ],
+      "description": "Flat phone silhouette (no fake OS chrome) containing a vertical stack of tiles that auto-scrolls. SUPERSEDED for hero beats by PhoneFeed (device.tsx) on the real iPhone frame - keep only for tiny background/incidental use.",
+      "whenToUse": "Any 'app with a scrollable feed' story beat."
+    },
+    {
+      "name": "AcquisitionSlam",
+      "file": "src/components/editfx.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "editfx",
+      "tags": [
+        "acquisition",
+        "merger",
+        "logos",
+        "collision"
+      ],
+      "description": "Two logos fly in from opposite edges and collide with a shake; the acquired logo tucks behind the acquirer at reduced scale.",
+      "whenToUse": "M&A story beats \u2014 purpose-built, tech news has one most weeks."
+    },
+    {
+      "name": "NotificationPop",
+      "file": "src/components/editfx.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "editfx",
+      "tags": [
+        "notification",
+        "push-alert",
+        "discovery"
+      ],
+      "description": "Flat push-notification card that drops from the top edge with a small bounce, holds, then flicks back up and out.",
+      "whenToUse": "'Someone discovered/leaked/spotted X' beats."
+    },
+    {
+      "name": "CellTower",
+      "file": "src/components/signal.tsx",
+      "theme": "SIGNAL_THEME",
+      "category": "diagram",
+      "tags": [
+        "tower",
+        "radio",
+        "pulse-rings",
+        "cellular"
+      ],
+      "description": "Icon badge with expanding radio-pulse rings, Apple-restrained motion.",
+      "whenToUse": "SIGNAL_THEME videos only \u2014 see TerminalNode for the Terminal equivalent."
+    },
+    {
+      "name": "SignalPath",
+      "file": "src/components/signal.tsx",
+      "theme": "SIGNAL_THEME",
+      "category": "diagram",
+      "tags": [
+        "path",
+        "multi-hop",
+        "flow",
+        "chain"
+      ],
+      "description": "Multi-node traveling-pulse path with fading trail.",
+      "whenToUse": "SIGNAL_THEME multi-step chain \u2014 see TerminalPath for the Terminal equivalent."
+    },
+    {
+      "name": "CallWaveform",
+      "file": "src/components/signal.tsx",
+      "theme": "SIGNAL_THEME",
+      "category": "data-viz",
+      "tags": [
+        "waveform",
+        "audio",
+        "voice"
+      ],
+      "description": "Animated audio bar waveform.",
+      "whenToUse": "SIGNAL_THEME 'voice as data' visual \u2014 see TerminalWaveform for Terminal equivalent."
+    },
+    {
+      "name": "PhoneCard",
+      "file": "src/components/signal.tsx",
+      "theme": "SIGNAL_THEME",
+      "category": "diagram",
+      "tags": [
+        "phone",
+        "endpoint",
+        "caller"
+      ],
+      "description": "Phone-icon endpoint card.",
+      "whenToUse": "SIGNAL_THEME \u2014 see TerminalEndpoint for Terminal equivalent."
+    },
+    {
+      "name": "NoDirectLine",
+      "file": "src/components/signal.tsx",
+      "theme": "SIGNAL_THEME",
+      "category": "diagram",
+      "tags": [
+        "error",
+        "no-connection",
+        "x-mark"
+      ],
+      "description": "Red X 'no connection' badge.",
+      "whenToUse": "SIGNAL_THEME \u2014 see TerminalError for Terminal equivalent."
+    },
+    {
+      "name": "ScanlineOverlay",
+      "file": "src/components/terminal.tsx",
+      "theme": "TERMINAL_THEME",
+      "category": "overlay",
+      "tags": [
+        "scanline",
+        "texture",
+        "background-overlay",
+        "over-video"
+      ],
+      "description": "Full-screen animated CRT-style scanline sweep + grid. Safe to composite over real video (pointerEvents: none, adjustable opacity).",
+      "whenToUse": "Add texture to any Terminal-theme scene, including over real B-roll footage."
+    },
+    {
+      "name": "TerminalHUD",
+      "file": "src/components/terminal.tsx",
+      "theme": "TERMINAL_THEME",
+      "category": "overlay",
+      "tags": [
+        "hud",
+        "corner-readout",
+        "over-video",
+        "status"
+      ],
+      "description": "Corner status readout with blinking dot, built to sit over real video.",
+      "whenToUse": "Live-status overlay on top of real footage (e.g. 'LINK searching...')."
+    },
+    {
+      "name": "TerminalNode",
+      "file": "src/components/terminal.tsx",
+      "theme": "TERMINAL_THEME",
+      "category": "diagram",
+      "tags": [
+        "node",
+        "tower",
+        "box",
+        "signal-bars",
+        "labeled-box"
+      ],
+      "description": "Labeled box with signal-strength ticks, scan-sweep highlight, optional icon (defaults RadioTower). Auto-width (minWidth, no clipping).",
+      "whenToUse": "Single labeled system/node callout in Terminal theme \u2014 Terminal equivalent of CellTower/SystemBox."
+    },
+    {
+      "name": "TerminalPath",
+      "file": "src/components/terminal.tsx",
+      "theme": "TERMINAL_THEME",
+      "category": "diagram",
+      "tags": [
+        "path",
+        "timeline",
+        "multi-hop",
+        "chain",
+        "flow",
+        "comet-trail"
+      ],
+      "description": "Tick-marked line, linear (non-spring) comet-trail traveling node, N labeled stops. Works equally well as a process chain or a literal date/event timeline.",
+      "whenToUse": "Any multi-step chain OR timeline in Terminal theme (used for both 'You->Tower->Core->Tower->Them' AND 'Gizmo->Acquired->Meta->Pocket')."
+    },
+    {
+      "name": "TerminalWaveform",
+      "file": "src/components/terminal.tsx",
+      "theme": "TERMINAL_THEME",
+      "category": "data-viz",
+      "tags": [
+        "waveform",
+        "audio",
+        "bars",
+        "mirrored"
+      ],
+      "description": "Sharp-edged animated bars with mirrored reflection below.",
+      "whenToUse": "'Voice/audio as data' visual, Terminal theme."
+    },
+    {
+      "name": "TerminalEndpoint",
+      "file": "src/components/terminal.tsx",
+      "theme": "TERMINAL_THEME",
+      "category": "diagram",
+      "tags": [
+        "endpoint",
+        "node",
+        "caller",
+        "pulse"
+      ],
+      "description": "Bracket-style endpoint box with subtle breathing pulse when connected.",
+      "whenToUse": "Two-party endpoint visual (You/Them, Client/Server), Terminal theme."
+    },
+    {
+      "name": "TerminalError",
+      "file": "src/components/terminal.tsx",
+      "theme": "TERMINAL_THEME",
+      "category": "diagram",
+      "tags": [
+        "error",
+        "x-mark",
+        "no-connection",
+        "shake"
+      ],
+      "description": "Red X badge with a brief shake + blink.",
+      "whenToUse": "'This doesn't exist/work' negative-space visual, Terminal theme."
+    },
+    {
+      "name": "KineticCaption",
+      "file": "src/components/kinetic-captions.tsx",
+      "theme": "any (theme + flat prop)",
+      "category": "captions",
+      "tags": [
+        "captions",
+        "subtitles",
+        "word-timing",
+        "sync"
+      ],
+      "description": "Per-line animated captions. Preferred mode: wordTimings (real per-word seconds from Cartesia's WebSocket API, scripts/cartesia_tts_timestamps.py) drives exact line/word timing. flat=true gives Terminal-style whole-line block reveal (no per-word stagger \u2014 avoids the letter-by-letter artifact); flat=false gives glass-style per-word spring pop-in. Fallback: word-count-proportional split when no wordTimings (e.g. local `say` provider).",
+      "whenToUse": "Every video's caption layer. Always prefer passing wordTimings when the Cartesia provider was used."
+    },
+    {
+      "name": "Gauge",
+      "file": "src/components/data-viz.tsx",
+      "theme": "generic",
+      "category": "data-viz",
+      "tags": [
+        "gauge",
+        "meter"
+      ],
+      "description": "Alternate gauge implementation (predates Glass/Terminal systems).",
+      "whenToUse": "Rarely \u2014 GlassGauge/Counter usually preferred; check before using."
+    },
+    {
+      "name": "ProgressBar",
+      "file": "src/components/data-viz.tsx",
+      "theme": "generic",
+      "category": "data-viz",
+      "tags": [
+        "progress-bar"
+      ],
+      "description": "Alternate progress bar implementation.",
+      "whenToUse": "Rarely \u2014 GlassProgress usually preferred; check before using."
+    },
+    {
+      "name": "StackChart",
+      "file": "src/components/data-viz.tsx",
+      "theme": "generic",
+      "category": "data-viz",
+      "tags": [
+        "stacked-bar"
+      ],
+      "description": "Alternate stacked bar implementation.",
+      "whenToUse": "Rarely \u2014 GlassStack usually preferred; check before using."
+    },
+    {
+      "name": "VideoText, VideoRect, VideoCircle, VideoArrow, VideoCode, VideoBarChart, VideoHighlight, VideoGroup",
+      "file": "src/components/primitives.tsx",
+      "theme": "generic THEMES const",
+      "category": "primitive",
+      "tags": [
+        "low-level",
+        "primitive",
+        "pre-v4"
+      ],
+      "description": "Low-level drawing primitives predating the v4 component library.",
+      "whenToUse": "Rarely \u2014 only when no higher-level component fits; prefer Glass*/Terminal* families first."
+    },
+    {
+      "name": "Fade, Slide, Scale, Rotate, Blur, Shake, Pulse, Typing, WordReveal, Stagger, Wiggle, FlowLine, CounterUp, FillUp, CycleColors, StaggerIn",
+      "file": "src/components/animations.tsx",
+      "theme": "n/a (animation helpers)",
+      "category": "animation-primitive",
+      "tags": [
+        "animation-helper",
+        "wrapper"
+      ],
+      "description": "Generic animation-wrapper primitives (fade/slide/etc. any child).",
+      "whenToUse": "Building a brand-new component that needs a basic entrance animation and none of the existing components fit."
+    },
+    {
+      "name": "AvatarSplitLayout",
+      "file": "src/components/avatar-layout.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "layout",
+      "tags": [
+        "avatar",
+        "heygen",
+        "talking-head",
+        "split-screen",
+        "template"
+      ],
+      "description": "Primary/default template for compositing a HeyGen talking-head clip with graphics: top ~24% of the canvas is a clipped zone for children (any existing component), bottom ~76% is the avatar video cropped via object-fit/object-position (focusY prop) from the full-body HeyGen render. No seam divider (a visible border line reads as a bordered box cut in half \u2014 a flush borderless cut reads as an intentional edit). The 24/76 split (not a more even 48/52) is because this avatar's gesturing hands sit low in the source frame (~70-90% down) \u2014 verified against real extracted frames, not assumed; retune the same way if a future avatar recording frames hands differently. Pair with `avatarSplitCaptionPos()` for caption placement \u2014 captions must NOT use the pipeline-wide CAPTION_POS in this layout, since that y-coordinate falls inside the (now much bigger) avatar zone.",
+      "whenToUse": "Any sustained explaining segment where the avatar is talking \u2014 gives the avatar real presence (including hands, which read as expressive gesture) and gives graphics their own small dedicated zone instead of both competing for the same center. Keep graphics-zone content compact (single logo/chip, not a tall photo card) since the zone is only ~460px tall at default splitRatio."
+    },
+    {
+      "name": "AvatarPipLayout",
+      "file": "src/components/avatar-layout.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "layout",
+      "tags": [
+        "avatar",
+        "heygen",
+        "talking-head",
+        "picture-in-picture",
+        "bubble",
+        "template"
+      ],
+      "description": "Situational template: full-bleed graphics/children behind, avatar as a circular picture-in-picture bubble (bottom-right by default) with a themed border ring. Use the pipeline-wide CAPTION_POS as normal \u2014 this layout doesn't reserve a bottom zone.",
+      "whenToUse": "Reaction/aside beats where the avatar is commenting on something rather than carrying a full explanation \u2014 the bubble is too small to be the primary visual for a sustained segment. Not the default; pick AvatarSplitLayout unless the beat is specifically a quick reaction."
+    },
+    {
+      "name": "AvatarFullBleed",
+      "file": "src/components/avatar-layout.tsx",
+      "theme": "n/a (no theme default)",
+      "category": "layout",
+      "tags": [
+        "avatar",
+        "heygen",
+        "talking-head",
+        "full-bleed",
+        "punchline",
+        "template"
+      ],
+      "description": "The avatar IS the entire frame \u2014 no reserved graphics zone at all. Children (logos, emphasis chips) composite directly over the presenter instead of in a separate area; captions use the pipeline-wide CAPTION_POS since nothing is reserved.",
+      "whenToUse": "Punchline/emphasis/reaction beats where the presenter should be the whole subject \u2014 the video's thesis line, a reaction moment, anything that should feel like direct address rather than a presenter-plus-diagram explainer. Not for sustained explaining with lots of supporting graphics \u2014 use AvatarSplitLayout for that."
+    },
+    {
+      "name": "BrowserWindow",
+      "file": "src/components/chrome.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "layout",
+      "tags": [
+        "browser",
+        "website",
+        "screenshot",
+        "chrome",
+        "frame"
+      ],
+      "description": "Minimal 'this is a real website' framing \u2014 thin title bar with three small muted dots and a pill showing the URL, rounded card, content area for a child (typically ScreenZoomPan or a static Img). Deliberately no fake Safari/Chrome toolbar \u2014 same 'no fake OS chrome' principle as PhoneFeedMock.",
+      "whenToUse": "Displaying a real sourced website/repo screenshot (see docs/ASSET_SOURCING.md's screenshot sourcing rule) \u2014 never a fabricated/mocked-up UI."
+    },
+    {
+      "name": "TerminalWindow",
+      "file": "src/components/chrome.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "layout",
+      "tags": [
+        "terminal",
+        "code",
+        "chrome",
+        "frame"
+      ],
+      "description": "Minimal 'this is a terminal' framing \u2014 dark card, thin title bar with three small muted dots and an optional title string, monospace content area for typed commands or an embedded terminal screenshot/recording.",
+      "whenToUse": "Showing a command, code output, or a captured real terminal session for AI/dev-tool news content."
+    },
+    {
+      "name": "ScreenZoomPan",
+      "file": "src/components/chrome.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "ken-burns",
+        "zoom-pan",
+        "screenshot",
+        "highlight",
+        "callout"
+      ],
+      "description": "Ken Burns pan/zoom across a real captured screenshot, driven by keyframes ({atSeconds, rect}) so the camera move is timed to narration (pair atSeconds with real word timestamps). Optional highlightRect draws a callout box around a specific sub-element (e.g. a star count) WITHOUT the camera zooming in until only that element fills the frame \u2014 the box is mapped through the same camera transform, so wider context stays visible around it, matching how a real editor calls out one stat inside a still-visible sidebar.",
+      "whenToUse": "Any beat describing a real website/repo/article \u2014 captured via scripts/capture-screenshot.mjs or the browser tool, never a fabricated mockup."
+    },
+    {
+      "name": "Scalable",
+      "file": "src/components/scalable.tsx",
+      "theme": "n/a (layout helper)",
+      "category": "animation-primitive",
+      "tags": [
+        "scale",
+        "resize",
+        "wrapper",
+        "helper"
+      ],
+      "description": "Generic scale-factor wrapper \u2014 pass any child + a `scale` number + a position, and it resizes uniformly via CSS transform. For dropping a fixed-size component (chart, stamp, diagram) into a smaller or larger space without redesigning its internals.",
+      "whenToUse": "Any existing component that needs to fit a non-default space (e.g. a chart shrunk into AvatarSplitLayout's small graphics zone) and doesn't already take its own width/height props."
+    },
+    {
+      "name": "BarChart",
+      "file": "src/components/charts.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "data-viz",
+      "tags": [
+        "chart",
+        "bar-chart",
+        "data",
+        "comparison"
+      ],
+      "description": "Animated vertical bar chart, staggered growth per bar, labeled x-axis. Each datum takes an optional valueLabel (a pre-formatted display string like \"$145B\") shown above the bar once it's grown - added after feedback that bare bars with only category labels didn't actually show the numbers being compared. Adapted from reactvideoeditor/remotion-templates (MIT), flat-color bars (no gradients). Design pass 2026-07-06: faint full-height track behind each bar, real baseline rule, rounded caps with inner top highlight + soft color shadow, 900-weight value labels, mono uppercase axis.",
+      "whenToUse": "Comparing values across categories \u2014 market share, benchmark scores, survey results."
+    },
+    {
+      "name": "LineChart",
+      "file": "src/components/charts.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "data-viz",
+      "tags": [
+        "chart",
+        "line-chart",
+        "data",
+        "trend"
+      ],
+      "description": "SVG polyline drawing left-to-right with point markers popping in as the line reaches them. Adapted from reactvideoeditor/remotion-templates (MIT).",
+      "whenToUse": "Trend-over-time stories \u2014 growth, decline, a metric changing across a timeline."
+    },
+    {
+      "name": "PieChart",
+      "file": "src/components/charts.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "data-viz",
+      "tags": [
+        "chart",
+        "pie-chart",
+        "data",
+        "proportion"
+      ],
+      "description": "Segmented circle, each slice sweeping in sequentially. Adapted from reactvideoeditor/remotion-templates (MIT), flat multi-series palette (primary/white/muted, no gradients).",
+      "whenToUse": "Showing proportion/share of a whole \u2014 market split, budget allocation."
+    },
+    {
+      "name": "DonutChart",
+      "file": "src/components/charts.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "data-viz",
+      "tags": [
+        "chart",
+        "donut-chart",
+        "data",
+        "proportion",
+        "kpi"
+      ],
+      "description": "Ring variant of PieChart with an animated center metric label. Adapted from reactvideoeditor/remotion-templates (MIT).",
+      "whenToUse": "Same as PieChart but when there's one headline number worth calling out in the center (e.g. a completion rate)."
+    },
+    {
+      "name": "AreaChart",
+      "file": "src/components/charts.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "data-viz",
+      "tags": [
+        "chart",
+        "area-chart",
+        "data",
+        "trend",
+        "volume"
+      ],
+      "description": "Line chart with a flat semi-transparent fill under the curve (their original uses a gradient fill \u2014 reskinned flat per the no-gradients rule). Adapted from reactvideoeditor/remotion-templates (MIT).",
+      "whenToUse": "Volume/growth-over-time stories where the filled area under the line reinforces magnitude better than a bare line."
+    },
+    {
+      "name": "ProgressBars",
+      "file": "src/components/charts.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "data-viz",
+      "tags": [
+        "chart",
+        "progress-bar",
+        "data",
+        "percentage"
+      ],
+      "description": "Stacked horizontal bars filling to labeled percentages, staggered per row. Adapted from reactvideoeditor/remotion-templates (MIT).",
+      "whenToUse": "Skill/rating/completion breakdowns \u2014 several percentages shown together."
+    },
+    {
+      "name": "ComparisonChart",
+      "file": "src/components/charts.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "data-viz",
+      "tags": [
+        "chart",
+        "comparison",
+        "before-after",
+        "data"
+      ],
+      "description": "Two cards side by side (before/after), the second one highlighted in brand orange, each with an optional one-line subtext below a divider explaining WHY (not just the bare value/label) \u2014 added after direct feedback that two blocks with no explanation don't carry meaning on their own without leaning entirely on the voiceover. Cards use the same static glass treatment as CommunityOutro (backdrop blur+saturate, layered inset highlights) instead of a flat fill. When the chart is making a real 'claim vs. reality' comparison (not just abstract before/after numbers), pair it with a SplitScreen below showing real evidence (an actual screenshot/artifact) rather than relying on the text cards alone -- see src/strix-blueprint.tsx SEG 02's GUESS/PROOF beat. Adapted from reactvideoeditor/remotion-templates (MIT).",
+      "whenToUse": "Direct before/after or old-vs-new metric comparisons \u2014 a common tech-news beat. Always fill in subtext when the comparison itself needs explaining (jargon, an acronym, a claim that isn't self-evident from the value alone)."
+    },
+    {
+      "name": "CircularProgress",
+      "file": "src/components/charts.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "data-viz",
+      "tags": [
+        "chart",
+        "circular-progress",
+        "gauge",
+        "percentage"
+      ],
+      "description": "Single ring gauge with the percentage animating up in the center. Adapted from reactvideoeditor/remotion-templates (MIT).",
+      "whenToUse": "One headline percentage that deserves its own moment \u2014 not for multi-series comparisons, use ProgressBars for that."
+    },
+    {
+      "name": "QuoteCard",
+      "file": "src/components/cinematic.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "text",
+      "tags": [
+        "quote",
+        "attribution",
+        "text-card"
+      ],
+      "description": "Attributed quotation card \u2014 flat card with an orange left-border accent, quote text + attribution + optional role. Adapted from reactvideoeditor/remotion-templates (MIT). Pairs naturally with CinematicPhotoCard when the speaker's real photo is sourced. Design pass 2026-07-06: oversized display quote-mark watermark, glass body with inner light, accent-dash attribution row - magazine pull-quote anatomy.",
+      "whenToUse": "Any real, sourced quotation from a named person \u2014 tech-news stories quote people often."
+    },
+    {
+      "name": "ImageComparisonSlider",
+      "file": "src/components/media.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "before-after",
+        "slider",
+        "comparison",
+        "image"
+      ],
+      "description": "Before/after image comparison with an animated sliding divider settling into place. Adapted from reactvideoeditor/remotion-templates (MIT).",
+      "whenToUse": "\"Old UI vs new UI\", redesign comparisons, any before/after visual story using two real sourced images."
+    },
+    {
+      "name": "CodeBlock",
+      "file": "src/components/chrome.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "code",
+        "syntax-highlighting",
+        "terminal",
+        "editor"
+      ],
+      "description": "Real syntax-highlighted code (prism-react-renderer, same library av/remotion-bits uses), revealing line-by-line with one optional highlighted line. Adapted from av/remotion-bits' CodeBlock (MIT via package.json), simplified from their fuller feature set (dropped multi-region focus-blur and 4 stagger directions \u2014 this pipeline hasn't needed those yet).",
+      "whenToUse": "Showing real code inside TerminalWindow or standalone \u2014 never a fake/invented snippet claiming to be from a real project."
+    },
+    {
+      "name": "TypeWriter",
+      "file": "src/components/editfx.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "editfx",
+      "tags": [
+        "typing",
+        "cli-simulation",
+        "typewriter",
+        "text-effect"
+      ],
+      "description": "Typed text with deterministic simulated typos (types a wrong character, holds, backspaces, retypes correctly) and multi-string sequencing (type, pause, delete, type next). Adapted from av/remotion-bits' TypeWriter (MIT via package.json), simplified (dropped their variable-speed-array and custom-easing-curve options). A real upgrade over PromptToGame's plain linear character reveal for beats that want a convincing 'someone is actually typing this' feel \u2014 compare both before picking.",
+      "whenToUse": "CLI/terminal typing simulations, or any 'watch someone type this' beat that should feel human rather than a uniform reveal."
+    },
+    {
+      "name": "CursorPoint",
+      "file": "src/components/chrome.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "cursor",
+        "pointer",
+        "callout",
+        "screenshot"
+      ],
+      "description": "Flat animated cursor moving between keyframed positions with an optional click-pulse on arrival \u2014 the idea is adapted from av/remotion-bits' Cursor Flyover bit, but built flat/2D instead of their Scene3D camera system (a 3D-space abstraction that doesn't fit this project's flat Cinematic look). Composites on top of a BrowserWindow/ScreenZoomPan to point at something, as an alternative to ScreenZoomPan's highlightRect box.",
+      "whenToUse": "Demonstrating a click/interaction on a real screenshot, or when pointing at something reads better as a moving cursor than a static highlight box."
+    },
+    {
+      "name": "CommunityOutro",
+      "file": "src/components/community-outro.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "outro",
+      "tags": [
+        "outro",
+        "cta",
+        "community",
+        "whatsapp",
+        "discord",
+        "follow",
+        "subscribe"
+      ],
+      "description": "The pipeline's standard closing CTA card: circular profile photo (layered ring), brand logo+name, headline, and a VERTICAL STACK of community-join rows (any count via communities: CommunityLink[]) - redesigned from side-by-side colored pills to a top-to-bottom stack of uniform-background bars, each with a bigger circular icon badge (the platform's brand color lives only in the badge, not the whole bar) and bigger label text, per direct reference to a stacked Like/Comment/Share/Subscribe-style reminder card. Card uses a static 'Liquid Glass' material treatment (backdrop-filter blur+saturate, layered inset highlights) -- needs a soft background glow/vignette behind the card to actually read as glass. This is the default video closer going forward. Scaled up substantially (photo 176->250, headline 32->46, button text 28->38, default width 940->1020, etc.) after feedback that in portrait mode, with nothing else on screen, the card left too much empty space above/below - a CTA card that's the only thing on screen should use much more of the canvas, not float small in the middle.",
+      "whenToUse": "The final beat of every video from here on -- pair with narration that pitches the community as exclusive/high-value, and pass real platform logos (not placeholder icons) for each community in the array."
+    },
+    {
+      "name": "PhotoStack",
+      "file": "src/components/gallery-media.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "photo-stack",
+        "images",
+        "fan",
+        "depth"
+      ],
+      "description": "2-4 real images stacked with depth, fanning out into a slight rotated spread on entrance. Adapted from reactvideoeditor/remotion-templates' Image & Media category (MIT).",
+      "whenToUse": "Multiple related real photos that belong together as a set (e.g. screenshots of a feature across versions), where a single flat image undersells there being several."
+    },
+    {
+      "name": "PolaroidFrame",
+      "file": "src/components/gallery-media.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "polaroid",
+        "photo-frame",
+        "caption"
+      ],
+      "description": "Single real image in a white polaroid-style border with a caption below, slightly rotated for a candid feel. Adapted from reactvideoeditor/remotion-templates (MIT). Caption font size increased (16->22 default, now overridable via captionFontSize) after feedback that names/labels were too small to read.",
+      "whenToUse": "One real photo that deserves a moment of its own with a caption, more informal than CinematicPhotoCard's full-bleed vignette treatment."
+    },
+    {
+      "name": "EvidencePhoto",
+      "file": "src/components/evidence-board.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "evidence-board",
+        "corkboard",
+        "polaroid",
+        "investigation",
+        "insider-secret"
+      ],
+      "description": "Corkboard-pinned polaroid, added 2026-07-07 as the evidence-board counterpart to PolaroidFrame: a real thumbtack graphic + heavier drop shadow instead of a flat tilt, for 'insider secret' beats. Use position/rotation to scatter multiple across the frame like a real board, not a grid. Pairs with EvidenceLink.",
+      "whenToUse": "A real photo/logo that's one piece of 'evidence' being connected to another via EvidenceLink, not a standalone caption moment (use PolaroidFrame for that)."
+    },
+    {
+      "name": "EvidenceLink",
+      "file": "src/components/evidence-board.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "evidence-board",
+        "corkboard",
+        "connection",
+        "investigation",
+        "insider-secret"
+      ],
+      "description": "Animated dashed string between two points, added 2026-07-07 for 'insider secret' narration beats where the fact IS a connection between two real, sourced entities (a person called an institution; a document names two countries). Draws over `drawFrames`, then loops a bright traveling pulse once connected, with an arrowhead at the end; `bow` bends it for branching links off one node. Pass `from`/`to` as the EDGE of each photo, not its center \u2014 the photo paints on top of the line in DOM order and will occlude the arrowhead/pin if the anchor point sits under it (verified: an 18px gap from the photo's actual edge keeps the full arrowhead visible). Standalone, not a FlowScene preset \u2014 FlowScene models a system moving data between abstract nodes; this models a human connecting two pieces of real evidence.",
+      "whenToUse": "Narration states a real connection between two named real things (person, company, place, document, country) \u2014 the 'nobody's talking about this' reveal beats, not routine flow diagrams."
+    },
+    {
+      "name": "ImageCarousel",
+      "file": "src/components/gallery-media.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "carousel",
+        "slider",
+        "images"
+      ],
+      "description": "Auto-advancing carousel \u2014 the current item centered and scaled up, neighbors dimmed and pushed to the sides. Adapted from reactvideoeditor/remotion-templates (MIT).",
+      "whenToUse": "A sequence of real images/screenshots to page through over time (e.g. 'here are 4 examples'), not a single static comparison."
+    },
+    {
+      "name": "GalleryGrid",
+      "file": "src/components/gallery-media.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "gallery",
+        "grid",
+        "logos",
+        "images"
+      ],
+      "description": "A bordered container holding an evenly-spaced N-up grid of images/logos with an optional header label, each tile staggering in. Built directly to fix a real gap: a beat showing 3 model logos as independent floating ElevatedImage cards read as bare/disconnected \u2014 this ties a set of images together into one visual unit instead.",
+      "whenToUse": "Any beat showing more than one related image/logo together (supported integrations, sponsor logos, a set of screenshots) \u2014 use this instead of scattering multiple bare ElevatedImage cards."
+    },
+    {
+      "name": "MasonryGrid",
+      "file": "src/components/gallery-media.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "masonry",
+        "pinterest",
+        "grid",
+        "images"
+      ],
+      "description": "Real shortest-column-first masonry bin-packing (not a fixed grid) across N columns of images with varying heights, staggered fade/slide-in. Adapted from reactvideoeditor/remotion-templates (MIT).",
+      "whenToUse": "A larger set (5+) of real images of varying aspect ratios where a uniform grid would look monotonous or crop awkwardly."
+    },
+    {
+      "name": "SplitScreen",
+      "file": "src/components/gallery-media.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "media",
+      "tags": [
+        "split-screen",
+        "side-by-side",
+        "comparison"
+      ],
+      "description": "Two real images permanently side by side with a thin brand-color divider and optional labels \u2014 distinct from ImageComparisonSlider (media.tsx), which is an animated before/after reveal; this keeps both visible at once. Strong pattern for 'claim vs. reality' beats: pair a generic/abstract image on one side with a real sourced screenshot/artifact on the other (e.g. a generic code screen vs. an actual vulnerability report crop) to make an abstract claim visibly true instead of just asserting it in a text card. Adapted from reactvideoeditor/remotion-templates (MIT). Added a direction prop (\"row\" default, or \"column\" to stack one above the other) after feedback that two portrait screenshots squeezed side-by-side into a short wide container were too small to read - column mode lets each image use the full width instead.",
+      "whenToUse": "Showing two things at the same time for direct comparison (two products, two UIs, two outcomes) rather than a reveal moment."
+    },
+    {
+      "name": "LowerThird",
+      "file": "src/components/gallery-media.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "text",
+      "tags": [
+        "lower-third",
+        "fact",
+        "broadcast",
+        "stat"
+      ],
+      "description": "Broadcast-news-style lower third: a brand-color accent stripe + title/subtitle bar, sliding in from the left. Adapted from reactvideoeditor/remotion-templates (MIT). Title/subtitle font sizes increased (24/15 -> 32/20) after feedback that the tag text was too small relative to the rest of a video's type scale. Design pass 2026-07-06: glass body (blur) instead of flat black, glowing accent blade, 900-weight title, mono uppercase kicker subtitle.",
+      "whenToUse": "A quick factual callout or attribution that should read as 'the editor cut this in,' not part of the main graphics zone."
+    },
+    {
+      "name": "FollowReminder",
+      "file": "src/components/gallery-media.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "outro",
+      "tags": [
+        "follow",
+        "subscribe",
+        "reminder",
+        "cta"
+      ],
+      "description": "Small pop-in/pop-out pill reminder for a brief mid-video nudge ('Follow for part 2') - real icon badge (caller-supplied, e.g. lucide-react's UserPlus) plus a pulsing notification-ping ring while it holds, not just a plain dot + text. Distinct from CommunityOutro, which is the full closing CTA card, not a brief interstitial.",
+      "whenToUse": "A short mid-video reminder, not the final beat \u2014 use CommunityOutro for the actual close."
+    },
+    {
+      "name": "Timeline",
+      "file": "src/components/gallery-media.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "structure",
+      "tags": [
+        "timeline",
+        "chronology",
+        "milestones",
+        "news",
+        "dates"
+      ],
+      "description": "Connected dated-milestone track (2-5 events on one line, connecting line draws in then each dot+date+label pops in left to right) - distinct from DateStamp (a single rubber-stamp date/label), this shows a real sequence of events in order. Now wrapped in a bordered glass container with an optional header (matching GalleryGrid's pattern) with much bigger dots/line/text - the original bare/thin version wasn't legible or weighty enough to be a beat's sole hero visual. One milestone can be emphasize:true for the pivotal event.",
+      "whenToUse": "The script is narrating a sequence of dated real events (not just one date) and the order/gap between them is itself part of the point."
+    },
+    {
+      "name": "BranchingTimeline",
+      "file": "src/components/gallery-media.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "structure",
+      "tags": [
+        "timeline",
+        "chronology",
+        "milestones",
+        "branch",
+        "split",
+        "fork",
+        "vertical"
+      ],
+      "description": "Added 2026-07-07 to merge three previously-separate beats (a history timeline, an authority-order stamp, and a two-sided outcome split) into one continuous shot: a VERTICAL trunk of dated milestones (this portrait canvas has height to spare, unlike Timeline's horizontal row) that literally forks into two diagonal branches, each ending at its own outcome card (image/flag OR emoji + label + sublabel + optional extra content). Designed to be called TWICE across an audio cut: first with `instant` unset and no left/right (trunk animates in during segment A), then again in segment B with the SAME milestones/width/trunkHeight/position and `instant` set (renders already-settled, no re-animation) plus `left`/`right` to animate just the fork - reads as one uncut shot spanning two segments' audio, not two different diagrams. Do not center the whole dot+label row on the trunk x - the dot and label are independently positioned (a real bug: centering the row put the label text on top of the trunk line).",
+      "whenToUse": "A script beat where a sequence of events culminates in a two-way outcome split (who's affected vs who isn't, before vs after, this path vs that path) - the fork itself is the point, not a separate cut to a separate diagram."
+    },
+    {
+      "name": "FlowScene",
+      "file": "src/components/flowscene.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "structure",
+      "tags": [
+        "system-diagram",
+        "flow",
+        "packets",
+        "animation",
+        "explainer",
+        "architecture",
+        "game-like"
+      ],
+      "description": "(exports FlowScene + standalone NeonNode) Data-driven 'system in motion' scene: declare nodes[] (glowing NeonNode entities: icon+label+color+appearAt), edges[] (dashed bezier connections that draw in), and packets[] (dots that visibly TRAVEL along edges, with blocked:true packets dying in a red burst mid-path - the 'gateway rejected it' moment). Arriving packets auto-pulse their target node. Built by studying reference explainer shorts (API gateway, RAG) whose teaching power came entirely from motion - a new scene is new DATA (topology + timing), zero new component code, like a game engine's entity system. Deliberate scoped glow exception to the flat idiom (like CommunityOutro's glass).",
+      "whenToUse": "Any beat explaining how a SYSTEM works - requests flowing through a gateway, a RAG pipeline, queue fan-out, service-to-service calls. Whenever the sentence contains 'X goes to Y' the packet should literally travel on screen."
+    },
+    {
+      "name": "LiveCounter",
+      "file": "src/components/flowscene.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "data-viz",
+      "tags": [
+        "counter",
+        "live",
+        "routed",
+        "blocked",
+        "events"
+      ],
+      "description": "Ticking event counter pill (check/x icon + count + label, ok/blocked variants) that increments at declared event times with a pop - pairs with FlowScene packets so 'ROUTED 25 / BLOCKED 2' counts up as packets visibly arrive/die.",
+      "whenToUse": "Alongside a FlowScene (or any beat) where outcomes accumulate over time and the count itself is the story."
+    },
+    {
+      "name": "TokenMeter",
+      "file": "src/components/flowscene.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "data-viz",
+      "tags": [
+        "rate-limit",
+        "tokens",
+        "bucket",
+        "quota"
+      ],
+      "description": "Token-bucket meter: a row of glowing tokens consumed at spendAt[] times and restored at refillAt[] times - the literal rate-limit visualization (1 token = 1 request, refills over time).",
+      "whenToUse": "Explaining rate limiting, quotas, credits, or any spend-and-refill resource."
+    },
+    {
+      "name": "StagePill",
+      "file": "src/components/flowscene.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "text",
+      "tags": [
+        "stage",
+        "steps",
+        "pipeline",
+        "caption"
+      ],
+      "description": "Rotating one-line 'what's happening right now' pill - stages[] with atSeconds, crossfading as the scene progresses (the reference videos' '1 - retrieve / 2 - augment / 3 - generate' line). Complements KineticCaption (narration) rather than replacing it: this labels the DIAGRAM's current phase.",
+      "whenToUse": "Multi-phase FlowScene beats where the diagram moves through named stages."
+    },
+    {
+      "name": "DeviceFrame",
+      "file": "src/components/device.tsx",
+      "theme": "any",
+      "category": "structure",
+      "tags": [
+        "iphone",
+        "device",
+        "mockup",
+        "phone",
+        "frame",
+        "mobile"
+      ],
+      "description": "Real iPhone 16 Pro hardware frame (Apple Design Resources PNG with a genuinely transparent screen cutout) - children render BEHIND the frame into the alpha-measured screen rect (left 3.97%, top 1.62%, 92.06% x 96.75%), so the opaque bezel + Dynamic Island mask content automatically, pixel-accurate. Content is corner-rounded to the cutout's real radius (15.2% of screen width, fitted from alpha) and inset 0.6% so it never pokes through the transparent rounded corners or tints the anti-aliased rails (both caught in real render review). Children get a stable 740px-wide design space (DEVICE_DESIGN_W) at any rendered size. Spring rise entrance + drop shadow.",
+      "whenToUse": "Any beat showing an app, mobile screenshot, or feed - content on real hardware reads instantly as 'a phone', far stronger than a bare rounded rect."
+    },
+    {
+      "name": "PhoneFeed",
+      "file": "src/components/device.tsx",
+      "theme": "CINEMATIC_THEME",
+      "category": "structure",
+      "tags": [
+        "social",
+        "feed",
+        "scroll",
+        "posts",
+        "likes",
+        "instagram-style"
+      ],
+      "description": "Scrolling social feed rendered inside DeviceFrame: iOS status bar, app header, story rail, and post cards (avatar/name/media/actions) that spring-scroll between posts on a declared timeline. Accepts REAL screenshots/photos as post media (per ASSET_SOURCING.md - real content, not lorem ipsum), hearts pop + like counts tick at likeAt seconds. Supersedes the flat PhoneFeedMock for any hero phone beat.",
+      "whenToUse": "'People are posting about X' / doomscrolling / social-proof beats - real tweets and images as feed posts on real hardware."
+    },
+    {
+      "name": "AppScreenScroll",
+      "file": "src/components/device.tsx",
+      "theme": "any",
+      "category": "structure",
+      "tags": [
+        "screenshot",
+        "scroll",
+        "app",
+        "page",
+        "mobile"
+      ],
+      "description": "Scrolls any TALL real screenshot (full-page capture via capture-screenshot.mjs --full-page) inside DeviceFrame, easing between declared {atSeconds, y} stops - percentage-based transform so no pixel math per size. The mobile-first replacement for ScreenZoomPan when the story is 'reading down a page' rather than 'zooming into a detail'.",
+      "whenToUse": "Showing a repo page, article, thread, or app store listing on the phone - scroll stops timed to narration beats."
+    },
+    {
+      "name": "PaperBackground",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "structure",
+      "tags": [
+        "background",
+        "paper",
+        "texture",
+        "grain"
+      ],
+      "description": "Warm cream paper ground with two-octave procedural SVG grain and a soft edge vignette. Fully self-contained (no texture assets).",
+      "whenToUse": "Root of every paper-theme scene - flat cream without it reads as a default slide."
+    },
+    {
+      "name": "StickerCutout",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "container",
+      "tags": [
+        "sticker",
+        "cutout",
+        "collage",
+        "photo",
+        "white-border"
+      ],
+      "description": "White sticker border + paper shadow + slight resting rotation around any image or child content. Spring pop-in reads as a collage piece being placed.",
+      "whenToUse": "Any photo/illustration in a paper scene - the sticker edge is what makes content read as collaged, not floated."
+    },
+    {
+      "name": "CircleFrame",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "container",
+      "tags": [
+        "photo",
+        "circle",
+        "cutout",
+        "no-card",
+        "drop-shadow"
+      ],
+      "description": "A circular photo clipped to a circle with a real drop shadow - no square white StickerCutout card behind it. Promoted 2026-07-17 from hassabis-story-blueprint.tsx after a square sticker card behind an already-circular image (a flag-globe photo) was flagged twice across review rounds as an obvious box.",
+      "whenToUse": "Any already-circular or portrait photo (a person's headshot, a globe/badge-shaped image) that would otherwise sit inside StickerCutout's square card - use this instead so the shape itself doesn't get boxed."
+    },
+    {
+      "name": "LogoMark",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "container",
+      "tags": [
+        "logo",
+        "no-card",
+        "drop-shadow",
+        "full-bleed"
+      ],
+      "description": "A bare company-logo image with just a drop shadow - no white sticker card, no internal padding (full-bleed sizing so the logo isn't shrunk inside a \"safe area\"). Promoted 2026-07-17 from hassabis-story-blueprint.tsx after standalone logo placements inside StickerCutout's square white card were flagged as reading like an obvious box around an already-clean graphic.",
+      "whenToUse": "Any standalone company/brand logo placement that isn't part of a badge component with its own circular framing (e.g. RaceTrack) - default to this over StickerCutout for logos."
+    },
+    {
+      "name": "Attribution",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "text",
+      "tags": [
+        "quote",
+        "attribution",
+        "byline",
+        "caption"
+      ],
+      "description": "Small italic serif attribution line (e.g. \"- Demis Hassabis\") that fades in under a big pull-quote. Promoted 2026-07-17 from hassabis-story-blueprint.tsx, added there per a reference screenshot of a plain typographic quote card - replaces a heavier photo+hearts attribution treatment.",
+      "whenToUse": "Under a QuoteCard-style big quote beat, when the source needs a plain textual byline rather than a photo/name card."
+    },
+    {
+      "name": "TornLabel",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "text",
+      "tags": [
+        "label",
+        "torn-paper",
+        "chip",
+        "annotation",
+        "connector"
+      ],
+      "description": "Torn-edge paper chip with bold condensed uppercase text (Anton), optional connector line + dot pointing at what it names. Colored variant flips text to cream.",
+      "whenToUse": "The format's signature annotation - naming parts of a diagram, stats, callouts. Use pointTo whenever the label refers to something specific on screen."
+    },
+    {
+      "name": "SerifStamp",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "text",
+      "tags": [
+        "serif",
+        "display",
+        "emphasis",
+        "editorial",
+        "burst"
+      ],
+      "description": "Large serif display words (Playfair Display 800) with optional gold burst rays - the editorial emphasis voice, distinct from the condensed label voice.",
+      "whenToUse": "Beat-level emphasis lines ('STAY STRONG') - one per beat max, it competes with everything else if overused."
+    },
+    {
+      "name": "RubberStamp",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "text",
+      "tags": [
+        "stamp",
+        "seal",
+        "confidential",
+        "official",
+        "legal",
+        "verdict"
+      ],
+      "description": "Circular red ink seal - ring text wrapping the border (e.g. CONFIDENTIAL), verdict word(s) in the middle, slams in oversized like a rubber stamp hitting paper, multiply-blended into the grain.",
+      "whenToUse": "Secrecy/legal/official-document beats: trade secrets, lawsuits, classified, property-of. Place overlapping the CORNER of the subject sticker - dead-center buries both. One per beat."
+    },
+    {
+      "name": "RectStamp",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "text",
+      "tags": [
+        "stamp",
+        "seal",
+        "rejected",
+        "verdict",
+        "official",
+        "badge"
+      ],
+      "description": "Rectangular double-border ink stamp - the REJECTED/NEVER/official-badge style seal, as opposed to RubberStamp's circular classified-file seal. Slams in like a stamp hitting paper, no ring text.",
+      "whenToUse": "A short (1-3 word) hard verdict: NEVER, REJECTED, DEAD, NOT ANYMORE. Rectangular reads as an official rubber-stamp badge; use RubberStamp instead when you need wrapped ring text (CONFIDENTIAL, PROPERTY OF X)."
+    },
+    {
+      "name": "Chapter",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "layout",
+      "tags": [
+        "pacing",
+        "sequence",
+        "chapter",
+        "real-estate",
+        "transition"
+      ],
+      "description": "Sequential 'one hero moment at a time' pacing wrapper - a Sequence whose whole child group crossfades+scales out over its last exitFrames as the next Chapter begins beneath it, instead of everything accumulating on one canvas.",
+      "whenToUse": "Default choice for ANY beat with 2+ distinct visual ideas (an intro + a person + a reveal, etc.) - prevents the 'cramming explanation into one screen' / 'coming and going too quickly' problem. Give each chapter >=1.5-2s; a visual with less than ~0.5s before the next cut reads as a flash, not a beat."
+    },
+    {
+      "name": "TapeStrip",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "primitive",
+      "tags": [
+        "tape",
+        "decoration",
+        "collage"
+      ],
+      "description": "Translucent ragged-ended tape rectangle. Purely decorative.",
+      "whenToUse": "Overlap a StickerCutout corner so the piece reads as taped down. Skip when the scene already has 2+ decorative elements."
+    },
+    {
+      "name": "TornDivider",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "structure",
+      "tags": [
+        "divider",
+        "transition",
+        "torn-paper",
+        "section"
+      ],
+      "description": "Full-width torn paper band that slides across the frame - the format's section transition.",
+      "whenToUse": "Beat boundaries within a paper-theme video."
+    },
+    {
+      "name": "IconGrid",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "data-viz",
+      "tags": [
+        "icons",
+        "repetition",
+        "stat",
+        "grid",
+        "population"
+      ],
+      "description": "Grid of one repeated icon popping in staggered with per-cell jitter/rotation - the '14M+ users' population-stat pattern. highlightIndices colors chosen cells (e.g. 4 of 16 red = '1 in 4') so the stat is shown, not just decorated.",
+      "whenToUse": "Making a big count feel like a crowd rather than a number. Pair with a TornLabel carrying the actual figure."
+    },
+    {
+      "name": "OverlayRegion",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "diagram",
+      "tags": [
+        "map",
+        "region",
+        "hatch",
+        "highlight",
+        "overlay"
+      ],
+      "description": "Tinted + diagonally-hatched polygon region over any child image (percent coords), drawn in over ~20 frames - the authentic Vox map treatment.",
+      "whenToUse": "Highlighting a region of a real map/photo/screenshot while narration talks about it."
+    },
+    {
+      "name": "PaperPanel",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "container",
+      "tags": [
+        "panel",
+        "paper",
+        "sheet",
+        "layer",
+        "backdrop"
+      ],
+      "description": "Torn-edged sheet of colored paper - the layering surface that makes a scene read as stacked collage papers instead of elements floating on the ground. Children render inside it.",
+      "whenToUse": "Behind an IconGrid/stat/diagram to give a beat its own 'card'. Muted/pastel tints only - saturated fills read as plastic. Added after the first family-ai video's stat beats felt sparse."
+    },
+    {
+      "name": "CutoutPhoto",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "media",
+      "tags": [
+        "cutout",
+        "silhouette",
+        "person",
+        "photo",
+        "sticker",
+        "collage"
+      ],
+      "description": "Silhouette cutout PNG (from scripts/cutout-sticker.py: background removed along the subject outline + ragged torn white border) with pop-in and slow ambient drift.",
+      "whenToUse": "ANY person in a paper video - the signature Vox move. A person in a rectangular box reads as a pasted screenshot; run their photo through cutout-sticker.py first and use this instead of StickerCutout."
+    },
+    {
+      "name": "ScribbleCircle",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "editfx",
+      "tags": [
+        "scribble",
+        "circle",
+        "hand-drawn",
+        "emphasis",
+        "annotate"
+      ],
+      "description": "Hand-drawn ellipse (1.6 seeded-wobble loops) that draws itself around whatever sits at its position.",
+      "whenToUse": "Circle THE thing the narration mentions at the moment it's said - a phrase in a screenshot, a bar in a chart, a face in a crowd."
+    },
+    {
+      "name": "ArrowDoodle",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "editfx",
+      "tags": [
+        "arrow",
+        "hand-drawn",
+        "connector",
+        "doodle"
+      ],
+      "description": "Curved hand-drawn arrow that draws itself from A to B with a loose two-stroke head.",
+      "whenToUse": "Connecting a label/chip to the thing it explains - livelier than TornLabel's straight pointTo line. One per relationship, don't web the screen."
+    },
+    {
+      "name": "HighlightSwipe",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "editfx",
+      "tags": [
+        "highlighter",
+        "marker",
+        "underline",
+        "emphasis"
+      ],
+      "description": "Translucent marker stroke with uneven edges that swipes across a phrase (40% opacity, reads as real highlighter over print).",
+      "whenToUse": "Under/over the key words of a serif stamp or caption, timed to when they're spoken."
+    },
+    {
+      "name": "KenBurnsDrift",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "animation-primitive",
+      "tags": [
+        "ken-burns",
+        "drift",
+        "ambient",
+        "camera",
+        "zoom"
+      ],
+      "description": "Wrapper adding slow ambient scale+translate to its children over N seconds.",
+      "whenToUse": "Wrap a whole beat's visual group (not individual chips) so collage pieces read as filmed paper instead of a static slide. Every paper beat should sit in one."
+    },
+    {
+      "name": "BrowserChrome",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "media",
+      "tags": [
+        "browser",
+        "screenshot",
+        "chrome",
+        "receipt",
+        "website"
+      ],
+      "description": "Rounded browser-window frame (traffic-light dots + a URL pill) wrapping a screenshot child.",
+      "whenToUse": "Wrapping a website/article screenshot so it reads as \"we are looking at the real page\" rather than a pasted rectangular photo."
+    },
+    {
+      "name": "CountUp",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "dataviz",
+      "tags": [
+        "number",
+        "stat",
+        "counter",
+        "animated",
+        "dataviz"
+      ],
+      "description": "A stat that actually counts from one value to another over a set duration, landing exactly when the narration says the number, instead of a static number stamp.",
+      "whenToUse": "Any beat that states a number as the point (a stat, a count, a duration) - replaces flat text stamps of numbers with a genuinely animated counter."
+    },
+    {
+      "name": "DualBarChart",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "dataviz",
+      "tags": [
+        "bar chart",
+        "comparison",
+        "dataviz",
+        "before-after"
+      ],
+      "description": "Real animated comparison bars (a short baseline bar next to a genuinely longer one per category), not text stamps, for claims like \"10x the Industrial Revolution at 10x the speed\".",
+      "whenToUse": "Any claim that is fundamentally a comparison of magnitude between a baseline and a bigger/faster/larger number - visualize it, do not just stamp the number as text."
+    },
+    {
+      "name": "RaceTrack",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "dataviz",
+      "tags": [
+        "race",
+        "motion",
+        "competition",
+        "dataviz",
+        "lanes"
+      ],
+      "description": "Entrant icons/logos slide along individual lanes toward a shared finish line, arriving staggered so no single entrant visually wins - for \"a race between labs/nations\" style claims.",
+      "whenToUse": "Replacing a static logo grid when the narration frames multiple parties as competing/racing, instead of just displaying their marks side by side."
+    },
+    {
+      "name": "ProgressTimeline",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "dataviz",
+      "tags": [
+        "timeline",
+        "progress",
+        "duration",
+        "dataviz",
+        "days"
+      ],
+      "description": "A horizontal duration tracker with an animated fill bar, tick marks, and a live count (e.g. \"14 / 30 DAYS\") instead of a static \"30 DAYS\" stamp.",
+      "whenToUse": "Any claim with a concrete duration or cadence (a testing window, a review period, an update cadence) - visualize the duration filling, not just state it."
+    },
+    {
+      "name": "ColorBlockBackground",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "background",
+      "tags": [
+        "background",
+        "color-block",
+        "section",
+        "bold"
+      ],
+      "description": "Full-bleed bold flat color background (grained, not flat UI) for one scene/section, instead of the cream paper ground \u2014 studied from an Ali Abdaal editing-style breakdown that cycles teal/red/gold/blue per section.",
+      "whenToUse": "Per-scene section backgrounds when you want strong visual segmentation between beats. Dark-ink text (T.text) does not read on these \u2014 switch labels to cream/white when placed directly on this background (screenshots and white-bordered cutouts are unaffected)."
+    },
+    {
+      "name": "PageCurl",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "transition",
+      "tags": [
+        "transition",
+        "page-turn",
+        "curl",
+        "peel"
+      ],
+      "description": "A flap covering the frame rotates away on a hinge like a page turning, with a highlight+shadow band on its trailing edge, revealing the scene underneath.",
+      "whenToUse": "Mount at the very start of a Sequence (first ~15-20 frames) for a literal page-turn transition between major sections, instead of a plain crossfade."
+    },
+    {
+      "name": "LetterTiles",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "typography",
+      "tags": [
+        "title",
+        "letters",
+        "tiles",
+        "ransom-note",
+        "typography"
+      ],
+      "description": "Spells a word with each letter as its own colored scrap-paper tile (ransom-note style) instead of one solid label chip.",
+      "whenToUse": "A single punchy word that deserves its own beat (\"AGI\", \"FRONTIER\") \u2014 not for full sentences or long labels."
+    },
+    {
+      "name": "OldFilmStutter",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "editfx",
+      "tags": [
+        "fps-lag",
+        "old-film",
+        "archival",
+        "stutter",
+        "b-roll"
+      ],
+      "description": "Holds each frame for several output frames (stepped time) plus grayscale/contrast and per-hold jitter, so a photo/clip reads as scratchy low-frame-rate archival footage.",
+      "whenToUse": "Wrap an Img/video child showing archival/historical B-roll for an old-film feel \u2014 not for modern photos or screenshots, which should stay crisp."
+    },
+    {
+      "name": "PolaroidPhoto",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "photo",
+      "tags": [
+        "polaroid",
+        "scrapbook",
+        "photo-frame",
+        "caption",
+        "instant-camera"
+      ],
+      "description": "A photo in a thick-bottomed instant-camera-style white frame, with an optional hand-lettered caption underneath; sits more crooked than StickerCutout.",
+      "whenToUse": "For the 'girl's scrapbook' aesthetic pass \u2014 casual snapshot moments that want a caption, instead of StickerCutout's even-bordered collage-piece look."
+    },
+    {
+      "name": "DoodleStar",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "decoration",
+      "tags": [
+        "star",
+        "doodle",
+        "scrapbook",
+        "sticker"
+      ],
+      "description": "A hand-cut-feeling 5-point star sticker with per-point jitter, pops in with a spin.",
+      "whenToUse": "Scrapbook filler decoration near a headline or photo corner \u2014 pair with Sparkle/DoodleHeart, stagger a few for a scattered cluster."
+    },
+    {
+      "name": "DoodleHeart",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "decoration",
+      "tags": [
+        "heart",
+        "doodle",
+        "scrapbook",
+        "sticker"
+      ],
+      "description": "A filled heart sticker that pops in and gives a gentle heartbeat pulse once landed.",
+      "whenToUse": "Scrapbook filler decoration for warm/affectionate beats \u2014 same use pattern as DoodleStar/Sparkle."
+    },
+    {
+      "name": "Sparkle",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "decoration",
+      "tags": [
+        "sparkle",
+        "twinkle",
+        "doodle",
+        "scrapbook"
+      ],
+      "description": "A small 4-point twinkle shape that pops in and gently pulses in scale \u2014 the '\u2726' scrapbook filler.",
+      "whenToUse": "Scatter 2-3 staggered around a photo or headline for a scrapbook-page feel; avoid one large one, several small ones read better."
+    },
+    {
+      "name": "SpeechBubble",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "label",
+      "tags": [
+        "speech-bubble",
+        "caption",
+        "handwriting",
+        "scrapbook",
+        "reaction"
+      ],
+      "description": "A rounded chat-bubble sticker with a hand-lettered caption ('wow!', 'cutie') in the Caveat handwriting font, distinct from TornLabel's condensed-uppercase fact chips.",
+      "whenToUse": "A casual reaction caption on a photo/moment, not a factual label \u2014 use TornLabel for facts, SpeechBubble for reactions."
+    },
+    {
+      "name": "DoodleSquiggle",
+      "file": "src/components/paper.tsx",
+      "theme": "PAPER_THEME",
+      "category": "decoration",
+      "tags": [
+        "underline",
+        "squiggle",
+        "doodle",
+        "hand-drawn",
+        "scrapbook"
+      ],
+      "description": "A wavy hand-drawn line that draws itself under a word/phrase, livelier than HighlightSwipe's straight marker stroke.",
+      "whenToUse": "Underlining a specific word as it's spoken in a scrapbook-style caption, as an alternative to ScribbleCircle when the target is a line of text rather than a region."
+    }
+  ]
+}

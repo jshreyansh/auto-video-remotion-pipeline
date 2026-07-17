@@ -1,0 +1,662 @@
+[
+  {
+    "word": "I",
+    "start": 0.0,
+    "end": 0.44
+  },
+  {
+    "word": "think",
+    "start": 0.44,
+    "end": 0.6
+  },
+  {
+    "word": "we",
+    "start": 0.6,
+    "end": 0.76
+  },
+  {
+    "word": "could",
+    "start": 0.76,
+    "end": 0.9
+  },
+  {
+    "word": "have",
+    "start": 0.9,
+    "end": 1.1
+  },
+  {
+    "word": "this",
+    "start": 1.1,
+    "end": 1.34
+  },
+  {
+    "word": "very",
+    "start": 1.34,
+    "end": 1.78
+  },
+  {
+    "word": "unusual",
+    "start": 1.78,
+    "end": 2.14
+  },
+  {
+    "word": "combination",
+    "start": 2.14,
+    "end": 2.9
+  },
+  {
+    "word": "of",
+    "start": 2.9,
+    "end": 3.66
+  },
+  {
+    "word": "very",
+    "start": 3.66,
+    "end": 4.04
+  },
+  {
+    "word": "fast",
+    "start": 4.04,
+    "end": 4.52
+  },
+  {
+    "word": "GDP",
+    "start": 4.52,
+    "end": 5.06
+  },
+  {
+    "word": "growth",
+    "start": 5.06,
+    "end": 5.66
+  },
+  {
+    "word": "and",
+    "start": 5.66,
+    "end": 6.34
+  },
+  {
+    "word": "high",
+    "start": 6.34,
+    "end": 6.86
+  },
+  {
+    "word": "unemployment",
+    "start": 6.86,
+    "end": 7.56
+  },
+  {
+    "word": "or",
+    "start": 7.56,
+    "end": 8.02
+  },
+  {
+    "word": "at",
+    "start": 8.02,
+    "end": 8.16
+  },
+  {
+    "word": "least",
+    "start": 8.16,
+    "end": 8.58
+  },
+  {
+    "word": "underemployment",
+    "start": 8.58,
+    "end": 10.12
+  },
+  {
+    "word": "or,",
+    "start": 10.12,
+    "end": 10.64
+  },
+  {
+    "word": "you",
+    "start": 10.78,
+    "end": 11.24
+  },
+  {
+    "word": "know,",
+    "start": 11.24,
+    "end": 11.34
+  },
+  {
+    "word": "low-wage",
+    "start": 11.56,
+    "end": 12.06
+  },
+  {
+    "word": "jobs,",
+    "start": 12.06,
+    "end": 12.48
+  },
+  {
+    "word": "a",
+    "start": 12.68,
+    "end": 12.68
+  },
+  {
+    "word": "lot",
+    "start": 12.68,
+    "end": 12.82
+  },
+  {
+    "word": "of",
+    "start": 12.82,
+    "end": 12.94
+  },
+  {
+    "word": "low-wage",
+    "start": 12.94,
+    "end": 13.34
+  },
+  {
+    "word": "jobs,",
+    "start": 13.34,
+    "end": 13.76
+  },
+  {
+    "word": "high",
+    "start": 13.94,
+    "end": 14.22
+  },
+  {
+    "word": "inequality.",
+    "start": 14.22,
+    "end": 14.78
+  },
+  {
+    "word": "You've",
+    "start": 15.22,
+    "end": 15.46
+  },
+  {
+    "word": "been",
+    "start": 15.46,
+    "end": 15.54
+  },
+  {
+    "word": "really",
+    "start": 15.54,
+    "end": 15.74
+  },
+  {
+    "word": "direct",
+    "start": 15.74,
+    "end": 16.4
+  },
+  {
+    "word": "about",
+    "start": 16.4,
+    "end": 16.68
+  },
+  {
+    "word": "job",
+    "start": 16.68,
+    "end": 16.9
+  },
+  {
+    "word": "loss.",
+    "start": 16.9,
+    "end": 17.24
+  },
+  {
+    "word": "AI",
+    "start": 17.78,
+    "end": 17.9
+  },
+  {
+    "word": "could",
+    "start": 17.9,
+    "end": 18.14
+  },
+  {
+    "word": "eliminate",
+    "start": 18.14,
+    "end": 18.48
+  },
+  {
+    "word": "half",
+    "start": 18.48,
+    "end": 18.92
+  },
+  {
+    "word": "of",
+    "start": 18.92,
+    "end": 19.08
+  },
+  {
+    "word": "all",
+    "start": 19.08,
+    "end": 19.22
+  },
+  {
+    "word": "entry-level",
+    "start": 19.22,
+    "end": 19.68
+  },
+  {
+    "word": "white-collar",
+    "start": 19.68,
+    "end": 20.24
+  },
+  {
+    "word": "jobs",
+    "start": 20.24,
+    "end": 20.6
+  },
+  {
+    "word": "in",
+    "start": 20.6,
+    "end": 20.74
+  },
+  {
+    "word": "the",
+    "start": 20.74,
+    "end": 20.8
+  },
+  {
+    "word": "next",
+    "start": 20.8,
+    "end": 20.92
+  },
+  {
+    "word": "one",
+    "start": 20.92,
+    "end": 21.06
+  },
+  {
+    "word": "to",
+    "start": 21.06,
+    "end": 21.18
+  },
+  {
+    "word": "five",
+    "start": 21.18,
+    "end": 21.32
+  },
+  {
+    "word": "years.",
+    "start": 21.32,
+    "end": 21.6
+  },
+  {
+    "word": "That",
+    "start": 21.94,
+    "end": 22.18
+  },
+  {
+    "word": "was",
+    "start": 22.18,
+    "end": 22.3
+  },
+  {
+    "word": "a",
+    "start": 22.3,
+    "end": 22.42
+  },
+  {
+    "word": "year",
+    "start": 22.42,
+    "end": 22.6
+  },
+  {
+    "word": "ago.",
+    "start": 22.6,
+    "end": 22.86
+  },
+  {
+    "word": "AI",
+    "start": 23.56,
+    "end": 23.76
+  },
+  {
+    "word": "has",
+    "start": 23.76,
+    "end": 23.94
+  },
+  {
+    "word": "moved",
+    "start": 23.94,
+    "end": 24.14
+  },
+  {
+    "word": "incredibly",
+    "start": 24.14,
+    "end": 24.7
+  },
+  {
+    "word": "fast.",
+    "start": 24.7,
+    "end": 25.34
+  },
+  {
+    "word": "Is",
+    "start": 25.82,
+    "end": 26.0
+  },
+  {
+    "word": "it",
+    "start": 26.0,
+    "end": 26.1
+  },
+  {
+    "word": "still",
+    "start": 26.1,
+    "end": 26.34
+  },
+  {
+    "word": "50%",
+    "start": 26.34,
+    "end": 27.12
+  },
+  {
+    "word": "or",
+    "start": 27.12,
+    "end": 27.58
+  },
+  {
+    "word": "is",
+    "start": 27.58,
+    "end": 27.72
+  },
+  {
+    "word": "it",
+    "start": 27.72,
+    "end": 27.84
+  },
+  {
+    "word": "high?",
+    "start": 27.84,
+    "end": 28.04
+  },
+  {
+    "word": "But,",
+    "start": 28.04,
+    "end": 28.46
+  },
+  {
+    "word": "you",
+    "start": 28.62,
+    "end": 28.72
+  },
+  {
+    "word": "know,",
+    "start": 28.72,
+    "end": 28.78
+  },
+  {
+    "word": "somehow",
+    "start": 28.86,
+    "end": 29.1
+  },
+  {
+    "word": "there's",
+    "start": 29.1,
+    "end": 29.44
+  },
+  {
+    "word": "this",
+    "start": 29.44,
+    "end": 29.64
+  },
+  {
+    "word": "tendency",
+    "start": 29.64,
+    "end": 30.46
+  },
+  {
+    "word": "in",
+    "start": 30.46,
+    "end": 30.86
+  },
+  {
+    "word": "the",
+    "start": 30.86,
+    "end": 30.94
+  },
+  {
+    "word": "human",
+    "start": 30.94,
+    "end": 31.08
+  },
+  {
+    "word": "psychology",
+    "start": 31.08,
+    "end": 31.68
+  },
+  {
+    "word": "to",
+    "start": 31.68,
+    "end": 31.88
+  },
+  {
+    "word": "clip",
+    "start": 31.88,
+    "end": 32.2
+  },
+  {
+    "word": "the",
+    "start": 32.2,
+    "end": 32.4
+  },
+  {
+    "word": "three",
+    "start": 32.4,
+    "end": 32.6
+  },
+  {
+    "word": "seconds",
+    "start": 32.6,
+    "end": 32.92
+  },
+  {
+    "word": "of",
+    "start": 32.92,
+    "end": 33.18
+  },
+  {
+    "word": "like,",
+    "start": 33.18,
+    "end": 33.4
+  },
+  {
+    "word": "doom",
+    "start": 33.76,
+    "end": 33.9
+  },
+  {
+    "word": "is",
+    "start": 33.9,
+    "end": 34.1
+  },
+  {
+    "word": "coming.",
+    "start": 34.1,
+    "end": 34.38
+  },
+  {
+    "word": "So",
+    "start": 34.98,
+    "end": 35.24
+  },
+  {
+    "word": "my",
+    "start": 35.24,
+    "end": 35.4
+  },
+  {
+    "word": "message",
+    "start": 35.4,
+    "end": 35.68
+  },
+  {
+    "word": "is",
+    "start": 35.68,
+    "end": 35.84
+  },
+  {
+    "word": "just",
+    "start": 35.84,
+    "end": 36.1
+  },
+  {
+    "word": "definitely",
+    "start": 36.1,
+    "end": 36.52
+  },
+  {
+    "word": "not",
+    "start": 36.52,
+    "end": 36.78
+  },
+  {
+    "word": "doom",
+    "start": 36.78,
+    "end": 37.06
+  },
+  {
+    "word": "is",
+    "start": 37.06,
+    "end": 37.24
+  },
+  {
+    "word": "coming.",
+    "start": 37.24,
+    "end": 37.48
+  },
+  {
+    "word": "My",
+    "start": 37.66,
+    "end": 37.74
+  },
+  {
+    "word": "message",
+    "start": 37.74,
+    "end": 38.04
+  },
+  {
+    "word": "is",
+    "start": 38.04,
+    "end": 38.24
+  },
+  {
+    "word": "like,",
+    "start": 38.24,
+    "end": 38.46
+  },
+  {
+    "word": "this",
+    "start": 38.98,
+    "end": 39.18
+  },
+  {
+    "word": "is",
+    "start": 39.18,
+    "end": 39.32
+  },
+  {
+    "word": "something,",
+    "start": 39.32,
+    "end": 39.6
+  },
+  {
+    "word": "you",
+    "start": 39.82,
+    "end": 40.18
+  },
+  {
+    "word": "know,",
+    "start": 40.18,
+    "end": 40.32
+  },
+  {
+    "word": "that",
+    "start": 40.44,
+    "end": 40.52
+  },
+  {
+    "word": "we",
+    "start": 40.52,
+    "end": 40.68
+  },
+  {
+    "word": "should",
+    "start": 40.68,
+    "end": 40.82
+  },
+  {
+    "word": "see",
+    "start": 40.82,
+    "end": 41.02
+  },
+  {
+    "word": "coming,",
+    "start": 41.02,
+    "end": 41.3
+  },
+  {
+    "word": "that",
+    "start": 41.48,
+    "end": 41.54
+  },
+  {
+    "word": "we're",
+    "start": 41.54,
+    "end": 41.68
+  },
+  {
+    "word": "worried",
+    "start": 41.68,
+    "end": 42.0
+  },
+  {
+    "word": "about",
+    "start": 42.0,
+    "end": 42.24
+  },
+  {
+    "word": "and",
+    "start": 42.24,
+    "end": 42.48
+  },
+  {
+    "word": "that",
+    "start": 42.48,
+    "end": 42.6
+  },
+  {
+    "word": "we",
+    "start": 42.6,
+    "end": 42.72
+  },
+  {
+    "word": "need",
+    "start": 42.72,
+    "end": 42.9
+  },
+  {
+    "word": "to",
+    "start": 42.9,
+    "end": 43.06
+  },
+  {
+    "word": "actually",
+    "start": 43.06,
+    "end": 43.3
+  },
+  {
+    "word": "respond",
+    "start": 43.3,
+    "end": 43.88
+  },
+  {
+    "word": "to",
+    "start": 43.88,
+    "end": 44.32
+  },
+  {
+    "word": "positively.",
+    "start": 44.32,
+    "end": 44.74
+  }
+]

@@ -1,0 +1,5 @@
+Moonshot AI just dropped Kimi K3, and it's already the number one coding model in the world, ahead of Claude and GPT.
+Its founder, Yang Zhilin, is a Tsinghua and Carnegie Mellon PhD who helped invent the long-context Transformer years before it became mainstream.
+Moonshot has now raised over 4.4 billion dollars, backed by Alibaba and Tencent, and is valued at 20 billion dollars.
+It's a 2.8 trillion parameter model, the first ever open-weight model at this scale, bigger than every other open model on Earth.
+So what can it actually do? Moonshot let it build its own launch video.

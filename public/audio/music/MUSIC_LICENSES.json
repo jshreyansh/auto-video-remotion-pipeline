@@ -1,0 +1,82 @@
+{
+  "_comment": "Provenance registry for every music track in this library. NO track may be referenced by any template/blueprint unless it has an entry here with contentid_status 'safe' or 'monitoring'. Enforced by scripts/check-music-licenses.py (Verify stage). Incident that created this file: echo-sax-end.mp3 ('Echo Sax End', Caleb Arredondo) was Content-ID registered with a global-block policy and got ~11 YouTube uploads blocked on 2026-07-13. It is quarantined in _quarantined/ and must never be used again.",
+  "tracks": {
+    "storytelling/echo-sax-remake.mp3": {
+      "title": "ECHO SAX END but it sounds like Oneheart (prod.puls remake)",
+      "artist": "prod.puls",
+      "source": "user-provided download, 2026-07-13 (copyright-free remake of the claimed original)",
+      "license": "declared copyright-free by creator",
+      "contentid_status": "safe",
+      "notes": "Replacement for the claimed echo-sax-end.mp3. Verified safe 2026-07-14: 7 YouTube uploads passed post-upload availability checks (~3 min after upload, all public)."
+    },
+    "calm/meditation-impromptu-02.mp3": {
+      "title": "Meditation Impromptu 02",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "incompetech.com",
+      "license": "CC BY 4.0 (attribution required)",
+      "contentid_status": "safe",
+      "notes": "Used on every published paper video; zero claims across all uploads."
+    },
+    "cinematic/impact-moderato.mp3": {
+      "title": "Impact Moderato",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "incompetech.com",
+      "license": "CC BY 4.0 (attribution required)",
+      "contentid_status": "safe",
+      "notes": ""
+    },
+    "energetic/wallpaper.mp3": {
+      "title": "Wallpaper",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "incompetech.com",
+      "license": "CC BY 4.0 (attribution required)",
+      "contentid_status": "safe",
+      "notes": ""
+    },
+    "tech/investigations.mp3": {
+      "title": "Investigations",
+      "artist": "Kevin MacLeod (incompetech.com)",
+      "source": "incompetech.com",
+      "license": "CC BY 4.0 (attribution required)",
+      "contentid_status": "safe",
+      "notes": ""
+    },
+    "storytelling/feeling-blue.mp3": {
+      "title": "Feeling Blue",
+      "artist": "Caleb Arredondo",
+      "source": "user-supplied 2026-07-04 alongside brand assets",
+      "license": "unverified - SAME ARTIST as the Content-ID-blocked Echo Sax End",
+      "contentid_status": "unverified",
+      "notes": "HIGH RISK: Arredondo's catalog is Content-ID active with block policy. Was DEFAULT_MUSIC_TRACK for 5 story blueprints (agent-reach, fable5-ban, strix, meta-ai-story, page-agent) - check those published videos in Studio. Do not use until proven cleared."
+    },
+    "_quarantined/echo-sax-end.CLAIMED.mp3": {
+      "title": "Echo Sax End (Looped)",
+      "artist": "Caleb Arredondo",
+      "source": "unknown free-music site, added 2026-07-08",
+      "license": "NOT cleared - Content ID registered",
+      "contentid_status": "claimed-blocked",
+      "notes": "Caused global blocks on ~11 uploads, 2026-07-13. NEVER USE. Kept only as evidence/reference."
+    },
+    "energetic/upbeat-trap.mp3": {
+      "title": "Mixkit track 260 (trap category)",
+      "artist": "Mixkit",
+      "source": "mixkit.co/free-stock-music/trap/, downloaded 2026-07-14",
+      "license": "Mixkit License (commercial ok)",
+      "contentid_status": "safe",
+      "notes": "~143.6 BPM (measured). New default for high-energy/fast-paced Vox-style videos - replaces the slower calm/meditation track for this format per user direction 2026-07-14 (wanted pacing/energy closer to a reference trap track we could not use directly for copyright reasons)."
+    },
+    "energetic/tyler-thank-you-instrumental.mp3": {
+      "title": "THANK YOU (Instrumental)",
+      "artist": "Tyler, The Creator (instrumental, uploaded by \"The Creator Posting\")",
+      "source": "user-supplied download (\"THANK YOU - INSTRUMENTAL - Tyler, The Creator - The Creator Posting.mp3\"), added 2026-07-14, replacing the vocal version (removed same day - \"this song is bad we remove it\")",
+      "license": "NOT licensed for reuse - the underlying composition is still a commercial Tyler, The Creator release even without vocals; an instrumental/rip is not a cleared cover.",
+      "contentid_status": "monitoring",
+      "notes": "KNOWN CONTENT-ID RISK, same basis as the vocal version it replaced: used at explicit user direction after the risk was explained (possible mute/claim/strike on YouTube+Instagram). NEW DEFAULT for vox-style videos per user direction 2026-07-14 (\"save this one to be default for the vox video\") - replaces energetic/upbeat-trap.mp3 as the default, though upbeat-trap stays in the library as the cleared fallback. If this gets muted/claimed/struck after publish, fall back to upbeat-trap.mp3 (143.6 BPM, cleared) - do not keep re-trying this file after a real strike."
+    }
+  },
+  "sfx": {
+    "_comment": "Sound-effect library (public/audio/sfx/). All from Mixkit (mixkit.co), Mixkit License: free for commercial video use, no attribution required, not Content-ID registered. Downloaded 2026-07-13. Source ids: whoosh-short=1485, whoosh-long=1490, thud=2150, pop=2356, paper-rip=1100 (trimmed), success=1934 (trimmed), tick=1045 (single tick), boom=1093 (trimmed). Added 2026-07-14 for Meesho video: click=1017 (short tape/box seal), chime=1942 (reveal/success chime, trimmed). Added 2026-07-14 (user-supplied): fah-shock.mp3 = trendy shock/impact stinger for big reveal moments \u2014 the go-to for a hard-hitting number/reveal beat. Added 2026-07-14 (user-supplied batch, provenance not independently verified beyond user's own download \u2014 same trust basis as fah-shock): whoosh-1.mp3 / whoosh-2.mp3 / swish-whoosh.mp3 = additional transition whooshes, camera-click.mp3 / camera-flash.mp3 = photo/reveal-moment stingers, riser.mp3 = tension build-up before a reveal, vine-boom.mp3 = the viral 'Vine boom' meme hit for a punchy comedic/dramatic beat.",
+    "license": "Mixkit License (commercial ok)",
+    "contentid_status": "safe"
+  }
+}

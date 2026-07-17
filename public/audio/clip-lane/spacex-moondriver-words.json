@@ -1,0 +1,772 @@
+[
+  {
+    "word": "Why",
+    "start": 0.0,
+    "end": 0.34
+  },
+  {
+    "word": "stop",
+    "start": 0.34,
+    "end": 0.9
+  },
+  {
+    "word": "there?",
+    "start": 0.9,
+    "end": 1.18
+  },
+  {
+    "word": "Why",
+    "start": 1.8,
+    "end": 2.1
+  },
+  {
+    "word": "think",
+    "start": 2.1,
+    "end": 2.32
+  },
+  {
+    "word": "small?",
+    "start": 2.32,
+    "end": 2.64
+  },
+  {
+    "word": "Because",
+    "start": 3.42,
+    "end": 4.0
+  },
+  {
+    "word": "a",
+    "start": 4.0,
+    "end": 4.12
+  },
+  {
+    "word": "terawatt",
+    "start": 4.12,
+    "end": 4.44
+  },
+  {
+    "word": "actually",
+    "start": 4.44,
+    "end": 4.82
+  },
+  {
+    "word": "is",
+    "start": 4.82,
+    "end": 4.98
+  },
+  {
+    "word": "very",
+    "start": 4.98,
+    "end": 5.2
+  },
+  {
+    "word": "small,",
+    "start": 5.2,
+    "end": 5.52
+  },
+  {
+    "word": "so",
+    "start": 5.52,
+    "end": 6.36
+  },
+  {
+    "word": "you",
+    "start": 6.36,
+    "end": 6.48
+  },
+  {
+    "word": "can",
+    "start": 6.48,
+    "end": 6.58
+  },
+  {
+    "word": "basically",
+    "start": 6.58,
+    "end": 6.88
+  },
+  {
+    "word": "shoot",
+    "start": 6.88,
+    "end": 7.26
+  },
+  {
+    "word": "them",
+    "start": 7.26,
+    "end": 7.42
+  },
+  {
+    "word": "into",
+    "start": 7.42,
+    "end": 7.54
+  },
+  {
+    "word": "space",
+    "start": 7.54,
+    "end": 7.84
+  },
+  {
+    "word": "using",
+    "start": 7.84,
+    "end": 8.58
+  },
+  {
+    "word": "an",
+    "start": 8.58,
+    "end": 10.16
+  },
+  {
+    "word": "electromagnetic",
+    "start": 10.16,
+    "end": 10.54
+  },
+  {
+    "word": "gun,",
+    "start": 10.54,
+    "end": 11.88
+  },
+  {
+    "word": "like",
+    "start": 12.14,
+    "end": 12.26
+  },
+  {
+    "word": "a",
+    "start": 12.26,
+    "end": 12.42
+  },
+  {
+    "word": "rail",
+    "start": 12.42,
+    "end": 12.86
+  },
+  {
+    "word": "gun",
+    "start": 12.86,
+    "end": 13.14
+  },
+  {
+    "word": "type.",
+    "start": 13.14,
+    "end": 13.36
+  },
+  {
+    "word": "I",
+    "start": 13.72,
+    "end": 13.74
+  },
+  {
+    "word": "mean,",
+    "start": 13.74,
+    "end": 13.9
+  },
+  {
+    "word": "just",
+    "start": 14.64,
+    "end": 15.1
+  },
+  {
+    "word": "it's",
+    "start": 15.1,
+    "end": 15.36
+  },
+  {
+    "word": "basically",
+    "start": 15.36,
+    "end": 15.64
+  },
+  {
+    "word": "a",
+    "start": 15.64,
+    "end": 15.78
+  },
+  {
+    "word": "linear",
+    "start": 15.78,
+    "end": 15.94
+  },
+  {
+    "word": "electric",
+    "start": 15.94,
+    "end": 16.46
+  },
+  {
+    "word": "motor",
+    "start": 16.46,
+    "end": 16.8
+  },
+  {
+    "word": "is",
+    "start": 16.8,
+    "end": 17.1
+  },
+  {
+    "word": "the",
+    "start": 17.1,
+    "end": 17.2
+  },
+  {
+    "word": "way",
+    "start": 17.2,
+    "end": 17.28
+  },
+  {
+    "word": "to",
+    "start": 17.28,
+    "end": 17.38
+  },
+  {
+    "word": "think",
+    "start": 17.38,
+    "end": 17.48
+  },
+  {
+    "word": "about",
+    "start": 17.48,
+    "end": 17.64
+  },
+  {
+    "word": "it.",
+    "start": 17.64,
+    "end": 17.98
+  },
+  {
+    "word": "That",
+    "start": 25.84,
+    "end": 26.2
+  },
+  {
+    "word": "doesn't",
+    "start": 26.2,
+    "end": 26.56
+  },
+  {
+    "word": "get",
+    "start": 26.56,
+    "end": 26.72
+  },
+  {
+    "word": "you",
+    "start": 26.72,
+    "end": 26.86
+  },
+  {
+    "word": "excited",
+    "start": 26.86,
+    "end": 27.2
+  },
+  {
+    "word": "for",
+    "start": 27.2,
+    "end": 27.44
+  },
+  {
+    "word": "the",
+    "start": 27.44,
+    "end": 27.52
+  },
+  {
+    "word": "future.",
+    "start": 27.52,
+    "end": 27.8
+  },
+  {
+    "word": "I",
+    "start": 28.0,
+    "end": 28.04
+  },
+  {
+    "word": "don't",
+    "start": 28.04,
+    "end": 28.22
+  },
+  {
+    "word": "really",
+    "start": 28.22,
+    "end": 28.62
+  },
+  {
+    "word": "know",
+    "start": 28.62,
+    "end": 28.94
+  },
+  {
+    "word": "what",
+    "start": 28.94,
+    "end": 29.18
+  },
+  {
+    "word": "will.",
+    "start": 29.18,
+    "end": 29.62
+  },
+  {
+    "word": "I'm",
+    "start": 30.58,
+    "end": 30.94
+  },
+  {
+    "word": "fired",
+    "start": 30.94,
+    "end": 31.12
+  },
+  {
+    "word": "up",
+    "start": 31.12,
+    "end": 31.26
+  },
+  {
+    "word": "to",
+    "start": 31.26,
+    "end": 31.42
+  },
+  {
+    "word": "see",
+    "start": 31.42,
+    "end": 32.0
+  },
+  {
+    "word": "a",
+    "start": 32.0,
+    "end": 32.14
+  },
+  {
+    "word": "mass",
+    "start": 32.14,
+    "end": 32.26
+  },
+  {
+    "word": "driver",
+    "start": 32.26,
+    "end": 32.5
+  },
+  {
+    "word": "on",
+    "start": 32.5,
+    "end": 32.68
+  },
+  {
+    "word": "the",
+    "start": 32.68,
+    "end": 32.74
+  },
+  {
+    "word": "moon.",
+    "start": 32.74,
+    "end": 32.88
+  },
+  {
+    "word": "That",
+    "start": 32.96,
+    "end": 33.04
+  },
+  {
+    "word": "would",
+    "start": 33.04,
+    "end": 33.12
+  },
+  {
+    "word": "be",
+    "start": 33.12,
+    "end": 33.18
+  },
+  {
+    "word": "very",
+    "start": 33.18,
+    "end": 33.36
+  },
+  {
+    "word": "cool.",
+    "start": 33.36,
+    "end": 33.6
+  },
+  {
+    "word": "Yeah,",
+    "start": 33.88,
+    "end": 34.0
+  },
+  {
+    "word": "sci",
+    "start": 34.3,
+    "end": 34.52
+  },
+  {
+    "word": "-fi",
+    "start": 34.52,
+    "end": 34.66
+  },
+  {
+    "word": "future.",
+    "start": 34.66,
+    "end": 34.98
+  },
+  {
+    "word": "Yeah,",
+    "start": 35.46,
+    "end": 35.58
+  },
+  {
+    "word": "yeah.",
+    "start": 35.62,
+    "end": 36.22
+  },
+  {
+    "word": "It",
+    "start": 37.36,
+    "end": 37.72
+  },
+  {
+    "word": "would",
+    "start": 37.72,
+    "end": 37.82
+  },
+  {
+    "word": "also",
+    "start": 37.82,
+    "end": 37.96
+  },
+  {
+    "word": "mean",
+    "start": 37.96,
+    "end": 38.14
+  },
+  {
+    "word": "that",
+    "start": 38.14,
+    "end": 38.28
+  },
+  {
+    "word": "if",
+    "start": 38.28,
+    "end": 38.66
+  },
+  {
+    "word": "we're",
+    "start": 38.66,
+    "end": 39.16
+  },
+  {
+    "word": "bringing",
+    "start": 39.16,
+    "end": 39.36
+  },
+  {
+    "word": "that",
+    "start": 39.36,
+    "end": 39.58
+  },
+  {
+    "word": "amount",
+    "start": 39.58,
+    "end": 39.72
+  },
+  {
+    "word": "of",
+    "start": 39.72,
+    "end": 39.86
+  },
+  {
+    "word": "mass",
+    "start": 39.86,
+    "end": 40.0
+  },
+  {
+    "word": "to",
+    "start": 40.0,
+    "end": 40.18
+  },
+  {
+    "word": "the",
+    "start": 40.18,
+    "end": 40.24
+  },
+  {
+    "word": "moon,",
+    "start": 40.24,
+    "end": 40.42
+  },
+  {
+    "word": "it",
+    "start": 40.64,
+    "end": 40.68
+  },
+  {
+    "word": "would",
+    "start": 40.68,
+    "end": 40.78
+  },
+  {
+    "word": "mean",
+    "start": 40.78,
+    "end": 40.94
+  },
+  {
+    "word": "that",
+    "start": 40.94,
+    "end": 41.2
+  },
+  {
+    "word": "anyone",
+    "start": 41.2,
+    "end": 41.8
+  },
+  {
+    "word": "who",
+    "start": 41.8,
+    "end": 42.04
+  },
+  {
+    "word": "wants",
+    "start": 42.04,
+    "end": 42.24
+  },
+  {
+    "word": "to",
+    "start": 42.24,
+    "end": 42.38
+  },
+  {
+    "word": "go",
+    "start": 42.38,
+    "end": 42.46
+  },
+  {
+    "word": "to",
+    "start": 42.46,
+    "end": 42.52
+  },
+  {
+    "word": "the",
+    "start": 42.52,
+    "end": 42.6
+  },
+  {
+    "word": "moon",
+    "start": 42.6,
+    "end": 42.82
+  },
+  {
+    "word": "will",
+    "start": 42.82,
+    "end": 43.9
+  },
+  {
+    "word": "be",
+    "start": 43.9,
+    "end": 44.04
+  },
+  {
+    "word": "able",
+    "start": 44.04,
+    "end": 44.14
+  },
+  {
+    "word": "to",
+    "start": 44.14,
+    "end": 44.22
+  },
+  {
+    "word": "go",
+    "start": 44.22,
+    "end": 44.32
+  },
+  {
+    "word": "to",
+    "start": 44.32,
+    "end": 44.38
+  },
+  {
+    "word": "the",
+    "start": 44.38,
+    "end": 44.44
+  },
+  {
+    "word": "moon.",
+    "start": 44.44,
+    "end": 44.56
+  },
+  {
+    "word": "And",
+    "start": 45.5,
+    "end": 45.82
+  },
+  {
+    "word": "I",
+    "start": 45.82,
+    "end": 46.1
+  },
+  {
+    "word": "think",
+    "start": 46.1,
+    "end": 46.22
+  },
+  {
+    "word": "that",
+    "start": 46.22,
+    "end": 46.38
+  },
+  {
+    "word": "would",
+    "start": 46.38,
+    "end": 46.46
+  },
+  {
+    "word": "be",
+    "start": 46.46,
+    "end": 46.54
+  },
+  {
+    "word": "pretty",
+    "start": 46.54,
+    "end": 46.72
+  },
+  {
+    "word": "cool.",
+    "start": 46.72,
+    "end": 46.94
+  },
+  {
+    "word": "Yeah.",
+    "start": 47.32,
+    "end": 47.46
+  },
+  {
+    "word": "I'm",
+    "start": 47.88,
+    "end": 48.2
+  },
+  {
+    "word": "going",
+    "start": 48.2,
+    "end": 49.08
+  },
+  {
+    "word": "to",
+    "start": 49.08,
+    "end": 49.2
+  },
+  {
+    "word": "be",
+    "start": 49.2,
+    "end": 49.32
+  },
+  {
+    "word": "jumping",
+    "start": 49.32,
+    "end": 49.82
+  },
+  {
+    "word": "first",
+    "start": 49.82,
+    "end": 50.18
+  },
+  {
+    "word": "in",
+    "start": 50.18,
+    "end": 50.38
+  },
+  {
+    "word": "line",
+    "start": 50.38,
+    "end": 50.6
+  },
+  {
+    "word": "to",
+    "start": 50.6,
+    "end": 51.02
+  },
+  {
+    "word": "get",
+    "start": 51.02,
+    "end": 51.2
+  },
+  {
+    "word": "up",
+    "start": 51.2,
+    "end": 51.36
+  },
+  {
+    "word": "there.",
+    "start": 51.36,
+    "end": 51.52
+  },
+  {
+    "word": "Yeah,",
+    "start": 51.54,
+    "end": 51.7
+  },
+  {
+    "word": "I",
+    "start": 51.84,
+    "end": 51.84
+  },
+  {
+    "word": "mean,",
+    "start": 51.84,
+    "end": 52.0
+  },
+  {
+    "word": "if",
+    "start": 52.66,
+    "end": 52.76
+  },
+  {
+    "word": "everyone",
+    "start": 52.76,
+    "end": 52.96
+  },
+  {
+    "word": "wants",
+    "start": 52.96,
+    "end": 53.1
+  },
+  {
+    "word": "to",
+    "start": 53.1,
+    "end": 53.16
+  },
+  {
+    "word": "go",
+    "start": 53.16,
+    "end": 53.22
+  },
+  {
+    "word": "to",
+    "start": 53.22,
+    "end": 53.28
+  },
+  {
+    "word": "the",
+    "start": 53.28,
+    "end": 53.32
+  },
+  {
+    "word": "moon",
+    "start": 53.32,
+    "end": 53.42
+  },
+  {
+    "word": "at",
+    "start": 53.42,
+    "end": 53.5
+  },
+  {
+    "word": "least",
+    "start": 53.5,
+    "end": 53.58
+  },
+  {
+    "word": "once,",
+    "start": 53.58,
+    "end": 53.88
+  },
+  {
+    "word": "I",
+    "start": 54.0,
+    "end": 54.06
+  },
+  {
+    "word": "think.",
+    "start": 54.06,
+    "end": 54.16
+  }
+]

@@ -1,0 +1,532 @@
+[
+  {
+    "word": "whatever",
+    "start": 0.0,
+    "end": 0.28
+  },
+  {
+    "word": "it",
+    "start": 0.28,
+    "end": 0.5
+  },
+  {
+    "word": "felt",
+    "start": 0.5,
+    "end": 0.64
+  },
+  {
+    "word": "like.",
+    "start": 0.64,
+    "end": 1.06
+  },
+  {
+    "word": "Yeah",
+    "start": 1.38,
+    "end": 1.4
+  },
+  {
+    "word": "so",
+    "start": 1.4,
+    "end": 1.62
+  },
+  {
+    "word": "for",
+    "start": 1.62,
+    "end": 1.86
+  },
+  {
+    "word": "the",
+    "start": 1.86,
+    "end": 2.08
+  },
+  {
+    "word": "next",
+    "start": 2.08,
+    "end": 2.26
+  },
+  {
+    "word": "10",
+    "start": 2.26,
+    "end": 2.48
+  },
+  {
+    "word": "months",
+    "start": 2.48,
+    "end": 2.72
+  },
+  {
+    "word": "we",
+    "start": 2.72,
+    "end": 2.92
+  },
+  {
+    "word": "spent",
+    "start": 2.92,
+    "end": 3.22
+  },
+  {
+    "word": "zero",
+    "start": 3.22,
+    "end": 4.08
+  },
+  {
+    "word": "rupees",
+    "start": 4.08,
+    "end": 4.54
+  },
+  {
+    "word": "on",
+    "start": 4.54,
+    "end": 4.82
+  },
+  {
+    "word": "marketing",
+    "start": 4.82,
+    "end": 5.18
+  },
+  {
+    "word": "ever",
+    "start": 5.18,
+    "end": 5.48
+  },
+  {
+    "word": "because",
+    "start": 5.48,
+    "end": 5.7
+  },
+  {
+    "word": "we",
+    "start": 5.7,
+    "end": 5.82
+  },
+  {
+    "word": "did",
+    "start": 5.82,
+    "end": 5.92
+  },
+  {
+    "word": "not",
+    "start": 5.92,
+    "end": 6.1
+  },
+  {
+    "word": "have",
+    "start": 6.1,
+    "end": 6.34
+  },
+  {
+    "word": "money.",
+    "start": 6.34,
+    "end": 6.54
+  },
+  {
+    "word": "As",
+    "start": 6.68,
+    "end": 6.68
+  },
+  {
+    "word": "I",
+    "start": 6.68,
+    "end": 6.78
+  },
+  {
+    "word": "said",
+    "start": 6.78,
+    "end": 6.96
+  },
+  {
+    "word": "like",
+    "start": 6.96,
+    "end": 7.08
+  },
+  {
+    "word": "money",
+    "start": 7.08,
+    "end": 7.24
+  },
+  {
+    "word": "was",
+    "start": 7.24,
+    "end": 7.36
+  },
+  {
+    "word": "the",
+    "start": 7.36,
+    "end": 7.46
+  },
+  {
+    "word": "biggest",
+    "start": 7.46,
+    "end": 7.64
+  },
+  {
+    "word": "constraint",
+    "start": 7.64,
+    "end": 7.96
+  },
+  {
+    "word": "we",
+    "start": 7.96,
+    "end": 8.14
+  },
+  {
+    "word": "had",
+    "start": 8.14,
+    "end": 8.44
+  },
+  {
+    "word": "so",
+    "start": 8.44,
+    "end": 8.92
+  },
+  {
+    "word": "we",
+    "start": 8.92,
+    "end": 9.04
+  },
+  {
+    "word": "never",
+    "start": 9.04,
+    "end": 9.22
+  },
+  {
+    "word": "had",
+    "start": 9.22,
+    "end": 9.46
+  },
+  {
+    "word": "money",
+    "start": 9.46,
+    "end": 9.72
+  },
+  {
+    "word": "until",
+    "start": 9.72,
+    "end": 10.04
+  },
+  {
+    "word": "we",
+    "start": 10.04,
+    "end": 10.2
+  },
+  {
+    "word": "get",
+    "start": 10.2,
+    "end": 10.38
+  },
+  {
+    "word": "to",
+    "start": 10.38,
+    "end": 10.54
+  },
+  {
+    "word": "series",
+    "start": 10.54,
+    "end": 10.74
+  },
+  {
+    "word": "A.",
+    "start": 10.74,
+    "end": 11.22
+  },
+  {
+    "word": "We",
+    "start": 11.34,
+    "end": 11.78
+  },
+  {
+    "word": "doubled",
+    "start": 11.78,
+    "end": 12.04
+  },
+  {
+    "word": "every",
+    "start": 12.04,
+    "end": 12.34
+  },
+  {
+    "word": "single",
+    "start": 12.34,
+    "end": 12.62
+  },
+  {
+    "word": "month",
+    "start": 12.62,
+    "end": 13.02
+  },
+  {
+    "word": "to",
+    "start": 13.02,
+    "end": 13.96
+  },
+  {
+    "word": "organic",
+    "start": 13.96,
+    "end": 14.38
+  },
+  {
+    "word": "discovery",
+    "start": 14.38,
+    "end": 14.96
+  },
+  {
+    "word": "and",
+    "start": 15.44,
+    "end": 15.88
+  },
+  {
+    "word": "like",
+    "start": 15.88,
+    "end": 16.24
+  },
+  {
+    "word": "very",
+    "start": 16.24,
+    "end": 16.58
+  },
+  {
+    "word": "high",
+    "start": 16.58,
+    "end": 16.82
+  },
+  {
+    "word": "retention.",
+    "start": 16.82,
+    "end": 17.14
+  },
+  {
+    "word": "Wow.",
+    "start": 17.82,
+    "end": 17.84
+  },
+  {
+    "word": "And",
+    "start": 18.18,
+    "end": 18.22
+  },
+  {
+    "word": "it's",
+    "start": 18.22,
+    "end": 18.36
+  },
+  {
+    "word": "like",
+    "start": 18.36,
+    "end": 18.46
+  },
+  {
+    "word": "people",
+    "start": 18.46,
+    "end": 18.7
+  },
+  {
+    "word": "coming",
+    "start": 18.7,
+    "end": 18.98
+  },
+  {
+    "word": "to",
+    "start": 18.98,
+    "end": 19.2
+  },
+  {
+    "word": "your",
+    "start": 19.2,
+    "end": 19.34
+  },
+  {
+    "word": "app",
+    "start": 19.34,
+    "end": 19.56
+  },
+  {
+    "word": "and",
+    "start": 19.56,
+    "end": 20.0
+  },
+  {
+    "word": "they",
+    "start": 20.0,
+    "end": 20.12
+  },
+  {
+    "word": "keep",
+    "start": 20.12,
+    "end": 20.32
+  },
+  {
+    "word": "complaining",
+    "start": 20.32,
+    "end": 20.74
+  },
+  {
+    "word": "you",
+    "start": 20.74,
+    "end": 20.92
+  },
+  {
+    "word": "don't",
+    "start": 20.92,
+    "end": 21.06
+  },
+  {
+    "word": "have",
+    "start": 21.06,
+    "end": 21.24
+  },
+  {
+    "word": "this",
+    "start": 21.24,
+    "end": 21.42
+  },
+  {
+    "word": "feature",
+    "start": 21.42,
+    "end": 21.66
+  },
+  {
+    "word": "you",
+    "start": 21.66,
+    "end": 21.8
+  },
+  {
+    "word": "don't",
+    "start": 21.8,
+    "end": 21.9
+  },
+  {
+    "word": "have",
+    "start": 21.9,
+    "end": 22.08
+  },
+  {
+    "word": "that",
+    "start": 22.08,
+    "end": 22.24
+  },
+  {
+    "word": "feature",
+    "start": 22.24,
+    "end": 22.6
+  },
+  {
+    "word": "and",
+    "start": 22.6,
+    "end": 22.92
+  },
+  {
+    "word": "they",
+    "start": 22.92,
+    "end": 23.06
+  },
+  {
+    "word": "still",
+    "start": 23.06,
+    "end": 23.26
+  },
+  {
+    "word": "use",
+    "start": 23.26,
+    "end": 23.48
+  },
+  {
+    "word": "your",
+    "start": 23.48,
+    "end": 23.66
+  },
+  {
+    "word": "app",
+    "start": 23.66,
+    "end": 23.88
+  },
+  {
+    "word": "like",
+    "start": 23.88,
+    "end": 24.12
+  },
+  {
+    "word": "15",
+    "start": 24.12,
+    "end": 24.56
+  },
+  {
+    "word": "or",
+    "start": 24.56,
+    "end": 24.74
+  },
+  {
+    "word": "20",
+    "start": 24.74,
+    "end": 24.94
+  },
+  {
+    "word": "times",
+    "start": 24.94,
+    "end": 25.16
+  },
+  {
+    "word": "a",
+    "start": 25.16,
+    "end": 25.3
+  },
+  {
+    "word": "day.",
+    "start": 25.3,
+    "end": 25.58
+  },
+  {
+    "word": "Wow.",
+    "start": 25.86,
+    "end": 25.98
+  },
+  {
+    "word": "Because",
+    "start": 26.52,
+    "end": 26.68
+  },
+  {
+    "word": "you're",
+    "start": 26.68,
+    "end": 26.88
+  },
+  {
+    "word": "solving",
+    "start": 26.88,
+    "end": 27.14
+  },
+  {
+    "word": "such",
+    "start": 27.14,
+    "end": 27.36
+  },
+  {
+    "word": "a",
+    "start": 27.36,
+    "end": 27.5
+  },
+  {
+    "word": "cool",
+    "start": 27.5,
+    "end": 27.7
+  },
+  {
+    "word": "pain",
+    "start": 27.7,
+    "end": 27.94
+  },
+  {
+    "word": "point",
+    "start": 27.94,
+    "end": 28.1
+  },
+  {
+    "word": "for",
+    "start": 28.1,
+    "end": 28.3
+  },
+  {
+    "word": "them.",
+    "start": 28.3,
+    "end": 28.48
+  }
+]

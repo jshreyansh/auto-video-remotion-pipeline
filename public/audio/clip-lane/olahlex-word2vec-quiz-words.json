@@ -1,0 +1,652 @@
+[
+  {
+    "word": "So",
+    "start": 0.0,
+    "end": 0.28
+  },
+  {
+    "word": "for",
+    "start": 0.28,
+    "end": 0.46
+  },
+  {
+    "word": "instance,",
+    "start": 0.46,
+    "end": 0.66
+  },
+  {
+    "word": "there",
+    "start": 0.82,
+    "end": 1.12
+  },
+  {
+    "word": "will",
+    "start": 1.12,
+    "end": 1.84
+  },
+  {
+    "word": "be",
+    "start": 1.84,
+    "end": 1.94
+  },
+  {
+    "word": "some",
+    "start": 1.94,
+    "end": 2.08
+  },
+  {
+    "word": "direction",
+    "start": 2.08,
+    "end": 2.4
+  },
+  {
+    "word": "that",
+    "start": 2.4,
+    "end": 2.76
+  },
+  {
+    "word": "seems",
+    "start": 2.76,
+    "end": 2.96
+  },
+  {
+    "word": "to",
+    "start": 2.96,
+    "end": 3.12
+  },
+  {
+    "word": "correspond",
+    "start": 3.12,
+    "end": 3.58
+  },
+  {
+    "word": "to",
+    "start": 3.58,
+    "end": 3.92
+  },
+  {
+    "word": "gender,",
+    "start": 3.92,
+    "end": 4.14
+  },
+  {
+    "word": "and",
+    "start": 4.58,
+    "end": 4.76
+  },
+  {
+    "word": "male",
+    "start": 4.76,
+    "end": 5.04
+  },
+  {
+    "word": "words",
+    "start": 5.04,
+    "end": 5.38
+  },
+  {
+    "word": "will",
+    "start": 5.38,
+    "end": 5.54
+  },
+  {
+    "word": "be",
+    "start": 5.54,
+    "end": 5.76
+  },
+  {
+    "word": "far",
+    "start": 5.76,
+    "end": 6.2
+  },
+  {
+    "word": "in",
+    "start": 6.2,
+    "end": 6.32
+  },
+  {
+    "word": "one",
+    "start": 6.32,
+    "end": 6.5
+  },
+  {
+    "word": "direction,",
+    "start": 6.5,
+    "end": 6.8
+  },
+  {
+    "word": "and",
+    "start": 6.96,
+    "end": 7.0
+  },
+  {
+    "word": "female",
+    "start": 7.0,
+    "end": 7.18
+  },
+  {
+    "word": "words",
+    "start": 7.18,
+    "end": 7.5
+  },
+  {
+    "word": "will",
+    "start": 7.5,
+    "end": 7.62
+  },
+  {
+    "word": "be",
+    "start": 7.62,
+    "end": 7.84
+  },
+  {
+    "word": "in",
+    "start": 7.84,
+    "end": 8.18
+  },
+  {
+    "word": "another",
+    "start": 8.18,
+    "end": 8.38
+  },
+  {
+    "word": "direction.",
+    "start": 8.38,
+    "end": 8.74
+  },
+  {
+    "word": "And",
+    "start": 9.02,
+    "end": 9.02
+  },
+  {
+    "word": "the",
+    "start": 9.02,
+    "end": 9.22
+  },
+  {
+    "word": "Mikolov",
+    "start": 9.22,
+    "end": 9.42
+  },
+  {
+    "word": "paper",
+    "start": 9.42,
+    "end": 9.7
+  },
+  {
+    "word": "sort",
+    "start": 9.7,
+    "end": 9.92
+  },
+  {
+    "word": "of",
+    "start": 9.92,
+    "end": 10.3
+  },
+  {
+    "word": "took",
+    "start": 10.3,
+    "end": 10.54
+  },
+  {
+    "word": "that",
+    "start": 10.54,
+    "end": 10.72
+  },
+  {
+    "word": "idea",
+    "start": 10.72,
+    "end": 10.96
+  },
+  {
+    "word": "seriously.",
+    "start": 10.96,
+    "end": 11.3
+  },
+  {
+    "word": "And",
+    "start": 11.68,
+    "end": 11.7
+  },
+  {
+    "word": "one",
+    "start": 11.7,
+    "end": 12.04
+  },
+  {
+    "word": "consequence",
+    "start": 12.04,
+    "end": 12.38
+  },
+  {
+    "word": "of",
+    "start": 12.38,
+    "end": 12.66
+  },
+  {
+    "word": "it",
+    "start": 12.66,
+    "end": 12.74
+  },
+  {
+    "word": "is",
+    "start": 12.74,
+    "end": 12.84
+  },
+  {
+    "word": "that",
+    "start": 12.84,
+    "end": 12.96
+  },
+  {
+    "word": "you",
+    "start": 12.96,
+    "end": 13.02
+  },
+  {
+    "word": "can",
+    "start": 13.02,
+    "end": 13.16
+  },
+  {
+    "word": "do",
+    "start": 13.16,
+    "end": 13.88
+  },
+  {
+    "word": "this",
+    "start": 13.88,
+    "end": 14.02
+  },
+  {
+    "word": "game",
+    "start": 14.02,
+    "end": 14.18
+  },
+  {
+    "word": "of",
+    "start": 14.18,
+    "end": 14.3
+  },
+  {
+    "word": "playing",
+    "start": 14.3,
+    "end": 14.54
+  },
+  {
+    "word": "sort",
+    "start": 14.54,
+    "end": 14.72
+  },
+  {
+    "word": "of",
+    "start": 14.72,
+    "end": 14.8
+  },
+  {
+    "word": "arithmetic",
+    "start": 14.8,
+    "end": 15.12
+  },
+  {
+    "word": "with",
+    "start": 15.12,
+    "end": 15.52
+  },
+  {
+    "word": "words.",
+    "start": 15.52,
+    "end": 15.76
+  },
+  {
+    "word": "So",
+    "start": 16.04,
+    "end": 16.14
+  },
+  {
+    "word": "you",
+    "start": 16.14,
+    "end": 16.18
+  },
+  {
+    "word": "can",
+    "start": 16.18,
+    "end": 16.36
+  },
+  {
+    "word": "do",
+    "start": 16.36,
+    "end": 16.82
+  },
+  {
+    "word": "king,",
+    "start": 16.82,
+    "end": 17.08
+  },
+  {
+    "word": "and",
+    "start": 17.24,
+    "end": 17.3
+  },
+  {
+    "word": "you",
+    "start": 17.3,
+    "end": 17.38
+  },
+  {
+    "word": "can",
+    "start": 17.38,
+    "end": 17.54
+  },
+  {
+    "word": "subtract",
+    "start": 17.54,
+    "end": 18.38
+  },
+  {
+    "word": "off",
+    "start": 18.38,
+    "end": 18.7
+  },
+  {
+    "word": "the",
+    "start": 18.7,
+    "end": 18.84
+  },
+  {
+    "word": "word",
+    "start": 18.84,
+    "end": 19.0
+  },
+  {
+    "word": "man",
+    "start": 19.0,
+    "end": 19.28
+  },
+  {
+    "word": "and",
+    "start": 19.28,
+    "end": 19.48
+  },
+  {
+    "word": "add",
+    "start": 19.48,
+    "end": 19.72
+  },
+  {
+    "word": "the",
+    "start": 19.72,
+    "end": 19.86
+  },
+  {
+    "word": "word",
+    "start": 19.86,
+    "end": 20.06
+  },
+  {
+    "word": "woman.",
+    "start": 20.06,
+    "end": 20.36
+  },
+  {
+    "word": "And",
+    "start": 20.62,
+    "end": 20.84
+  },
+  {
+    "word": "so",
+    "start": 20.84,
+    "end": 20.9
+  },
+  {
+    "word": "you're",
+    "start": 20.9,
+    "end": 21.0
+  },
+  {
+    "word": "sort",
+    "start": 21.0,
+    "end": 21.08
+  },
+  {
+    "word": "of",
+    "start": 21.08,
+    "end": 21.6
+  },
+  {
+    "word": "going",
+    "start": 21.6,
+    "end": 22.02
+  },
+  {
+    "word": "and",
+    "start": 22.02,
+    "end": 22.32
+  },
+  {
+    "word": "trying",
+    "start": 22.32,
+    "end": 22.76
+  },
+  {
+    "word": "to",
+    "start": 22.76,
+    "end": 22.92
+  },
+  {
+    "word": "switch",
+    "start": 22.92,
+    "end": 23.1
+  },
+  {
+    "word": "the",
+    "start": 23.1,
+    "end": 23.28
+  },
+  {
+    "word": "gender.",
+    "start": 23.28,
+    "end": 23.5
+  },
+  {
+    "word": "And",
+    "start": 23.68,
+    "end": 23.68
+  },
+  {
+    "word": "indeed,",
+    "start": 23.68,
+    "end": 24.14
+  },
+  {
+    "word": "if",
+    "start": 24.22,
+    "end": 24.3
+  },
+  {
+    "word": "you",
+    "start": 24.3,
+    "end": 24.36
+  },
+  {
+    "word": "do",
+    "start": 24.36,
+    "end": 24.46
+  },
+  {
+    "word": "that,",
+    "start": 24.46,
+    "end": 24.6
+  },
+  {
+    "word": "the",
+    "start": 24.68,
+    "end": 24.86
+  },
+  {
+    "word": "result",
+    "start": 24.86,
+    "end": 25.12
+  },
+  {
+    "word": "will",
+    "start": 25.12,
+    "end": 25.3
+  },
+  {
+    "word": "sort",
+    "start": 25.3,
+    "end": 25.42
+  },
+  {
+    "word": "of",
+    "start": 25.42,
+    "end": 25.52
+  },
+  {
+    "word": "be",
+    "start": 25.52,
+    "end": 25.6
+  },
+  {
+    "word": "close",
+    "start": 25.6,
+    "end": 25.84
+  },
+  {
+    "word": "to",
+    "start": 25.84,
+    "end": 26.06
+  },
+  {
+    "word": "the",
+    "start": 26.06,
+    "end": 26.16
+  },
+  {
+    "word": "word",
+    "start": 26.16,
+    "end": 26.3
+  },
+  {
+    "word": "queen.",
+    "start": 26.3,
+    "end": 26.6
+  },
+  {
+    "word": "And",
+    "start": 26.6,
+    "end": 27.34
+  },
+  {
+    "word": "you",
+    "start": 27.34,
+    "end": 27.72
+  },
+  {
+    "word": "can",
+    "start": 27.72,
+    "end": 27.88
+  },
+  {
+    "word": "do",
+    "start": 27.88,
+    "end": 28.48
+  },
+  {
+    "word": "other",
+    "start": 28.48,
+    "end": 28.66
+  },
+  {
+    "word": "things",
+    "start": 28.66,
+    "end": 28.88
+  },
+  {
+    "word": "like",
+    "start": 28.88,
+    "end": 29.06
+  },
+  {
+    "word": "you",
+    "start": 29.06,
+    "end": 29.16
+  },
+  {
+    "word": "can",
+    "start": 29.16,
+    "end": 29.28
+  },
+  {
+    "word": "do",
+    "start": 29.28,
+    "end": 29.54
+  },
+  {
+    "word": "sushi",
+    "start": 29.54,
+    "end": 31.28
+  },
+  {
+    "word": "minus",
+    "start": 31.28,
+    "end": 32.08
+  },
+  {
+    "word": "Japan",
+    "start": 32.08,
+    "end": 32.6
+  },
+  {
+    "word": "plus",
+    "start": 32.6,
+    "end": 33.02
+  },
+  {
+    "word": "Italy",
+    "start": 33.02,
+    "end": 33.32
+  },
+  {
+    "word": "and",
+    "start": 33.32,
+    "end": 33.66
+  },
+  {
+    "word": "get",
+    "start": 33.66,
+    "end": 33.8
+  },
+  {
+    "word": "pizza,",
+    "start": 33.8,
+    "end": 34.18
+  },
+  {
+    "word": "or",
+    "start": 34.36,
+    "end": 34.6
+  },
+  {
+    "word": "different",
+    "start": 34.6,
+    "end": 35.8
+  },
+  {
+    "word": "things",
+    "start": 35.8,
+    "end": 36.28
+  },
+  {
+    "word": "like",
+    "start": 36.28,
+    "end": 36.5
+  },
+  {
+    "word": "this.",
+    "start": 36.5,
+    "end": 36.66
+  }
+]

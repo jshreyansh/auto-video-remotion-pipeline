@@ -1,0 +1,37 @@
+[
+  {
+    "word": "You",
+    "start": 0.093,
+    "end": 0.186
+  },
+  {
+    "word": "know",
+    "start": 0.186,
+    "end": 0.325
+  },
+  {
+    "word": "Varun",
+    "start": 0.325,
+    "end": 0.627
+  },
+  {
+    "word": "Mayya",
+    "start": 0.627,
+    "end": 0.882
+  },
+  {
+    "word": "and",
+    "start": 0.882,
+    "end": 0.998
+  },
+  {
+    "word": "Vaibhav",
+    "start": 0.998,
+    "end": 1.324
+  },
+  {
+    "word": "Sisinty?",
+    "start": 1.324,
+    "end": 1.858
+  }
+]

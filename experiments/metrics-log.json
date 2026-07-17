@@ -1,0 +1,1895 @@
+{
+ "posts": {
+  "18105208454121231": {
+   "file": "AppleSuesBlueprint.mp4",
+   "yt_id": "RIhGnAwgbxU",
+   "format": "paper-v3",
+   "caption_head": "Apple just SUED OpenAI \u2014 and the details are wild \ud83d\udc40\u2696\ufe0f Secret code names, laptops",
+   "ig_timestamp": "2026-07-12T15:38:06+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 27.5,
+    "reach": 205,
+    "views": 239,
+    "likes": 2,
+    "comments": 0,
+    "shares": 2,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 4224,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 25.7,
+    "reach": 205,
+    "views": 238,
+    "likes": 2,
+    "comments": 0,
+    "shares": 2,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 4229,
+    "yt_views": 14,
+    "yt_likes": null
+   }
+  },
+  "18110191861954112": {
+   "file": "CopilotCoupleBlueprint.mp4",
+   "yt_id": "Ho3JRb-93sI",
+   "format": "paper-v3",
+   "caption_head": "Microsoft \ud83d\udc94 OpenAI: together, but seeing other models. $13B in and still not exc",
+   "ig_timestamp": "2026-07-12T15:44:05+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 27.4,
+    "reach": 188,
+    "views": 226,
+    "likes": 3,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 5001,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 25.6,
+    "reach": 188,
+    "views": 226,
+    "likes": 3,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 5001,
+    "yt_views": 149,
+    "yt_likes": null
+   }
+  },
+  "18096106493597230": {
+   "file": "MuskAnthropicBlueprint.mp4",
+   "yt_id": "yJ8COlcO_6I",
+   "format": "paper-v3",
+   "caption_head": "Elon Musk just said 4 words nobody expected: 'I was clearly wrong' \ud83d\udc51 Your bigges",
+   "ig_timestamp": "2026-07-12T15:50:07+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 27.3,
+    "reach": 176,
+    "views": 214,
+    "likes": 2,
+    "comments": 0,
+    "shares": 2,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 7341,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 25.5,
+    "reach": 176,
+    "views": 214,
+    "likes": 2,
+    "comments": 0,
+    "shares": 2,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 7341,
+    "yt_views": 3,
+    "yt_likes": 1
+   }
+  },
+  "18071651141379898": {
+   "file": "MuseBacklashBlueprint.mp4",
+   "yt_id": "R7i2oR9XzLY",
+   "format": "paper-v2",
+   "caption_head": "Meta shipped an AI feature that could make images of YOU without telling you \u2014 a",
+   "ig_timestamp": "2026-07-12T12:57:56+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 30.1,
+    "reach": 205,
+    "views": 229,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 2915,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 28.3,
+    "reach": 205,
+    "views": 229,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 2915,
+    "yt_views": 5,
+    "yt_likes": null
+   }
+  },
+  "18060242453733567": {
+   "file": "FamilyAiBlueprint.mp4",
+   "yt_id": "b9GxM4MTmTo",
+   "format": "paper-v1",
+   "caption_head": "OpenAI is quietly moving ChatGPT into your household \ud83c\udfe0 35+ users up 26%\u219231%, par",
+   "ig_timestamp": "2026-07-12T11:05:45+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 32.0,
+    "reach": 117,
+    "views": 141,
+    "likes": 2,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 2369,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 30.2,
+    "reach": 117,
+    "views": 141,
+    "likes": 2,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 2369,
+    "yt_views": 5,
+    "yt_likes": null
+   }
+  },
+  "18096117875161521": {
+   "file": "ClipAllinEquityForKids.mp4",
+   "yt_id": "L0ezb2BSuaU",
+   "format": "clip-lane",
+   "caption_head": "'Convince OpenAI and Anthropic to give the equity to every kid' \ud83e\udd2f Chamath's wild",
+   "ig_timestamp": "2026-07-12T05:48:51+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 37.3,
+    "reach": 126,
+    "views": 144,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 9573,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 35.5,
+    "reach": 126,
+    "views": 144,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 9573,
+    "yt_views": 6,
+    "yt_likes": null
+   }
+  },
+  "17934596199321506": {
+   "caption_head": "Investment accounts for all 50M+ American kids \u2014 every child a capitalist \ud83d\udcb0 Sour",
+   "ig_timestamp": "2026-07-12T05:43:21+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 37.4,
+    "reach": 117,
+    "views": 125,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5821
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 35.6,
+    "reach": 117,
+    "views": 125,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5821
+   }
+  },
+  "18125635063679960": {
+   "caption_head": "China might cut the world off from its own AI models \ud83c\udde8\ud83c\uddf3 Leaks = national securit",
+   "ig_timestamp": "2026-07-12T05:38:02+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 37.5,
+    "reach": 114,
+    "views": 122,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5229
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 35.7,
+    "reach": 114,
+    "views": 122,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5229
+   }
+  },
+  "18141682450558139": {
+   "caption_head": "Zuck's new AI play: same quality, 1/100th the price \ud83e\udd4a The AI price war has start",
+   "ig_timestamp": "2026-07-12T05:32:17+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 37.6,
+    "reach": 117,
+    "views": 135,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6071
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 35.8,
+    "reach": 117,
+    "views": 135,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6071
+   }
+  },
+  "17896770090507521": {
+   "caption_head": "$3 TRILLION valuation. $100B revenue. 65% IPO odds this year \ud83d\udcc8 Source: All-In Po",
+   "ig_timestamp": "2026-07-12T05:26:21+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 37.7,
+    "reach": 120,
+    "views": 132,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5352
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 35.9,
+    "reach": 120,
+    "views": 132,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 5352
+   }
+  },
+  "18096799442624732": {
+   "caption_head": "Elon's 2008 case for Mars: as important as life leaving the ocean \ud83c\udf0a\ud83e\ude90 'Less than ",
+   "ig_timestamp": "2026-07-12T05:20:21+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 37.8,
+    "reach": 124,
+    "views": 128,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7879
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 36.0,
+    "reach": 124,
+    "views": 128,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7879
+   }
+  },
+  "18157989889467477": {
+   "caption_head": "2008: SpaceX couldn't even recover a booster \u2014 it burned up \ud83d\udd25 Today they land th",
+   "ig_timestamp": "2026-07-12T05:18:26+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 37.8,
+    "reach": 162,
+    "views": 177,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 4097
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 36.0,
+    "reach": 162,
+    "views": 177,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 4097
+   }
+  },
+  "18381769300201470": {
+   "caption_head": "2008 Elon explaining why orbit is 70X harder than space \ud83d\ude80 Only ~6 countries had ",
+   "ig_timestamp": "2026-07-11T18:31:10+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 48.6,
+    "reach": 282,
+    "views": 305,
+    "likes": 7,
+    "comments": 0,
+    "shares": 3,
+    "saved": 2,
+    "total_interactions": 12,
+    "ig_reels_avg_watch_time": 7320
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 23.7,
+    "reach": 197,
+    "views": 218,
+    "likes": 5,
+    "comments": 0,
+    "shares": 2,
+    "saved": 1,
+    "total_interactions": 8,
+    "ig_reels_avg_watch_time": 7119
+   }
+  },
+  "18005951180937814": {
+   "caption_head": "Most Fortune 500 jobs are already fake, says Garry Tan \ud83d\udcbc\u2620\ufe0f #fortune500 #corporat",
+   "ig_timestamp": "2026-07-11T09:16:04+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 57.8,
+    "reach": 352,
+    "views": 409,
+    "likes": 5,
+    "comments": 0,
+    "shares": 4,
+    "saved": 0,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 13746
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 32.9,
+    "reach": 350,
+    "views": 406,
+    "likes": 5,
+    "comments": 0,
+    "shares": 4,
+    "saved": 0,
+    "total_interactions": 9,
+    "ig_reels_avg_watch_time": 13677
+   }
+  },
+  "18067588961441159": {
+   "caption_head": "Naval Ravikant's take on where COVID really came from \ud83d\udc40 #naval #covid #podcast",
+   "ig_timestamp": "2026-07-11T09:14:47+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 57.9,
+    "reach": 150,
+    "views": 164,
+    "likes": 3,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 13423
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 32.9,
+    "reach": 148,
+    "views": 162,
+    "likes": 3,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 13357
+   }
+  },
+  "18146923591464445": {
+   "caption_head": "Only 2 jobs left in the AI economy, according to this panel \ud83d\udc80 #naval #ai #future",
+   "ig_timestamp": "2026-07-11T09:13:04+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 57.9,
+    "reach": 124,
+    "views": 156,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 16066
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 33.0,
+    "reach": 124,
+    "views": 156,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 16066
+   }
+  },
+  "18200859322364945": {
+   "caption_head": "$100/month \u2192 $2.84. That's how fast AI agent costs are collapsing \ud83d\udcc9 #ai #startup",
+   "ig_timestamp": "2026-07-11T09:11:06+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 57.9,
+    "reach": 116,
+    "views": 127,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6249
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 33.0,
+    "reach": 114,
+    "views": 125,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6211
+   }
+  },
+  "18124264855663308": {
+   "caption_head": "3 hours of sleep. 4 months straight. This is how Garry Tan taught himself to cod",
+   "ig_timestamp": "2026-07-11T09:08:56+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 58.0,
+    "reach": 125,
+    "views": 139,
+    "likes": 2,
+    "comments": 0,
+    "shares": 2,
+    "saved": 1,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 7279
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 33.0,
+    "reach": 125,
+    "views": 139,
+    "likes": 2,
+    "comments": 0,
+    "shares": 2,
+    "saved": 1,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 7279
+   }
+  },
+  "17979164631028364": {
+   "caption_head": "",
+   "ig_timestamp": "2026-07-10T23:07:23+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.0,
+    "reach": 9,
+    "views": 8,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6615
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.1,
+    "reach": 9,
+    "views": 8,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6615
+   }
+  },
+  "18118574932878135": {
+   "caption_head": "",
+   "ig_timestamp": "2026-07-10T23:06:18+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.0,
+    "reach": 176,
+    "views": 190,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 13600
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.1,
+    "reach": 176,
+    "views": 190,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 13600
+   }
+  },
+  "18107812046060434": {
+   "caption_head": "",
+   "ig_timestamp": "2026-07-10T23:04:53+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.0,
+    "reach": 215,
+    "views": 226,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8411
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.1,
+    "reach": 215,
+    "views": 226,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8411
+   }
+  },
+  "18327099133259846": {
+   "caption_head": "It took Razorpay a full year after YC to get one transaction \u23f3",
+   "ig_timestamp": "2026-07-10T23:03:29+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.0,
+    "reach": 172,
+    "views": 192,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 8620
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.1,
+    "reach": 172,
+    "views": 192,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 8620
+   }
+  },
+  "18066780347467544": {
+   "caption_head": "In India it was easier to accept cash than digital payments \ud83d\udcb3",
+   "ig_timestamp": "2026-07-10T23:02:23+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.1,
+    "reach": 173,
+    "views": 191,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6043
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.1,
+    "reach": 172,
+    "views": 190,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6049
+   }
+  },
+  "18422261194181129": {
+   "caption_head": "Razorpay's CEO: nothing replaces a human on the phone \ud83d\udcde",
+   "ig_timestamp": "2026-07-10T23:01:26+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.1,
+    "reach": 177,
+    "views": 187,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5433
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.2,
+    "reach": 176,
+    "views": 186,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5390
+   }
+  },
+  "18147753718470345": {
+   "caption_head": "Zepto's hidden $100M+ ad business nobody talks about \ud83d\udcb0",
+   "ig_timestamp": "2026-07-10T22:58:41+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.1,
+    "reach": 175,
+    "views": 191,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 7793
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.2,
+    "reach": 175,
+    "views": 191,
+    "likes": 4,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 7793
+   }
+  },
+  "18604690954054427": {
+   "caption_head": "At 23 years old, he's India's largest seller of fruits and vegetables \ud83e\udd66",
+   "ig_timestamp": "2026-07-10T22:57:33+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.1,
+    "reach": 171,
+    "views": 184,
+    "likes": 3,
+    "comments": 1,
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 10384
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.2,
+    "reach": 170,
+    "views": 183,
+    "likes": 3,
+    "comments": 1,
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 10262
+   }
+  },
+  "18130722160714819": {
+   "caption_head": "One neighborhood had 10x the orders \u2014 same city, one change \ud83d\udcc8",
+   "ig_timestamp": "2026-07-10T22:56:25+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.2,
+    "reach": 179,
+    "views": 188,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7377
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.2,
+    "reach": 178,
+    "views": 187,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7274
+   }
+  },
+  "17888247876604327": {
+   "caption_head": "Zepto's first dark store was their co-founder's apartment \ud83c\udfe0",
+   "ig_timestamp": "2026-07-10T22:55:10+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.2,
+    "reach": 177,
+    "views": 188,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8410
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.3,
+    "reach": 177,
+    "views": 188,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8410
+   }
+  },
+  "17967750537108766": {
+   "caption_head": "He got into Stanford and dropped out to build Zepto instead \ud83c\udf93",
+   "ig_timestamp": "2026-07-10T22:53:57+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.2,
+    "reach": 174,
+    "views": 189,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 9020
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.3,
+    "reach": 174,
+    "views": 189,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 9020
+   }
+  },
+  "18378852388202943": {
+   "caption_head": "Remove the laws of physics \u2014 what's the best you could give a customer? \ud83d\ude80",
+   "ig_timestamp": "2026-07-10T22:52:54+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.2,
+    "reach": 174,
+    "views": 194,
+    "likes": 1,
+    "comments": 0,
+    "shares": 3,
+    "saved": 3,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 8594
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.3,
+    "reach": 172,
+    "views": 192,
+    "likes": 1,
+    "comments": 0,
+    "shares": 3,
+    "saved": 3,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 8600
+   }
+  },
+  "18062563844717690": {
+   "caption_head": "Without AI coding tools they'd need 7x the engineers \ud83e\udd16",
+   "ig_timestamp": "2026-07-10T22:39:10+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.4,
+    "reach": 160,
+    "views": 177,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7417
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.5,
+    "reach": 160,
+    "views": 177,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7417
+   }
+  },
+  "18104563058468670": {
+   "caption_head": "They turned down $550K jobs \u2014 then panicked when it wasn't working \ud83d\ude30",
+   "ig_timestamp": "2026-07-10T22:38:10+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 68.5,
+    "reach": 174,
+    "views": 190,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6374
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.5,
+    "reach": 173,
+    "views": 189,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6284
+   }
+  },
+  "18054702269789329": {
+   "caption_head": "He made $50,000 gaming competitions \u2014 then got banned \ud83d\ude02",
+   "ig_timestamp": "2026-07-10T22:37:18+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.6,
+    "reach": 163,
+    "views": 173,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 8549
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.6,
+    "reach": 163,
+    "views": 173,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 8549
+   }
+  },
+  "18599664910001115": {
+   "caption_head": "8 people beat a company with 4x the funding for DoorDash's contract \ud83d\udcaa",
+   "ig_timestamp": "2026-07-10T22:35:53+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.6,
+    "reach": 165,
+    "views": 185,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8975
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.6,
+    "reach": 165,
+    "views": 185,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8975
+   }
+  },
+  "18109011485082742": {
+   "caption_head": "Normal AI support: 15%. Theirs: 70% \ud83d\udcde",
+   "ig_timestamp": "2026-07-10T22:33:59+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.6,
+    "reach": 164,
+    "views": 172,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7331
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.6,
+    "reach": 164,
+    "views": 172,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7331
+   }
+  },
+  "18037696139619718": {
+   "caption_head": "YC told them their startup idea was dead on arrival \ud83d\ude05",
+   "ig_timestamp": "2026-07-10T22:32:56+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.6,
+    "reach": 170,
+    "views": 186,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7410
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.6,
+    "reach": 170,
+    "views": 186,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7410
+   }
+  },
+  "18182595178360370": {
+   "caption_head": "They've rewritten their entire system 3 times in 9 months \ud83d\udd04",
+   "ig_timestamp": "2026-07-10T22:31:39+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.6,
+    "reach": 159,
+    "views": 169,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6403
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.6,
+    "reach": 159,
+    "views": 169,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6403
+   }
+  },
+  "18112056881289737": {
+   "caption_head": "10-12 VCs said his idea was crazy. He built it anyway \ud83d\udd25",
+   "ig_timestamp": "2026-07-10T22:30:25+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.7,
+    "reach": 175,
+    "views": 191,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 7140
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.7,
+    "reach": 175,
+    "views": 191,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 7140
+   }
+  },
+  "17919138783402626": {
+   "caption_head": "He put a delivery rider on a plane for one customer \u2708\ufe0f",
+   "ig_timestamp": "2026-07-10T22:29:20+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.7,
+    "reach": 186,
+    "views": 192,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4831
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.7,
+    "reach": 186,
+    "views": 192,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4831
+   }
+  },
+  "18117411202867574": {
+   "caption_head": "87 companies were doing what he did \u2014 he won anyway \ud83d\udcaa",
+   "ig_timestamp": "2026-07-10T22:28:08+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.7,
+    "reach": 173,
+    "views": 184,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6818
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.7,
+    "reach": 173,
+    "views": 184,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6818
+   }
+  },
+  "18136476757584869": {
+   "caption_head": "This company hit $100M+ revenue in just 9 months \ud83d\ude80",
+   "ig_timestamp": "2026-07-10T22:26:58+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.7,
+    "reach": 173,
+    "views": 191,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 8055
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.7,
+    "reach": 173,
+    "views": 191,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 8055
+   }
+  },
+  "17869781121565097": {
+   "caption_head": "Remove software companies from the stock market and it's a flat line \ud83d\udcc9",
+   "ig_timestamp": "2026-07-10T22:25:50+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.7,
+    "reach": 175,
+    "views": 185,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7467
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 43.7,
+    "reach": 175,
+    "views": 185,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 7467
+   }
+  },
+  "18104406605151423": {
+   "caption_head": "Meesho went from 10 million to 100 million users in 5 months \ud83d\ude80",
+   "ig_timestamp": "2026-07-10T21:37:35+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.6,
+    "reach": 155,
+    "views": 184,
+    "likes": 2,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 6708
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.6,
+    "reach": 155,
+    "views": 184,
+    "likes": 2,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 6708
+   }
+  },
+  "17973768675078889": {
+   "caption_head": "Every one of Meesho's clones is dead \u2014 here's why they survived \u2620\ufe0f",
+   "ig_timestamp": "2026-07-10T21:35:13+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.6,
+    "reach": 127,
+    "views": 143,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7602
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.6,
+    "reach": 127,
+    "views": 143,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7602
+   }
+  },
+  "18102679352125590": {
+   "caption_head": "Meesho's founders made this one mistake and almost failed \ud83d\ude05",
+   "ig_timestamp": "2026-07-10T21:27:03+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.7,
+    "reach": 539,
+    "views": 656,
+    "likes": 10,
+    "comments": 0,
+    "shares": 3,
+    "saved": 2,
+    "total_interactions": 15,
+    "ig_reels_avg_watch_time": 14052
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.7,
+    "reach": 539,
+    "views": 656,
+    "likes": 10,
+    "comments": 0,
+    "shares": 3,
+    "saved": 2,
+    "total_interactions": 15,
+    "ig_reels_avg_watch_time": 14052
+   }
+  },
+  "18049883792560075": {
+   "caption_head": "Meesho spent $0 on marketing for 10 months and doubled every month \ud83d\udcb0",
+   "ig_timestamp": "2026-07-10T21:25:44+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.7,
+    "reach": 548,
+    "views": 696,
+    "likes": 8,
+    "comments": 0,
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 11,
+    "ig_reels_avg_watch_time": 11955
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.7,
+    "reach": 548,
+    "views": 696,
+    "likes": 8,
+    "comments": 0,
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 11,
+    "ig_reels_avg_watch_time": 11955
+   }
+  },
+  "18416149852194287": {
+   "caption_head": "10 million WhatsApp groups existed for one reason: buying from Meesho \ud83d\udcf1",
+   "ig_timestamp": "2026-07-10T21:24:11+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.8,
+    "reach": 107,
+    "views": 118,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6570
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.8,
+    "reach": 107,
+    "views": 118,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6570
+   }
+  },
+  "18093194918375810": {
+   "caption_head": "Meesho has been the #1 shopping app every day since 2021 \ud83c\udfc6",
+   "ig_timestamp": "2026-07-10T21:23:04+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.8,
+    "reach": 108,
+    "views": 136,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 9276
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.8,
+    "reach": 108,
+    "views": 136,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 9276
+   }
+  },
+  "18606816163025341": {
+   "caption_head": "AI just replaced the 10-15 people you needed to build a startup \ud83e\udd16",
+   "ig_timestamp": "2026-07-10T21:20:59+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.8,
+    "reach": 3,
+    "views": 4,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4654
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.8,
+    "reach": 3,
+    "views": 4,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4654
+   }
+  },
+  "17884957179437530": {
+   "caption_head": "If your customers don't love it or hate it, you've already lost \ud83d\udd25",
+   "ig_timestamp": "2026-07-10T21:19:46+0000",
+   "latest": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.8,
+    "reach": 104,
+    "views": 133,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 11705
+   },
+   "day1": {
+    "fetched_at": "2026-07-12T18:10:37+00:00",
+    "age_h": 44.8,
+    "reach": 104,
+    "views": 133,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 11705
+   }
+  },
+  "17904685425449207": {
+   "file": "ClipLennyNobodyRecommends.mp4",
+   "yt_id": "dC3pEmXMLoA",
+   "format": "clip-lane",
+   "caption_head": "Every role in tech was asked: would you recommend your job? NOBODY said yes \u2014 no",
+   "ig_timestamp": "2026-07-12T19:13:51+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 23.9,
+    "reach": 120,
+    "views": 126,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4009,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 22.1,
+    "reach": 120,
+    "views": 126,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 4009,
+    "yt_views": null,
+    "yt_likes": null
+   }
+  },
+  "17985186362848900": {
+   "file": "ClipLennyBrainRot.mp4",
+   "yt_id": "fqt2rL0keco",
+   "format": "clip-lane",
+   "caption_head": "'My brain is rotting. My work feels worse.' \u2014 what 6,000 tech workers actually t",
+   "ig_timestamp": "2026-07-12T19:07:34+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 24.0,
+    "reach": 128,
+    "views": 134,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 4289,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 22.2,
+    "reach": 128,
+    "views": 134,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 4289,
+    "yt_views": null,
+    "yt_likes": null
+   }
+  },
+  "18101619029590101": {
+   "file": "ClipLennySplitInTwo.mp4",
+   "yt_id": "asUvACoeUWo",
+   "format": "clip-lane",
+   "caption_head": "6,000 tech workers surveyed \u2014 and the industry is splitting exactly in half \ud83d\udc40 Wh",
+   "ig_timestamp": "2026-07-12T19:01:12+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 24.1,
+    "reach": 132,
+    "views": 139,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5961,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 22.3,
+    "reach": 132,
+    "views": 139,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5961,
+    "yt_views": null,
+    "yt_likes": null
+   }
+  },
+  "18064884290487544": {
+   "file": "ClipLennyBurnoutSurge.mp4",
+   "format": "clip-lane",
+   "yt_id": "oTHgNayWJdA",
+   "caption_head": "Tech burnout just jumped 10 points in a single year \ud83d\udd25 44.7% \u2192 54.7% significantl",
+   "ig_timestamp": "2026-07-12T20:13:35+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 22.9,
+    "reach": 169,
+    "views": 177,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4486,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 21.1,
+    "reach": 168,
+    "views": 174,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 4508,
+    "yt_views": null,
+    "yt_likes": null
+   }
+  },
+  "18108770882084904": {
+   "file": "ClipLennyRealFear.mp4",
+   "format": "clip-lane",
+   "yt_id": "KV1B3WjvZBk",
+   "caption_head": "Tech's #1 fear ISN'T losing your job to AI \ud83d\udc40 Job loss ranked second to LAST. The",
+   "ig_timestamp": "2026-07-12T20:21:07+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 22.7,
+    "reach": 148,
+    "views": 157,
+    "likes": 0,
+    "comments": 0,
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 4749,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 21.0,
+    "reach": 142,
+    "views": 152,
+    "likes": 0,
+    "comments": 0,
+    "shares": 1,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 4873,
+    "yt_views": null,
+    "yt_likes": null
+   }
+  },
+  "18200410981365243": {
+   "file": "ClipLennyFoundersHappiest.mp4",
+   "format": "clip-lane",
+   "yt_id": "a2Kq6GRbxYA",
+   "caption_head": "Founders are the happiest people in tech \u2014 71% optimistic, lowest burnout. And e",
+   "ig_timestamp": "2026-07-12T20:28:38+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 22.6,
+    "reach": 151,
+    "views": 168,
+    "likes": 2,
+    "comments": 0,
+    "shares": 2,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 5867,
+    "yt_views": null,
+    "yt_likes": null
+   },
+   "day1": {
+    "fetched_at": "2026-07-13T17:18:37+00:00",
+    "age_h": 20.8,
+    "reach": 151,
+    "views": 168,
+    "likes": 2,
+    "comments": 0,
+    "shares": 2,
+    "saved": 0,
+    "total_interactions": 4,
+    "ig_reels_avg_watch_time": 5867,
+    "yt_views": null,
+    "yt_likes": null
+   }
+  },
+  "17993889938797160": {
+   "file": "ClipKarpathyDobby.mp4",
+   "format": "clip-lane",
+   "yt_id": "bf43w9wpr3A",
+   "ig_timestamp": "2026-07-13T12:17:59+0000",
+   "caption_head": "Karpathy asked his AI to find his Sonos. It scanned his network, hacked in, and ",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 6.8,
+    "reach": 116,
+    "views": 123,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 8619,
+    "yt_views": null,
+    "yt_likes": null
+   }
+  },
+  "18123341575670986": {
+   "file": "ClipKarpathyNoCode.mp4",
+   "format": "clip-lane",
+   "yt_id": "Y3TvHPVG4Qc",
+   "ig_timestamp": "2026-07-13T12:25:57+0000",
+   "caption_head": "One of the greatest programmers alive hasn't typed a line of code since December",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 6.7,
+    "reach": 121,
+    "views": 135,
+    "likes": 1,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 9708,
+    "yt_views": null,
+    "yt_likes": null
+   }
+  },
+  "18603059803058195": {
+   "file": "ClipPichaiAgiPilled.mp4",
+   "format": "clip-lane",
+   "yt_id": "CpWsWrZeKn4",
+   "ig_timestamp": "2026-07-13T12:33:21+0000",
+   "caption_head": "'Are you AGI-pilled?' \u2014 Google's CEO just answered. 'The rate of progress has ma",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 6.5,
+    "reach": 108,
+    "views": 120,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 8087,
+    "yt_views": null,
+    "yt_likes": null
+   }
+  },
+  "18104535964869005": {
+   "file": "ClipPichaiBacklash.mp4",
+   "format": "clip-lane",
+   "yt_id": "bersfPfX66Q",
+   "ig_timestamp": "2026-07-13T12:40:41+0000",
+   "caption_head": "Only 16% of people think AI is mostly good \ud83d\udcc9 Google's CEO's response: 'Humans ar",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 6.4,
+    "reach": 123,
+    "views": 134,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 15515,
+    "yt_views": null,
+    "yt_likes": null
+   }
+  },
+  "18541209346079296": {
+   "file": "ClipKarpathyWhisperTeams.mp4",
+   "format": "clip-lane",
+   "yt_id": "YbrTyvkP_JI",
+   "ig_timestamp": "2026-07-13T12:47:59+0000",
+   "caption_head": "A whole engineering team where NOBODY types \u2014 they whisper to their AI agents al",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 6.3,
+    "reach": 115,
+    "views": 130,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 6304,
+    "yt_views": null,
+    "yt_likes": null
+   }
+  },
+  "18053508023552060": {
+   "file": "ClipKarpathyOutOfJob.mp4",
+   "format": "clip-lane",
+   "caption_head": "Karpathy told OpenAI researchers to their face: 'You realize if we're successful",
+   "ig_timestamp": "2026-07-13T12:56:49+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 6.2,
+    "reach": 117,
+    "views": 126,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 2,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7626
+   },
+   "yt_id": "TFukhx3Vq1Y"
+  },
+  "18204058576361739": {
+   "file": "ClipKarpathyJevons.mp4",
+   "format": "clip-lane",
+   "caption_head": "Everyone thinks AI kills engineering jobs. Karpathy's counter: software was scar",
+   "ig_timestamp": "2026-07-13T13:06:20+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 6.0,
+    "reach": 119,
+    "views": 132,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 10667
+   },
+   "yt_id": "1GyQUzpPOeE"
+  },
+  "18074790956359346": {
+   "file": "ClipKarpathyAtoms.mp4",
+   "format": "clip-lane",
+   "caption_head": "Karpathy on where the next huge companies come from: the interface that feeds th",
+   "ig_timestamp": "2026-07-13T13:16:30+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 5.8,
+    "reach": 127,
+    "views": 143,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 2,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 9122
+   },
+   "yt_id": "uPhm89-hSXc"
+  },
+  "18106033660829932": {
+   "file": "ClipPichai5Years.mp4",
+   "format": "clip-lane",
+   "caption_head": "Asked if Google is losing the AI coding race to Anthropic and OpenAI, Sundar Pic",
+   "ig_timestamp": "2026-07-13T13:26:00+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 5.7,
+    "reach": 130,
+    "views": 146,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 2,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 14837
+   },
+   "yt_id": "7uGRgSD1PFo"
+  },
+  "18175602874424849": {
+   "file": "ClipPichaiGraduates.mp4",
+   "format": "clip-lane",
+   "caption_head": "Pichai's message to graduates worried AI took their future: remember spreadsheet",
+   "ig_timestamp": "2026-07-13T13:35:30+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 5.5,
+    "reach": 113,
+    "views": 136,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 8964
+   },
+   "yt_id": "4W3Hx-pgC3E"
+  },
+  "18088898288639001": {
+   "file": "ClipPichaiRadiologist.mp4",
+   "format": "clip-lane",
+   "caption_head": "In 2016 AI was supposed to replace radiologists. A decade later: 10x the scans, ",
+   "ig_timestamp": "2026-07-13T13:44:40+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 5.4,
+    "reach": 121,
+    "views": 139,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 14302
+   },
+   "yt_id": "VwgElBErMzc"
+  },
+  "17915792826421950": {
+   "file": "ClipPichaiTpuRivals.mp4",
+   "format": "clip-lane",
+   "caption_head": "Why does Google sell its AI chips to its own rivals? Pichai: 'The fact that rese",
+   "ig_timestamp": "2026-07-13T13:54:30+0000",
+   "latest": {
+    "fetched_at": "2026-07-13T19:05:56+00:00",
+    "age_h": 5.2,
+    "reach": 129,
+    "views": 146,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 14262
+   },
+   "yt_id": "hRSYDCQyj3A"
+  }
+ },
+ "_comment": "seeded; fetch-insights.py fills the rest"
+}

@@ -1,0 +1,707 @@
+[
+  {
+    "word": "I",
+    "start": 0.32,
+    "end": 0.52
+  },
+  {
+    "word": "think",
+    "start": 0.52,
+    "end": 0.7
+  },
+  {
+    "word": "that",
+    "start": 0.7,
+    "end": 0.88
+  },
+  {
+    "word": "we",
+    "start": 0.88,
+    "end": 1.08
+  },
+  {
+    "word": "have",
+    "start": 1.08,
+    "end": 1.44
+  },
+  {
+    "word": "an",
+    "start": 1.44,
+    "end": 1.98
+  },
+  {
+    "word": "enormous",
+    "start": 1.98,
+    "end": 2.94
+  },
+  {
+    "word": "advantage",
+    "start": 2.94,
+    "end": 3.8
+  },
+  {
+    "word": "over",
+    "start": 3.8,
+    "end": 4.5
+  },
+  {
+    "word": "neuroscience.",
+    "start": 4.5,
+    "end": 4.84
+  },
+  {
+    "word": "In",
+    "start": 5.12,
+    "end": 5.14
+  },
+  {
+    "word": "fact,",
+    "start": 5.14,
+    "end": 5.26
+  },
+  {
+    "word": "I",
+    "start": 5.32,
+    "end": 5.38
+  },
+  {
+    "word": "wrote",
+    "start": 5.38,
+    "end": 5.48
+  },
+  {
+    "word": "a",
+    "start": 5.48,
+    "end": 5.56
+  },
+  {
+    "word": "whole",
+    "start": 5.56,
+    "end": 5.72
+  },
+  {
+    "word": "article",
+    "start": 5.72,
+    "end": 6.0
+  },
+  {
+    "word": "about",
+    "start": 6.0,
+    "end": 6.34
+  },
+  {
+    "word": "all",
+    "start": 6.34,
+    "end": 6.72
+  },
+  {
+    "word": "the",
+    "start": 6.72,
+    "end": 6.88
+  },
+  {
+    "word": "things",
+    "start": 6.88,
+    "end": 7.16
+  },
+  {
+    "word": "that",
+    "start": 7.16,
+    "end": 7.68
+  },
+  {
+    "word": "make",
+    "start": 7.68,
+    "end": 7.86
+  },
+  {
+    "word": "my",
+    "start": 7.86,
+    "end": 8.12
+  },
+  {
+    "word": "life",
+    "start": 8.12,
+    "end": 8.42
+  },
+  {
+    "word": "so",
+    "start": 8.42,
+    "end": 8.7
+  },
+  {
+    "word": "much",
+    "start": 8.7,
+    "end": 8.82
+  },
+  {
+    "word": "better",
+    "start": 8.82,
+    "end": 8.96
+  },
+  {
+    "word": "than",
+    "start": 8.96,
+    "end": 9.12
+  },
+  {
+    "word": "neuroscientists.",
+    "start": 9.12,
+    "end": 9.76
+  },
+  {
+    "word": "For",
+    "start": 9.98,
+    "end": 10.0
+  },
+  {
+    "word": "the",
+    "start": 10.0,
+    "end": 10.1
+  },
+  {
+    "word": "people",
+    "start": 10.1,
+    "end": 10.64
+  },
+  {
+    "word": "who",
+    "start": 10.64,
+    "end": 10.78
+  },
+  {
+    "word": "haven't",
+    "start": 10.78,
+    "end": 10.94
+  },
+  {
+    "word": "thought",
+    "start": 10.94,
+    "end": 11.08
+  },
+  {
+    "word": "about",
+    "start": 11.08,
+    "end": 11.2
+  },
+  {
+    "word": "this,",
+    "start": 11.2,
+    "end": 11.32
+  },
+  {
+    "word": "I",
+    "start": 11.44,
+    "end": 11.44
+  },
+  {
+    "word": "just",
+    "start": 11.44,
+    "end": 11.54
+  },
+  {
+    "word": "want",
+    "start": 11.54,
+    "end": 11.64
+  },
+  {
+    "word": "to",
+    "start": 11.64,
+    "end": 11.74
+  },
+  {
+    "word": "enumerate",
+    "start": 11.74,
+    "end": 12.24
+  },
+  {
+    "word": "some",
+    "start": 12.24,
+    "end": 12.4
+  },
+  {
+    "word": "of",
+    "start": 12.4,
+    "end": 12.48
+  },
+  {
+    "word": "the",
+    "start": 12.48,
+    "end": 12.56
+  },
+  {
+    "word": "advantages",
+    "start": 12.56,
+    "end": 12.96
+  },
+  {
+    "word": "we",
+    "start": 12.96,
+    "end": 13.2
+  },
+  {
+    "word": "have.",
+    "start": 13.2,
+    "end": 13.46
+  },
+  {
+    "word": "So",
+    "start": 14.3,
+    "end": 14.34
+  },
+  {
+    "word": "we",
+    "start": 14.34,
+    "end": 14.96
+  },
+  {
+    "word": "have",
+    "start": 14.96,
+    "end": 15.32
+  },
+  {
+    "word": "access",
+    "start": 15.32,
+    "end": 15.98
+  },
+  {
+    "word": "to",
+    "start": 15.98,
+    "end": 16.2
+  },
+  {
+    "word": "the",
+    "start": 16.2,
+    "end": 16.32
+  },
+  {
+    "word": "ground",
+    "start": 16.32,
+    "end": 16.62
+  },
+  {
+    "word": "truth",
+    "start": 16.62,
+    "end": 17.0
+  },
+  {
+    "word": "of",
+    "start": 17.0,
+    "end": 17.5
+  },
+  {
+    "word": "what",
+    "start": 17.5,
+    "end": 17.66
+  },
+  {
+    "word": "every",
+    "start": 17.66,
+    "end": 17.88
+  },
+  {
+    "word": "neuron's",
+    "start": 17.88,
+    "end": 18.72
+  },
+  {
+    "word": "computational",
+    "start": 18.72,
+    "end": 19.08
+  },
+  {
+    "word": "structure",
+    "start": 19.08,
+    "end": 19.5
+  },
+  {
+    "word": "is.",
+    "start": 19.5,
+    "end": 19.78
+  },
+  {
+    "word": "We're",
+    "start": 20.14,
+    "end": 20.28
+  },
+  {
+    "word": "the",
+    "start": 20.28,
+    "end": 20.38
+  },
+  {
+    "word": "same",
+    "start": 20.38,
+    "end": 20.64
+  },
+  {
+    "word": "model",
+    "start": 20.64,
+    "end": 20.98
+  },
+  {
+    "word": "again",
+    "start": 20.98,
+    "end": 21.42
+  },
+  {
+    "word": "and",
+    "start": 21.42,
+    "end": 21.6
+  },
+  {
+    "word": "again,",
+    "start": 21.6,
+    "end": 21.84
+  },
+  {
+    "word": "rather",
+    "start": 21.94,
+    "end": 22.14
+  },
+  {
+    "word": "than",
+    "start": 22.14,
+    "end": 22.32
+  },
+  {
+    "word": "have",
+    "start": 22.32,
+    "end": 22.44
+  },
+  {
+    "word": "to",
+    "start": 22.44,
+    "end": 22.54
+  },
+  {
+    "word": "go",
+    "start": 22.54,
+    "end": 22.78
+  },
+  {
+    "word": "and",
+    "start": 22.78,
+    "end": 23.04
+  },
+  {
+    "word": "switch",
+    "start": 23.04,
+    "end": 23.34
+  },
+  {
+    "word": "between",
+    "start": 23.34,
+    "end": 23.8
+  },
+  {
+    "word": "models,",
+    "start": 23.8,
+    "end": 24.1
+  },
+  {
+    "word": "which",
+    "start": 24.12,
+    "end": 24.24
+  },
+  {
+    "word": "might",
+    "start": 24.24,
+    "end": 24.44
+  },
+  {
+    "word": "be",
+    "start": 24.44,
+    "end": 24.56
+  },
+  {
+    "word": "different.",
+    "start": 24.56,
+    "end": 24.86
+  },
+  {
+    "word": "And",
+    "start": 25.22,
+    "end": 25.3
+  },
+  {
+    "word": "when",
+    "start": 25.3,
+    "end": 25.42
+  },
+  {
+    "word": "I",
+    "start": 25.42,
+    "end": 25.58
+  },
+  {
+    "word": "study",
+    "start": 25.58,
+    "end": 25.78
+  },
+  {
+    "word": "a",
+    "start": 25.78,
+    "end": 25.94
+  },
+  {
+    "word": "model,",
+    "start": 25.94,
+    "end": 26.08
+  },
+  {
+    "word": "I",
+    "start": 26.18,
+    "end": 26.22
+  },
+  {
+    "word": "can",
+    "start": 26.22,
+    "end": 26.34
+  },
+  {
+    "word": "give",
+    "start": 26.34,
+    "end": 26.46
+  },
+  {
+    "word": "that",
+    "start": 26.46,
+    "end": 26.62
+  },
+  {
+    "word": "model",
+    "start": 26.62,
+    "end": 26.88
+  },
+  {
+    "word": "potentially",
+    "start": 26.88,
+    "end": 27.24
+  },
+  {
+    "word": "to",
+    "start": 27.24,
+    "end": 27.48
+  },
+  {
+    "word": "you",
+    "start": 27.48,
+    "end": 27.68
+  },
+  {
+    "word": "or",
+    "start": 27.68,
+    "end": 27.8
+  },
+  {
+    "word": "to",
+    "start": 27.8,
+    "end": 27.9
+  },
+  {
+    "word": "one",
+    "start": 27.9,
+    "end": 27.98
+  },
+  {
+    "word": "of",
+    "start": 27.98,
+    "end": 28.0
+  },
+  {
+    "word": "my",
+    "start": 28.0,
+    "end": 28.12
+  },
+  {
+    "word": "colleagues,",
+    "start": 28.12,
+    "end": 28.44
+  },
+  {
+    "word": "and",
+    "start": 28.7,
+    "end": 28.92
+  },
+  {
+    "word": "we",
+    "start": 28.92,
+    "end": 29.0
+  },
+  {
+    "word": "can",
+    "start": 29.0,
+    "end": 29.12
+  },
+  {
+    "word": "go",
+    "start": 29.12,
+    "end": 29.24
+  },
+  {
+    "word": "and",
+    "start": 29.24,
+    "end": 29.34
+  },
+  {
+    "word": "ask",
+    "start": 29.34,
+    "end": 29.54
+  },
+  {
+    "word": "questions",
+    "start": 29.54,
+    "end": 29.84
+  },
+  {
+    "word": "of",
+    "start": 29.84,
+    "end": 29.96
+  },
+  {
+    "word": "exactly",
+    "start": 29.96,
+    "end": 30.42
+  },
+  {
+    "word": "the",
+    "start": 30.42,
+    "end": 30.6
+  },
+  {
+    "word": "same",
+    "start": 30.6,
+    "end": 30.74
+  },
+  {
+    "word": "model",
+    "start": 30.74,
+    "end": 31.04
+  },
+  {
+    "word": "and",
+    "start": 31.44,
+    "end": 31.8
+  },
+  {
+    "word": "talk",
+    "start": 31.8,
+    "end": 32.02
+  },
+  {
+    "word": "about",
+    "start": 32.02,
+    "end": 32.18
+  },
+  {
+    "word": "the",
+    "start": 32.18,
+    "end": 32.3
+  },
+  {
+    "word": "same",
+    "start": 32.3,
+    "end": 32.48
+  },
+  {
+    "word": "neurons.",
+    "start": 32.48,
+    "end": 32.74
+  },
+  {
+    "word": "The",
+    "start": 34.94,
+    "end": 35.3
+  },
+  {
+    "word": "experience",
+    "start": 35.3,
+    "end": 36.14
+  },
+  {
+    "word": "cycle",
+    "start": 36.14,
+    "end": 36.42
+  },
+  {
+    "word": "is",
+    "start": 36.42,
+    "end": 36.54
+  },
+  {
+    "word": "so",
+    "start": 36.54,
+    "end": 36.64
+  },
+  {
+    "word": "much",
+    "start": 36.64,
+    "end": 36.8
+  },
+  {
+    "word": "faster.",
+    "start": 36.8,
+    "end": 37.04
+  },
+  {
+    "word": "There",
+    "start": 37.2,
+    "end": 37.36
+  },
+  {
+    "word": "are",
+    "start": 37.36,
+    "end": 37.48
+  },
+  {
+    "word": "so",
+    "start": 37.48,
+    "end": 37.62
+  },
+  {
+    "word": "many",
+    "start": 37.62,
+    "end": 37.8
+  },
+  {
+    "word": "things.",
+    "start": 37.8,
+    "end": 38.02
+  },
+  {
+    "word": "So",
+    "start": 38.56,
+    "end": 38.74
+  },
+  {
+    "word": "it's",
+    "start": 38.74,
+    "end": 38.84
+  },
+  {
+    "word": "just",
+    "start": 38.84,
+    "end": 38.96
+  },
+  {
+    "word": "this",
+    "start": 38.96,
+    "end": 39.14
+  },
+  {
+    "word": "truly",
+    "start": 39.14,
+    "end": 39.6
+  },
+  {
+    "word": "enormous",
+    "start": 39.6,
+    "end": 39.96
+  },
+  {
+    "word": "difference.",
+    "start": 39.96,
+    "end": 40.24
+  }
+]

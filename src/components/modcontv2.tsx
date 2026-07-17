@@ -324,6 +324,10 @@ interface CtrProps {
   theme?: Partial<Theme>;
 }
 
+// Typography pass 2026-07-06: display numerals in the brand display face
+// (900 weight, tight tracking, tabular figures) instead of the code font -
+// mono said "log output," this says "headline stat." Kicker label above,
+// hairline accent rule below: the classic editorial stat-block anatomy.
 export const Counter: React.FC<CtrProps> = ({ from = 0, to, suffix = "", label, fontSize = 76, position, color, delay = 0, theme: tp }) => {
   const t = { ...GLASS_THEME, ...tp };
   const frame = useCurrentFrame();
@@ -331,16 +335,19 @@ export const Counter: React.FC<CtrProps> = ({ from = 0, to, suffix = "", label, 
   const s = springIn(frame, fps, delay, { damping: 13 });
   const val = interpolate(s, [0, 1], [from, to]);
   const p = interpolate(s, [0, 0.3, 1], [0, 0, 1]);
+  const c = color || t.primary;
+  const ruleW = interpolate(s, [0.35, 1], [0, fontSize * 0.9], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
   return (
     <div style={{ position: "absolute", left: position.x, top: position.y, transform: "translate(-50%, -50%)", textAlign: "center", opacity: p }}>
-      {label && <div style={{ color: t.muted, fontSize: fontSize * 0.28, fontWeight: 600, marginBottom: 8, textTransform: "uppercase", letterSpacing: "0.08em" }}>{label}</div>}
-      <div style={{ display: "flex", alignItems: "baseline", justifyContent: "center", gap: 4 }}>
-        <span style={{ color: color || t.primary, fontSize, fontWeight: 800, fontFamily: t.mono, fontVariantNumeric: "tabular-nums" }}>
-          {Math.round(val)}
+      {label && <div style={{ color: t.muted, fontSize: Math.max(15, fontSize * 0.21), fontWeight: 700, marginBottom: 10, textTransform: "uppercase", letterSpacing: "0.16em", fontFamily: t.font }}>{label}</div>}
+      <div style={{ display: "flex", alignItems: "baseline", justifyContent: "center", gap: 6 }}>
+        <span style={{ color: c, fontSize, fontWeight: 900, fontFamily: t.font, fontVariantNumeric: "tabular-nums", letterSpacing: "-0.03em", lineHeight: 1 }}>
+          {Math.round(val).toLocaleString("en-US")}
         </span>
-        {suffix && <span style={{ color: t.muted, fontSize: fontSize * 0.32, fontWeight: 500 }}>{suffix}</span>}
+        {suffix && <span style={{ color: t.muted, fontSize: fontSize * 0.3, fontWeight: 600, fontFamily: t.font }}>{suffix}</span>}
       </div>
+      <div style={{ width: ruleW, height: 3, background: c, borderRadius: 2, margin: "14px auto 0", opacity: 0.9 }} />
     </div>
   );
 };
@@ -583,7 +590,7 @@ export const GlassGauge: React.FC<GaugeProps> = ({ value, max = 100, label, posi
 
   return (
     <div style={{ position: "absolute", left: position.x, top: position.y, transform: "translate(-50%, -50%)", display: "flex", flexDirection: "column", alignItems: "center" }}>
-      {label && <div style={{ color: t.muted, fontSize: 16, fontWeight: 600, marginBottom: 6, textTransform: "uppercase", letterSpacing: "0.06em" }}>{label}</div>}
+      {label && <div style={{ color: t.muted, fontSize: 16, fontWeight: 600, marginBottom: 6, textTransform: "uppercase", letterSpacing: "0.06em", fontFamily: t.font }}>{label}</div>}
       
       <div style={{ width: size + 40, height: size / 2 + 30, ...glass(t), borderRadius: 16, display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden", padding: 8 }}>
         <svg width={size + 20} height={size / 2 + 10} style={{ overflow: "visible" }}>

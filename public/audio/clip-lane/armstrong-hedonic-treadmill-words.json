@@ -1,0 +1,802 @@
+[
+  {
+    "word": "I",
+    "start": 0.14,
+    "end": 0.38
+  },
+  {
+    "word": "don't",
+    "start": 0.38,
+    "end": 0.46
+  },
+  {
+    "word": "know",
+    "start": 0.46,
+    "end": 0.539
+  },
+  {
+    "word": "if",
+    "start": 0.539,
+    "end": 0.7
+  },
+  {
+    "word": "I",
+    "start": 0.7,
+    "end": 0.859
+  },
+  {
+    "word": "can",
+    "start": 0.859,
+    "end": 1.02
+  },
+  {
+    "word": "extrapolate",
+    "start": 1.02,
+    "end": 1.58
+  },
+  {
+    "word": "that",
+    "start": 1.58,
+    "end": 1.82
+  },
+  {
+    "word": "far,",
+    "start": 1.82,
+    "end": 2.06
+  },
+  {
+    "word": "but",
+    "start": 2.06,
+    "end": 2.299
+  },
+  {
+    "word": "I",
+    "start": 2.299,
+    "end": 2.46
+  },
+  {
+    "word": "would",
+    "start": 2.46,
+    "end": 2.619
+  },
+  {
+    "word": "still",
+    "start": 2.619,
+    "end": 2.859
+  },
+  {
+    "word": "presume",
+    "start": 2.859,
+    "end": 3.419
+  },
+  {
+    "word": "people",
+    "start": 3.419,
+    "end": 4.539
+  },
+  {
+    "word": "would",
+    "start": 4.539,
+    "end": 4.859
+  },
+  {
+    "word": "be",
+    "start": 4.859,
+    "end": 5.18
+  },
+  {
+    "word": "unhappy",
+    "start": 5.18,
+    "end": 6.06
+  },
+  {
+    "word": "because",
+    "start": 6.06,
+    "end": 7.34
+  },
+  {
+    "word": "the",
+    "start": 7.34,
+    "end": 7.659
+  },
+  {
+    "word": "very",
+    "start": 7.659,
+    "end": 7.9
+  },
+  {
+    "word": "notion",
+    "start": 7.9,
+    "end": 8.219
+  },
+  {
+    "word": "of",
+    "start": 8.219,
+    "end": 8.38
+  },
+  {
+    "word": "wealth",
+    "start": 8.38,
+    "end": 8.78
+  },
+  {
+    "word": "is",
+    "start": 8.78,
+    "end": 9.02
+  },
+  {
+    "word": "relative.",
+    "start": 9.02,
+    "end": 10.3
+  },
+  {
+    "word": "We",
+    "start": 10.3,
+    "end": 10.539
+  },
+  {
+    "word": "all",
+    "start": 10.539,
+    "end": 10.7
+  },
+  {
+    "word": "have",
+    "start": 10.7,
+    "end": 10.86
+  },
+  {
+    "word": "a",
+    "start": 10.86,
+    "end": 11.099
+  },
+  {
+    "word": "lot",
+    "start": 11.099,
+    "end": 11.18
+  },
+  {
+    "word": "more",
+    "start": 11.18,
+    "end": 11.42
+  },
+  {
+    "word": "today",
+    "start": 11.42,
+    "end": 11.74
+  },
+  {
+    "word": "than",
+    "start": 11.74,
+    "end": 11.9
+  },
+  {
+    "word": "we",
+    "start": 11.9,
+    "end": 12.06
+  },
+  {
+    "word": "had",
+    "start": 12.06,
+    "end": 12.38
+  },
+  {
+    "word": "100",
+    "start": 12.38,
+    "end": 12.62
+  },
+  {
+    "word": "years",
+    "start": 12.62,
+    "end": 12.86
+  },
+  {
+    "word": "ago.",
+    "start": 12.86,
+    "end": 13.5
+  },
+  {
+    "word": "Mhm.",
+    "start": 13.5,
+    "end": 13.979
+  },
+  {
+    "word": "Or",
+    "start": 13.979,
+    "end": 14.3
+  },
+  {
+    "word": "300",
+    "start": 14.3,
+    "end": 14.78
+  },
+  {
+    "word": "years",
+    "start": 14.78,
+    "end": 14.94
+  },
+  {
+    "word": "ago.",
+    "start": 14.94,
+    "end": 15.42
+  },
+  {
+    "word": "Yeah.",
+    "start": 15.42,
+    "end": 15.9
+  },
+  {
+    "word": "But",
+    "start": 15.9,
+    "end": 16.219
+  },
+  {
+    "word": "people",
+    "start": 16.219,
+    "end": 16.38
+  },
+  {
+    "word": "are",
+    "start": 16.38,
+    "end": 16.62
+  },
+  {
+    "word": "not",
+    "start": 16.62,
+    "end": 16.78
+  },
+  {
+    "word": "happier",
+    "start": 16.78,
+    "end": 18.219
+  },
+  {
+    "word": "because",
+    "start": 18.219,
+    "end": 18.46
+  },
+  {
+    "word": "of",
+    "start": 18.46,
+    "end": 18.7
+  },
+  {
+    "word": "the",
+    "start": 18.7,
+    "end": 18.86
+  },
+  {
+    "word": "relative",
+    "start": 18.86,
+    "end": 19.34
+  },
+  {
+    "word": "change",
+    "start": 19.34,
+    "end": 19.74
+  },
+  {
+    "word": "in",
+    "start": 19.74,
+    "end": 20.38
+  },
+  {
+    "word": "individual",
+    "start": 20.38,
+    "end": 20.94
+  },
+  {
+    "word": "wealth.",
+    "start": 20.94,
+    "end": 21.74
+  },
+  {
+    "word": "Yeah.",
+    "start": 21.74,
+    "end": 23.82
+  },
+  {
+    "word": "Yeah.",
+    "start": 23.82,
+    "end": 24.14
+  },
+  {
+    "word": "The",
+    "start": 24.14,
+    "end": 24.78
+  },
+  {
+    "word": "are",
+    "start": 24.78,
+    "end": 24.86
+  },
+  {
+    "word": "you",
+    "start": 24.86,
+    "end": 25.02
+  },
+  {
+    "word": "familiar",
+    "start": 25.02,
+    "end": 25.26
+  },
+  {
+    "word": "with",
+    "start": 25.26,
+    "end": 25.42
+  },
+  {
+    "word": "the",
+    "start": 25.42,
+    "end": 25.58
+  },
+  {
+    "word": "concept",
+    "start": 25.58,
+    "end": 25.74
+  },
+  {
+    "word": "of",
+    "start": 25.74,
+    "end": 25.9
+  },
+  {
+    "word": "the",
+    "start": 25.9,
+    "end": 25.979
+  },
+  {
+    "word": "the",
+    "start": 25.979,
+    "end": 26.219
+  },
+  {
+    "word": "hedenistic",
+    "start": 26.219,
+    "end": 26.78
+  },
+  {
+    "word": "treadmill?",
+    "start": 26.78,
+    "end": 27.659
+  },
+  {
+    "word": "Yeah.",
+    "start": 27.659,
+    "end": 28.14
+  },
+  {
+    "word": "Yeah.",
+    "start": 28.14,
+    "end": 29.34
+  },
+  {
+    "word": "So",
+    "start": 29.34,
+    "end": 30.219
+  },
+  {
+    "word": "I",
+    "start": 30.219,
+    "end": 30.46
+  },
+  {
+    "word": "think",
+    "start": 30.46,
+    "end": 30.62
+  },
+  {
+    "word": "both",
+    "start": 30.62,
+    "end": 30.86
+  },
+  {
+    "word": "are",
+    "start": 30.86,
+    "end": 31.099
+  },
+  {
+    "word": "true.",
+    "start": 31.099,
+    "end": 31.42
+  },
+  {
+    "word": "Yeah.",
+    "start": 31.42,
+    "end": 31.659
+  },
+  {
+    "word": "If",
+    "start": 31.659,
+    "end": 32.14
+  },
+  {
+    "word": "um",
+    "start": 32.14,
+    "end": 33.26
+  },
+  {
+    "word": "you",
+    "start": 33.26,
+    "end": 33.42
+  },
+  {
+    "word": "know",
+    "start": 33.42,
+    "end": 33.58
+  },
+  {
+    "word": "some",
+    "start": 33.58,
+    "end": 33.9
+  },
+  {
+    "word": "there's",
+    "start": 33.9,
+    "end": 34.219
+  },
+  {
+    "word": "some",
+    "start": 34.219,
+    "end": 34.38
+  },
+  {
+    "word": "things",
+    "start": 34.38,
+    "end": 34.539
+  },
+  {
+    "word": "which",
+    "start": 34.539,
+    "end": 35.58
+  },
+  {
+    "word": "today",
+    "start": 35.58,
+    "end": 36.14
+  },
+  {
+    "word": "you",
+    "start": 36.14,
+    "end": 36.3
+  },
+  {
+    "word": "know",
+    "start": 36.3,
+    "end": 37.18
+  },
+  {
+    "word": "like",
+    "start": 37.18,
+    "end": 37.42
+  },
+  {
+    "word": "even",
+    "start": 37.42,
+    "end": 37.659
+  },
+  {
+    "word": "just",
+    "start": 37.659,
+    "end": 37.82
+  },
+  {
+    "word": "having",
+    "start": 37.82,
+    "end": 38.06
+  },
+  {
+    "word": "like",
+    "start": 38.06,
+    "end": 38.219
+  },
+  {
+    "word": "a",
+    "start": 38.219,
+    "end": 38.46
+  },
+  {
+    "word": "great",
+    "start": 38.46,
+    "end": 38.94
+  },
+  {
+    "word": "uh",
+    "start": 38.94,
+    "end": 39.5
+  },
+  {
+    "word": "a",
+    "start": 39.5,
+    "end": 39.82
+  },
+  {
+    "word": "great",
+    "start": 39.82,
+    "end": 40.06
+  },
+  {
+    "word": "shower",
+    "start": 40.06,
+    "end": 40.38
+  },
+  {
+    "word": "with",
+    "start": 40.38,
+    "end": 40.62
+  },
+  {
+    "word": "like",
+    "start": 40.62,
+    "end": 40.86
+  },
+  {
+    "word": "hot",
+    "start": 40.86,
+    "end": 41.099
+  },
+  {
+    "word": "water",
+    "start": 41.099,
+    "end": 41.34
+  },
+  {
+    "word": "or",
+    "start": 41.34,
+    "end": 41.58
+  },
+  {
+    "word": "something",
+    "start": 41.58,
+    "end": 41.9
+  },
+  {
+    "word": "you",
+    "start": 41.9,
+    "end": 41.979
+  },
+  {
+    "word": "know",
+    "start": 41.979,
+    "end": 42.3
+  },
+  {
+    "word": "I",
+    "start": 42.3,
+    "end": 42.539
+  },
+  {
+    "word": "take",
+    "start": 42.539,
+    "end": 42.62
+  },
+  {
+    "word": "it",
+    "start": 42.62,
+    "end": 42.78
+  },
+  {
+    "word": "for",
+    "start": 42.78,
+    "end": 42.94
+  },
+  {
+    "word": "granted",
+    "start": 42.94,
+    "end": 44.06
+  },
+  {
+    "word": "uh",
+    "start": 44.06,
+    "end": 44.14
+  },
+  {
+    "word": "but",
+    "start": 44.14,
+    "end": 44.46
+  },
+  {
+    "word": "if",
+    "start": 44.46,
+    "end": 44.7
+  },
+  {
+    "word": "I",
+    "start": 44.7,
+    "end": 44.78
+  },
+  {
+    "word": "go",
+    "start": 44.78,
+    "end": 45.02
+  },
+  {
+    "word": "camping",
+    "start": 45.02,
+    "end": 45.34
+  },
+  {
+    "word": "for",
+    "start": 45.34,
+    "end": 45.5
+  },
+  {
+    "word": "a",
+    "start": 45.5,
+    "end": 45.659
+  },
+  {
+    "word": "week",
+    "start": 45.659,
+    "end": 45.82
+  },
+  {
+    "word": "and",
+    "start": 45.82,
+    "end": 46.06
+  },
+  {
+    "word": "I'm",
+    "start": 46.06,
+    "end": 47.02
+  },
+  {
+    "word": "sleeping",
+    "start": 47.02,
+    "end": 47.34
+  },
+  {
+    "word": "on",
+    "start": 47.34,
+    "end": 47.5
+  },
+  {
+    "word": "the",
+    "start": 47.5,
+    "end": 47.659
+  },
+  {
+    "word": "hard",
+    "start": 47.659,
+    "end": 48.3
+  },
+  {
+    "word": "ground",
+    "start": 48.3,
+    "end": 48.62
+  },
+  {
+    "word": "and",
+    "start": 48.62,
+    "end": 48.86
+  },
+  {
+    "word": "I",
+    "start": 48.86,
+    "end": 49.099
+  },
+  {
+    "word": "have",
+    "start": 49.099,
+    "end": 49.26
+  },
+  {
+    "word": "to",
+    "start": 49.26,
+    "end": 49.42
+  },
+  {
+    "word": "shower",
+    "start": 49.42,
+    "end": 49.659
+  },
+  {
+    "word": "in",
+    "start": 49.659,
+    "end": 49.82
+  },
+  {
+    "word": "cold",
+    "start": 49.82,
+    "end": 50.06
+  },
+  {
+    "word": "water",
+    "start": 50.06,
+    "end": 50.62
+  },
+  {
+    "word": "I",
+    "start": 50.62,
+    "end": 50.78
+  },
+  {
+    "word": "come",
+    "start": 50.78,
+    "end": 50.86
+  },
+  {
+    "word": "back",
+    "start": 50.86,
+    "end": 51.099
+  },
+  {
+    "word": "like",
+    "start": 51.099,
+    "end": 51.26
+  },
+  {
+    "word": "a",
+    "start": 51.26,
+    "end": 51.42
+  },
+  {
+    "word": "hot",
+    "start": 51.42,
+    "end": 51.58
+  },
+  {
+    "word": "shower",
+    "start": 51.58,
+    "end": 51.9
+  },
+  {
+    "word": "is",
+    "start": 51.9,
+    "end": 52.14
+  },
+  {
+    "word": "like",
+    "start": 52.14,
+    "end": 52.3
+  },
+  {
+    "word": "the",
+    "start": 52.3,
+    "end": 52.539
+  },
+  {
+    "word": "most",
+    "start": 52.539,
+    "end": 52.78
+  },
+  {
+    "word": "amazing",
+    "start": 52.78,
+    "end": 53.26
+  },
+  {
+    "word": "luxury",
+    "start": 53.26,
+    "end": 53.74
+  },
+  {
+    "word": "you",
+    "start": 53.74,
+    "end": 53.82
+  },
+  {
+    "word": "know",
+    "start": 53.82,
+    "end": 53.9
+  },
+  {
+    "word": "in",
+    "start": 53.9,
+    "end": 54.06
+  },
+  {
+    "word": "the",
+    "start": 54.06,
+    "end": 54.219
+  },
+  {
+    "word": "whole",
+    "start": 54.219,
+    "end": 54.38
+  },
+  {
+    "word": "world.",
+    "start": 54.38,
+    "end": 54.7
+  }
+]

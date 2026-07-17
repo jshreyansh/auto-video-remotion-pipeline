@@ -1,0 +1,387 @@
+[
+  {
+    "word": "I",
+    "start": 0.0,
+    "end": 0.82
+  },
+  {
+    "word": "basically",
+    "start": 0.82,
+    "end": 2.16
+  },
+  {
+    "word": "slept",
+    "start": 2.16,
+    "end": 3.08
+  },
+  {
+    "word": "three",
+    "start": 3.08,
+    "end": 3.42
+  },
+  {
+    "word": "hours",
+    "start": 3.42,
+    "end": 3.7
+  },
+  {
+    "word": "a",
+    "start": 3.7,
+    "end": 3.9
+  },
+  {
+    "word": "night",
+    "start": 3.9,
+    "end": 4.06
+  },
+  {
+    "word": "for",
+    "start": 4.06,
+    "end": 4.44
+  },
+  {
+    "word": "four",
+    "start": 4.44,
+    "end": 5.74
+  },
+  {
+    "word": "months,",
+    "start": 5.74,
+    "end": 6.16
+  },
+  {
+    "word": "and",
+    "start": 6.8,
+    "end": 6.96
+  },
+  {
+    "word": "then",
+    "start": 6.96,
+    "end": 7.14
+  },
+  {
+    "word": "somehow",
+    "start": 7.14,
+    "end": 7.56
+  },
+  {
+    "word": "went",
+    "start": 7.56,
+    "end": 8.2
+  },
+  {
+    "word": "from",
+    "start": 8.2,
+    "end": 8.44
+  },
+  {
+    "word": "not",
+    "start": 8.44,
+    "end": 8.68
+  },
+  {
+    "word": "coding",
+    "start": 8.68,
+    "end": 8.94
+  },
+  {
+    "word": "at",
+    "start": 8.94,
+    "end": 9.12
+  },
+  {
+    "word": "all",
+    "start": 9.12,
+    "end": 9.4
+  },
+  {
+    "word": "to",
+    "start": 9.4,
+    "end": 11.26
+  },
+  {
+    "word": "basically",
+    "start": 11.26,
+    "end": 12.08
+  },
+  {
+    "word": "teaching",
+    "start": 12.08,
+    "end": 12.8
+  },
+  {
+    "word": "people",
+    "start": 12.8,
+    "end": 13.16
+  },
+  {
+    "word": "how",
+    "start": 13.16,
+    "end": 13.32
+  },
+  {
+    "word": "to",
+    "start": 13.32,
+    "end": 13.42
+  },
+  {
+    "word": "do",
+    "start": 13.42,
+    "end": 13.56
+  },
+  {
+    "word": "it",
+    "start": 13.56,
+    "end": 13.72
+  },
+  {
+    "word": "and",
+    "start": 13.72,
+    "end": 13.88
+  },
+  {
+    "word": "making",
+    "start": 13.88,
+    "end": 14.16
+  },
+  {
+    "word": "one",
+    "start": 14.16,
+    "end": 14.7
+  },
+  {
+    "word": "of",
+    "start": 14.7,
+    "end": 14.82
+  },
+  {
+    "word": "the",
+    "start": 14.82,
+    "end": 14.92
+  },
+  {
+    "word": "top",
+    "start": 14.92,
+    "end": 15.08
+  },
+  {
+    "word": "100",
+    "start": 15.08,
+    "end": 15.6
+  },
+  {
+    "word": "open",
+    "start": 15.6,
+    "end": 16.32
+  },
+  {
+    "word": "source",
+    "start": 16.32,
+    "end": 16.54
+  },
+  {
+    "word": "packages",
+    "start": 16.54,
+    "end": 17.02
+  },
+  {
+    "word": "for",
+    "start": 17.02,
+    "end": 17.46
+  },
+  {
+    "word": "how",
+    "start": 17.46,
+    "end": 18.0
+  },
+  {
+    "word": "people",
+    "start": 18.0,
+    "end": 18.34
+  },
+  {
+    "word": "vibe",
+    "start": 18.34,
+    "end": 18.64
+  },
+  {
+    "word": "code",
+    "start": 18.64,
+    "end": 18.98
+  },
+  {
+    "word": "called",
+    "start": 18.98,
+    "end": 19.68
+  },
+  {
+    "word": "GStack.",
+    "start": 19.68,
+    "end": 20.12
+  },
+  {
+    "word": "That",
+    "start": 20.78,
+    "end": 21.1
+  },
+  {
+    "word": "is",
+    "start": 21.1,
+    "end": 21.5
+  },
+  {
+    "word": "very,",
+    "start": 21.5,
+    "end": 21.78
+  },
+  {
+    "word": "very",
+    "start": 21.78,
+    "end": 22.02
+  },
+  {
+    "word": "weird.",
+    "start": 22.02,
+    "end": 22.46
+  },
+  {
+    "word": "Now",
+    "start": 23.78,
+    "end": 24.38
+  },
+  {
+    "word": "at",
+    "start": 24.38,
+    "end": 24.96
+  },
+  {
+    "word": "some",
+    "start": 24.96,
+    "end": 25.16
+  },
+  {
+    "word": "point,",
+    "start": 25.16,
+    "end": 25.36
+  },
+  {
+    "word": "I",
+    "start": 25.44,
+    "end": 25.5
+  },
+  {
+    "word": "met",
+    "start": 25.5,
+    "end": 25.66
+  },
+  {
+    "word": "Pedro",
+    "start": 25.66,
+    "end": 25.96
+  },
+  {
+    "word": "from",
+    "start": 25.96,
+    "end": 26.24
+  },
+  {
+    "word": "Brex,",
+    "start": 26.24,
+    "end": 26.66
+  },
+  {
+    "word": "and",
+    "start": 27.16,
+    "end": 27.44
+  },
+  {
+    "word": "then",
+    "start": 27.44,
+    "end": 27.58
+  },
+  {
+    "word": "after",
+    "start": 27.58,
+    "end": 27.86
+  },
+  {
+    "word": "that,",
+    "start": 27.86,
+    "end": 28.22
+  },
+  {
+    "word": "I",
+    "start": 28.38,
+    "end": 28.42
+  },
+  {
+    "word": "basically",
+    "start": 28.42,
+    "end": 28.72
+  },
+  {
+    "word": "converted",
+    "start": 28.72,
+    "end": 29.18
+  },
+  {
+    "word": "from",
+    "start": 29.18,
+    "end": 29.52
+  },
+  {
+    "word": "Cloud",
+    "start": 29.52,
+    "end": 30.0
+  },
+  {
+    "word": "Code",
+    "start": 30.0,
+    "end": 30.4
+  },
+  {
+    "word": "like",
+    "start": 30.4,
+    "end": 30.96
+  },
+  {
+    "word": "Cult",
+    "start": 30.96,
+    "end": 31.28
+  },
+  {
+    "word": "to",
+    "start": 31.28,
+    "end": 31.86
+  },
+  {
+    "word": "OpenCloud",
+    "start": 31.86,
+    "end": 32.64
+  },
+  {
+    "word": "Cult",
+    "start": 32.64,
+    "end": 33.02
+  },
+  {
+    "word": "within",
+    "start": 33.02,
+    "end": 33.68
+  },
+  {
+    "word": "like",
+    "start": 33.68,
+    "end": 33.86
+  },
+  {
+    "word": "20",
+    "start": 33.86,
+    "end": 33.98
+  },
+  {
+    "word": "minutes.",
+    "start": 33.98,
+    "end": 33.98
+  }
+]

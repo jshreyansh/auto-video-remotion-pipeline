@@ -1,0 +1,582 @@
+[
+  {
+    "word": "Do",
+    "start": 0.0,
+    "end": 0.1
+  },
+  {
+    "word": "you",
+    "start": 0.1,
+    "end": 0.4
+  },
+  {
+    "word": "feel",
+    "start": 0.4,
+    "end": 0.54
+  },
+  {
+    "word": "like",
+    "start": 0.54,
+    "end": 0.64
+  },
+  {
+    "word": "one",
+    "start": 0.64,
+    "end": 0.86
+  },
+  {
+    "word": "Monorepo",
+    "start": 0.86,
+    "end": 1.92
+  },
+  {
+    "word": "or",
+    "start": 1.92,
+    "end": 2.06
+  },
+  {
+    "word": "PoE",
+    "start": 2.06,
+    "end": 2.34
+  },
+  {
+    "word": "repo",
+    "start": 2.34,
+    "end": 2.56
+  },
+  {
+    "word": "is",
+    "start": 2.56,
+    "end": 2.76
+  },
+  {
+    "word": "a",
+    "start": 2.76,
+    "end": 2.88
+  },
+  {
+    "word": "better",
+    "start": 2.88,
+    "end": 3.02
+  },
+  {
+    "word": "fit",
+    "start": 3.02,
+    "end": 3.28
+  },
+  {
+    "word": "for",
+    "start": 3.28,
+    "end": 4.02
+  },
+  {
+    "word": "Quad",
+    "start": 4.02,
+    "end": 4.4
+  },
+  {
+    "word": "or...?",
+    "start": 4.4,
+    "end": 4.88
+  },
+  {
+    "word": "I",
+    "start": 4.88,
+    "end": 5.12
+  },
+  {
+    "word": "was",
+    "start": 5.12,
+    "end": 5.28
+  },
+  {
+    "word": "a",
+    "start": 5.28,
+    "end": 5.38
+  },
+  {
+    "word": "bit",
+    "start": 5.38,
+    "end": 5.5
+  },
+  {
+    "word": "worried,",
+    "start": 5.5,
+    "end": 6.02
+  },
+  {
+    "word": "to",
+    "start": 6.14,
+    "end": 6.24
+  },
+  {
+    "word": "be",
+    "start": 6.24,
+    "end": 6.34
+  },
+  {
+    "word": "honest,",
+    "start": 6.34,
+    "end": 6.56
+  },
+  {
+    "word": "about",
+    "start": 6.7,
+    "end": 6.84
+  },
+  {
+    "word": "the",
+    "start": 6.84,
+    "end": 7.18
+  },
+  {
+    "word": "Monorepo",
+    "start": 7.18,
+    "end": 7.66
+  },
+  {
+    "word": "setup",
+    "start": 7.66,
+    "end": 7.96
+  },
+  {
+    "word": "and",
+    "start": 7.96,
+    "end": 8.44
+  },
+  {
+    "word": "agents",
+    "start": 8.44,
+    "end": 8.92
+  },
+  {
+    "word": "originally",
+    "start": 8.92,
+    "end": 9.88
+  },
+  {
+    "word": "because",
+    "start": 9.88,
+    "end": 10.44
+  },
+  {
+    "word": "I",
+    "start": 10.44,
+    "end": 11.7
+  },
+  {
+    "word": "think",
+    "start": 11.7,
+    "end": 11.82
+  },
+  {
+    "word": "with",
+    "start": 11.82,
+    "end": 11.94
+  },
+  {
+    "word": "some",
+    "start": 11.94,
+    "end": 12.08
+  },
+  {
+    "word": "of",
+    "start": 12.08,
+    "end": 12.18
+  },
+  {
+    "word": "the",
+    "start": 12.18,
+    "end": 12.24
+  },
+  {
+    "word": "prior",
+    "start": 12.24,
+    "end": 12.48
+  },
+  {
+    "word": "tools",
+    "start": 12.48,
+    "end": 12.76
+  },
+  {
+    "word": "we've",
+    "start": 12.76,
+    "end": 13.0
+  },
+  {
+    "word": "been",
+    "start": 13.0,
+    "end": 13.1
+  },
+  {
+    "word": "using,",
+    "start": 13.1,
+    "end": 13.32
+  },
+  {
+    "word": "we've",
+    "start": 13.46,
+    "end": 13.56
+  },
+  {
+    "word": "been",
+    "start": 13.56,
+    "end": 13.66
+  },
+  {
+    "word": "seeing",
+    "start": 13.66,
+    "end": 13.82
+  },
+  {
+    "word": "issues",
+    "start": 13.82,
+    "end": 14.26
+  },
+  {
+    "word": "with",
+    "start": 14.26,
+    "end": 14.48
+  },
+  {
+    "word": "indexing",
+    "start": 14.48,
+    "end": 15.12
+  },
+  {
+    "word": "and",
+    "start": 15.12,
+    "end": 15.22
+  },
+  {
+    "word": "things",
+    "start": 15.22,
+    "end": 15.4
+  },
+  {
+    "word": "like",
+    "start": 15.4,
+    "end": 15.62
+  },
+  {
+    "word": "that.",
+    "start": 15.62,
+    "end": 15.96
+  },
+  {
+    "word": "And",
+    "start": 17.12,
+    "end": 17.4
+  },
+  {
+    "word": "these",
+    "start": 17.4,
+    "end": 17.56
+  },
+  {
+    "word": "are",
+    "start": 17.56,
+    "end": 17.96
+  },
+  {
+    "word": "fairly",
+    "start": 17.96,
+    "end": 18.28
+  },
+  {
+    "word": "large",
+    "start": 18.28,
+    "end": 18.64
+  },
+  {
+    "word": "repositories",
+    "start": 18.64,
+    "end": 19.36
+  },
+  {
+    "word": "that",
+    "start": 19.36,
+    "end": 19.66
+  },
+  {
+    "word": "are",
+    "start": 19.66,
+    "end": 19.98
+  },
+  {
+    "word": "back",
+    "start": 19.98,
+    "end": 20.26
+  },
+  {
+    "word": "in",
+    "start": 20.26,
+    "end": 20.42
+  },
+  {
+    "word": "Monorepo",
+    "start": 20.42,
+    "end": 20.9
+  },
+  {
+    "word": "is",
+    "start": 20.9,
+    "end": 21.32
+  },
+  {
+    "word": "more",
+    "start": 21.32,
+    "end": 22.1
+  },
+  {
+    "word": "than",
+    "start": 22.1,
+    "end": 22.3
+  },
+  {
+    "word": "20",
+    "start": 22.3,
+    "end": 22.58
+  },
+  {
+    "word": "million",
+    "start": 22.58,
+    "end": 22.84
+  },
+  {
+    "word": "lines",
+    "start": 22.84,
+    "end": 23.14
+  },
+  {
+    "word": "of",
+    "start": 23.14,
+    "end": 23.28
+  },
+  {
+    "word": "code.",
+    "start": 23.28,
+    "end": 23.54
+  },
+  {
+    "word": "But",
+    "start": 23.76,
+    "end": 23.82
+  },
+  {
+    "word": "turns",
+    "start": 23.82,
+    "end": 24.22
+  },
+  {
+    "word": "out",
+    "start": 24.22,
+    "end": 24.48
+  },
+  {
+    "word": "that",
+    "start": 24.48,
+    "end": 24.6
+  },
+  {
+    "word": "Cloud",
+    "start": 24.6,
+    "end": 25.08
+  },
+  {
+    "word": "works",
+    "start": 25.08,
+    "end": 25.42
+  },
+  {
+    "word": "amazingly",
+    "start": 25.42,
+    "end": 25.88
+  },
+  {
+    "word": "well",
+    "start": 25.88,
+    "end": 26.22
+  },
+  {
+    "word": "in",
+    "start": 26.22,
+    "end": 26.72
+  },
+  {
+    "word": "those",
+    "start": 26.72,
+    "end": 26.94
+  },
+  {
+    "word": "repositories.",
+    "start": 26.94,
+    "end": 27.62
+  },
+  {
+    "word": "And",
+    "start": 27.62,
+    "end": 28.26
+  },
+  {
+    "word": "I",
+    "start": 28.26,
+    "end": 29.76
+  },
+  {
+    "word": "think",
+    "start": 29.76,
+    "end": 29.94
+  },
+  {
+    "word": "one",
+    "start": 29.94,
+    "end": 30.62
+  },
+  {
+    "word": "of",
+    "start": 30.62,
+    "end": 30.72
+  },
+  {
+    "word": "the",
+    "start": 30.72,
+    "end": 30.72
+  },
+  {
+    "word": "things",
+    "start": 30.72,
+    "end": 30.86
+  },
+  {
+    "word": "we",
+    "start": 30.86,
+    "end": 31.04
+  },
+  {
+    "word": "found",
+    "start": 31.04,
+    "end": 31.32
+  },
+  {
+    "word": "is",
+    "start": 31.32,
+    "end": 31.6
+  },
+  {
+    "word": "how",
+    "start": 31.6,
+    "end": 32.0
+  },
+  {
+    "word": "good",
+    "start": 32.0,
+    "end": 32.42
+  },
+  {
+    "word": "Cloud",
+    "start": 32.42,
+    "end": 32.74
+  },
+  {
+    "word": "is",
+    "start": 32.74,
+    "end": 33.2
+  },
+  {
+    "word": "looking",
+    "start": 33.2,
+    "end": 33.72
+  },
+  {
+    "word": "at",
+    "start": 33.72,
+    "end": 34.32
+  },
+  {
+    "word": "other",
+    "start": 34.32,
+    "end": 35.52
+  },
+  {
+    "word": "code",
+    "start": 35.52,
+    "end": 35.96
+  },
+  {
+    "word": "in",
+    "start": 35.96,
+    "end": 36.36
+  },
+  {
+    "word": "the",
+    "start": 36.36,
+    "end": 36.5
+  },
+  {
+    "word": "repository",
+    "start": 36.5,
+    "end": 36.94
+  },
+  {
+    "word": "to",
+    "start": 36.94,
+    "end": 37.32
+  },
+  {
+    "word": "get,",
+    "start": 37.32,
+    "end": 37.7
+  },
+  {
+    "word": "I",
+    "start": 37.76,
+    "end": 38.0
+  },
+  {
+    "word": "guess,",
+    "start": 38.0,
+    "end": 38.16
+  },
+  {
+    "word": "inspiration",
+    "start": 38.64,
+    "end": 38.64
+  },
+  {
+    "word": "for",
+    "start": 38.64,
+    "end": 39.1
+  },
+  {
+    "word": "the",
+    "start": 39.1,
+    "end": 39.28
+  },
+  {
+    "word": "problem",
+    "start": 39.28,
+    "end": 39.52
+  },
+  {
+    "word": "you're",
+    "start": 39.52,
+    "end": 39.72
+  },
+  {
+    "word": "trying",
+    "start": 39.72,
+    "end": 39.9
+  },
+  {
+    "word": "to",
+    "start": 39.9,
+    "end": 40.08
+  },
+  {
+    "word": "solve.",
+    "start": 40.08,
+    "end": 40.3
+  }
+]

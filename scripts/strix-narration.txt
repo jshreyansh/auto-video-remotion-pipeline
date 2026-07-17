@@ -1,0 +1,8 @@
+An AI agent just found a bug that let anyone create orders with negative prices. It found it, proved it, and fixed it, all on its own.
+This is Strix, an open source AI penetration testing tool. Instead of scanning code for patterns, it runs your app like a real hacker would.
+Most scanners just guess. Strix actually exploits the vulnerability and shows you proof. Real requests, real responses, zero false positives.
+It ships with a full offensive toolkit. An interception proxy, a browser for testing cross site scripting and auth bypass, a shell for exploit development, and reconnaissance tools.
+Under the hood, it's not one model. It's a graph of agents. Some recon, some exploit, some validate, and they share what they find with each other.
+Point it at a local codebase, a GitHub repo, or a live URL. Wire it into GitHub Actions, and it blocks vulnerable pull requests before they ship.
+It's Apache two point oh, completely free, and already past thirty five thousand stars on GitHub. It works with GPT five point four, Claude Sonnet four point six, or Gemini three pro.
+Penetration testing used to take weeks and a team. Now it's a CLI command that finds the bug, proves it, and hands you the fix.

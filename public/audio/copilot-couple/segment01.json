@@ -1,0 +1,82 @@
+[
+  {
+    "word": "OpenAI",
+    "start": 0.023219954,
+    "end": 0.74303854
+  },
+  {
+    "word": "announced",
+    "start": 0.74303854,
+    "end": 1.1609977
+  },
+  {
+    "word": "GPT-5.6",
+    "start": 1.1609977,
+    "end": 2.554195
+  },
+  {
+    "word": "is",
+    "start": 2.554195,
+    "end": 2.647075
+  },
+  {
+    "word": "now",
+    "start": 2.647075,
+    "end": 2.8328345
+  },
+  {
+    "word": "the",
+    "start": 2.8328345,
+    "end": 2.9721541
+  },
+  {
+    "word": "\"preferred",
+    "start": 2.9721541,
+    "end": 3.3901134
+  },
+  {
+    "word": "model\"",
+    "start": 3.3901134,
+    "end": 3.7616327
+  },
+  {
+    "word": "for",
+    "start": 3.7616327,
+    "end": 3.9241724
+  },
+  {
+    "word": "Microsoft",
+    "start": 3.9241724,
+    "end": 4.4117913
+  },
+  {
+    "word": "Copilot,",
+    "start": 4.4117913,
+    "end": 4.8994102
+  },
+  {
+    "word": "powering",
+    "start": 5.29415,
+    "end": 5.688889
+  },
+  {
+    "word": "Word,",
+    "start": 5.688889,
+    "end": 5.9907484
+  },
+  {
+    "word": "Excel,",
+    "start": 6.3390474,
+    "end": 6.8731065
+  },
+  {
+    "word": "and",
+    "start": 7.221406,
+    "end": 7.3839455
+  },
+  {
+    "word": "PowerPoint.",
+    "start": 7.3839455,
+    "end": 7.8715644
+  }
+]

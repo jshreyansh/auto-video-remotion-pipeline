@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Component Library — live reference</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0a0a0a; color: #fff; font-family: 'Libre Franklin', sans-serif; padding: 48px 32px 100px; }
+  .intro { max-width: 820px; margin: 0 auto 48px; text-align: center; }
+  .intro h1 { font-size: 30px; margin-bottom: 10px; }
+  .intro p { color: rgba(255,255,255,0.6); font-size: 15px; line-height: 1.6; }
+  .intro .badge { display: inline-block; background: rgba(255,64,0,0.12); color: #ff4000; font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 100px; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.05em; }
+
+  .search { max-width: 500px; margin: 0 auto 48px; display: block; width: 100%; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.12); border-radius: 10px; padding: 12px 16px; color: #fff; font-family: 'Libre Franklin', sans-serif; font-size: 15px; }
+  .search:focus { outline: none; border-color: #ff4000; }
+
+  .grid { max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; }
+  .item { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; overflow: hidden; transition: opacity 0.15s; }
+  .item.hidden { display: none; }
+  .item video { width: 100%; display: block; background: #000; aspect-ratio: 1080/1000; }
+  .item .body { padding: 18px 20px 20px; }
+  .item .name { font-size: 18px; font-weight: 700; margin-bottom: 4px; }
+  .item .file { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: rgba(255,255,255,0.4); margin-bottom: 10px; }
+  .item .desc { font-size: 13.5px; color: rgba(255,255,255,0.7); line-height: 1.5; margin-bottom: 10px; }
+  .item .when { font-size: 12.5px; color: #ff4000; line-height: 1.5; margin-bottom: 12px; }
+  .item .when b { color: #ff9166; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 10.5px; background: rgba(255,255,255,0.06); color: rgba(255,255,255,0.55); padding: 3px 9px; border-radius: 100px; font-family: 'JetBrains Mono', monospace; }
+  .theme-pill { display: inline-block; font-size: 10.5px; font-weight: 700; padding: 3px 10px; border-radius: 100px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.03em; }
+  .theme-cinematic { background: rgba(255,64,0,0.15); color: #ff4000; }
+  .theme-generic { background: rgba(255,255,255,0.1); color: #ccc; }
+  .theme-structural { background: rgba(255,255,255,0.08); color: #999; }
+</style>
+</head>
+<body>
+
+<div class="intro">
+  <div class="badge">Live component reference</div>
+  <h1>Component Library</h1>
+  <p>Every clip below is a real render of the actual code in <code>src/components/*.tsx</code> —
+  not a mockup. Generated from <code>LIBRARY/component-registry.json</code> +
+  <code>src/component-gallery.tsx</code>. Re-render after changing a component to keep this in sync.</p>
+</div>
+
+<input class="search" id="search" placeholder="Search by name, tag, or description...">
+
+<div class="grid" id="grid">
+<!-- GALLERY_CARDS_START -->
+
+  <div class="item" data-search="cinematicphotocard photo person headshot real-image name-card vignette media">
+    <video src="../out/gallery/CinematicPhotoCard.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">CinematicPhotoCard</div>
+      <div class="file">src/components/cinematic.tsx</div>
+      <div class="desc">Real photo framed with rounded corners, plain black vignette (not a brand-color gradient) for legibility, name + title baked into the frame like a broadcast lower-third. Built specifically so real people (e.g. Zuckerberg) are first-class, not text callouts.</div>
+      <div class="when"><b>Use when:</b> Any time a real named person is discussed — show their actual photo via this, not a text label.</div>
+      <div class="tags"><span class="tag">photo</span><span class="tag">person</span><span class="tag">headshot</span><span class="tag">real-image</span><span class="tag">name-card</span><span class="tag">vignette</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="cinematicbox box app-grid labeled-box highlight diagram">
+    <video src="../out/gallery/CinematicBox.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">CinematicBox</div>
+      <div class="file">src/components/cinematic.tsx</div>
+      <div class="desc">Flat-orange labeled box, optional highlight state.</div>
+      <div class="when"><b>Use when:</b> App/product grids, generic labeled callouts, Cinematic theme.</div>
+      <div class="tags"><span class="tag">box</span><span class="tag">app-grid</span><span class="tag">labeled-box</span><span class="tag">highlight</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="cinematicpath path timeline multi-hop chain diagram">
+    <video src="../out/gallery/CinematicPath.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">CinematicPath</div>
+      <div class="file">src/components/cinematic.tsx</div>
+      <div class="desc">Simple flat-orange node line with a traveling dot — no terminal tick marks/monospace, cleaner editorial look. Supports progressOverride to drive from real word timestamps (same pattern as TerminalPath).</div>
+      <div class="when"><b>Use when:</b> Multi-step chain or timeline, Cinematic theme.</div>
+      <div class="tags"><span class="tag">path</span><span class="tag">timeline</span><span class="tag">multi-hop</span><span class="tag">chain</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="counter stat number counter metric count-up data-viz">
+    <video src="../out/gallery/Counter.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">Counter</div>
+      <div class="file">src/components/modcontv2.tsx</div>
+      <div class="desc">Animated count-up number with suffix + label, comma-formatted (toLocaleString). Theme-driven font/color. Typography pass 2026-07-06: numerals now in the 900-weight display face with tight tracking + tabular figures (was mono), kicker-style label, growing accent rule underneath - editorial stat-block anatomy.</div>
+      <div class="when"><b>Use when:</b> Any single numeric stat callout (installs, %, ms, etc.) in any theme — the most reused component in the library.</div>
+      <div class="tags"><span class="tag">stat</span><span class="tag">number</span><span class="tag">counter</span><span class="tag">metric</span><span class="tag">count-up</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="kineticcaption captions subtitles word-timing sync captions">
+    <video src="../out/gallery/KineticCaption.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">KineticCaption</div>
+      <div class="file">src/components/kinetic-captions.tsx</div>
+      <div class="desc">Per-line animated captions. Preferred mode: wordTimings (real per-word seconds from Cartesia's WebSocket API, scripts/cartesia_tts_timestamps.py) drives exact line/word timing. flat=true gives Terminal-style whole-line block reveal (no per-word stagger — avoids the letter-by-letter artifact); flat=false gives glass-style per-word spring pop-in. Fallback: word-count-proportional split when no wordTimings (e.g. local `say` provider).</div>
+      <div class="when"><b>Use when:</b> Every video's caption layer. Always prefer passing wordTimings when the Cartesia provider was used.</div>
+      <div class="tags"><span class="tag">captions</span><span class="tag">subtitles</span><span class="tag">word-timing</span><span class="tag">sync</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="elevatedimage image logo badge screenshot downloaded-asset elevation rounded-corners shadow media">
+    <video src="../out/gallery/ElevatedImage.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">ElevatedImage</div>
+      <div class="file">src/components/media.tsx</div>
+      <div class="desc">Wraps any downloaded image (logo/badge/screenshot) with rounded corners + drop shadow so it reads as an intentional card, not a pasted screenshot. Has its own entrance animation (scale+fade).</div>
+      <div class="when"><b>Use when:</b> ALWAYS use this instead of a raw &lt;Img&gt; for any internet-sourced image (logos, store badges, screenshots) in any video.</div>
+      <div class="tags"><span class="tag">image</span><span class="tag">logo</span><span class="tag">badge</span><span class="tag">screenshot</span><span class="tag">downloaded-asset</span><span class="tag">elevation</span><span class="tag">rounded-corners</span><span class="tag">shadow</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="loadbalancer load-balancer routing servers globe round-robin health-check diagram">
+    <video src="../out/gallery/LoadBalancer.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-structural">Structural</span>
+      <div class="name">LoadBalancer</div>
+      <div class="file">src/components/structures.tsx</div>
+      <div class="desc">Incoming traffic (Globe icon) distributed to glass backend server tiles (Monitor icon) with animated flow. Phase 2 (2026-07-07): the LB hub is now a small ring of dots that steps one-at-a-time in sequence -- the round-robin algorithm made visible as its own motif, not just implied by which server glows. Each server tile has a live health dot (green/red, independent of 'is this the current target') and a proper vertical load gauge with a 900-weight numeral readout, not a translucent fill overlay. Backends accept an optional `healthy` flag. Uses lucide-react Globe/Monitor — no emoji.</div>
+      <div class="when"><b>Use when:</b> Explaining load balancing / traffic routing. Used in InternetBlueprint.</div>
+      <div class="tags"><span class="tag">load-balancer</span><span class="tag">routing</span><span class="tag">servers</span><span class="tag">globe</span><span class="tag">round-robin</span><span class="tag">health-check</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="database database cylinder read-write query-pulse diagram">
+    <video src="../out/gallery/Database.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-structural">Structural</span>
+      <div class="name">Database</div>
+      <div class="file">src/components/structures.tsx</div>
+      <div class="desc">Phase 2 redesign (2026-07-07): a real disk-platter stack silhouette (three stacked ellipse 'platters' with specular rim highlights, not a flat gradient rectangle between two ellipses), plus a discrete horizontal pulse ring that fires around the cylinder waist on a cadence while status='active' -- the 'query pulse' is now a visible event, not an ambient breathing scale. Read/write ops render as 900-weight tabular numerals with mono unit labels.</div>
+      <div class="when"><b>Use when:</b> Explaining a database concept. Used in InternetBlueprint.</div>
+      <div class="tags"><span class="tag">database</span><span class="tag">cylinder</span><span class="tag">read-write</span><span class="tag">query-pulse</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="cache cache cdn hit-rate zap hit-miss diagram">
+    <video src="../out/gallery/Cache.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-structural">Structural</span>
+      <div class="name">Cache</div>
+      <div class="file">src/components/structures.tsx</div>
+      <div class="desc">Phase 2 redesign (2026-07-07): hit/miss is now the component's core visual story, not just a static percentage -- a row of request pips arrives and resolves green (hit, absorbed instantly) or red (miss, falls through a dashed 'origin fetch' line below) in a deterministic pattern. The hit-rate is the payoff readout underneath that story: a 900-weight display numeral in a glass card, with lightning-bolt (lucide Zap) flash on the label.</div>
+      <div class="when"><b>Use when:</b> Explaining caching/CDN. Used in InternetBlueprint.</div>
+      <div class="tags"><span class="tag">cache</span><span class="tag">cdn</span><span class="tag">hit-rate</span><span class="tag">zap</span><span class="tag">hit-miss</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="systembox system-box container titled-box glass container">
+    <video src="../out/gallery/SystemBox.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-structural">Structural</span>
+      <div class="name">SystemBox</div>
+      <div class="file">src/components/structures.tsx</div>
+      <div class="desc">Phase 2 redesign (2026-07-07): the title is now a floating pill chip that sits on top of the boundary (same chip idiom as NeonNode/StagePill elsewhere in the library) instead of a flat header bar fused to the box, and the body is a proper glass pane (blur+saturate, inner highlight, glow) with a faint dot-grid floor (radial-fade masked, same pattern as FlowScene) instead of a bare radial haze.</div>
+      <div class="when"><b>Use when:</b> Generic labeled system container (e.g. 'DNS Lookup', 'Your Browser').</div>
+      <div class="tags"><span class="tag">system-box</span><span class="tag">container</span><span class="tag">titled-box</span><span class="tag">glass</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="outro outro cta takeaway closing structure">
+    <video src="../out/gallery/Outro.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">Outro</div>
+      <div class="file">src/components/modcontv2.tsx</div>
+      <div class="desc">Key-takeaway + CTA closing card. Fully theme-driven (font/colors from theme prop) — reused as-is across GLASS, SIGNAL, and TERMINAL videos without modification.</div>
+      <div class="when"><b>Use when:</b> Last beat of any video, any theme — just pass the active theme object.</div>
+      <div class="tags"><span class="tag">outro</span><span class="tag">cta</span><span class="tag">takeaway</span><span class="tag">closing</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="pool pool resources occupancy db-pool worker-pool diagram">
+    <video src="../out/gallery/Pool.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-structural">Structural</span>
+      <div class="name">Pool</div>
+      <div class="file">src/components/structures.tsx</div>
+      <div class="desc">N identical resource slots with occupancy animation, arranged in a near-square grid (cols = ceil(sqrt(poolSize)), not a fixed row) with real box-shadow elevation on each tile and dashed SVG connector lines between active nodes (a literal 'graph,' not just a row of chips) -- redesigned after feedback that a flat row read as thin. Tiles use the same static glass treatment as CommunityOutro (backdrop blur+saturate, layered inset highlights) instead of a flat single-color fill. When used for an abstract 'agents/workers' concept, pair with a heavily dimmed (~0.3 opacity + dark scrim) real relevant background video/photo behind it rather than a flat color -- see src/strix-blueprint.tsx SEG 04. Phase 2 touch-up (2026-07-07): utilization stat is now a 900-weight display numeral + mono uppercase 'utilised' label, matching the display-face convention used everywhere else in the library.</div>
+      <div class="when"><b>Use when:</b> Explaining connection pools, worker pools, any 'N identical resources' concept.</div>
+      <div class="tags"><span class="tag">pool</span><span class="tag">resources</span><span class="tag">occupancy</span><span class="tag">db-pool</span><span class="tag">worker-pool</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="queue queue fifo status diagram">
+    <video src="../out/gallery/Queue.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-structural">Structural</span>
+      <div class="name">Queue</div>
+      <div class="file">src/components/structures.tsx</div>
+      <div class="desc">Conveyor-belt queue: a glass belt housing with scrolling diagonal hazard-stripe ticks underneath (the belt itself reads as a moving surface, not a static outlined strip), glass item chips with per-status glow, and a real dequeue animation -- 'done' items pop/bounce off the head of the belt and fall away with a fade rather than just changing color in place. Direction 'horizontal'|'vertical' both size the belt so the travel axis grows with item count and the perpendicular axis stays fixed (fixed at Phase 2, 2026-07-07: the two were previously swapped, clipping items in vertical mode). Stats bar uses mono uppercase labels.</div>
+      <div class="when"><b>Use when:</b> Explaining a queue/job processing concept.</div>
+      <div class="tags"><span class="tag">queue</span><span class="tag">fifo</span><span class="tag">status</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="stampflash (chip) flash-frame stamp emphasis fast-cut full-bleed chip lower-third editfx">
+    <video src="../out/gallery/StampFlashChip.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">StampFlash (chip)</div>
+      <div class="file">src/components/editfx.tsx</div>
+      <div class="desc">Two modes via the `mode` prop. `mode="full"` (default): full-bleed flash-frame stamp — solid orange-or-black background takeover, one huge word/number punches in (115%-&gt;100%) with a 1-frame shake. Occludes everything behind it, captions included — reserve for true section dividers, at most 1-2 per video. `mode="chip"`: same punch-in text but as a compact pill positioned in the upper third, compositing on top of whatever else is on screen (footage, other components, captions) instead of replacing it — the default choice for most single-beat emphasis moments. CONSTRAINT (caught in real render 2026-07-06): chip-mode text does NOT wrap (whiteSpace nowrap) - a long line runs off the canvas edge. Keep chip text to a few punchy words and move longer phrasing into the kicker.</div>
+      <div class="when"><b>Use when:</b> Any single-beat emphasis moment in a fast-cut news edit — numbers, one-word slams, stat reveals. Use `mode="chip"` unless the moment is a deliberate full-screen section break with no caption competing for the frame.</div>
+      <div class="tags"><span class="tag">flash-frame</span><span class="tag">stamp</span><span class="tag">emphasis</span><span class="tag">fast-cut</span><span class="tag">full-bleed</span><span class="tag">chip</span><span class="tag">lower-third</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="stampflash (full) flash-frame stamp emphasis fast-cut full-bleed chip lower-third editfx">
+    <video src="../out/gallery/StampFlashFull.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">StampFlash (full)</div>
+      <div class="file">src/components/editfx.tsx</div>
+      <div class="desc">Two modes via the `mode` prop. `mode="full"` (default): full-bleed flash-frame stamp — solid orange-or-black background takeover, one huge word/number punches in (115%-&gt;100%) with a 1-frame shake. Occludes everything behind it, captions included — reserve for true section dividers, at most 1-2 per video. `mode="chip"`: same punch-in text but as a compact pill positioned in the upper third, compositing on top of whatever else is on screen (footage, other components, captions) instead of replacing it — the default choice for most single-beat emphasis moments. CONSTRAINT (caught in real render 2026-07-06): chip-mode text does NOT wrap (whiteSpace nowrap) - a long line runs off the canvas edge. Keep chip text to a few punchy words and move longer phrasing into the kicker.</div>
+      <div class="when"><b>Use when:</b> Any single-beat emphasis moment in a fast-cut news edit — numbers, one-word slams, stat reveals. Use `mode="chip"` unless the moment is a deliberate full-screen section break with no caption competing for the frame.</div>
+      <div class="tags"><span class="tag">flash-frame</span><span class="tag">stamp</span><span class="tag">emphasis</span><span class="tag">fast-cut</span><span class="tag">full-bleed</span><span class="tag">chip</span><span class="tag">lower-third</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="redactedreveal redaction censor reveal text-effect fast-cut editfx">
+    <video src="../out/gallery/RedactedReveal.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">RedactedReveal</div>
+      <div class="file">src/components/editfx.tsx</div>
+      <div class="desc">Text with solid black bars that slide on (censor mode) or off (declassify mode) per word, staggered ~2 frames apart.</div>
+      <div class="when"><b>Use when:</b> Secrecy/leak/reveal narrative beats — 'quietly launched', 'didn't announce', etc.</div>
+      <div class="tags"><span class="tag">redaction</span><span class="tag">censor</span><span class="tag">reveal</span><span class="tag">text-effect</span><span class="tag">fast-cut</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="tallyboard tally list grid counter pattern editfx">
+    <video src="../out/gallery/TallyBoard.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">TallyBoard</div>
+      <div class="file">src/components/editfx.tsx</div>
+      <div class="desc">A grid (default 2x2) of icon+label+one-line-definition tiles that fill in one at a time. Redesigned from a single row of bare text chips after direct feedback that it just repeated words already in the caption instead of explaining anything visually -- now each tile carries a real symbol (caller-supplied, e.g. lucide-react) plus a short definition of the jargon being named. Generic -- built for any 'here are N things' enumeration, not just this one. CONSTRAINT (caught 2026-07-06): tiles pre-render faintly before their per-slot delay fires, so they ghost through any element sharing their screen area earlier in the segment - wrap the TallyBoard in its own &lt;Sequence from={...}&gt; (re-basing slot delays) when something else occupies that space first.</div>
+      <div class="when"><b>Use when:</b> Enumerating N named concepts, especially jargon/acronyms the narration doesn't have time to fully explain out loud -- always pass an icon and a one-line definition, that's the point of this component now.</div>
+      <div class="tags"><span class="tag">tally</span><span class="tag">list</span><span class="tag">grid</span><span class="tag">counter</span><span class="tag">pattern</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="datestamp stamp date rubber-stamp fast-cut editfx">
+    <video src="../out/gallery/DateStamp.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">DateStamp</div>
+      <div class="file">src/components/editfx.tsx</div>
+      <div class="desc">Rotated rubber-stamp text box that slams in (130%-&gt;100%) with a shake, fixed rotation angle.</div>
+      <div class="when"><b>Use when:</b> Dates, status labels ('LIVE', 'ACQUIRED', 'FOUND') styled as an official stamp.</div>
+      <div class="tags"><span class="tag">stamp</span><span class="tag">date</span><span class="tag">rubber-stamp</span><span class="tag">fast-cut</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="prompttogame prompt typing product-demo transform editfx">
+    <video src="../out/gallery/PromptToGame.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">PromptToGame</div>
+      <div class="file">src/components/editfx.tsx</div>
+      <div class="desc">Typed prompt bar (character-by-character with blinking cursor) that collapses and pops out a game/product tile with scale overshoot.</div>
+      <div class="when"><b>Use when:</b> Demonstrating a 'type X, get Y' product mechanic in one motion.</div>
+      <div class="tags"><span class="tag">prompt</span><span class="tag">typing</span><span class="tag">product-demo</span><span class="tag">transform</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="sealstamp stamp seal government ban flag fast-cut editfx">
+    <video src="../out/gallery/SealStamp.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">SealStamp</div>
+      <div class="file">src/components/editfx.tsx</div>
+      <div class="desc">Added 2026-07-07: DateStamp's rubber-stamp slam physicality (oversized-to-normal + shake) reshaped as a circular seal — solid outer ring, dashed inner ring, optional flag-image badge, bold uppercase text + mono subtext. For 'an authority officially stamped this' beats (bans, export-control orders, sanctions) where DateStamp's plain rectangle reads too generic — the circular seal + flag reads as an official mark, not a label.</div>
+      <div class="when"><b>Use when:</b> A government/authority action landing on something (a ban, an order, an approval) — pair with a real flag asset when the authority is a specific country.</div>
+      <div class="tags"><span class="tag">stamp</span><span class="tag">seal</span><span class="tag">government</span><span class="tag">ban</span><span class="tag">flag</span><span class="tag">fast-cut</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="evidencelink evidence-board corkboard connection investigation insider-secret media">
+    <video src="../out/gallery/EvidenceLink.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">EvidenceLink</div>
+      <div class="file">src/components/evidence-board.tsx</div>
+      <div class="desc">Animated dashed string between two points, added 2026-07-07 for 'insider secret' narration beats where the fact IS a connection between two real, sourced entities (a person called an institution; a document names two countries). Draws over `drawFrames`, then loops a bright traveling pulse once connected, with an arrowhead at the end; `bow` bends it for branching links off one node. Pass `from`/`to` as the EDGE of each photo, not its center — the photo paints on top of the line in DOM order and will occlude the arrowhead/pin if the anchor point sits under it (verified: an 18px gap from the photo's actual edge keeps the full arrowhead visible). Standalone, not a FlowScene preset — FlowScene models a system moving data between abstract nodes; this models a human connecting two pieces of real evidence.</div>
+      <div class="when"><b>Use when:</b> Narration states a real connection between two named real things (person, company, place, document, country) — the 'nobody's talking about this' reveal beats, not routine flow diagrams.</div>
+      <div class="tags"><span class="tag">evidence-board</span><span class="tag">corkboard</span><span class="tag">connection</span><span class="tag">investigation</span><span class="tag">insider-secret</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="phonefeedmock phone feed mockup scroll editfx">
+    <video src="../out/gallery/PhoneFeedMock.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">PhoneFeedMock</div>
+      <div class="file">src/components/editfx.tsx</div>
+      <div class="desc">Flat phone silhouette (no fake OS chrome) containing a vertical stack of tiles that auto-scrolls. SUPERSEDED for hero beats by PhoneFeed (device.tsx) on the real iPhone frame - keep only for tiny background/incidental use.</div>
+      <div class="when"><b>Use when:</b> Any 'app with a scrollable feed' story beat.</div>
+      <div class="tags"><span class="tag">phone</span><span class="tag">feed</span><span class="tag">mockup</span><span class="tag">scroll</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="acquisitionslam acquisition merger logos collision editfx">
+    <video src="../out/gallery/AcquisitionSlam.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">AcquisitionSlam</div>
+      <div class="file">src/components/editfx.tsx</div>
+      <div class="desc">Two logos fly in from opposite edges and collide with a shake; the acquired logo tucks behind the acquirer at reduced scale.</div>
+      <div class="when"><b>Use when:</b> M&amp;A story beats — purpose-built, tech news has one most weeks.</div>
+      <div class="tags"><span class="tag">acquisition</span><span class="tag">merger</span><span class="tag">logos</span><span class="tag">collision</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="notificationpop notification push-alert discovery editfx">
+    <video src="../out/gallery/NotificationPop.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">NotificationPop</div>
+      <div class="file">src/components/editfx.tsx</div>
+      <div class="desc">Flat push-notification card that drops from the top edge with a small bounce, holds, then flicks back up and out.</div>
+      <div class="when"><b>Use when:</b> 'Someone discovered/leaked/spotted X' beats.</div>
+      <div class="tags"><span class="tag">notification</span><span class="tag">push-alert</span><span class="tag">discovery</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="avatarsplitlayout avatar heygen talking-head split-screen template layout">
+    <video src="../out/gallery/AvatarSplitLayout.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">AvatarSplitLayout</div>
+      <div class="file">src/components/avatar-layout.tsx</div>
+      <div class="desc">Primary/default template for compositing a HeyGen talking-head clip with graphics: top ~24% of the canvas is a clipped zone for children (any existing component), bottom ~76% is the avatar video cropped via object-fit/object-position (focusY prop) from the full-body HeyGen render. No seam divider (a visible border line reads as a bordered box cut in half — a flush borderless cut reads as an intentional edit). The 24/76 split (not a more even 48/52) is because this avatar's gesturing hands sit low in the source frame (~70-90% down) — verified against real extracted frames, not assumed; retune the same way if a future avatar recording frames hands differently. Pair with `avatarSplitCaptionPos()` for caption placement — captions must NOT use the pipeline-wide CAPTION_POS in this layout, since that y-coordinate falls inside the (now much bigger) avatar zone.</div>
+      <div class="when"><b>Use when:</b> Any sustained explaining segment where the avatar is talking — gives the avatar real presence (including hands, which read as expressive gesture) and gives graphics their own small dedicated zone instead of both competing for the same center. Keep graphics-zone content compact (single logo/chip, not a tall photo card) since the zone is only ~460px tall at default splitRatio.</div>
+      <div class="tags"><span class="tag">avatar</span><span class="tag">heygen</span><span class="tag">talking-head</span><span class="tag">split-screen</span><span class="tag">template</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="avatarpiplayout avatar heygen talking-head picture-in-picture bubble template layout">
+    <video src="../out/gallery/AvatarPipLayout.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">AvatarPipLayout</div>
+      <div class="file">src/components/avatar-layout.tsx</div>
+      <div class="desc">Situational template: full-bleed graphics/children behind, avatar as a circular picture-in-picture bubble (bottom-right by default) with a themed border ring. Use the pipeline-wide CAPTION_POS as normal — this layout doesn't reserve a bottom zone.</div>
+      <div class="when"><b>Use when:</b> Reaction/aside beats where the avatar is commenting on something rather than carrying a full explanation — the bubble is too small to be the primary visual for a sustained segment. Not the default; pick AvatarSplitLayout unless the beat is specifically a quick reaction.</div>
+      <div class="tags"><span class="tag">avatar</span><span class="tag">heygen</span><span class="tag">talking-head</span><span class="tag">picture-in-picture</span><span class="tag">bubble</span><span class="tag">template</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="avatarfullbleed avatar heygen talking-head full-bleed punchline template layout">
+    <video src="../out/gallery/AvatarFullBleed.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">AvatarFullBleed</div>
+      <div class="file">src/components/avatar-layout.tsx</div>
+      <div class="desc">The avatar IS the entire frame — no reserved graphics zone at all. Children (logos, emphasis chips) composite directly over the presenter instead of in a separate area; captions use the pipeline-wide CAPTION_POS since nothing is reserved.</div>
+      <div class="when"><b>Use when:</b> Punchline/emphasis/reaction beats where the presenter should be the whole subject — the video's thesis line, a reaction moment, anything that should feel like direct address rather than a presenter-plus-diagram explainer. Not for sustained explaining with lots of supporting graphics — use AvatarSplitLayout for that.</div>
+      <div class="tags"><span class="tag">avatar</span><span class="tag">heygen</span><span class="tag">talking-head</span><span class="tag">full-bleed</span><span class="tag">punchline</span><span class="tag">template</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="browserwindow browser website screenshot chrome frame layout">
+    <video src="../out/gallery/BrowserWindow.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">BrowserWindow</div>
+      <div class="file">src/components/chrome.tsx</div>
+      <div class="desc">Minimal 'this is a real website' framing — thin title bar with three small muted dots and a pill showing the URL, rounded card, content area for a child (typically ScreenZoomPan or a static Img). Deliberately no fake Safari/Chrome toolbar — same 'no fake OS chrome' principle as PhoneFeedMock.</div>
+      <div class="when"><b>Use when:</b> Displaying a real sourced website/repo screenshot (see docs/ASSET_SOURCING.md's screenshot sourcing rule) — never a fabricated/mocked-up UI.</div>
+      <div class="tags"><span class="tag">browser</span><span class="tag">website</span><span class="tag">screenshot</span><span class="tag">chrome</span><span class="tag">frame</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="screenzoompan ken-burns zoom-pan screenshot highlight callout media">
+    <video src="../out/gallery/ScreenZoomPan.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">ScreenZoomPan</div>
+      <div class="file">src/components/chrome.tsx</div>
+      <div class="desc">Ken Burns pan/zoom across a real captured screenshot, driven by keyframes ({atSeconds, rect}) so the camera move is timed to narration (pair atSeconds with real word timestamps). Optional highlightRect draws a callout box around a specific sub-element (e.g. a star count) WITHOUT the camera zooming in until only that element fills the frame — the box is mapped through the same camera transform, so wider context stays visible around it, matching how a real editor calls out one stat inside a still-visible sidebar.</div>
+      <div class="when"><b>Use when:</b> Any beat describing a real website/repo/article — captured via scripts/capture-screenshot.mjs or the browser tool, never a fabricated mockup.</div>
+      <div class="tags"><span class="tag">ken-burns</span><span class="tag">zoom-pan</span><span class="tag">screenshot</span><span class="tag">highlight</span><span class="tag">callout</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="terminalwindow terminal code chrome frame layout">
+    <video src="../out/gallery/TerminalWindow.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">TerminalWindow</div>
+      <div class="file">src/components/chrome.tsx</div>
+      <div class="desc">Minimal 'this is a terminal' framing — dark card, thin title bar with three small muted dots and an optional title string, monospace content area for typed commands or an embedded terminal screenshot/recording.</div>
+      <div class="when"><b>Use when:</b> Showing a command, code output, or a captured real terminal session for AI/dev-tool news content.</div>
+      <div class="tags"><span class="tag">terminal</span><span class="tag">code</span><span class="tag">chrome</span><span class="tag">frame</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="barchart chart bar-chart data comparison data-viz">
+    <video src="../out/gallery/BarChart.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">BarChart</div>
+      <div class="file">src/components/charts.tsx</div>
+      <div class="desc">Animated vertical bar chart, staggered growth per bar, labeled x-axis. Each datum takes an optional valueLabel (a pre-formatted display string like "$145B") shown above the bar once it's grown - added after feedback that bare bars with only category labels didn't actually show the numbers being compared. Adapted from reactvideoeditor/remotion-templates (MIT), flat-color bars (no gradients). Design pass 2026-07-06: faint full-height track behind each bar, real baseline rule, rounded caps with inner top highlight + soft color shadow, 900-weight value labels, mono uppercase axis.</div>
+      <div class="when"><b>Use when:</b> Comparing values across categories — market share, benchmark scores, survey results.</div>
+      <div class="tags"><span class="tag">chart</span><span class="tag">bar-chart</span><span class="tag">data</span><span class="tag">comparison</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="linechart chart line-chart data trend data-viz">
+    <video src="../out/gallery/LineChart.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">LineChart</div>
+      <div class="file">src/components/charts.tsx</div>
+      <div class="desc">SVG polyline drawing left-to-right with point markers popping in as the line reaches them. Adapted from reactvideoeditor/remotion-templates (MIT).</div>
+      <div class="when"><b>Use when:</b> Trend-over-time stories — growth, decline, a metric changing across a timeline.</div>
+      <div class="tags"><span class="tag">chart</span><span class="tag">line-chart</span><span class="tag">data</span><span class="tag">trend</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="piechart chart pie-chart data proportion data-viz">
+    <video src="../out/gallery/PieChart.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">PieChart</div>
+      <div class="file">src/components/charts.tsx</div>
+      <div class="desc">Segmented circle, each slice sweeping in sequentially. Adapted from reactvideoeditor/remotion-templates (MIT), flat multi-series palette (primary/white/muted, no gradients).</div>
+      <div class="when"><b>Use when:</b> Showing proportion/share of a whole — market split, budget allocation.</div>
+      <div class="tags"><span class="tag">chart</span><span class="tag">pie-chart</span><span class="tag">data</span><span class="tag">proportion</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="donutchart chart donut-chart data proportion kpi data-viz">
+    <video src="../out/gallery/DonutChart.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">DonutChart</div>
+      <div class="file">src/components/charts.tsx</div>
+      <div class="desc">Ring variant of PieChart with an animated center metric label. Adapted from reactvideoeditor/remotion-templates (MIT).</div>
+      <div class="when"><b>Use when:</b> Same as PieChart but when there's one headline number worth calling out in the center (e.g. a completion rate).</div>
+      <div class="tags"><span class="tag">chart</span><span class="tag">donut-chart</span><span class="tag">data</span><span class="tag">proportion</span><span class="tag">kpi</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="areachart chart area-chart data trend volume data-viz">
+    <video src="../out/gallery/AreaChart.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">AreaChart</div>
+      <div class="file">src/components/charts.tsx</div>
+      <div class="desc">Line chart with a flat semi-transparent fill under the curve (their original uses a gradient fill — reskinned flat per the no-gradients rule). Adapted from reactvideoeditor/remotion-templates (MIT).</div>
+      <div class="when"><b>Use when:</b> Volume/growth-over-time stories where the filled area under the line reinforces magnitude better than a bare line.</div>
+      <div class="tags"><span class="tag">chart</span><span class="tag">area-chart</span><span class="tag">data</span><span class="tag">trend</span><span class="tag">volume</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="progressbars chart progress-bar data percentage data-viz">
+    <video src="../out/gallery/ProgressBars.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">ProgressBars</div>
+      <div class="file">src/components/charts.tsx</div>
+      <div class="desc">Stacked horizontal bars filling to labeled percentages, staggered per row. Adapted from reactvideoeditor/remotion-templates (MIT).</div>
+      <div class="when"><b>Use when:</b> Skill/rating/completion breakdowns — several percentages shown together.</div>
+      <div class="tags"><span class="tag">chart</span><span class="tag">progress-bar</span><span class="tag">data</span><span class="tag">percentage</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="comparisonchart chart comparison before-after data data-viz">
+    <video src="../out/gallery/ComparisonChart.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">ComparisonChart</div>
+      <div class="file">src/components/charts.tsx</div>
+      <div class="desc">Two cards side by side (before/after), the second one highlighted in brand orange, each with an optional one-line subtext below a divider explaining WHY (not just the bare value/label) — added after direct feedback that two blocks with no explanation don't carry meaning on their own without leaning entirely on the voiceover. Cards use the same static glass treatment as CommunityOutro (backdrop blur+saturate, layered inset highlights) instead of a flat fill. When the chart is making a real 'claim vs. reality' comparison (not just abstract before/after numbers), pair it with a SplitScreen below showing real evidence (an actual screenshot/artifact) rather than relying on the text cards alone -- see src/strix-blueprint.tsx SEG 02's GUESS/PROOF beat. Adapted from reactvideoeditor/remotion-templates (MIT).</div>
+      <div class="when"><b>Use when:</b> Direct before/after or old-vs-new metric comparisons — a common tech-news beat. Always fill in subtext when the comparison itself needs explaining (jargon, an acronym, a claim that isn't self-evident from the value alone).</div>
+      <div class="tags"><span class="tag">chart</span><span class="tag">comparison</span><span class="tag">before-after</span><span class="tag">data</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="circularprogress chart circular-progress gauge percentage data-viz">
+    <video src="../out/gallery/CircularProgress.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">CircularProgress</div>
+      <div class="file">src/components/charts.tsx</div>
+      <div class="desc">Single ring gauge with the percentage animating up in the center. Adapted from reactvideoeditor/remotion-templates (MIT).</div>
+      <div class="when"><b>Use when:</b> One headline percentage that deserves its own moment — not for multi-series comparisons, use ProgressBars for that.</div>
+      <div class="tags"><span class="tag">chart</span><span class="tag">circular-progress</span><span class="tag">gauge</span><span class="tag">percentage</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="quotecard quote attribution text-card text">
+    <video src="../out/gallery/QuoteCard.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">QuoteCard</div>
+      <div class="file">src/components/cinematic.tsx</div>
+      <div class="desc">Attributed quotation card — flat card with an orange left-border accent, quote text + attribution + optional role. Adapted from reactvideoeditor/remotion-templates (MIT). Pairs naturally with CinematicPhotoCard when the speaker's real photo is sourced. Design pass 2026-07-06: oversized display quote-mark watermark, glass body with inner light, accent-dash attribution row - magazine pull-quote anatomy.</div>
+      <div class="when"><b>Use when:</b> Any real, sourced quotation from a named person — tech-news stories quote people often.</div>
+      <div class="tags"><span class="tag">quote</span><span class="tag">attribution</span><span class="tag">text-card</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="imagecomparisonslider before-after slider comparison image media">
+    <video src="../out/gallery/ImageComparisonSlider.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">ImageComparisonSlider</div>
+      <div class="file">src/components/media.tsx</div>
+      <div class="desc">Before/after image comparison with an animated sliding divider settling into place. Adapted from reactvideoeditor/remotion-templates (MIT).</div>
+      <div class="when"><b>Use when:</b> "Old UI vs new UI", redesign comparisons, any before/after visual story using two real sourced images.</div>
+      <div class="tags"><span class="tag">before-after</span><span class="tag">slider</span><span class="tag">comparison</span><span class="tag">image</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="scalable scale resize wrapper helper animation-primitive">
+    <video src="../out/gallery/Scalable.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">Scalable</div>
+      <div class="file">src/components/scalable.tsx</div>
+      <div class="desc">Generic scale-factor wrapper — pass any child + a `scale` number + a position, and it resizes uniformly via CSS transform. For dropping a fixed-size component (chart, stamp, diagram) into a smaller or larger space without redesigning its internals.</div>
+      <div class="when"><b>Use when:</b> Any existing component that needs to fit a non-default space (e.g. a chart shrunk into AvatarSplitLayout's small graphics zone) and doesn't already take its own width/height props.</div>
+      <div class="tags"><span class="tag">scale</span><span class="tag">resize</span><span class="tag">wrapper</span><span class="tag">helper</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="codeblock code syntax-highlighting terminal editor media">
+    <video src="../out/gallery/CodeBlock.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">CodeBlock</div>
+      <div class="file">src/components/chrome.tsx</div>
+      <div class="desc">Real syntax-highlighted code (prism-react-renderer, same library av/remotion-bits uses), revealing line-by-line with one optional highlighted line. Adapted from av/remotion-bits' CodeBlock (MIT via package.json), simplified from their fuller feature set (dropped multi-region focus-blur and 4 stagger directions — this pipeline hasn't needed those yet).</div>
+      <div class="when"><b>Use when:</b> Showing real code inside TerminalWindow or standalone — never a fake/invented snippet claiming to be from a real project.</div>
+      <div class="tags"><span class="tag">code</span><span class="tag">syntax-highlighting</span><span class="tag">terminal</span><span class="tag">editor</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="typewriter typing cli-simulation typewriter text-effect editfx">
+    <video src="../out/gallery/TypeWriter.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">TypeWriter</div>
+      <div class="file">src/components/editfx.tsx</div>
+      <div class="desc">Typed text with deterministic simulated typos (types a wrong character, holds, backspaces, retypes correctly) and multi-string sequencing (type, pause, delete, type next). Adapted from av/remotion-bits' TypeWriter (MIT via package.json), simplified (dropped their variable-speed-array and custom-easing-curve options). A real upgrade over PromptToGame's plain linear character reveal for beats that want a convincing 'someone is actually typing this' feel — compare both before picking.</div>
+      <div class="when"><b>Use when:</b> CLI/terminal typing simulations, or any 'watch someone type this' beat that should feel human rather than a uniform reveal.</div>
+      <div class="tags"><span class="tag">typing</span><span class="tag">cli-simulation</span><span class="tag">typewriter</span><span class="tag">text-effect</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="cursorpoint cursor pointer callout screenshot media">
+    <video src="../out/gallery/CursorPoint.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">CursorPoint</div>
+      <div class="file">src/components/chrome.tsx</div>
+      <div class="desc">Flat animated cursor moving between keyframed positions with an optional click-pulse on arrival — the idea is adapted from av/remotion-bits' Cursor Flyover bit, but built flat/2D instead of their Scene3D camera system (a 3D-space abstraction that doesn't fit this project's flat Cinematic look). Composites on top of a BrowserWindow/ScreenZoomPan to point at something, as an alternative to ScreenZoomPan's highlightRect box.</div>
+      <div class="when"><b>Use when:</b> Demonstrating a click/interaction on a real screenshot, or when pointing at something reads better as a moving cursor than a static highlight box.</div>
+      <div class="tags"><span class="tag">cursor</span><span class="tag">pointer</span><span class="tag">callout</span><span class="tag">screenshot</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="communityoutro outro cta community whatsapp discord follow subscribe outro">
+    <video src="../out/gallery/CommunityOutro.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">CommunityOutro</div>
+      <div class="file">src/components/community-outro.tsx</div>
+      <div class="desc">The pipeline's standard closing CTA card: circular profile photo (layered ring), brand logo+name, headline, and a VERTICAL STACK of community-join rows (any count via communities: CommunityLink[]) - redesigned from side-by-side colored pills to a top-to-bottom stack of uniform-background bars, each with a bigger circular icon badge (the platform's brand color lives only in the badge, not the whole bar) and bigger label text, per direct reference to a stacked Like/Comment/Share/Subscribe-style reminder card. Card uses a static 'Liquid Glass' material treatment (backdrop-filter blur+saturate, layered inset highlights) -- needs a soft background glow/vignette behind the card to actually read as glass. This is the default video closer going forward. Scaled up substantially (photo 176-&gt;250, headline 32-&gt;46, button text 28-&gt;38, default width 940-&gt;1020, etc.) after feedback that in portrait mode, with nothing else on screen, the card left too much empty space above/below - a CTA card that's the only thing on screen should use much more of the canvas, not float small in the middle.</div>
+      <div class="when"><b>Use when:</b> The final beat of every video from here on -- pair with narration that pitches the community as exclusive/high-value, and pass real platform logos (not placeholder icons) for each community in the array.</div>
+      <div class="tags"><span class="tag">outro</span><span class="tag">cta</span><span class="tag">community</span><span class="tag">whatsapp</span><span class="tag">discord</span><span class="tag">follow</span><span class="tag">subscribe</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="photostack photo-stack images fan depth media">
+    <video src="../out/gallery/PhotoStack.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">PhotoStack</div>
+      <div class="file">src/components/gallery-media.tsx</div>
+      <div class="desc">2-4 real images stacked with depth, fanning out into a slight rotated spread on entrance. Adapted from reactvideoeditor/remotion-templates' Image &amp; Media category (MIT).</div>
+      <div class="when"><b>Use when:</b> Multiple related real photos that belong together as a set (e.g. screenshots of a feature across versions), where a single flat image undersells there being several.</div>
+      <div class="tags"><span class="tag">photo-stack</span><span class="tag">images</span><span class="tag">fan</span><span class="tag">depth</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="polaroidframe polaroid photo-frame caption media">
+    <video src="../out/gallery/PolaroidFrame.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">PolaroidFrame</div>
+      <div class="file">src/components/gallery-media.tsx</div>
+      <div class="desc">Single real image in a white polaroid-style border with a caption below, slightly rotated for a candid feel. Adapted from reactvideoeditor/remotion-templates (MIT). Caption font size increased (16-&gt;22 default, now overridable via captionFontSize) after feedback that names/labels were too small to read.</div>
+      <div class="when"><b>Use when:</b> One real photo that deserves a moment of its own with a caption, more informal than CinematicPhotoCard's full-bleed vignette treatment.</div>
+      <div class="tags"><span class="tag">polaroid</span><span class="tag">photo-frame</span><span class="tag">caption</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="imagecarousel carousel slider images media">
+    <video src="../out/gallery/ImageCarousel.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">ImageCarousel</div>
+      <div class="file">src/components/gallery-media.tsx</div>
+      <div class="desc">Auto-advancing carousel — the current item centered and scaled up, neighbors dimmed and pushed to the sides. Adapted from reactvideoeditor/remotion-templates (MIT).</div>
+      <div class="when"><b>Use when:</b> A sequence of real images/screenshots to page through over time (e.g. 'here are 4 examples'), not a single static comparison.</div>
+      <div class="tags"><span class="tag">carousel</span><span class="tag">slider</span><span class="tag">images</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="gallerygrid gallery grid logos images media">
+    <video src="../out/gallery/GalleryGrid.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">GalleryGrid</div>
+      <div class="file">src/components/gallery-media.tsx</div>
+      <div class="desc">A bordered container holding an evenly-spaced N-up grid of images/logos with an optional header label, each tile staggering in. Built directly to fix a real gap: a beat showing 3 model logos as independent floating ElevatedImage cards read as bare/disconnected — this ties a set of images together into one visual unit instead.</div>
+      <div class="when"><b>Use when:</b> Any beat showing more than one related image/logo together (supported integrations, sponsor logos, a set of screenshots) — use this instead of scattering multiple bare ElevatedImage cards.</div>
+      <div class="tags"><span class="tag">gallery</span><span class="tag">grid</span><span class="tag">logos</span><span class="tag">images</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="masonrygrid masonry pinterest grid images media">
+    <video src="../out/gallery/MasonryGrid.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">MasonryGrid</div>
+      <div class="file">src/components/gallery-media.tsx</div>
+      <div class="desc">Real shortest-column-first masonry bin-packing (not a fixed grid) across N columns of images with varying heights, staggered fade/slide-in. Adapted from reactvideoeditor/remotion-templates (MIT).</div>
+      <div class="when"><b>Use when:</b> A larger set (5+) of real images of varying aspect ratios where a uniform grid would look monotonous or crop awkwardly.</div>
+      <div class="tags"><span class="tag">masonry</span><span class="tag">pinterest</span><span class="tag">grid</span><span class="tag">images</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="splitscreen split-screen side-by-side comparison media">
+    <video src="../out/gallery/SplitScreen.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">SplitScreen</div>
+      <div class="file">src/components/gallery-media.tsx</div>
+      <div class="desc">Two real images permanently side by side with a thin brand-color divider and optional labels — distinct from ImageComparisonSlider (media.tsx), which is an animated before/after reveal; this keeps both visible at once. Strong pattern for 'claim vs. reality' beats: pair a generic/abstract image on one side with a real sourced screenshot/artifact on the other (e.g. a generic code screen vs. an actual vulnerability report crop) to make an abstract claim visibly true instead of just asserting it in a text card. Adapted from reactvideoeditor/remotion-templates (MIT). Added a direction prop ("row" default, or "column" to stack one above the other) after feedback that two portrait screenshots squeezed side-by-side into a short wide container were too small to read - column mode lets each image use the full width instead.</div>
+      <div class="when"><b>Use when:</b> Showing two things at the same time for direct comparison (two products, two UIs, two outcomes) rather than a reveal moment.</div>
+      <div class="tags"><span class="tag">split-screen</span><span class="tag">side-by-side</span><span class="tag">comparison</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="lowerthird lower-third fact broadcast stat text">
+    <video src="../out/gallery/LowerThird.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">LowerThird</div>
+      <div class="file">src/components/gallery-media.tsx</div>
+      <div class="desc">Broadcast-news-style lower third: a brand-color accent stripe + title/subtitle bar, sliding in from the left. Adapted from reactvideoeditor/remotion-templates (MIT). Title/subtitle font sizes increased (24/15 -&gt; 32/20) after feedback that the tag text was too small relative to the rest of a video's type scale. Design pass 2026-07-06: glass body (blur) instead of flat black, glowing accent blade, 900-weight title, mono uppercase kicker subtitle.</div>
+      <div class="when"><b>Use when:</b> A quick factual callout or attribution that should read as 'the editor cut this in,' not part of the main graphics zone.</div>
+      <div class="tags"><span class="tag">lower-third</span><span class="tag">fact</span><span class="tag">broadcast</span><span class="tag">stat</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="followreminder follow subscribe reminder cta outro">
+    <video src="../out/gallery/FollowReminder.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">FollowReminder</div>
+      <div class="file">src/components/gallery-media.tsx</div>
+      <div class="desc">Small pop-in/pop-out pill reminder for a brief mid-video nudge ('Follow for part 2') - real icon badge (caller-supplied, e.g. lucide-react's UserPlus) plus a pulsing notification-ping ring while it holds, not just a plain dot + text. Distinct from CommunityOutro, which is the full closing CTA card, not a brief interstitial.</div>
+      <div class="when"><b>Use when:</b> A short mid-video reminder, not the final beat — use CommunityOutro for the actual close.</div>
+      <div class="tags"><span class="tag">follow</span><span class="tag">subscribe</span><span class="tag">reminder</span><span class="tag">cta</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="timeline timeline chronology milestones news dates structure">
+    <video src="../out/gallery/Timeline.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">Timeline</div>
+      <div class="file">src/components/gallery-media.tsx</div>
+      <div class="desc">Connected dated-milestone track (2-5 events on one line, connecting line draws in then each dot+date+label pops in left to right) - distinct from DateStamp (a single rubber-stamp date/label), this shows a real sequence of events in order. Now wrapped in a bordered glass container with an optional header (matching GalleryGrid's pattern) with much bigger dots/line/text - the original bare/thin version wasn't legible or weighty enough to be a beat's sole hero visual. One milestone can be emphasize:true for the pivotal event.</div>
+      <div class="when"><b>Use when:</b> The script is narrating a sequence of dated real events (not just one date) and the order/gap between them is itself part of the point.</div>
+      <div class="tags"><span class="tag">timeline</span><span class="tag">chronology</span><span class="tag">milestones</span><span class="tag">news</span><span class="tag">dates</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="flowscene system-diagram flow packets animation explainer architecture game-like structure">
+    <video src="../out/gallery/FlowScene.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">FlowScene</div>
+      <div class="file">src/components/flowscene.tsx</div>
+      <div class="desc">(exports FlowScene + standalone NeonNode) Data-driven 'system in motion' scene: declare nodes[] (glowing NeonNode entities: icon+label+color+appearAt), edges[] (dashed bezier connections that draw in), and packets[] (dots that visibly TRAVEL along edges, with blocked:true packets dying in a red burst mid-path - the 'gateway rejected it' moment). Arriving packets auto-pulse their target node. Built by studying reference explainer shorts (API gateway, RAG) whose teaching power came entirely from motion - a new scene is new DATA (topology + timing), zero new component code, like a game engine's entity system. Deliberate scoped glow exception to the flat idiom (like CommunityOutro's glass).</div>
+      <div class="when"><b>Use when:</b> Any beat explaining how a SYSTEM works - requests flowing through a gateway, a RAG pipeline, queue fan-out, service-to-service calls. Whenever the sentence contains 'X goes to Y' the packet should literally travel on screen.</div>
+      <div class="tags"><span class="tag">system-diagram</span><span class="tag">flow</span><span class="tag">packets</span><span class="tag">animation</span><span class="tag">explainer</span><span class="tag">architecture</span><span class="tag">game-like</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="flowscene (rag) system-diagram flow packets animation explainer architecture game-like structure">
+    <video src="../out/gallery/FlowSceneRAG.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">FlowScene (rag)</div>
+      <div class="file">src/components/flowscene.tsx</div>
+      <div class="desc">(exports FlowScene + standalone NeonNode) Data-driven 'system in motion' scene: declare nodes[] (glowing NeonNode entities: icon+label+color+appearAt), edges[] (dashed bezier connections that draw in), and packets[] (dots that visibly TRAVEL along edges, with blocked:true packets dying in a red burst mid-path - the 'gateway rejected it' moment). Arriving packets auto-pulse their target node. Built by studying reference explainer shorts (API gateway, RAG) whose teaching power came entirely from motion - a new scene is new DATA (topology + timing), zero new component code, like a game engine's entity system. Deliberate scoped glow exception to the flat idiom (like CommunityOutro's glass).</div>
+      <div class="when"><b>Use when:</b> Any beat explaining how a SYSTEM works - requests flowing through a gateway, a RAG pipeline, queue fan-out, service-to-service calls. Whenever the sentence contains 'X goes to Y' the packet should literally travel on screen.</div>
+      <div class="tags"><span class="tag">system-diagram</span><span class="tag">flow</span><span class="tag">packets</span><span class="tag">animation</span><span class="tag">explainer</span><span class="tag">architecture</span><span class="tag">game-like</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="livecounter counter live routed blocked events data-viz">
+    <video src="../out/gallery/LiveCounter.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">LiveCounter</div>
+      <div class="file">src/components/flowscene.tsx</div>
+      <div class="desc">Ticking event counter pill (check/x icon + count + label, ok/blocked variants) that increments at declared event times with a pop - pairs with FlowScene packets so 'ROUTED 25 / BLOCKED 2' counts up as packets visibly arrive/die.</div>
+      <div class="when"><b>Use when:</b> Alongside a FlowScene (or any beat) where outcomes accumulate over time and the count itself is the story.</div>
+      <div class="tags"><span class="tag">counter</span><span class="tag">live</span><span class="tag">routed</span><span class="tag">blocked</span><span class="tag">events</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="tokenmeter rate-limit tokens bucket quota data-viz">
+    <video src="../out/gallery/TokenMeter.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">TokenMeter</div>
+      <div class="file">src/components/flowscene.tsx</div>
+      <div class="desc">Token-bucket meter: a row of glowing tokens consumed at spendAt[] times and restored at refillAt[] times - the literal rate-limit visualization (1 token = 1 request, refills over time).</div>
+      <div class="when"><b>Use when:</b> Explaining rate limiting, quotas, credits, or any spend-and-refill resource.</div>
+      <div class="tags"><span class="tag">rate-limit</span><span class="tag">tokens</span><span class="tag">bucket</span><span class="tag">quota</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="stagepill stage steps pipeline caption text">
+    <video src="../out/gallery/StagePill.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">StagePill</div>
+      <div class="file">src/components/flowscene.tsx</div>
+      <div class="desc">Rotating one-line 'what's happening right now' pill - stages[] with atSeconds, crossfading as the scene progresses (the reference videos' '1 - retrieve / 2 - augment / 3 - generate' line). Complements KineticCaption (narration) rather than replacing it: this labels the DIAGRAM's current phase.</div>
+      <div class="when"><b>Use when:</b> Multi-phase FlowScene beats where the diagram moves through named stages.</div>
+      <div class="tags"><span class="tag">stage</span><span class="tag">steps</span><span class="tag">pipeline</span><span class="tag">caption</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="deviceframe iphone device mockup phone frame mobile structure">
+    <video src="../out/gallery/DeviceFrame.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">DeviceFrame</div>
+      <div class="file">src/components/device.tsx</div>
+      <div class="desc">Real iPhone 16 Pro hardware frame (Apple Design Resources PNG with a genuinely transparent screen cutout) - children render BEHIND the frame into the alpha-measured screen rect (left 3.97%, top 1.62%, 92.06% x 96.75%), so the opaque bezel + Dynamic Island mask content automatically, pixel-accurate. Content is corner-rounded to the cutout's real radius (15.2% of screen width, fitted from alpha) and inset 0.6% so it never pokes through the transparent rounded corners or tints the anti-aliased rails (both caught in real render review). Children get a stable 740px-wide design space (DEVICE_DESIGN_W) at any rendered size. Spring rise entrance + drop shadow.</div>
+      <div class="when"><b>Use when:</b> Any beat showing an app, mobile screenshot, or feed - content on real hardware reads instantly as 'a phone', far stronger than a bare rounded rect.</div>
+      <div class="tags"><span class="tag">iphone</span><span class="tag">device</span><span class="tag">mockup</span><span class="tag">phone</span><span class="tag">frame</span><span class="tag">mobile</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="phonefeed social feed scroll posts likes instagram-style structure">
+    <video src="../out/gallery/PhoneFeed.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-cinematic">Cinematic</span>
+      <div class="name">PhoneFeed</div>
+      <div class="file">src/components/device.tsx</div>
+      <div class="desc">Scrolling social feed rendered inside DeviceFrame: iOS status bar, app header, story rail, and post cards (avatar/name/media/actions) that spring-scroll between posts on a declared timeline. Accepts REAL screenshots/photos as post media (per ASSET_SOURCING.md - real content, not lorem ipsum), hearts pop + like counts tick at likeAt seconds. Supersedes the flat PhoneFeedMock for any hero phone beat.</div>
+      <div class="when"><b>Use when:</b> 'People are posting about X' / doomscrolling / social-proof beats - real tweets and images as feed posts on real hardware.</div>
+      <div class="tags"><span class="tag">social</span><span class="tag">feed</span><span class="tag">scroll</span><span class="tag">posts</span><span class="tag">likes</span><span class="tag">instagram-style</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="appscreenscroll screenshot scroll app page mobile structure">
+    <video src="../out/gallery/AppScreenScroll.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">AppScreenScroll</div>
+      <div class="file">src/components/device.tsx</div>
+      <div class="desc">Scrolls any TALL real screenshot (full-page capture via capture-screenshot.mjs --full-page) inside DeviceFrame, easing between declared {atSeconds, y} stops - percentage-based transform so no pixel math per size. The mobile-first replacement for ScreenZoomPan when the story is 'reading down a page' rather than 'zooming into a detail'.</div>
+      <div class="when"><b>Use when:</b> Showing a repo page, article, thread, or app store listing on the phone - scroll stops timed to narration beats.</div>
+      <div class="tags"><span class="tag">screenshot</span><span class="tag">scroll</span><span class="tag">app</span><span class="tag">page</span><span class="tag">mobile</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="tornlabel label torn-paper chip annotation connector text">
+    <video src="../out/gallery/TornLabel.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">TornLabel</div>
+      <div class="file">src/components/paper.tsx</div>
+      <div class="desc">Torn-edge paper chip with bold condensed uppercase text (Anton), optional connector line + dot pointing at what it names. Colored variant flips text to cream.</div>
+      <div class="when"><b>Use when:</b> The format's signature annotation - naming parts of a diagram, stats, callouts. Use pointTo whenever the label refers to something specific on screen.</div>
+      <div class="tags"><span class="tag">label</span><span class="tag">torn-paper</span><span class="tag">chip</span><span class="tag">annotation</span><span class="tag">connector</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="serifstamp serif display emphasis editorial burst text">
+    <video src="../out/gallery/SerifStamp.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">SerifStamp</div>
+      <div class="file">src/components/paper.tsx</div>
+      <div class="desc">Large serif display words (Playfair Display 800) with optional gold burst rays - the editorial emphasis voice, distinct from the condensed label voice.</div>
+      <div class="when"><b>Use when:</b> Beat-level emphasis lines ('STAY STRONG') - one per beat max, it competes with everything else if overused.</div>
+      <div class="tags"><span class="tag">serif</span><span class="tag">display</span><span class="tag">emphasis</span><span class="tag">editorial</span><span class="tag">burst</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="rubberstamp stamp seal confidential official legal verdict text">
+    <video src="../out/gallery/RubberStamp.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">RubberStamp</div>
+      <div class="file">src/components/paper.tsx</div>
+      <div class="desc">Circular red ink seal - ring text wrapping the border (e.g. CONFIDENTIAL), verdict word(s) in the middle, slams in oversized like a rubber stamp hitting paper, multiply-blended into the grain.</div>
+      <div class="when"><b>Use when:</b> Secrecy/legal/official-document beats: trade secrets, lawsuits, classified, property-of. Place overlapping the CORNER of the subject sticker - dead-center buries both. One per beat.</div>
+      <div class="tags"><span class="tag">stamp</span><span class="tag">seal</span><span class="tag">confidential</span><span class="tag">official</span><span class="tag">legal</span><span class="tag">verdict</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="icongrid icons repetition stat grid population data-viz">
+    <video src="../out/gallery/IconGrid.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">IconGrid</div>
+      <div class="file">src/components/paper.tsx</div>
+      <div class="desc">Grid of one repeated icon popping in staggered with per-cell jitter/rotation - the '14M+ users' population-stat pattern. highlightIndices colors chosen cells (e.g. 4 of 16 red = '1 in 4') so the stat is shown, not just decorated.</div>
+      <div class="when"><b>Use when:</b> Making a big count feel like a crowd rather than a number. Pair with a TornLabel carrying the actual figure.</div>
+      <div class="tags"><span class="tag">icons</span><span class="tag">repetition</span><span class="tag">stat</span><span class="tag">grid</span><span class="tag">population</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="stickercutout sticker cutout collage photo white-border container">
+    <video src="../out/gallery/StickerCutout.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">StickerCutout</div>
+      <div class="file">src/components/paper.tsx</div>
+      <div class="desc">White sticker border + paper shadow + slight resting rotation around any image or child content. Spring pop-in reads as a collage piece being placed.</div>
+      <div class="when"><b>Use when:</b> Any photo/illustration in a paper scene - the sticker edge is what makes content read as collaged, not floated.</div>
+      <div class="tags"><span class="tag">sticker</span><span class="tag">cutout</span><span class="tag">collage</span><span class="tag">photo</span><span class="tag">white-border</span></div>
+    </div>
+  </div>
+
+  <div class="item" data-search="overlayregion map region hatch highlight overlay diagram">
+    <video src="../out/gallery/OverlayRegion.mp4" autoplay loop muted playsinline></video>
+    <div class="body">
+      <span class="theme-pill theme-generic">Any (theme-driven)</span>
+      <div class="name">OverlayRegion</div>
+      <div class="file">src/components/paper.tsx</div>
+      <div class="desc">Tinted + diagonally-hatched polygon region over any child image (percent coords), drawn in over ~20 frames - the authentic Vox map treatment.</div>
+      <div class="when"><b>Use when:</b> Highlighting a region of a real map/photo/screenshot while narration talks about it.</div>
+      <div class="tags"><span class="tag">map</span><span class="tag">region</span><span class="tag">hatch</span><span class="tag">highlight</span><span class="tag">overlay</span></div>
+    </div>
+  </div>
+
+  <!-- GALLERY_CARDS_END -->
+</div>
+
+<script>
+  const search = document.getElementById('search');
+  const items = Array.from(document.querySelectorAll('.item'));
+  search.addEventListener('input', () => {
+    const q = search.value.toLowerCase().trim();
+    items.forEach(item => {
+      const match = !q || item.dataset.search.includes(q);
+      item.classList.toggle('hidden', !match);
+    });
+  });
+</script>
+
+</body>
+</html>

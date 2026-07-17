@@ -1,0 +1,7 @@
+OpenAI is quietly preparing to move ChatGPT into your household.
+A new job posting reveals a dedicated product lead for families, caregivers, and older adults.
+The reason is in the numbers: users 35 and older jumped from 26% to 31% in a year, while 18 to 24s fell from 34% to 29%.
+Among US parents, ChatGPT use jumped from 16% to 24% of smartphone users.
+And here's the gap: 38% of kids use generative AI weekly. Only 27% of parents think their child does.
+So OpenAI is building parental controls, a trusted-contact alert system, and routing sensitive chats to safer models.
+One analyst calls it the same path Google, Apple, and Meta followed. The family computer is becoming the family AI.

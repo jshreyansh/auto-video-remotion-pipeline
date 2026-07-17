@@ -1,0 +1,478 @@
+[
+  {
+    "id": "Gallery-CinematicPhotoCard",
+    "component": "GalleryPhotoCard",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-CinematicBox",
+    "component": "GalleryBox",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-CinematicPath",
+    "component": "GalleryPath",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-Counter",
+    "component": "GalleryCounter",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-KineticCaption",
+    "component": "GalleryCaption",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-ElevatedImage",
+    "component": "GalleryElevatedImage",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-LoadBalancer",
+    "component": "GalleryLoadBalancer",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-Database",
+    "component": "GalleryDatabase",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-Cache",
+    "component": "GalleryCache",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-SystemBox",
+    "component": "GallerySystemBox",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-Outro",
+    "component": "GalleryOutro",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-Pool",
+    "component": "GalleryPool",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-Queue",
+    "component": "GalleryQueue",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-StampFlashChip",
+    "component": "GalleryStampFlashChip",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-StampFlashFull",
+    "component": "GalleryStampFlashFull",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-RedactedReveal",
+    "component": "GalleryRedactedReveal",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-TallyBoard",
+    "component": "GalleryTallyBoard",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-DateStamp",
+    "component": "GalleryDateStamp",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-PromptToGame",
+    "component": "GalleryPromptToGame",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-SealStamp",
+    "component": "GallerySealStamp",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-EvidenceLink",
+    "component": "GalleryEvidenceLink",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-PhoneFeedMock",
+    "component": "GalleryPhoneFeedMock",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-AcquisitionSlam",
+    "component": "GalleryAcquisitionSlam",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-NotificationPop",
+    "component": "GalleryNotificationPop",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-AvatarSplitLayout",
+    "component": "GalleryAvatarSplit",
+    "width": 1080,
+    "height": 1920,
+    "duration": 150
+  },
+  {
+    "id": "Gallery-AvatarPipLayout",
+    "component": "GalleryAvatarPip",
+    "width": 1080,
+    "height": 1920,
+    "duration": 150
+  },
+  {
+    "id": "Gallery-AvatarFullBleed",
+    "component": "GalleryAvatarFullBleed",
+    "width": 1080,
+    "height": 1920,
+    "duration": 150
+  },
+  {
+    "id": "Gallery-BrowserWindow",
+    "component": "GalleryBrowserWindow",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-ScreenZoomPan",
+    "component": "GalleryScreenZoomPan",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-TerminalWindow",
+    "component": "GalleryTerminalWindow",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-BarChart",
+    "component": "GalleryBarChart",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-LineChart",
+    "component": "GalleryLineChart",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-PieChart",
+    "component": "GalleryPieChart",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-DonutChart",
+    "component": "GalleryDonutChart",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-AreaChart",
+    "component": "GalleryAreaChart",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-ProgressBars",
+    "component": "GalleryProgressBars",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-ComparisonChart",
+    "component": "GalleryComparisonChart",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-CircularProgress",
+    "component": "GalleryCircularProgress",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-QuoteCard",
+    "component": "GalleryQuoteCard",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-ImageComparisonSlider",
+    "component": "GalleryImageComparisonSlider",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-Scalable",
+    "component": "GalleryScalable",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-CodeBlock",
+    "component": "GalleryCodeBlock",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-TypeWriter",
+    "component": "GalleryTypeWriter",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-CursorPoint",
+    "component": "GalleryCursorPoint",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-CommunityOutro",
+    "component": "GalleryCommunityOutro",
+    "width": 1080,
+    "height": 1080,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-PhotoStack",
+    "component": "GalleryPhotoStack",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-PolaroidFrame",
+    "component": "GalleryPolaroidFrame",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-ImageCarousel",
+    "component": "GalleryImageCarousel",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-GalleryGrid",
+    "component": "GalleryGalleryGrid",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-MasonryGrid",
+    "component": "GalleryMasonryGrid",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-SplitScreen",
+    "component": "GallerySplitScreen",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-LowerThird",
+    "component": "GalleryLowerThird",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-FollowReminder",
+    "component": "GalleryFollowReminder",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-Timeline",
+    "component": "GalleryTimeline",
+    "width": 1080,
+    "height": 1000,
+    "duration": 90
+  },
+  {
+    "id": "Gallery-FlowScene",
+    "component": "GalleryFlowGateway",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  },
+  {
+    "id": "Gallery-FlowSceneRAG",
+    "component": "GalleryFlowRAG",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  },
+  {
+    "id": "Gallery-LiveCounter",
+    "component": "GalleryLiveCounter",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  },
+  {
+    "id": "Gallery-TokenMeter",
+    "component": "GalleryTokenMeter",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  },
+  {
+    "id": "Gallery-StagePill",
+    "component": "GalleryStagePill",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  },
+  {
+    "id": "Gallery-DeviceFrame",
+    "component": "GalleryDeviceFrame",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  },
+  {
+    "id": "Gallery-PhoneFeed",
+    "component": "GalleryPhoneFeed",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  },
+  {
+    "id": "Gallery-AppScreenScroll",
+    "component": "GalleryAppScreenScroll",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  },
+  {
+    "id": "Gallery-TornLabel",
+    "component": "GalleryPaperTornLabel",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  },
+  {
+    "id": "Gallery-SerifStamp",
+    "component": "GalleryPaperSerifStamp",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  },
+  {
+    "id": "Gallery-RubberStamp",
+    "component": "GalleryPaperRubberStamp",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  },
+  {
+    "id": "Gallery-IconGrid",
+    "component": "GalleryPaperIconGrid",
+    "width": 1080,
+    "height": 1000,
+    "duration": 120
+  },
+  {
+    "id": "Gallery-StickerCutout",
+    "component": "GalleryPaperCollageScene",
+    "width": 1080,
+    "height": 1000,
+    "duration": 135
+  },
+  {
+    "id": "Gallery-OverlayRegion",
+    "component": "GalleryPaperOverlayRegion",
+    "width": 1080,
+    "height": 1000,
+    "duration": 105
+  }
+]
