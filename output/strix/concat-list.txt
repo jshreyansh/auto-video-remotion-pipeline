@@ -1,8 +1,0 @@
-file 'segment00.wav'
-file 'segment01.wav'
-file 'segment02.wav'
-file 'segment03.wav'
-file 'segment04.wav'
-file 'segment05.wav'
-file 'segment06.wav'
-file 'segment07.wav'

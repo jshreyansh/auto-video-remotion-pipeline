@@ -1,6 +1,0 @@
-file '01-intro.wav'
-file '02-single.wav'
-file '03-multi.wav'
-file '04-cpu-cores.wav'
-file '05-race-condition.wav'
-file '06-sync.wav'

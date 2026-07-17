@@ -1,5 +1,13 @@
 # ContentForge v4 — Component Library
 
+> **Superseded as the default system** (confirmed 2026-07-17): only
+> `broll-blueprint.tsx`, `internet-blueprint.tsx`, and `v4-library-demo.tsx`
+> still use `Engine.*` — every other current blueprint (32 files) uses the
+> `PAPER_THEME` system in `src/components/paper.tsx` instead, documented in
+> `docs/COMPONENT_REGISTRY.md` (see also `docs/ARCHITECTURE_V4_2026-07-11.md`,
+> which is the current architecture reference). This doc stays for the few
+> files still on `Engine.*` — don't start new videos from it.
+
 ## Status: ✅ BUILT — 20 New Components
 
 Built on 2026-07-01 as part of the v4 pipeline upgrade.

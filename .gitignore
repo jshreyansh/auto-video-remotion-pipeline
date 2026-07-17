@@ -25,12 +25,21 @@ public/generated/
 # experiment audio at repo root — override the *.aiff/*.wav/*.mp3/*.m4a rule above
 !public/audio/**
 
+# Required render assets (trailers, HeyGen avatar segments, etc.) are checked
+# in too — override the *.mp4 rule above. Only 1/195 files here were tracked
+# before this override existed (found during 2026-07-17 cleanup) — expensive
+# or impossible to regenerate (paid HeyGen renders, downloaded source trailers).
+!public/video/**
+
 # macOS
 .DS_Store
 
 # Logs
 *.log
 npm-debug.log*
+
+# Python bytecode cache
+__pycache__/
 
 # Temp
 /tmp/

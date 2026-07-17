@@ -16,6 +16,9 @@
 
 set -euo pipefail
 
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+[ -f "$SCRIPT_DIR/../.env" ] && { set -a; source "$SCRIPT_DIR/../.env"; set +a; }
+
 VIDEO_FILENAME="$1"
 TITLE="$2"
 DESCRIPTION="$3"
@@ -23,9 +26,10 @@ IG_CAPTION="$4"
 
 OUT_DIR="/Users/openclaw/auto-video-remotion-pipeline/out"
 VIDEO_PATH="$OUT_DIR/$VIDEO_FILENAME"
-STATIC_PORT=8787
-IG_USER_ID="17841418010106645"
-N8N_WEBHOOK="http://localhost:5678/webhook/clip-publish"
+STATIC_PORT="${STATIC_SERVER_PORT:-8787}"
+IG_USER_ID="${IG_USER_ID:?IG_USER_ID not set - check .env}"
+N8N_BASE_URL="${N8N_BASE_URL:-http://localhost:5678}"
+N8N_WEBHOOK="$N8N_BASE_URL/webhook/clip-publish"
 TUNNEL_LOG="/Users/openclaw/n8n-data/cloudflared.log"
 TUNNEL_URL_FILE="/Users/openclaw/n8n-data/tunnel_url.txt"
 
@@ -37,8 +41,8 @@ fi
 # 1. Ensure n8n itself is reachable (this should normally already be
 # running persistently in the background; we don't auto-start it here
 # since n8n's own boot is slow/flaky - just fail clearly if it's down).
-if ! curl -s -o /dev/null -w "%{http_code}" http://localhost:5678 | grep -q 200; then
-  echo "ERROR: n8n is not reachable at http://localhost:5678 - start it first." >&2
+if ! curl -s -o /dev/null -w "%{http_code}" "$N8N_BASE_URL" | grep -q 200; then
+  echo "ERROR: n8n is not reachable at $N8N_BASE_URL - start it first." >&2
   exit 1
 fi
 

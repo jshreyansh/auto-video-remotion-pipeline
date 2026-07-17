@@ -1,5 +1,0 @@
-file '01-intro.wav'
-file '02-efficiency.wav'
-file '03-intelligence.wav'
-file '04-agents.wav'
-file '05-multimodal.wav'

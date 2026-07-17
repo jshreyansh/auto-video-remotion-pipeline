@@ -2,13 +2,9 @@
   "name": "contentforge-pipeline",
   "version": "1.0.0",
   "description": "Programmatic video generation with Remotion",
-  "main": "cli-discovery-enhanced.js",
   "scripts": {
     "dev": "remotion studio",
     "render": "remotion render",
-    "render:demo": "remotion render src/index.tsx DemoAnimations --out-dir out",
-    "render:full": "remotion render src/index.tsx FullDemoVideo --out-dir out",
-    "render:quote": "remotion render src/index.tsx QuoteVideo --out-dir out",
     "preview": "remotion preview",
     "help": "remotion --help"
   },

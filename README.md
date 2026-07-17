@@ -211,13 +211,10 @@ auto-video-remotion-pipeline/
 │   ├── COMPONENT_GOVERNANCE.md  # Rules for adding to the Engine.* component library
 │   ├── V4_COMPONENT_LIBRARY.md  # Index of all Engine.* components
 │   └── GEMINI_ASSETS_PLAN.md    # Image/video generation architecture
-├── atenopress-education.tsx     # Active production: Atenopress HCP video
-├── atenopress2-education.tsx    # Active production: Atenopress v2
-├── ikul-education.tsx           # Active production: I-Kul patient education
-├── make_atenopress.sh / make_atenopress2.sh / make_ikul.sh
-│                                 # Per-production render pipelines (cd to repo root,
-│                                 # call sibling tool scripts below — do not move these
-│                                 # tsx/sh pairs without updating the hardcoded paths)
+├── archive/one-off-projects/    # Completed client deliverables (Atenopress HCP video
+│                                 # v1/v2, I-Kul patient education) + their make_*.sh
+│                                 # render pipelines — moved here 2026-07-17, see that
+│                                 # dir's README.md before re-running one
 ├── cartesia-tts.sh, tts-slides.sh, gemini-assets.sh, generate-slide-assets.sh
 │                                 # Shared tool scripts called by the make_*.sh above
 ├── src/

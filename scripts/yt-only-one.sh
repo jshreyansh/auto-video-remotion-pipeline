@@ -3,6 +3,10 @@
 # Usage: yt-only-one.sh <gap_seconds> <file> <title> <desc>
 set -uo pipefail
 
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+[ -f "$SCRIPT_DIR/../.env" ] && { set -a; source "$SCRIPT_DIR/../.env"; set +a; }
+N8N_BASE_URL="${N8N_BASE_URL:-http://localhost:5678}"
+
 # Content ID claim check (added 2026-07-13 after the Echo Sax End global
 # block): wait ~3 min for YouTube's scan, then verify the upload is still
 # publicly available. A blocked video = stop the whole chained batch.
@@ -21,10 +25,10 @@ claim_check() {
 
 GAP="$1"; FILE="$2"; TITLE="$3"; DESC="$4"
 DB=~/n8n-data/.n8n/database.sqlite
-WF=ec0e60e8-8e28-4f00-a55c-e1a41eff90be
+WF="${YT_RETRY_WORKFLOW_ID:?YT_RETRY_WORKFLOW_ID not set - check .env}"
 sleep "$GAP"
 BEFORE=$(sqlite3 $DB "SELECT COALESCE(MAX(id),0) FROM execution_entity WHERE workflowId='$WF';")
-curl -s -X POST "http://localhost:5678/webhook/yt-retry-upload" \
+curl -s -X POST "$N8N_BASE_URL/webhook/yt-retry-upload" \
   -H "Content-Type: application/json" \
   -d "{
     \"videoPath\": \"/Users/openclaw/auto-video-remotion-pipeline/out/$FILE\",

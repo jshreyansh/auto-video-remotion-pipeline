@@ -1,5 +1,9 @@
 # ContentForge v4 — Component Governance
 
+> **Governs the legacy `Engine.*` library specifically** (see
+> `docs/V4_COMPONENT_LIBRARY.md`), not the current default `PAPER_THEME`
+> system (`src/components/paper.tsx`, `docs/COMPONENT_REGISTRY.md`).
+
 This document defines **how the component library lives and grows**.
 
 It exists to prevent bloat, enforce modularity, and keep every component earn its place.
