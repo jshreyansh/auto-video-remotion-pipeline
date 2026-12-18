@@ -1,0 +1,437 @@
+[
+  {
+    "word": "It's",
+    "start": 0,
+    "end": 0.08
+  },
+  {
+    "word": "that",
+    "start": 0.08,
+    "end": 0.8
+  },
+  {
+    "word": "people",
+    "start": 0.8,
+    "end": 1.14
+  },
+  {
+    "word": "get",
+    "start": 1.14,
+    "end": 1.76
+  },
+  {
+    "word": "confused,",
+    "start": 1.76,
+    "end": 2.54
+  },
+  {
+    "word": "companies",
+    "start": 3.22,
+    "end": 3.8
+  },
+  {
+    "word": "get",
+    "start": 3.8,
+    "end": 4.22
+  },
+  {
+    "word": "confused.",
+    "start": 4.22,
+    "end": 4.62
+  },
+  {
+    "word": "When",
+    "start": 4.8,
+    "end": 4.98
+  },
+  {
+    "word": "they",
+    "start": 4.98,
+    "end": 5.16
+  },
+  {
+    "word": "start",
+    "start": 5.16,
+    "end": 5.4
+  },
+  {
+    "word": "getting",
+    "start": 5.4,
+    "end": 5.72
+  },
+  {
+    "word": "bigger,",
+    "start": 5.72,
+    "end": 6.32
+  },
+  {
+    "word": "they",
+    "start": 7.52,
+    "end": 7.98
+  },
+  {
+    "word": "want",
+    "start": 7.98,
+    "end": 8.24
+  },
+  {
+    "word": "to",
+    "start": 8.24,
+    "end": 8.52
+  },
+  {
+    "word": "replicate",
+    "start": 8.52,
+    "end": 9.02
+  },
+  {
+    "word": "their",
+    "start": 9.02,
+    "end": 9.9
+  },
+  {
+    "word": "initial",
+    "start": 9.9,
+    "end": 10.24
+  },
+  {
+    "word": "success.",
+    "start": 10.24,
+    "end": 11.04
+  },
+  {
+    "word": "And",
+    "start": 13.1,
+    "end": 13.58
+  },
+  {
+    "word": "a",
+    "start": 13.58,
+    "end": 13.7
+  },
+  {
+    "word": "lot",
+    "start": 13.7,
+    "end": 13.86
+  },
+  {
+    "word": "of",
+    "start": 13.86,
+    "end": 13.96
+  },
+  {
+    "word": "them",
+    "start": 13.96,
+    "end": 14.22
+  },
+  {
+    "word": "think,",
+    "start": 14.22,
+    "end": 14.54
+  },
+  {
+    "word": "well,",
+    "start": 14.64,
+    "end": 15.5
+  },
+  {
+    "word": "somehow",
+    "start": 15.5,
+    "end": 15.82
+  },
+  {
+    "word": "there's",
+    "start": 15.82,
+    "end": 16.26
+  },
+  {
+    "word": "some",
+    "start": 16.26,
+    "end": 16.54
+  },
+  {
+    "word": "magic",
+    "start": 16.54,
+    "end": 16.84
+  },
+  {
+    "word": "in",
+    "start": 16.84,
+    "end": 17.08
+  },
+  {
+    "word": "the",
+    "start": 17.08,
+    "end": 17.34
+  },
+  {
+    "word": "process",
+    "start": 17.34,
+    "end": 17.82
+  },
+  {
+    "word": "of",
+    "start": 17.82,
+    "end": 18.08
+  },
+  {
+    "word": "how",
+    "start": 18.08,
+    "end": 18.26
+  },
+  {
+    "word": "that",
+    "start": 18.26,
+    "end": 18.5
+  },
+  {
+    "word": "success",
+    "start": 18.5,
+    "end": 18.88
+  },
+  {
+    "word": "was",
+    "start": 18.88,
+    "end": 19.1
+  },
+  {
+    "word": "created.",
+    "start": 19.1,
+    "end": 19.28
+  },
+  {
+    "word": "So",
+    "start": 19.5,
+    "end": 19.5
+  },
+  {
+    "word": "they",
+    "start": 19.5,
+    "end": 19.54
+  },
+  {
+    "word": "start",
+    "start": 19.54,
+    "end": 19.82
+  },
+  {
+    "word": "to",
+    "start": 19.82,
+    "end": 20.3
+  },
+  {
+    "word": "try",
+    "start": 20.3,
+    "end": 20.52
+  },
+  {
+    "word": "to",
+    "start": 20.52,
+    "end": 20.78
+  },
+  {
+    "word": "institutionalize",
+    "start": 20.78,
+    "end": 21.94
+  },
+  {
+    "word": "process",
+    "start": 21.94,
+    "end": 22.56
+  },
+  {
+    "word": "across",
+    "start": 22.56,
+    "end": 22.96
+  },
+  {
+    "word": "the",
+    "start": 22.96,
+    "end": 23.2
+  },
+  {
+    "word": "company.",
+    "start": 23.2,
+    "end": 23.68
+  },
+  {
+    "word": "And",
+    "start": 24.52,
+    "end": 24.54
+  },
+  {
+    "word": "before",
+    "start": 24.54,
+    "end": 25
+  },
+  {
+    "word": "very",
+    "start": 25,
+    "end": 25.36
+  },
+  {
+    "word": "long,",
+    "start": 25.36,
+    "end": 26.12
+  },
+  {
+    "word": "people",
+    "start": 26.38,
+    "end": 26.44
+  },
+  {
+    "word": "get",
+    "start": 26.44,
+    "end": 26.74
+  },
+  {
+    "word": "very",
+    "start": 26.74,
+    "end": 27.08
+  },
+  {
+    "word": "confused",
+    "start": 27.08,
+    "end": 27.74
+  },
+  {
+    "word": "that",
+    "start": 27.74,
+    "end": 28.1
+  },
+  {
+    "word": "the",
+    "start": 28.1,
+    "end": 28.4
+  },
+  {
+    "word": "process",
+    "start": 28.4,
+    "end": 28.76
+  },
+  {
+    "word": "is",
+    "start": 28.76,
+    "end": 29.1
+  },
+  {
+    "word": "the",
+    "start": 29.1,
+    "end": 29.4
+  },
+  {
+    "word": "content.",
+    "start": 29.4,
+    "end": 29.76
+  },
+  {
+    "word": "And",
+    "start": 30.64,
+    "end": 30.8
+  },
+  {
+    "word": "that's",
+    "start": 30.8,
+    "end": 31.16
+  },
+  {
+    "word": "ultimately",
+    "start": 31.16,
+    "end": 31.18
+  },
+  {
+    "word": "the",
+    "start": 31.18,
+    "end": 31.44
+  },
+  {
+    "word": "downfall",
+    "start": 31.44,
+    "end": 31.74
+  },
+  {
+    "word": "of",
+    "start": 31.74,
+    "end": 32.06
+  },
+  {
+    "word": "IBM.",
+    "start": 32.06,
+    "end": 32.22
+  },
+  {
+    "word": "IBM",
+    "start": 32.36,
+    "end": 32.72
+  },
+  {
+    "word": "has",
+    "start": 32.72,
+    "end": 32.96
+  },
+  {
+    "word": "the",
+    "start": 32.96,
+    "end": 33.22
+  },
+  {
+    "word": "best",
+    "start": 33.22,
+    "end": 33.76
+  },
+  {
+    "word": "process",
+    "start": 33.76,
+    "end": 34.26
+  },
+  {
+    "word": "people",
+    "start": 34.26,
+    "end": 34.6
+  },
+  {
+    "word": "in",
+    "start": 34.6,
+    "end": 34.7
+  },
+  {
+    "word": "the",
+    "start": 34.7,
+    "end": 34.82
+  },
+  {
+    "word": "world.",
+    "start": 34.82,
+    "end": 35.2
+  },
+  {
+    "word": "They",
+    "start": 35.28,
+    "end": 35.38
+  },
+  {
+    "word": "just",
+    "start": 35.38,
+    "end": 35.52
+  },
+  {
+    "word": "forgot",
+    "start": 35.52,
+    "end": 35.7
+  },
+  {
+    "word": "about",
+    "start": 35.7,
+    "end": 35.92
+  },
+  {
+    "word": "the",
+    "start": 35.92,
+    "end": 36.26
+  },
+  {
+    "word": "content.",
+    "start": 36.26,
+    "end": 36.58
+  }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "word": "AGI",
+  "start": 0.4,
+  "end": 1.04
+ },
+ {
+  "word": "isn't",
+  "start": 1.04,
+  "end": 1.6
+ },
+ {
+  "word": "arriving",
+  "start": 1.6,
+  "end": 2.239
+ },
+ {
+  "word": "as",
+  "start": 2.239,
+  "end": 2.48
+ },
+ {
+  "word": "an",
+  "start": 2.48,
+  "end": 2.72
+ },
+ {
+  "word": "event.",
+  "start": 2.72,
+  "end": 3.12
+ },
+ {
+  "word": "It's",
+  "start": 3.12,
+  "end": 3.36
+ },
+ {
+  "word": "arriving",
+  "start": 3.36,
+  "end": 4.239
+ },
+ {
+  "word": "diffused",
+  "start": 4.239,
+  "end": 5.12
+ },
+ {
+  "word": "as",
+  "start": 5.12,
+  "end": 5.519
+ },
+ {
+  "word": "your",
+  "start": 5.519,
+  "end": 6.0
+ },
+ {
+  "word": "agent",
+  "start": 6.0,
+  "end": 7.04
+ },
+ {
+  "word": "running",
+  "start": 7.04,
+  "end": 7.359
+ },
+ {
+  "word": "on",
+  "start": 7.359,
+  "end": 7.6
+ },
+ {
+  "word": "your",
+  "start": 7.6,
+  "end": 8.0
+ },
+ {
+  "word": "context",
+  "start": 8.0,
+  "end": 8.959
+ },
+ {
+  "word": "doing",
+  "start": 8.959,
+  "end": 9.76
+ },
+ {
+  "word": "your",
+  "start": 9.76,
+  "end": 10.079
+ },
+ {
+  "word": "work.",
+  "start": 10.079,
+  "end": 11.76
+ },
+ {
+  "word": "I",
+  "start": 11.76,
+  "end": 12.0
+ },
+ {
+  "word": "call",
+  "start": 12.0,
+  "end": 12.079
+ },
+ {
+  "word": "it",
+  "start": 12.079,
+  "end": 12.32
+ },
+ {
+  "word": "personal",
+  "start": 12.32,
+  "end": 12.72
+ },
+ {
+  "word": "AGI,",
+  "start": 12.72,
+  "end": 13.679
+ },
+ {
+  "word": "not",
+  "start": 13.679,
+  "end": 14.0
+ },
+ {
+  "word": "artificial",
+  "start": 14.0,
+  "end": 14.64
+ },
+ {
+  "word": "general",
+  "start": 14.64,
+  "end": 14.959
+ },
+ {
+  "word": "intelligence",
+  "start": 14.959,
+  "end": 15.44
+ },
+ {
+  "word": "for",
+  "start": 15.44,
+  "end": 15.679
+ },
+ {
+  "word": "everyone",
+  "start": 15.679,
+  "end": 16.0
+ },
+ {
+  "word": "all",
+  "start": 16.0,
+  "end": 16.16
+ },
+ {
+  "word": "at",
+  "start": 16.16,
+  "end": 16.4
+ },
+ {
+  "word": "once.",
+  "start": 16.4,
+  "end": 17.12
+ },
+ {
+  "word": "General",
+  "start": 17.12,
+  "end": 17.519
+ },
+ {
+  "word": "intelligence",
+  "start": 17.519,
+  "end": 18.079
+ },
+ {
+  "word": "for",
+  "start": 18.079,
+  "end": 18.4
+ },
+ {
+  "word": "one",
+  "start": 18.4,
+  "end": 18.72
+ },
+ {
+  "word": "person,",
+  "start": 18.72,
+  "end": 19.679
+ },
+ {
+  "word": "you.",
+  "start": 19.679,
+  "end": 20.179
+ }
+]

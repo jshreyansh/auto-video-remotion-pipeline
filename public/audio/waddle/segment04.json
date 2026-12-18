@@ -1,0 +1,102 @@
+[
+  {
+    "word": "It's",
+    "start": 0.221,
+    "end": 0.337
+  },
+  {
+    "word": "built",
+    "start": 0.337,
+    "end": 0.592
+  },
+  {
+    "word": "by",
+    "start": 0.592,
+    "end": 0.755
+  },
+  {
+    "word": "two",
+    "start": 0.755,
+    "end": 1.01
+  },
+  {
+    "word": "college",
+    "start": 1.01,
+    "end": 1.335
+  },
+  {
+    "word": "roommates,",
+    "start": 1.335,
+    "end": 1.776
+  },
+  {
+    "word": "Yiding",
+    "start": 1.776,
+    "end": 2.078
+  },
+  {
+    "word": "Song",
+    "start": 2.078,
+    "end": 2.403
+  },
+  {
+    "word": "and",
+    "start": 2.403,
+    "end": 2.519
+  },
+  {
+    "word": "Hanming",
+    "start": 2.519,
+    "end": 3.007
+  },
+  {
+    "word": "Ye,",
+    "start": 3.007,
+    "end": 3.379
+  },
+  {
+    "word": "who",
+    "start": 3.727,
+    "end": 3.82
+  },
+  {
+    "word": "spent",
+    "start": 3.82,
+    "end": 4.052
+  },
+  {
+    "word": "their",
+    "start": 4.052,
+    "end": 4.168
+  },
+  {
+    "word": "nights",
+    "start": 4.168,
+    "end": 4.423
+  },
+  {
+    "word": "breaking",
+    "start": 4.423,
+    "end": 4.888
+  },
+  {
+    "word": "robots",
+    "start": 4.888,
+    "end": 5.375
+  },
+  {
+    "word": "instead",
+    "start": 5.375,
+    "end": 5.654
+  },
+  {
+    "word": "of",
+    "start": 5.654,
+    "end": 5.747
+  },
+  {
+    "word": "sleeping.",
+    "start": 5.747,
+    "end": 6.211
+  }
+]

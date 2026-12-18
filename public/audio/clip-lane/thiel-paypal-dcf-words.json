@@ -1,0 +1,982 @@
+[
+ {
+  "word": "I",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "did",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "this",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "exercise",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "at",
+  "start": 0,
+  "end": 0.28
+ },
+ {
+  "word": "PayPal",
+  "start": 0.28,
+  "end": 0.84
+ },
+ {
+  "word": "in",
+  "start": 0.84,
+  "end": 1.119
+ },
+ {
+  "word": "March",
+  "start": 1.119,
+  "end": 1.4
+ },
+ {
+  "word": "of",
+  "start": 1.4,
+  "end": 2.28
+ },
+ {
+  "word": "2001",
+  "start": 2.28,
+  "end": 3.28
+ },
+ {
+  "word": "we",
+  "start": 3.28,
+  "end": 3.4
+ },
+ {
+  "word": "had",
+  "start": 3.4,
+  "end": 3.52
+ },
+ {
+  "word": "been",
+  "start": 3.52,
+  "end": 3.639
+ },
+ {
+  "word": "in",
+  "start": 3.639,
+  "end": 3.8
+ },
+ {
+  "word": "business",
+  "start": 3.8,
+  "end": 4.119
+ },
+ {
+  "word": "for",
+  "start": 4.119,
+  "end": 4.359
+ },
+ {
+  "word": "about",
+  "start": 4.359,
+  "end": 4.639
+ },
+ {
+  "word": "27",
+  "start": 4.639,
+  "end": 5.4
+ },
+ {
+  "word": "months",
+  "start": 5.4,
+  "end": 6.4
+ },
+ {
+  "word": "and",
+  "start": 6.4,
+  "end": 6.759
+ },
+ {
+  "word": "um",
+  "start": 6.759,
+  "end": 7.759
+ },
+ {
+  "word": "and",
+  "start": 7.759,
+  "end": 8.04
+ },
+ {
+  "word": "we",
+  "start": 8.04,
+  "end": 8.16
+ },
+ {
+  "word": "sort",
+  "start": 8.16,
+  "end": 8.32
+ },
+ {
+  "word": "of",
+  "start": 8.32,
+  "end": 8.52
+ },
+ {
+  "word": "had",
+  "start": 8.52,
+  "end": 8.72
+ },
+ {
+  "word": "you",
+  "start": 8.72,
+  "end": 8.84
+ },
+ {
+  "word": "know",
+  "start": 8.84,
+  "end": 9.04
+ },
+ {
+  "word": "the",
+  "start": 9.04,
+  "end": 9.119
+ },
+ {
+  "word": "growth",
+  "start": 9.119,
+  "end": 9.4
+ },
+ {
+  "word": "rate",
+  "start": 9.4,
+  "end": 9.52
+ },
+ {
+  "word": "was",
+  "start": 9.52,
+  "end": 9.759
+ },
+ {
+  "word": "100%",
+  "start": 9.759,
+  "end": 10.16
+ },
+ {
+  "word": "a",
+  "start": 10.16,
+  "end": 10.32
+ },
+ {
+  "word": "year",
+  "start": 10.32,
+  "end": 10.56
+ },
+ {
+  "word": "we",
+  "start": 10.56,
+  "end": 10.639
+ },
+ {
+  "word": "were",
+  "start": 10.639,
+  "end": 10.8
+ },
+ {
+  "word": "discounting",
+  "start": 10.8,
+  "end": 11.2
+ },
+ {
+  "word": "future",
+  "start": 11.2,
+  "end": 11.639
+ },
+ {
+  "word": "cash",
+  "start": 11.639,
+  "end": 11.8
+ },
+ {
+  "word": "flows",
+  "start": 11.8,
+  "end": 12.08
+ },
+ {
+  "word": "by",
+  "start": 12.08,
+  "end": 12.2
+ },
+ {
+  "word": "about",
+  "start": 12.2,
+  "end": 12.879
+ },
+ {
+  "word": "30%",
+  "start": 12.879,
+  "end": 13.879
+ },
+ {
+  "word": "and",
+  "start": 13.879,
+  "end": 14.119
+ },
+ {
+  "word": "it",
+  "start": 14.119,
+  "end": 14.239
+ },
+ {
+  "word": "turned",
+  "start": 14.239,
+  "end": 14.56
+ },
+ {
+  "word": "out",
+  "start": 14.56,
+  "end": 14.759
+ },
+ {
+  "word": "that",
+  "start": 14.759,
+  "end": 14.92
+ },
+ {
+  "word": "about",
+  "start": 14.92,
+  "end": 15.48
+ },
+ {
+  "word": "3/4",
+  "start": 15.48,
+  "end": 16.239
+ },
+ {
+  "word": "of",
+  "start": 16.239,
+  "end": 16.4
+ },
+ {
+  "word": "the",
+  "start": 16.4,
+  "end": 16.56
+ },
+ {
+  "word": "value",
+  "start": 16.56,
+  "end": 16.84
+ },
+ {
+  "word": "of",
+  "start": 16.84,
+  "end": 16.96
+ },
+ {
+  "word": "the",
+  "start": 16.96,
+  "end": 17.119
+ },
+ {
+  "word": "business",
+  "start": 17.119,
+  "end": 17.639
+ },
+ {
+  "word": "as",
+  "start": 17.639,
+  "end": 17.759
+ },
+ {
+  "word": "of",
+  "start": 17.759,
+  "end": 18.239
+ },
+ {
+  "word": "2001",
+  "start": 18.239,
+  "end": 19.16
+ },
+ {
+  "word": "came",
+  "start": 19.16,
+  "end": 19.48
+ },
+ {
+  "word": "from",
+  "start": 19.48,
+  "end": 19.72
+ },
+ {
+  "word": "cash",
+  "start": 19.72,
+  "end": 19.92
+ },
+ {
+  "word": "flows",
+  "start": 19.92,
+  "end": 20.239
+ },
+ {
+  "word": "in",
+  "start": 20.239,
+  "end": 20.4
+ },
+ {
+  "word": "years",
+  "start": 20.4,
+  "end": 21.04
+ },
+ {
+  "word": "2011",
+  "start": 21.04,
+  "end": 22.04
+ },
+ {
+  "word": "and",
+  "start": 22.04,
+  "end": 22.4
+ },
+ {
+  "word": "Beyond",
+  "start": 22.4,
+  "end": 23.4
+ },
+ {
+  "word": "and",
+  "start": 23.4,
+  "end": 23.759
+ },
+ {
+  "word": "um",
+  "start": 23.759,
+  "end": 23.92
+ },
+ {
+  "word": "and",
+  "start": 23.92,
+  "end": 24.08
+ },
+ {
+  "word": "whenever",
+  "start": 24.08,
+  "end": 24.4
+ },
+ {
+  "word": "you",
+  "start": 24.4,
+  "end": 24.52
+ },
+ {
+  "word": "do",
+  "start": 24.52,
+  "end": 24.759
+ },
+ {
+  "word": "the",
+  "start": 24.759,
+  "end": 24.92
+ },
+ {
+  "word": "math",
+  "start": 24.92,
+  "end": 25.28
+ },
+ {
+  "word": "on",
+  "start": 25.28,
+  "end": 25.48
+ },
+ {
+  "word": "any",
+  "start": 25.48,
+  "end": 25.639
+ },
+ {
+  "word": "of",
+  "start": 25.639,
+  "end": 25.8
+ },
+ {
+  "word": "these",
+  "start": 25.8,
+  "end": 25.96
+ },
+ {
+  "word": "tech",
+  "start": 25.96,
+  "end": 26.239
+ },
+ {
+  "word": "companies",
+  "start": 26.239,
+  "end": 26.8
+ },
+ {
+  "word": "you",
+  "start": 26.8,
+  "end": 26.96
+ },
+ {
+  "word": "get",
+  "start": 26.96,
+  "end": 27.08
+ },
+ {
+  "word": "to",
+  "start": 27.08,
+  "end": 27.239
+ },
+ {
+  "word": "an",
+  "start": 27.239,
+  "end": 27.4
+ },
+ {
+  "word": "answer",
+  "start": 27.4,
+  "end": 27.72
+ },
+ {
+  "word": "that's",
+  "start": 27.72,
+  "end": 27.96
+ },
+ {
+  "word": "something",
+  "start": 27.96,
+  "end": 28.359
+ },
+ {
+  "word": "like",
+  "start": 28.359,
+  "end": 28.6
+ },
+ {
+  "word": "that",
+  "start": 28.6,
+  "end": 28.759
+ },
+ {
+  "word": "so",
+  "start": 28.759,
+  "end": 28.92
+ },
+ {
+  "word": "if",
+  "start": 28.92,
+  "end": 29.04
+ },
+ {
+  "word": "you",
+  "start": 29.04,
+  "end": 29.4
+ },
+ {
+  "word": "are",
+  "start": 29.4,
+  "end": 29.56
+ },
+ {
+  "word": "trying",
+  "start": 29.56,
+  "end": 29.8
+ },
+ {
+  "word": "to",
+  "start": 29.8,
+  "end": 29.96
+ },
+ {
+  "word": "analyze",
+  "start": 29.96,
+  "end": 30.56
+ },
+ {
+  "word": "any",
+  "start": 30.56,
+  "end": 30.72
+ },
+ {
+  "word": "of",
+  "start": 30.72,
+  "end": 30.84
+ },
+ {
+  "word": "the",
+  "start": 30.84,
+  "end": 30.92
+ },
+ {
+  "word": "tech",
+  "start": 30.92,
+  "end": 31.119
+ },
+ {
+  "word": "companies",
+  "start": 31.119,
+  "end": 31.4
+ },
+ {
+  "word": "in",
+  "start": 31.4,
+  "end": 31.48
+ },
+ {
+  "word": "Silicon",
+  "start": 31.48,
+  "end": 31.879
+ },
+ {
+  "word": "Valley",
+  "start": 31.879,
+  "end": 32.119
+ },
+ {
+  "word": "Airbnb",
+  "start": 32.119,
+  "end": 32.96
+ },
+ {
+  "word": "Twitter",
+  "start": 32.96,
+  "end": 33.92
+ },
+ {
+  "word": "uh",
+  "start": 33.92,
+  "end": 34.239
+ },
+ {
+  "word": "Facebook",
+  "start": 34.239,
+  "end": 35.239
+ },
+ {
+  "word": "um",
+  "start": 35.239,
+  "end": 35.72
+ },
+ {
+  "word": "any",
+  "start": 35.72,
+  "end": 35.96
+ },
+ {
+  "word": "emerging",
+  "start": 35.96,
+  "end": 36.44
+ },
+ {
+  "word": "internet",
+  "start": 36.44,
+  "end": 36.84
+ },
+ {
+  "word": "companies",
+  "start": 36.84,
+  "end": 37.28
+ },
+ {
+  "word": "all",
+  "start": 37.28,
+  "end": 37.4
+ },
+ {
+  "word": "the",
+  "start": 37.4,
+  "end": 37.52
+ },
+ {
+  "word": "ones",
+  "start": 37.52,
+  "end": 37.68
+ },
+ {
+  "word": "in",
+  "start": 37.68,
+  "end": 37.879
+ },
+ {
+  "word": "y",
+  "start": 37.879,
+  "end": 38.239
+ },
+ {
+  "word": "combinator",
+  "start": 38.239,
+  "end": 39.239
+ },
+ {
+  "word": "um",
+  "start": 39.239,
+  "end": 39.8
+ },
+ {
+  "word": "the",
+  "start": 39.8,
+  "end": 39.96
+ },
+ {
+  "word": "math",
+  "start": 39.96,
+  "end": 40.32
+ },
+ {
+  "word": "tells",
+  "start": 40.32,
+  "end": 40.639
+ },
+ {
+  "word": "you",
+  "start": 40.639,
+  "end": 41.2
+ },
+ {
+  "word": "that",
+  "start": 41.2,
+  "end": 41.759
+ },
+ {
+  "word": "three",
+  "start": 41.759,
+  "end": 42.08
+ },
+ {
+  "word": "qus",
+  "start": 42.08,
+  "end": 42.68
+ },
+ {
+  "word": "80",
+  "start": 42.68,
+  "end": 43.2
+ },
+ {
+  "word": "85%",
+  "start": 43.2,
+  "end": 44.04
+ },
+ {
+  "word": "of",
+  "start": 44.04,
+  "end": 44.16
+ },
+ {
+  "word": "the",
+  "start": 44.16,
+  "end": 44.32
+ },
+ {
+  "word": "value",
+  "start": 44.32,
+  "end": 45.119
+ },
+ {
+  "word": "is",
+  "start": 45.119,
+  "end": 45.359
+ },
+ {
+  "word": "coming",
+  "start": 45.359,
+  "end": 45.6
+ },
+ {
+  "word": "from",
+  "start": 45.6,
+  "end": 45.84
+ },
+ {
+  "word": "cash",
+  "start": 45.84,
+  "end": 46.08
+ },
+ {
+  "word": "flows",
+  "start": 46.08,
+  "end": 46.359
+ },
+ {
+  "word": "in",
+  "start": 46.359,
+  "end": 46.52
+ },
+ {
+  "word": "years",
+  "start": 46.52,
+  "end": 47.08
+ },
+ {
+  "word": "2024",
+  "start": 47.08,
+  "end": 48.08
+ },
+ {
+  "word": "and",
+  "start": 48.08,
+  "end": 48.239
+ },
+ {
+  "word": "Beyond",
+  "start": 48.239,
+  "end": 48.639
+ },
+ {
+  "word": "it's",
+  "start": 48.639,
+  "end": 48.879
+ },
+ {
+  "word": "very",
+  "start": 48.879,
+  "end": 49.08
+ },
+ {
+  "word": "very",
+  "start": 49.08,
+  "end": 49.239
+ },
+ {
+  "word": "far",
+  "start": 49.239,
+  "end": 49.56
+ },
+ {
+  "word": "in",
+  "start": 49.56,
+  "end": 49.68
+ },
+ {
+  "word": "the",
+  "start": 49.68,
+  "end": 49.84
+ },
+ {
+  "word": "future",
+  "start": 49.84,
+  "end": 50.84
+ },
+ {
+  "word": "and",
+  "start": 50.84,
+  "end": 51.08
+ },
+ {
+  "word": "uh",
+  "start": 51.08,
+  "end": 51.16
+ },
+ {
+  "word": "and",
+  "start": 51.16,
+  "end": 51.28
+ },
+ {
+  "word": "so",
+  "start": 51.28,
+  "end": 51.44
+ },
+ {
+  "word": "one",
+  "start": 51.44,
+  "end": 51.56
+ },
+ {
+  "word": "of",
+  "start": 51.56,
+  "end": 51.68
+ },
+ {
+  "word": "the",
+  "start": 51.68,
+  "end": 51.879
+ },
+ {
+  "word": "things",
+  "start": 51.879,
+  "end": 52.32
+ },
+ {
+  "word": "that",
+  "start": 52.32,
+  "end": 52.56
+ },
+ {
+  "word": "uh",
+  "start": 52.56,
+  "end": 52.68
+ },
+ {
+  "word": "we",
+  "start": 52.68,
+  "end": 52.84
+ },
+ {
+  "word": "always",
+  "start": 52.84,
+  "end": 53.2
+ },
+ {
+  "word": "overvalue",
+  "start": 53.2,
+  "end": 53.84
+ },
+ {
+  "word": "in",
+  "start": 53.84,
+  "end": 53.92
+ },
+ {
+  "word": "Silicon",
+  "start": 53.92,
+  "end": 54.359
+ },
+ {
+  "word": "Valley",
+  "start": 54.359,
+  "end": 54.999
+ },
+ {
+  "word": "is",
+  "start": 54.999,
+  "end": 55.2
+ },
+ {
+  "word": "growth",
+  "start": 55.2,
+  "end": 55.56
+ },
+ {
+  "word": "rates",
+  "start": 55.56,
+  "end": 56.28
+ },
+ {
+  "word": "and",
+  "start": 56.28,
+  "end": 56.44
+ },
+ {
+  "word": "we",
+  "start": 56.44,
+  "end": 56.6
+ },
+ {
+  "word": "undervalue",
+  "start": 56.6,
+  "end": 57.68
+ },
+ {
+  "word": "durability",
+  "start": 57.68,
+  "end": 58.68
+ },
+ {
+  "word": "because",
+  "start": 58.68,
+  "end": 59.119
+ },
+ {
+  "word": "uh",
+  "start": 59.119,
+  "end": 59.28
+ },
+ {
+  "word": "growth",
+  "start": 59.28,
+  "end": 59.639
+ },
+ {
+  "word": "is",
+  "start": 59.639,
+  "end": 59.8
+ },
+ {
+  "word": "something",
+  "start": 59.8,
+  "end": 60.08
+ },
+ {
+  "word": "you",
+  "start": 60.08,
+  "end": 60.2
+ },
+ {
+  "word": "can",
+  "start": 60.2,
+  "end": 60.359
+ },
+ {
+  "word": "measure",
+  "start": 60.359,
+  "end": 60.68
+ },
+ {
+  "word": "in",
+  "start": 60.68,
+  "end": 60.84
+ },
+ {
+  "word": "the",
+  "start": 60.84,
+  "end": 60.96
+ },
+ {
+  "word": "here",
+  "start": 60.96,
+  "end": 61.119
+ },
+ {
+  "word": "and",
+  "start": 61.119,
+  "end": 61.32
+ },
+ {
+  "word": "now",
+  "start": 61.32,
+  "end": 61.92
+ },
+ {
+  "word": "and",
+  "start": 61.92,
+  "end": 62.04
+ },
+ {
+  "word": "you",
+  "start": 62.04,
+  "end": 62.119
+ },
+ {
+  "word": "can",
+  "start": 62.119,
+  "end": 62.359
+ },
+ {
+  "word": "always",
+  "start": 62.359,
+  "end": 62.84
+ },
+ {
+  "word": "track",
+  "start": 62.84,
+  "end": 63.239
+ },
+ {
+  "word": "that",
+  "start": 63.239,
+  "end": 63.479
+ },
+ {
+  "word": "very",
+  "start": 63.479,
+  "end": 63.92
+ },
+ {
+  "word": "precisely",
+  "start": 63.92,
+  "end": 64.08
+ }
+]

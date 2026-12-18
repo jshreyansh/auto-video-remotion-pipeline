@@ -1,0 +1,10 @@
+Roblox just gave every user on its app an AI that can build an entire game from one sentence.
+Type a prompt, a cozy adventure game in a dense forest, and the AI handles the gameplay, the environment, the characters, even the sound.
+Minutes later, it's a real, playable 3D world. Roblox already has over 130 million people logging in to play something like it, every single day.
+This isn't Roblox's first AI move. In 2025, it open-sourced Cube, its own foundation model for generating 3D worlds, the engine this new feature builds on.
+Founded in 2004 by David Baszucki and Erik Cassel, Roblox now does close to 5 billion dollars a year in revenue.
+But Google, Microsoft, and Tencent are all racing to build the same thing. And game developers are worried.
+In this year's industry survey, 52 percent said generative AI is hurting the game industry, up from just 18 percent two years ago.
+Roblox's own answer: the goal is to accelerate creation, not to fill the platform with AI slop.
+Public testing starts July 28th, in New Zealand first. Free to build. 16 to publish worldwide.
+Anyone can build a game now. Whether anyone wants to play it is a different question.

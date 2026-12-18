@@ -1,0 +1,169 @@
+{
+ "source_playlist_id": "PLZ-Vq2FimWtU",
+ "source_playlist_url": "https://youtube.com/playlist?list=PLZ-Vq2FimWtU",
+ "updated": "2026-09-03T19:10:00+05:30",
+ "policy": {
+  "clips_per_video": "variable 3-7, quality-gated (7 max)",
+  "short_video_rule": "if source is ~5min or a ~2min teaser -> ASK Sir whether to post the whole video as a single clip instead of cutting",
+  "selection": "Ailfred decides count + moments from transcript; NO pre-approval shortlist",
+  "posting": "auto-post all clips to YouTube + Instagram + LinkedIn once done; report after posting",
+  "priority": "newest/most recently added video first",
+  "drip": "batch-render, drip-publish; per-platform cadence if useful, refine later",
+  "state_tracking": "videos stay in playlist; clip-queue.json marks done/not-done (truth)",
+  "check_schedule": "primary ~12:00 IST; backup ~20:00-21:00 if noon run failed",
+  "pilot": "video #8 first (How the Claude Code team uses Claude Code)"
+ },
+ "videos": [
+  {
+   "pos": 1,
+   "id": "qqrk7CtkuIw",
+   "title": "How Anthropic Builds: Lessons from Labs \u2014 Mike Krieger, Anthropic",
+   "dur_s": 1571,
+   "status": "new",
+   "clip_count": null,
+   "clips": [],
+   "posted": {
+    "youtube": false,
+    "instagram": false,
+    "linkedin": false
+   },
+   "notes": ""
+  },
+  {
+   "pos": 2,
+   "id": "zMvBMfj4cSQ",
+   "title": "AI\u2019s third era: the rise of persistent AI coworkers | Tara Seshan (OpenAI\u2019s product lead)",
+   "dur_s": 4905,
+   "status": "new",
+   "clip_count": null,
+   "clips": [],
+   "posted": {
+    "youtube": false,
+    "instagram": false,
+    "linkedin": false
+   },
+   "notes": ""
+  },
+  {
+   "pos": 3,
+   "id": "A9JDkiYEhfY",
+   "title": "The Case For Data Centers In Space",
+   "dur_s": 2174,
+   "status": "new",
+   "clip_count": null,
+   "clips": [],
+   "posted": {
+    "youtube": false,
+    "instagram": false,
+    "linkedin": false
+   },
+   "notes": ""
+  },
+  {
+   "pos": 4,
+   "id": "7NmllrObuzg",
+   "title": "How to Find Consumer Startup Ideas",
+   "dur_s": 1826,
+   "status": "new",
+   "clip_count": null,
+   "clips": [],
+   "posted": {
+    "youtube": false,
+    "instagram": false,
+    "linkedin": false
+   },
+   "notes": ""
+  },
+  {
+   "pos": 5,
+   "id": "P1zBiAQU1IA",
+   "title": "AI models can now help run physical science experiments",
+   "dur_s": 671,
+   "status": "new",
+   "clip_count": null,
+   "clips": [],
+   "posted": {
+    "youtube": false,
+    "instagram": false,
+    "linkedin": false
+   },
+   "notes": ""
+  },
+  {
+   "pos": 6,
+   "id": "NZp5j5hvn9I",
+   "title": "50 Founders Share How They Got Their First Customers",
+   "dur_s": 240,
+   "status": "new",
+   "clip_count": null,
+   "clips": [],
+   "posted": {
+    "youtube": false,
+    "instagram": false,
+    "linkedin": false
+   },
+   "notes": ""
+  },
+  {
+   "pos": 7,
+   "id": "8Kf1Q0yOhSo",
+   "title": "Sam Altman Reveals OpenAI\u2019s Plan to Regain Its Lead in AI",
+   "dur_s": 853,
+   "status": "new",
+   "clip_count": null,
+   "clips": [],
+   "posted": {
+    "youtube": false,
+    "instagram": false,
+    "linkedin": false
+   },
+   "notes": ""
+  },
+  {
+   "pos": 8,
+   "id": "S-sYlFiGFv8",
+   "title": "How the Claude Code team uses Claude Code",
+   "dur_s": 1343,
+   "status": "rendered",
+   "clip_count": null,
+   "clips": [
+    {
+     "slug": "cc-team-two-months",
+     "topic": "Tech now fundamentally changes every 2 months",
+     "dur_s": 8.4
+    },
+    {
+     "slug": "cc-team-7080",
+     "topic": "70-80% of work done through Claude",
+     "dur_s": 12.5
+    },
+    {
+     "slug": "cc-team-todo-list",
+     "topic": "The to-do list hack that made early Claude finish",
+     "dur_s": 14.0
+    },
+    {
+     "slug": "cc-team-dont-obsess",
+     "topic": "Don't obsess over what you build \u2014 it dies fast",
+     "dur_s": 18.1
+    },
+    {
+     "slug": "cc-team-aqua-css",
+     "topic": "Hand-coded Aqua buttons for a day; Claude does it now",
+     "dur_s": 22.4
+    },
+    {
+     "slug": "cc-team-powerpoint",
+     "topic": "Couldn't code at 7; Claude made building accessible",
+     "dur_s": 22.9
+    }
+   ],
+   "posted": {
+    "youtube": true,
+    "instagram": true,
+    "linkedin": true
+   },
+   "notes": ""
+  }
+ ]
+}

@@ -99,7 +99,7 @@ export const DEFAULT_MANGA_CONFIG: Partial<MangaVideoConfig> = {
   sourceLanguage: "ja",
   targetLanguage: "en",
   template: "full-page",
-  fontFamily: "Geist",
+  fontFamily: "Figtree",
   subtitlePosition: "below-image",
   voiceoverEnabled: false,
   musicVolume: 0.3,

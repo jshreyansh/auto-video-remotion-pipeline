@@ -261,7 +261,7 @@ export const Counter: React.FC<CounterProps> = ({
             color,
             fontSize,
             fontWeight: 900,
-            fontFamily: "'Geist Mono', 'SF Mono', 'Fira Code', monospace",
+            fontFamily: "'Figtree', -apple-system, sans-serif",
             textShadow: `0 0 30px ${color}40`,
             letterSpacing: "-0.03em",
             lineHeight: 1,

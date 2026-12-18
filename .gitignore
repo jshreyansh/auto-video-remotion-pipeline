@@ -1,35 +1,55 @@
 node_modules/
+productions/*/node_modules/
 out/
+output/
+build/
 dist/
+scratch/
+
+# Minimal per-clip public dir passed to `remotion render --public-dir`.
+# Remotion copies the whole public/ tree (2.2GB) into its bundle otherwise,
+# which no longer fits on this machine. See render_blocker_2026_08_25 in
+# experiments/hook-test-log.json.
+.render-public/
 
 # Secrets — never commit
 .env
+.env.*
+!.env.example
 
-# Audio files
+# Heavy media & raw source footage — keep git fast & under GitHub 100 MB limit
 *.aiff
 *.wav
 *.mp3
 *.m4a
-
-# Video output
 *.mp4
+*.mov
+clip-lane-src/
+productions/*/public/
+productions/*/vo/
+productions/*/stills/
+productions/*/*.bak
 
-# Images fetched at runtime
+# Heavy runtime / generated / local media folders
 public/images/
+public/generated/
+public/people/
+public/tacit-opening/
+public/assets/Screenshot*
 linkedin-images/
 
-# Gemini-generated assets (regenerated each run by make_*.sh)
-public/generated/
+# Keep lightweight JSON metadata & word-timing files under public/audio/**
+# (TSX blueprints statically import *-words.json and segment*.json)
+!public/audio/**/*.json
 
-# Required render assets (VO + music beds) are checked in, unlike loose
-# experiment audio at repo root — override the *.aiff/*.wav/*.mp3/*.m4a rule above
-!public/audio/**
-
-# Required render assets (trailers, HeyGen avatar segments, etc.) are checked
-# in too — override the *.mp4 rule above. Only 1/195 files here were tracked
-# before this override existed (found during 2026-07-17 cleanup) — expensive
-# or impossible to regenerate (paid HeyGen renders, downloaded source trailers).
-!public/video/**
+# Local scratch / machine-specific workspace files
+workdesk.tacit
+Untitled.md
+.grok/
+rerender_fixed.sh
+rerender_fixed2.sh
+render_remaining.sh
+render_weekend_batch.sh
 
 # macOS
 .DS_Store
@@ -43,3 +63,18 @@ __pycache__/
 
 # Temp
 /tmp/
+
+# October desktop — local canvas state
+.october/
+
+# October (generated — context bus / browser MCP)
+.claude/settings.local.json
+.mcp.json
+.codex/config.toml
+.codex/hooks.json
+.opencode/plugins/october-bus.js
+opencode.json
+.cursor/mcp.json
+.cursor/cli.json
+.gemini/settings.json
+.qwen/settings.json

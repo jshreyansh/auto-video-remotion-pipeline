@@ -629,6 +629,19 @@ publishing, seed the new post's `yt_id`, `file`, and `format` tag
 stay queryable. Answer "how did X do?" from this log first; only hit the
 ig-insights webhooks directly for something the log doesn't have yet.
 
+**`reels_skip_rate`** (added 2026-07-21) is printed inline and flagged
+past 45% — the % of viewers who abandon in the first 3 seconds is a
+direct, per-post read on whether the cold open actually works, not a
+proxy metric. Treat a flag the same as any other Verify-stage failure:
+don't ship the next batch without addressing why. See
+`docs/CLIP_LANE_WORKFLOW.md`'s "Cold-open discipline" for the case study
+that established this (a 12-clip sample where cutting straight to the
+quote vs. keeping the interviewer's setup was the difference between
+~37% and ~67% skip rate). The script also snapshots account-level
+`followers_count` once per run — a low-reach post is not automatically a
+weak-content signal if the account itself is small; don't conflate the
+two when reading results.
+
 ## Revision protocol
 
 When feedback comes in, identify the **smallest stage it actually

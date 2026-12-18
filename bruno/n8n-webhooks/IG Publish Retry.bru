@@ -1,0 +1,28 @@
+meta {
+  name: IG Publish Retry
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/ig-publish-retry
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "igUserId": "{{igUserId}}",
+    "creationId": ""
+  }
+}
+
+docs {
+  Publishes an already-created IG container without re-uploading — use
+  when a prior publish failed but left a valid container (grab creationId
+  from that execution's data, per project_publish_rate_limits memory).
+}

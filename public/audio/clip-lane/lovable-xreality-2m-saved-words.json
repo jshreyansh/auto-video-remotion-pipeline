@@ -1,0 +1,497 @@
+[
+ {
+  "word": "I",
+  "start": 0.4,
+  "end": 0.721
+ },
+ {
+  "word": "know",
+  "start": 0.721,
+  "end": 0.961
+ },
+ {
+  "word": "one",
+  "start": 0.961,
+  "end": 1.601
+ },
+ {
+  "word": "company",
+  "start": 1.601,
+  "end": 2.001
+ },
+ {
+  "word": "that's",
+  "start": 2.001,
+  "end": 2.4
+ },
+ {
+  "word": "has",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "word": "80,000",
+  "start": 2.64,
+  "end": 3.04
+ },
+ {
+  "word": "real",
+  "start": 3.52,
+  "end": 3.68
+ },
+ {
+  "word": "estate",
+  "start": 3.68,
+  "end": 3.92
+ },
+ {
+  "word": "agents",
+  "start": 3.92,
+  "end": 4.241
+ },
+ {
+  "word": "globally.",
+  "start": 4.241,
+  "end": 4.961
+ },
+ {
+  "word": "Uh,",
+  "start": 4.961,
+  "end": 5.361
+ },
+ {
+  "word": "and",
+  "start": 5.361,
+  "end": 5.841
+ },
+ {
+  "word": "they're",
+  "start": 5.841,
+  "end": 6.16
+ },
+ {
+  "word": "called",
+  "start": 6.16,
+  "end": 6.4
+ },
+ {
+  "word": "X",
+  "start": 6.4,
+  "end": 6.721
+ },
+ {
+  "word": "Reality",
+  "start": 6.721,
+  "end": 7.601
+ },
+ {
+  "word": "and",
+  "start": 7.601,
+  "end": 8.081
+ },
+ {
+  "word": "they're",
+  "start": 8.081,
+  "end": 8.321
+ },
+ {
+  "word": "operating",
+  "start": 8.321,
+  "end": 8.64
+ },
+ {
+  "word": "in",
+  "start": 8.64,
+  "end": 8.8
+ },
+ {
+  "word": "dozens",
+  "start": 8.8,
+  "end": 9.121
+ },
+ {
+  "word": "of",
+  "start": 9.121,
+  "end": 9.361
+ },
+ {
+  "word": "markets,",
+  "start": 9.361,
+  "end": 10.081
+ },
+ {
+  "word": "I",
+  "start": 10.081,
+  "end": 10.241
+ },
+ {
+  "word": "think",
+  "start": 10.241,
+  "end": 10.4
+ },
+ {
+  "word": "hundreds",
+  "start": 10.4,
+  "end": 10.8
+ },
+ {
+  "word": "of",
+  "start": 10.8,
+  "end": 11.121
+ },
+ {
+  "word": "websites",
+  "start": 11.121,
+  "end": 11.76
+ },
+ {
+  "word": "and",
+  "start": 11.76,
+  "end": 12.16
+ },
+ {
+  "word": "they",
+  "start": 12.16,
+  "end": 12.4
+ },
+ {
+  "word": "were",
+  "start": 12.4,
+  "end": 12.561
+ },
+ {
+  "word": "planning",
+  "start": 12.561,
+  "end": 12.8
+ },
+ {
+  "word": "to",
+  "start": 12.8,
+  "end": 13.841
+ },
+ {
+  "word": "recreate",
+  "start": 13.841,
+  "end": 14.4
+ },
+ {
+  "word": "their",
+  "start": 14.4,
+  "end": 14.88
+ },
+ {
+  "word": "entire",
+  "start": 14.88,
+  "end": 15.201
+ },
+ {
+  "word": "platform",
+  "start": 15.201,
+  "end": 15.68
+ },
+ {
+  "word": "for",
+  "start": 15.68,
+  "end": 15.92
+ },
+ {
+  "word": "the",
+  "start": 15.92,
+  "end": 16.081
+ },
+ {
+  "word": "websites",
+  "start": 16.081,
+  "end": 16.561
+ },
+ {
+  "word": "and",
+  "start": 16.561,
+  "end": 16.8
+ },
+ {
+  "word": "they",
+  "start": 16.8,
+  "end": 17.04
+ },
+ {
+  "word": "would",
+  "start": 17.04,
+  "end": 18.001
+ },
+ {
+  "word": "the",
+  "start": 18.001,
+  "end": 18.321
+ },
+ {
+  "word": "provider",
+  "start": 18.321,
+  "end": 18.8
+ },
+ {
+  "word": "said",
+  "start": 18.8,
+  "end": 18.961
+ },
+ {
+  "word": "it",
+  "start": 18.961,
+  "end": 19.121
+ },
+ {
+  "word": "could",
+  "start": 19.121,
+  "end": 19.28
+ },
+ {
+  "word": "would",
+  "start": 19.28,
+  "end": 19.441
+ },
+ {
+  "word": "take",
+  "start": 19.441,
+  "end": 19.52
+ },
+ {
+  "word": "a",
+  "start": 19.52,
+  "end": 19.68
+ },
+ {
+  "word": "year",
+  "start": 19.68,
+  "end": 19.841
+ },
+ {
+  "word": "to",
+  "start": 19.841,
+  "end": 19.92
+ },
+ {
+  "word": "do",
+  "start": 19.92,
+  "end": 20.001
+ },
+ {
+  "word": "that",
+  "start": 20.001,
+  "end": 20.16
+ },
+ {
+  "word": "full",
+  "start": 20.16,
+  "end": 20.561
+ },
+ {
+  "word": "replatform.",
+  "start": 20.561,
+  "end": 21.52
+ },
+ {
+  "word": "The",
+  "start": 21.52,
+  "end": 21.601
+ },
+ {
+  "word": "the",
+  "start": 21.601,
+  "end": 22.001
+ },
+ {
+  "word": "marketing",
+  "start": 22.001,
+  "end": 22.561
+ },
+ {
+  "word": "leader",
+  "start": 22.561,
+  "end": 22.88
+ },
+ {
+  "word": "there,",
+  "start": 22.88,
+  "end": 23.201
+ },
+ {
+  "word": "the",
+  "start": 23.201,
+  "end": 23.361
+ },
+ {
+  "word": "VP",
+  "start": 23.361,
+  "end": 23.601
+ },
+ {
+  "word": "of",
+  "start": 23.601,
+  "end": 23.76
+ },
+ {
+  "word": "marketing,",
+  "start": 23.76,
+  "end": 24.241
+ },
+ {
+  "word": "they",
+  "start": 24.241,
+  "end": 24.64
+ },
+ {
+  "word": "they",
+  "start": 24.64,
+  "end": 24.961
+ },
+ {
+  "word": "found",
+  "start": 24.961,
+  "end": 25.361
+ },
+ {
+  "word": "Lovable",
+  "start": 25.361,
+  "end": 26.241
+ },
+ {
+  "word": "and",
+  "start": 26.241,
+  "end": 26.481
+ },
+ {
+  "word": "then",
+  "start": 26.481,
+  "end": 26.64
+ },
+ {
+  "word": "they",
+  "start": 26.64,
+  "end": 26.88
+ },
+ {
+  "word": "they",
+  "start": 26.88,
+  "end": 27.121
+ },
+ {
+  "word": "were",
+  "start": 27.121,
+  "end": 27.201
+ },
+ {
+  "word": "like,",
+  "start": 27.201,
+  "end": 27.281
+ },
+ {
+  "word": "\"But",
+  "start": 27.281,
+  "end": 27.52
+ },
+ {
+  "word": "wait,",
+  "start": 27.52,
+  "end": 27.841
+ },
+ {
+  "word": "this",
+  "start": 27.841,
+  "end": 27.921
+ },
+ {
+  "word": "this",
+  "start": 27.921,
+  "end": 28.241
+ },
+ {
+  "word": "shouldn't",
+  "start": 28.241,
+  "end": 28.64
+ },
+ {
+  "word": "take",
+  "start": 28.64,
+  "end": 29.121
+ },
+ {
+  "word": "one",
+  "start": 29.121,
+  "end": 29.361
+ },
+ {
+  "word": "year.\"",
+  "start": 29.361,
+  "end": 29.841
+ },
+ {
+  "word": "and",
+  "start": 29.841,
+  "end": 30.001
+ },
+ {
+  "word": "they",
+  "start": 30.001,
+  "end": 30.241
+ },
+ {
+  "word": "built",
+  "start": 30.241,
+  "end": 30.481
+ },
+ {
+  "word": "out",
+  "start": 30.481,
+  "end": 31.041
+ },
+ {
+  "word": "a",
+  "start": 31.041,
+  "end": 31.361
+ },
+ {
+  "word": "full",
+  "start": 31.361,
+  "end": 31.601
+ },
+ {
+  "word": "replatforming",
+  "start": 31.601,
+  "end": 32.241
+ },
+ {
+  "word": "where",
+  "start": 32.241,
+  "end": 32.4
+ },
+ {
+  "word": "they",
+  "start": 32.4,
+  "end": 32.561
+ },
+ {
+  "word": "could",
+  "start": 32.561,
+  "end": 32.64
+ },
+ {
+  "word": "save",
+  "start": 32.64,
+  "end": 32.961
+ },
+ {
+  "word": "two",
+  "start": 32.961,
+  "end": 33.201
+ },
+ {
+  "word": "million",
+  "start": 33.201,
+  "end": 33.52
+ },
+ {
+  "word": "dollars.",
+  "start": 33.52,
+  "end": 34.02
+ }
+]

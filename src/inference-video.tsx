@@ -1,6 +1,9 @@
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig, staticFile } from "remotion";
 import { Audio } from "remotion";
 import { Img } from "remotion";
+import { ensureFontsLoaded } from "./components/fonts";
+
+ensureFontsLoaded();
 
 const SLIDES = [
   { id: "intro", title: "What is Inference?", subtitle: "The moment AI actually thinks", startFrame: 0, endFrame: 120 },
@@ -46,7 +49,7 @@ export const TutorialVideo = () => {
         opacity,
       }}>
         <span style={{
-          fontFamily: "Inter, -apple-system, sans-serif",
+          fontFamily: "'Figtree', -apple-system, sans-serif",
           fontSize: 62,
           fontWeight: 800,
           color: "#ffffff",
@@ -67,7 +70,7 @@ export const TutorialVideo = () => {
         opacity,
       }}>
         <span style={{
-          fontFamily: "Georgia, serif",
+          fontFamily: "'Figtree', -apple-system, sans-serif",
           fontSize: 28,
           color: "#a5b4fc",
           fontStyle: "italic",

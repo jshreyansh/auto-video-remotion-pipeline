@@ -1,0 +1,21 @@
+meta {
+  name: IG List Media
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/ig-list-media?limit=10
+  body: none
+  auth: none
+}
+
+params:query {
+  limit: 10
+}
+
+docs {
+  Lists recent Instagram posts (id, caption, timestamp, permalink).
+  Used by scripts/fetch-insights.py and scripts/ig-only-one.sh's
+  post-publish verification step.
+}

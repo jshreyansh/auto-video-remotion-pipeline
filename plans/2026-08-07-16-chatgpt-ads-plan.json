@@ -1,0 +1,119 @@
+{
+  "slides": [
+    {
+      "archetype": "VisualHeadlineSlide",
+      "props": {
+        "kicker": "First came reach.",
+        "headline": "Now Come The Ads",
+        "body": "ChatGPT has the audience. The business model is catching up.",
+        "eyebrow": "OPENAI",
+        "slideIndex": 1,
+        "totalSlides": 7,
+        "accent": "primary",
+        "visual": {
+          "kind": "logos",
+          "items": [
+            { "src": "logos/openai.svg", "width": 1180, "height": 320 }
+          ]
+        },
+        "circleVisual": true,
+        "highlightHeadline": true
+      }
+    },
+    {
+      "archetype": "BigStatSlide",
+      "props": {
+        "value": 1,
+        "suffix": "B",
+        "label": "USERS",
+        "caption": "At this scale, ads stop being a maybe. They become the board slide.",
+        "eyebrow": "SCALE",
+        "slideIndex": 2,
+        "totalSlides": 7,
+        "accent": "secondary"
+      }
+    },
+    {
+      "archetype": "ListSlide",
+      "props": {
+        "headline": "The Ad Stack",
+        "items": [
+          { "text": "Brazil and Mexico expansion." },
+          { "text": "Carousel ads and tracking." },
+          { "text": "Sponsored agents in policy docs." }
+        ],
+        "style": "bullets",
+        "eyebrow": "MONETIZE",
+        "slideIndex": 3,
+        "totalSlides": 7,
+        "accent": "primary"
+      }
+    },
+    {
+      "archetype": "BigStatSlide",
+      "props": {
+        "value": 294,
+        "prefix": "$",
+        "suffix": "B",
+        "label": "GOOGLE ADS",
+        "caption": "The model AI is supposed to replace is still the profit benchmark.",
+        "eyebrow": "BENCHMARK",
+        "slideIndex": 4,
+        "totalSlides": 7,
+        "accent": "primary"
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "kicker": "The real shift",
+        "headline": "Ads Move Inside Work",
+        "body": "Search ads sit beside answers. AI ads can become the recommended next action.",
+        "eyebrow": "SURFACE",
+        "slideIndex": 5,
+        "totalSlides": 7,
+        "accent": "secondary",
+        "highlightHeadline": true
+      }
+    },
+    {
+      "archetype": "VisualHeadlineSlide",
+      "props": {
+        "kicker": "That creates",
+        "headline": "A Trust Tax",
+        "body": "Users tolerated ads beside search. Intelligence has a higher bar.",
+        "eyebrow": "TRUST",
+        "slideIndex": 6,
+        "totalSlides": 7,
+        "accent": "secondary",
+        "visual": {
+          "kind": "logos",
+          "items": [
+            { "src": "logos/openai.svg", "width": 1180, "height": 320 },
+            { "src": "logos/google.svg", "width": 24, "height": 24 }
+          ]
+        },
+        "circleVisual": true
+      }
+    },
+    {
+      "archetype": "VisualHeadlineSlide",
+      "props": {
+        "kicker": "The takeaway",
+        "headline": "Normal Internet Won",
+        "body": "OpenAI is not betraying consumer AI. It is becoming a platform faster than anyone wanted.",
+        "eyebrow": "PAYOFF",
+        "slideIndex": 7,
+        "totalSlides": 7,
+        "accent": "primary",
+        "visual": {
+          "kind": "logos",
+          "items": [
+            { "src": "logos/openai.svg", "width": 1180, "height": 320 }
+          ]
+        },
+        "highlightHeadline": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+[
+ {
+  "word": "Is",
+  "start": 0.34,
+  "end": 0.58
+ },
+ {
+  "word": "there",
+  "start": 0.58,
+  "end": 0.82
+ },
+ {
+  "word": "another",
+  "start": 0.82,
+  "end": 1.219
+ },
+ {
+  "word": "version",
+  "start": 1.219,
+  "end": 2.02
+ },
+ {
+  "word": "that",
+  "start": 2.02,
+  "end": 2.34
+ },
+ {
+  "word": "is",
+  "start": 2.34,
+  "end": 2.659
+ },
+ {
+  "word": "let's",
+  "start": 2.659,
+  "end": 2.899
+ },
+ {
+  "word": "say",
+  "start": 2.899,
+  "end": 3.06
+ },
+ {
+  "word": "a",
+  "start": 3.06,
+  "end": 3.3
+ },
+ {
+  "word": "little",
+  "start": 3.3,
+  "end": 3.459
+ },
+ {
+  "word": "more",
+  "start": 3.459,
+  "end": 3.86
+ },
+ {
+  "word": "generation",
+  "start": 3.86,
+  "end": 4.419
+ },
+ {
+  "word": "tool",
+  "start": 4.419,
+  "end": 4.659
+ },
+ {
+  "word": "belt",
+  "start": 4.659,
+  "end": 5.139
+ },
+ {
+  "word": "bluecollar",
+  "start": 5.139,
+  "end": 6.34
+ },
+ {
+  "word": "the",
+  "start": 6.34,
+  "end": 6.58
+ },
+ {
+  "word": "equivalent",
+  "start": 6.58,
+  "end": 7.06
+ },
+ {
+  "word": "of",
+  "start": 7.06,
+  "end": 7.78
+ },
+ {
+  "word": "being",
+  "start": 7.78,
+  "end": 8.1
+ },
+ {
+  "word": "an",
+  "start": 8.1,
+  "end": 8.34
+ },
+ {
+  "word": "electrician",
+  "start": 8.34,
+  "end": 9.06
+ },
+ {
+  "word": "or",
+  "start": 9.06,
+  "end": 9.38
+ },
+ {
+  "word": "working",
+  "start": 9.38,
+  "end": 9.699
+ },
+ {
+  "word": "on",
+  "start": 9.699,
+  "end": 9.939
+ },
+ {
+  "word": "HVAC",
+  "start": 9.939,
+  "end": 10.5
+ },
+ {
+  "word": "or",
+  "start": 10.5,
+  "end": 10.659
+ },
+ {
+  "word": "a",
+  "start": 10.659,
+  "end": 10.82
+ },
+ {
+  "word": "carpenter",
+  "start": 10.82,
+  "end": 11.38
+ },
+ {
+  "word": "or",
+  "start": 11.38,
+  "end": 11.62
+ },
+ {
+  "word": "a",
+  "start": 11.62,
+  "end": 11.86
+ },
+ {
+  "word": "contractor?",
+  "start": 11.86,
+  "end": 12.659
+ },
+ {
+  "word": "Yes,",
+  "start": 12.659,
+  "end": 12.899
+ },
+ {
+  "word": "absolutely.",
+  "start": 12.899,
+  "end": 13.459
+ },
+ {
+  "word": "What",
+  "start": 13.459,
+  "end": 13.62
+ },
+ {
+  "word": "is",
+  "start": 13.62,
+  "end": 13.78
+ },
+ {
+  "word": "that",
+  "start": 13.78,
+  "end": 14.02
+ },
+ {
+  "word": "and",
+  "start": 14.02,
+  "end": 14.179
+ },
+ {
+  "word": "what",
+  "start": 14.179,
+  "end": 14.419
+ },
+ {
+  "word": "will",
+  "start": 14.419,
+  "end": 14.5
+ },
+ {
+  "word": "that",
+  "start": 14.5,
+  "end": 14.74
+ },
+ {
+  "word": "be?",
+  "start": 14.74,
+  "end": 15.06
+ },
+ {
+  "word": "Robot",
+  "start": 15.06,
+  "end": 15.38
+ },
+ {
+  "word": "operators",
+  "start": 15.38,
+  "end": 16.179
+ },
+ {
+  "word": "assembling",
+  "start": 16.179,
+  "end": 16.659
+ },
+ {
+  "word": "and",
+  "start": 16.659,
+  "end": 16.899
+ },
+ {
+  "word": "building",
+  "start": 16.899,
+  "end": 17.219
+ },
+ {
+  "word": "robots.",
+  "start": 17.219,
+  "end": 17.78
+ },
+ {
+  "word": "The",
+  "start": 17.78,
+  "end": 18.02
+ },
+ {
+  "word": "robots",
+  "start": 18.02,
+  "end": 18.34
+ },
+ {
+  "word": "can't",
+  "start": 18.34,
+  "end": 18.58
+ },
+ {
+  "word": "assemble",
+  "start": 18.58,
+  "end": 18.98
+ },
+ {
+  "word": "all",
+  "start": 18.98,
+  "end": 19.219
+ },
+ {
+  "word": "themselves",
+  "start": 19.219,
+  "end": 19.62
+ },
+ {
+  "word": "yet,",
+  "start": 19.62,
+  "end": 19.939
+ },
+ {
+  "word": "you",
+  "start": 19.939,
+  "end": 20.1
+ },
+ {
+  "word": "know.",
+  "start": 20.1,
+  "end": 20.5
+ },
+ {
+  "word": "So,",
+  "start": 20.5,
+  "end": 20.74
+ },
+ {
+  "word": "there's",
+  "start": 20.74,
+  "end": 20.899
+ },
+ {
+  "word": "a",
+  "start": 20.899,
+  "end": 21.06
+ },
+ {
+  "word": "lot",
+  "start": 21.06,
+  "end": 21.139
+ },
+ {
+  "word": "of",
+  "start": 21.139,
+  "end": 21.3
+ },
+ {
+  "word": "manufacturing",
+  "start": 21.3,
+  "end": 22.34
+ },
+ {
+  "word": "and",
+  "start": 22.34,
+  "end": 22.5
+ },
+ {
+  "word": "and",
+  "start": 22.5,
+  "end": 22.82
+ },
+ {
+  "word": "again,",
+  "start": 22.82,
+  "end": 23.139
+ },
+ {
+  "word": "you",
+  "start": 23.139,
+  "end": 23.3
+ },
+ {
+  "word": "know,",
+  "start": 23.3,
+  "end": 23.459
+ },
+ {
+  "word": "robot",
+  "start": 23.459,
+  "end": 23.78
+ },
+ {
+  "word": "operations",
+  "start": 23.78,
+  "end": 24.179
+ },
+ {
+  "word": "and",
+  "start": 24.179,
+  "end": 24.419
+ },
+ {
+  "word": "deployments.",
+  "start": 24.419,
+  "end": 25.06
+ },
+ {
+  "word": "There's",
+  "start": 25.06,
+  "end": 25.219
+ },
+ {
+  "word": "a",
+  "start": 25.219,
+  "end": 25.38
+ },
+ {
+  "word": "lot",
+  "start": 25.38,
+  "end": 25.78
+ },
+ {
+  "word": "maintenance",
+  "start": 25.78,
+  "end": 26.899
+ },
+ {
+  "word": "clanker",
+  "start": 26.899,
+  "end": 27.459
+ },
+ {
+  "word": "clanker",
+  "start": 27.459,
+  "end": 27.939
+ },
+ {
+  "word": "maintenance.",
+  "start": 27.939,
+  "end": 28.419
+ },
+ {
+  "word": "Absolutely.",
+  "start": 28.419,
+  "end": 29.06
+ },
+ {
+  "word": "Is",
+  "start": 29.06,
+  "end": 29.38
+ },
+ {
+  "word": "clanker",
+  "start": 29.38,
+  "end": 29.86
+ },
+ {
+  "word": "a",
+  "start": 29.86,
+  "end": 30.02
+ },
+ {
+  "word": "derogatory",
+  "start": 30.02,
+  "end": 30.659
+ },
+ {
+  "word": "term?",
+  "start": 30.659,
+  "end": 31.06
+ },
+ {
+  "word": "I",
+  "start": 31.06,
+  "end": 31.219
+ },
+ {
+  "word": "don't",
+  "start": 31.219,
+  "end": 31.3
+ },
+ {
+  "word": "know.",
+  "start": 31.3,
+  "end": 31.459
+ },
+ {
+  "word": "It's",
+  "start": 31.459,
+  "end": 31.62
+ },
+ {
+  "word": "a",
+  "start": 31.62,
+  "end": 31.86
+ },
+ {
+  "word": "Disney,",
+  "start": 31.86,
+  "end": 32.899
+ },
+ {
+  "word": "you",
+  "start": 32.899,
+  "end": 33.06
+ },
+ {
+  "word": "know,",
+  "start": 33.06,
+  "end": 33.54
+ },
+ {
+  "word": "trademark",
+  "start": 33.54,
+  "end": 34.1
+ },
+ {
+  "word": "term.",
+  "start": 34.1,
+  "end": 34.5
+ },
+ {
+  "word": "So,",
+  "start": 34.5,
+  "end": 34.7
+ }
+]

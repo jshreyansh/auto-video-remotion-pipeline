@@ -1,33 +1,33 @@
 /**
  * ClipLaneOutro — the shared closing beat appended to every clip-lane
- * video going forward (per user request, 2026-07-11): a HeyGen avatar
- * clip (same avatar/cloned voice used elsewhere in the pipeline) saying
- * "comment 'link' for the full video, and follow for more" over its own
- * full-bleed footage, with two timed animated callout chips (a comment
- * bubble + a heart "like" pop, then a follow chip) synced to the actual
- * words being spoken - not generic captions layered on top.
+ * video going forward (per user request, 2026-07-11): a voiceover saying
+ * "comment 'link' for the full video, and follow for more" over the
+ * brand's own animated gradient, with two timed animated callout chips
+ * (a comment bubble + a heart "like" pop, then a follow chip) synced to
+ * the actual words being spoken - not generic captions layered on top.
  *
- * Source audio/avatar: scripts/clip-lane-outro-narration.txt ->
- * output/clip-lane-outro/segment00.wav (Cartesia, cloned voice) ->
- * output/clip-lane-outro/avatar.mp4 (HeyGen, --fit contain). Word timings
- * hardcoded below from segment00.json rather than imported, since this
- * is one fixed, reused asset (not a new script per video).
+ * The HeyGen avatar clip that used to play under this beat was removed
+ * permanently 2026-07-20 (user direction - "doesn't look that good") -
+ * the gradient + chips + narration carry the beat on their own now.
+ *
+ * Source audio: scripts/clip-lane-outro-narration.txt ->
+ * output/clip-lane-outro/segment00.wav (Cartesia, cloned voice). Word
+ * timings hardcoded below from segment00.json rather than imported,
+ * since this is one fixed, reused asset (not a new script per video).
  */
 import React from "react";
-import { AbsoluteFill, Audio, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate } from "remotion";
+import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate } from "remotion";
 import { CINEMATIC_THEME } from "./cinematic";
 import type { Theme, Point } from "./modcontv2";
 import { ClipLaneVideo } from "./clip-lane-template";
 import type { WordTiming, DefinitionCardSpec } from "./clip-lane-template";
 
-/** The avatar/narration/chips beat - "comment 'link'... follow for more." */
+/** The narration/chips beat - "comment 'link'... follow for more." */
 export const CLIP_LANE_OUTRO_DURATION_SECONDS = 6.5;
-/** Brand end card appended after the core outro beat: the avatar (holding
- * its last frame - the source file is exactly CLIP_LANE_OUTRO_DURATION_SECONDS
- * long, so it naturally freezes here rather than restarting) fades out into
- * a soft moving brand-color gradient with the channel's tagline, while the
+/** Brand end card appended after the core outro beat: the CTA chips clear
+ * and the channel tagline fades up over the same gradient, while the
  * music (added once, continuously, in ClipLaneVideoWithOutro) keeps playing
- * underneath - the video ending, not the sound, is what fades. */
+ * underneath. */
 export const CLIP_LANE_END_CARD_SECONDS = 3;
 
 const HeartIcon: React.FC<{ size?: number; color: string }> = ({ size = 40, color }) => (
@@ -118,8 +118,8 @@ const LikePop: React.FC<{ position: Point; delay: number; theme: Theme }> = ({ p
  * blobs in the brand's own warm orange/amber/black family, slowly drifting
  * position via sine/cosine offsets so it reads as alive rather than a
  * static background, the way an Apple keynote closing slide's gradient
- * moves. Always mounted (cheap - CSS only) so it's already settled by the
- * time the avatar fades out over it, rather than popping in. */
+ * moves. Always mounted (cheap - CSS only) so it's already settled from
+ * frame 0 rather than popping in. */
 const EndCardGradient: React.FC<{ theme: Theme }> = ({ theme: t }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -153,13 +153,23 @@ export const ClipLaneOutro: React.FC<{
    * continuous music bed over the whole main+outro timeline itself - see
    * the matching flag on ClipLaneVideo. True (default) for standalone use. */
   includeMusic?: boolean;
+  /** When true, skips the "comment 'link'... follow for more" narration
+   * and CTA chip beat entirely - just the gradient + end-card text, no
+   * voiceover (per-video request, 2026-07-21: some clips shouldn't carry
+   * the standard like/follow CTA). Default false preserves the normal
+   * beat for every other caller. */
+  endCardOnly?: boolean;
 }> = ({
   fps = 30,
   theme: tp,
   fadeInFrames = 0,
   musicSrc = "audio/music/storytelling/echo-sax-remake.mp3",
-  musicVolumeDb = -14,
+  // Lowered from -14 (2026-07-27, user direction) - matches the same fix
+  // in clip-lane-template.tsx so the music bed stays consistent across the
+  // main clip and the outro beat.
+  musicVolumeDb = -20,
   includeMusic = true,
+  endCardOnly = false,
 }) => {
   const t = { ...CINEMATIC_THEME, ...tp };
   const frame = useCurrentFrame();
@@ -167,13 +177,8 @@ export const ClipLaneOutro: React.FC<{
     fadeInFrames ? interpolate(frame, [0, fadeInFrames], [0, baseVolume], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : baseVolume;
   const opacity = fadeInFrames ? interpolate(frame, [0, fadeInFrames], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 1;
 
-  const coreFrames = Math.round(CLIP_LANE_OUTRO_DURATION_SECONDS * fps);
-  const avatarFadeFrames = Math.round(1 * fps);
-  const avatarOpacity = interpolate(frame, [coreFrames, coreFrames + avatarFadeFrames], [1, 0], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-  });
-  const textDelay = coreFrames + Math.round(avatarFadeFrames * 0.5);
+  const coreFrames = endCardOnly ? 0 : Math.round(CLIP_LANE_OUTRO_DURATION_SECONDS * fps);
+  const textDelay = endCardOnly ? Math.round(0.3 * fps) : coreFrames + Math.round(0.5 * fps);
   const textFadeFrames = Math.round(0.7 * fps);
   const endCardTextOpacity = interpolate(frame, [textDelay, textDelay + textFadeFrames], [0, 1], {
     extrapolateLeft: "clamp",
@@ -190,31 +195,18 @@ export const ClipLaneOutro: React.FC<{
           audible from its very first word, even while the picture is still
           fading up visually. A quiet opening line landed as mushy/hard to
           parse; the visual fade-in alone is enough of a transition. */}
-      <Audio src={staticFile("audio/clip-lane/outro-narration.wav")} volume={1} />
+      {!endCardOnly && <Audio src={staticFile("audio/clip-lane/outro-narration.wav")} volume={1} />}
       {includeMusic && <Audio src={staticFile(musicSrc)} volume={fadeInVolume(10 ** (musicVolumeDb / 20))} />}
 
       {/* Soft moving brand-color mesh gradient, "Apple end-card" style -
-          sits behind the avatar for the whole beat, only becomes visible
-          once the avatar fades out below. Kept in the brand's own warm
-          orange/amber/black family rather than introducing off-brand hues.
-          drift is in seconds so the blobs read as slowly alive, not static. */}
+          sits behind the whole beat, chips and CTA text both float over
+          it. Kept in the brand's own warm orange/amber/black family
+          rather than introducing off-brand hues. drift is in seconds so
+          the blobs read as slowly alive, not static. */}
       <EndCardGradient theme={t} />
 
-      {/* Avatar holds its last frame once its own (exactly
-          CLIP_LANE_OUTRO_DURATION_SECONDS-long) source file ends, then
-          fades out into the gradient above for the end card - the video
-          ends, the music (layered separately, continuously, one level up)
-          does not. */}
-      <AbsoluteFill style={{ opacity: avatarOpacity }}>
-        <OffthreadVideo
-          src={staticFile("video/clip-lane/outro-avatar.mp4")}
-          muted
-          style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 30%" }}
-        />
-      </AbsoluteFill>
-
       {/* "Stay ahead of the curve with The Missing Context" - fades up as
-          the avatar clears, holds through the end of the video. */}
+          the CTA chips clear, holds through the end of the video. */}
       <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", opacity: endCardTextOpacity, transform: `translateY(${endCardTextY}px)` }}>
         <div style={{ textAlign: "center", padding: "0 90px" }}>
           <div style={{ fontFamily: t.font, fontWeight: 900, fontSize: 46, color: "#fff", textTransform: "uppercase", lineHeight: 1.25, textWrap: "balance" as const }}>
@@ -229,36 +221,40 @@ export const ClipLaneOutro: React.FC<{
         </div>
       </AbsoluteFill>
 
-      {/* "COMMENT 'LINK'" chip, synced to "Comment 'link' below and I'll
-          send you the full video," (0.0s-2.79s). */}
-      <Sequence from={0} durationInFrames={Math.round(2.95 * fps)}>
-        <CalloutChip
-          icon={<CommentIcon />}
-          text={"COMMENT “LINK”"}
-          position={{ x: 540, y: 1500 }}
-          delay={0}
-          holdFrames={Math.round(2.75 * fps)}
-          accent={t.primary}
-          theme={t}
-        />
-      </Sequence>
-      <Sequence from={Math.round(0.3 * fps)} durationInFrames={Math.round(1.6 * fps)}>
-        <LikePop position={{ x: 860, y: 1420 }} delay={0} theme={t} />
-      </Sequence>
+      {!endCardOnly && (
+        <>
+          {/* "COMMENT 'LINK'" chip, synced to "Comment 'link' below and I'll
+              send you the full video," (0.0s-2.79s). */}
+          <Sequence from={0} durationInFrames={Math.round(2.95 * fps)}>
+            <CalloutChip
+              icon={<CommentIcon />}
+              text={"COMMENT “LINK”"}
+              position={{ x: 540, y: 1500 }}
+              delay={0}
+              holdFrames={Math.round(2.75 * fps)}
+              accent={t.primary}
+              theme={t}
+            />
+          </Sequence>
+          <Sequence from={Math.round(0.3 * fps)} durationInFrames={Math.round(1.6 * fps)}>
+            <LikePop position={{ x: 860, y: 1420 }} delay={0} theme={t} />
+          </Sequence>
 
-      {/* "FOLLOW" chip, synced to "and make sure you're following,"
-          (3.02s) through the end. */}
-      <Sequence from={Math.round(3.0 * fps)} durationInFrames={Math.round((CLIP_LANE_OUTRO_DURATION_SECONDS - 3.0) * fps)}>
-        <CalloutChip
-          icon={<PlusIcon />}
-          text="FOLLOW FOR MORE"
-          position={{ x: 540, y: 1500 }}
-          delay={0}
-          holdFrames={Math.round((CLIP_LANE_OUTRO_DURATION_SECONDS - 3.0 - 0.4) * fps)}
-          accent="#fff"
-          theme={t}
-        />
-      </Sequence>
+          {/* "FOLLOW" chip, synced to "and make sure you're following,"
+              (3.02s) through the end. */}
+          <Sequence from={Math.round(3.0 * fps)} durationInFrames={Math.round((CLIP_LANE_OUTRO_DURATION_SECONDS - 3.0) * fps)}>
+            <CalloutChip
+              icon={<PlusIcon />}
+              text="FOLLOW FOR MORE"
+              position={{ x: 540, y: 1500 }}
+              delay={0}
+              holdFrames={Math.round((CLIP_LANE_OUTRO_DURATION_SECONDS - 3.0 - 0.4) * fps)}
+              accent="#fff"
+              theme={t}
+            />
+          </Sequence>
+        </>
+      )}
     </AbsoluteFill>
   );
 };
@@ -273,8 +269,8 @@ export const ClipLaneOutro: React.FC<{
  * caller already does this via index.tsx, so growing what this returns
  * (to fit the end card) grows every clip's total length automatically.
  */
-export const clipLaneOutroDurationInFrames = (fps = 30) =>
-  Math.round((CLIP_LANE_OUTRO_DURATION_SECONDS + CLIP_LANE_END_CARD_SECONDS) * fps);
+export const clipLaneOutroDurationInFrames = (fps = 30, endCardOnly = false) =>
+  Math.round(((endCardOnly ? 0 : CLIP_LANE_OUTRO_DURATION_SECONDS) + CLIP_LANE_END_CARD_SECONDS) * fps);
 
 /** Length of the main clip's fade-to-black (picture + its own speaker
  * audio) before the outro starts, AND the length of the outro's own
@@ -326,16 +322,27 @@ export const ClipLaneVideoWithOutro: React.FC<{
   transitionSeconds?: number;
   /** Passed through to ClipLaneVideo — see its overlays doc. */
   overlays?: React.ReactNode;
+  /** Passed through to ClipLaneOutro — see its doc. Skips the CTA
+   * narration/chips beat, leaving just the gradient + end-card text. */
+  endCardOnly?: boolean;
+  /** Passed through to ClipLaneVideo. Default 48. */
+  headlineFontSize?: number;
+  /** Passed through to ClipLaneVideo. */
+  headlineLineCount?: number;
 }> = ({
   durationInFrames,
   fps = 30,
   transitionSeconds = CLIP_LANE_OUTRO_TRANSITION_SECONDS,
   musicSrc = "audio/music/storytelling/echo-sax-remake.mp3",
-  musicVolumeDb = -14,
+  // Lowered from -14 (2026-07-27, user direction) - matches the same fix
+  // in clip-lane-template.tsx so the music bed stays consistent across the
+  // main clip and the outro beat.
+  musicVolumeDb = -20,
+  endCardOnly = false,
   ...rest
 }) => {
   const transitionFrames = Math.round(transitionSeconds * fps);
-  const totalDuration = durationInFrames + clipLaneOutroDurationInFrames(fps);
+  const totalDuration = durationInFrames + clipLaneOutroDurationInFrames(fps, endCardOnly);
   const t = { ...CINEMATIC_THEME };
   return (
     <>
@@ -345,18 +352,17 @@ export const ClipLaneVideoWithOutro: React.FC<{
       <Sequence from={0} durationInFrames={durationInFrames}>
         <ClipLaneVideo durationInFrames={durationInFrames} fps={fps} fadeOutFrames={transitionFrames} includeMusic={false} {...rest} />
       </Sequence>
-      <Sequence from={durationInFrames} durationInFrames={clipLaneOutroDurationInFrames(fps)}>
-        <ClipLaneOutro fps={fps} fadeInFrames={transitionFrames} includeMusic={false} />
+      <Sequence from={durationInFrames} durationInFrames={clipLaneOutroDurationInFrames(fps, endCardOnly)}>
+        <ClipLaneOutro fps={fps} fadeInFrames={transitionFrames} includeMusic={false} endCardOnly={endCardOnly} />
       </Sequence>
       <Sequence from={durationInFrames - transitionFrames} durationInFrames={transitionFrames * 2}>
         <TransitionGlow spanFrames={transitionFrames * 2} theme={t} />
       </Sequence>
       {/* One continuous music bed over the WHOLE main+outro+end-card
           timeline, added last/outermost - not separate beds that fade out
-          and back in at the join, and not cut short by the avatar's own
-          fade in the end card (the video ends, the music doesn't). Only
-          fades right at the very last moment so the whole video doesn't
-          stop on a hard audio chop. */}
+          and back in at the join (the video ends, the music doesn't).
+          Only fades right at the very last moment so the whole video
+          doesn't stop on a hard audio chop. */}
       <Sequence from={0} durationInFrames={totalDuration}>
         <Audio
           src={staticFile(musicSrc)}

@@ -1,0 +1,222 @@
+[
+ {
+  "word": "what",
+  "start": 0.04,
+  "end": 0.36
+ },
+ {
+  "word": "took",
+  "start": 0.36,
+  "end": 2.52
+ },
+ {
+  "word": "three",
+  "start": 2.52,
+  "end": 2.76
+ },
+ {
+  "word": "months",
+  "start": 2.76,
+  "end": 3.0
+ },
+ {
+  "word": "to",
+  "start": 3.0,
+  "end": 3.239
+ },
+ {
+  "word": "build",
+  "start": 3.239,
+  "end": 4.12
+ },
+ {
+  "word": "at",
+  "start": 4.12,
+  "end": 4.44
+ },
+ {
+  "word": "the",
+  "start": 4.44,
+  "end": 4.599
+ },
+ {
+  "word": "time",
+  "start": 4.599,
+  "end": 5.08
+ },
+ {
+  "word": "that",
+  "start": 5.08,
+  "end": 5.32
+ },
+ {
+  "word": "we",
+  "start": 5.32,
+  "end": 5.559
+ },
+ {
+  "word": "each",
+  "start": 5.559,
+  "end": 5.959
+ },
+ {
+  "word": "company",
+  "start": 5.959,
+  "end": 6.36
+ },
+ {
+  "word": "built",
+  "start": 6.36,
+  "end": 6.68
+ },
+ {
+  "word": "over",
+  "start": 6.68,
+  "end": 6.919
+ },
+ {
+  "word": "the",
+  "start": 6.919,
+  "end": 7.08
+ },
+ {
+  "word": "whole",
+  "start": 7.08,
+  "end": 7.239
+ },
+ {
+  "word": "YC",
+  "start": 7.239,
+  "end": 7.64
+ },
+ {
+  "word": "startup",
+  "start": 7.64,
+  "end": 8.2
+ },
+ {
+  "word": "could",
+  "start": 8.2,
+  "end": 8.52
+ },
+ {
+  "word": "now",
+  "start": 8.52,
+  "end": 8.68
+ },
+ {
+  "word": "be",
+  "start": 8.68,
+  "end": 8.919
+ },
+ {
+  "word": "done",
+  "start": 8.919,
+  "end": 9.08
+ },
+ {
+  "word": "with",
+  "start": 9.08,
+  "end": 9.32
+ },
+ {
+  "word": "like",
+  "start": 9.32,
+  "end": 9.559
+ },
+ {
+  "word": "in",
+  "start": 9.559,
+  "end": 9.72
+ },
+ {
+  "word": "like",
+  "start": 9.72,
+  "end": 9.959
+ },
+ {
+  "word": "seven",
+  "start": 9.959,
+  "end": 10.279
+ },
+ {
+  "word": "minutes",
+  "start": 10.279,
+  "end": 10.68
+ },
+ {
+  "word": "by",
+  "start": 10.68,
+  "end": 10.919
+ },
+ {
+  "word": "a",
+  "start": 10.919,
+  "end": 11.08
+ },
+ {
+  "word": "coding",
+  "start": 11.08,
+  "end": 11.4
+ },
+ {
+  "word": "agent.",
+  "start": 11.4,
+  "end": 12.52
+ },
+ {
+  "word": "And",
+  "start": 12.52,
+  "end": 12.76
+ },
+ {
+  "word": "it",
+  "start": 12.76,
+  "end": 13.0
+ },
+ {
+  "word": "was",
+  "start": 13.0,
+  "end": 13.16
+ },
+ {
+  "word": "only",
+  "start": 13.16,
+  "end": 13.559
+ },
+ {
+  "word": "I",
+  "start": 13.559,
+  "end": 13.8
+ },
+ {
+  "word": "mean",
+  "start": 13.8,
+  "end": 13.959
+ },
+ {
+  "word": "only",
+  "start": 13.959,
+  "end": 14.279
+ },
+ {
+  "word": "20",
+  "start": 14.279,
+  "end": 14.68
+ },
+ {
+  "word": "20",
+  "start": 14.68,
+  "end": 14.919
+ },
+ {
+  "word": "years",
+  "start": 14.919,
+  "end": 15.08
+ },
+ {
+  "word": "ago.",
+  "start": 15.08,
+  "end": 15.7
+ }
+]

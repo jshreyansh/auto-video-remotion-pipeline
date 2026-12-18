@@ -1,6 +1,9 @@
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig, staticFile } from "remotion";
 import { Img } from "remotion";
 import { Audio } from "remotion";
+import { ensureFontsLoaded } from "./components/fonts";
+
+ensureFontsLoaded();
 
 // 9 slides
 const SLIDES = [
@@ -70,7 +73,8 @@ export const MangaVideo = () => {
         opacity: titleOpacity,
       }}>
         <span style={{
-          fontFamily: "Impact, sans-serif",
+          fontFamily: "'Figtree', sans-serif",
+          fontWeight: 900,
           fontSize: 48,
           color: "#ffffff",
           textShadow: "0 2px 15px rgba(0,0,0,0.95)",
@@ -92,7 +96,7 @@ export const MangaVideo = () => {
         opacity: subtitleOpacity,
       }}>
         <span style={{
-          fontFamily: "Georgia, serif",
+          fontFamily: "'Figtree', sans-serif",
           fontSize: 28,
           color: "#ffffff",
           textShadow: "0 2px 12px rgba(0,0,0,0.95)",

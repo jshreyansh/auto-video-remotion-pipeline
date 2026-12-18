@@ -1,0 +1,1727 @@
+[
+ {
+  "word": "and",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "our",
+  "start": 0,
+  "end": 0.14
+ },
+ {
+  "word": "job",
+  "start": 0.14,
+  "end": 0.299
+ },
+ {
+  "word": "is",
+  "start": 0.299,
+  "end": 0.46
+ },
+ {
+  "word": "to",
+  "start": 0.46,
+  "end": 0.62
+ },
+ {
+  "word": "to",
+  "start": 0.62,
+  "end": 0.939
+ },
+ {
+  "word": "help",
+  "start": 0.939,
+  "end": 1.1
+ },
+ {
+  "word": "companies",
+  "start": 1.1,
+  "end": 1.5
+ },
+ {
+  "word": "along",
+  "start": 1.5,
+  "end": 1.74
+ },
+ {
+  "word": "the",
+  "start": 1.74,
+  "end": 1.819
+ },
+ {
+  "word": "way.",
+  "start": 1.819,
+  "end": 1.98
+ },
+ {
+  "word": "You",
+  "start": 1.98,
+  "end": 2.14
+ },
+ {
+  "word": "know,",
+  "start": 2.14,
+  "end": 2.22
+ },
+ {
+  "word": "like",
+  "start": 2.22,
+  "end": 2.86
+ },
+ {
+  "word": "one",
+  "start": 2.86,
+  "end": 3.02
+ },
+ {
+  "word": "thing",
+  "start": 3.02,
+  "end": 3.1
+ },
+ {
+  "word": "that",
+  "start": 3.1,
+  "end": 3.26
+ },
+ {
+  "word": "I've",
+  "start": 3.26,
+  "end": 3.42
+ },
+ {
+  "word": "seen",
+  "start": 3.42,
+  "end": 3.9
+ },
+ {
+  "word": "companies",
+  "start": 3.9,
+  "end": 4.299
+ },
+ {
+  "word": "go",
+  "start": 4.299,
+  "end": 4.38
+ },
+ {
+  "word": "through",
+  "start": 4.38,
+  "end": 4.54
+ },
+ {
+  "word": "is",
+  "start": 4.54,
+  "end": 4.7
+ },
+ {
+  "word": "this",
+  "start": 4.7,
+  "end": 4.86
+ },
+ {
+  "word": "kind",
+  "start": 4.86,
+  "end": 5.02
+ },
+ {
+  "word": "of",
+  "start": 5.02,
+  "end": 5.1
+ },
+ {
+  "word": "natural",
+  "start": 5.1,
+  "end": 5.42
+ },
+ {
+  "word": "transition",
+  "start": 5.42,
+  "end": 5.9
+ },
+ {
+  "word": "from",
+  "start": 5.9,
+  "end": 6.62
+ },
+ {
+  "word": "not",
+  "start": 6.62,
+  "end": 6.939
+ },
+ {
+  "word": "using",
+  "start": 6.939,
+  "end": 7.179
+ },
+ {
+  "word": "AI",
+  "start": 7.179,
+  "end": 7.9
+ },
+ {
+  "word": "to,",
+  "start": 7.9,
+  "end": 8.299
+ },
+ {
+  "word": "you",
+  "start": 8.299,
+  "end": 8.38
+ },
+ {
+  "word": "know,",
+  "start": 8.38,
+  "end": 8.54
+ },
+ {
+  "word": "every",
+  "start": 8.54,
+  "end": 8.78
+ },
+ {
+  "word": "engineer",
+  "start": 8.78,
+  "end": 9.179
+ },
+ {
+  "word": "running",
+  "start": 9.179,
+  "end": 9.42
+ },
+ {
+  "word": "one",
+  "start": 9.42,
+  "end": 9.66
+ },
+ {
+  "word": "agent",
+  "start": 9.66,
+  "end": 10.54
+ },
+ {
+  "word": "to",
+  "start": 10.54,
+  "end": 10.78
+ },
+ {
+  "word": "every",
+  "start": 10.78,
+  "end": 11.02
+ },
+ {
+  "word": "engineer",
+  "start": 11.02,
+  "end": 11.42
+ },
+ {
+  "word": "running",
+  "start": 11.42,
+  "end": 11.66
+ },
+ {
+  "word": "10",
+  "start": 11.66,
+  "end": 11.9
+ },
+ {
+  "word": "agents,",
+  "start": 11.9,
+  "end": 12.78
+ },
+ {
+  "word": "then",
+  "start": 12.78,
+  "end": 13.02
+ },
+ {
+  "word": "a",
+  "start": 13.02,
+  "end": 13.1
+ },
+ {
+  "word": "100",
+  "start": 13.1,
+  "end": 13.34
+ },
+ {
+  "word": "agents,",
+  "start": 13.34,
+  "end": 14.059
+ },
+ {
+  "word": "then",
+  "start": 14.059,
+  "end": 14.54
+ },
+ {
+  "word": "a",
+  "start": 14.54,
+  "end": 14.62
+ },
+ {
+  "word": "thousand",
+  "start": 14.62,
+  "end": 15.02
+ },
+ {
+  "word": "agents.",
+  "start": 15.02,
+  "end": 15.9
+ },
+ {
+  "word": "And",
+  "start": 15.9,
+  "end": 16.22
+ },
+ {
+  "word": "there",
+  "start": 16.22,
+  "end": 16.46
+ },
+ {
+  "word": "there's",
+  "start": 16.46,
+  "end": 16.7
+ },
+ {
+  "word": "sort",
+  "start": 16.7,
+  "end": 16.78
+ },
+ {
+  "word": "of",
+  "start": 16.78,
+  "end": 16.86
+ },
+ {
+  "word": "these",
+  "start": 16.86,
+  "end": 17.1
+ },
+ {
+  "word": "like",
+  "start": 17.1,
+  "end": 17.42
+ },
+ {
+  "word": "traits",
+  "start": 17.42,
+  "end": 17.9
+ },
+ {
+  "word": "that",
+  "start": 17.9,
+  "end": 18.14
+ },
+ {
+  "word": "go",
+  "start": 18.14,
+  "end": 18.299
+ },
+ {
+  "word": "with",
+  "start": 18.299,
+  "end": 18.62
+ },
+ {
+  "word": "each",
+  "start": 18.62,
+  "end": 18.78
+ },
+ {
+  "word": "of",
+  "start": 18.78,
+  "end": 18.939
+ },
+ {
+  "word": "these.",
+  "start": 18.939,
+  "end": 19.819
+ },
+ {
+  "word": "So,",
+  "start": 19.819,
+  "end": 20.14
+ },
+ {
+  "word": "you",
+  "start": 20.14,
+  "end": 20.299
+ },
+ {
+  "word": "know,",
+  "start": 20.299,
+  "end": 20.38
+ },
+ {
+  "word": "with",
+  "start": 20.38,
+  "end": 20.7
+ },
+ {
+  "word": "one",
+  "start": 20.7,
+  "end": 20.939
+ },
+ {
+  "word": "agent,",
+  "start": 20.939,
+  "end": 22.22
+ },
+ {
+  "word": "uh,",
+  "start": 22.22,
+  "end": 22.46
+ },
+ {
+  "word": "engineers",
+  "start": 22.46,
+  "end": 22.939
+ },
+ {
+  "word": "are",
+  "start": 22.939,
+  "end": 23.1
+ },
+ {
+  "word": "using",
+  "start": 23.1,
+  "end": 23.26
+ },
+ {
+  "word": "this",
+  "start": 23.26,
+  "end": 23.5
+ },
+ {
+  "word": "agent",
+  "start": 23.5,
+  "end": 23.74
+ },
+ {
+  "word": "to",
+  "start": 23.74,
+  "end": 23.9
+ },
+ {
+  "word": "kind",
+  "start": 23.9,
+  "end": 23.98
+ },
+ {
+  "word": "of",
+  "start": 23.98,
+  "end": 24.059
+ },
+ {
+  "word": "like",
+  "start": 24.059,
+  "end": 24.299
+ },
+ {
+  "word": "write",
+  "start": 24.299,
+  "end": 24.46
+ },
+ {
+  "word": "the",
+  "start": 24.46,
+  "end": 24.62
+ },
+ {
+  "word": "code",
+  "start": 24.62,
+  "end": 24.7
+ },
+ {
+  "word": "and",
+  "start": 24.7,
+  "end": 24.939
+ },
+ {
+  "word": "you're",
+  "start": 24.939,
+  "end": 25.179
+ },
+ {
+  "word": "kind",
+  "start": 25.179,
+  "end": 25.34
+ },
+ {
+  "word": "of",
+  "start": 25.34,
+  "end": 25.42
+ },
+ {
+  "word": "focused",
+  "start": 25.42,
+  "end": 25.66
+ },
+ {
+  "word": "on",
+  "start": 25.66,
+  "end": 25.819
+ },
+ {
+  "word": "it.",
+  "start": 25.819,
+  "end": 26.059
+ },
+ {
+  "word": "You're",
+  "start": 26.059,
+  "end": 26.22
+ },
+ {
+  "word": "still",
+  "start": 26.22,
+  "end": 26.46
+ },
+ {
+  "word": "kind",
+  "start": 26.46,
+  "end": 26.62
+ },
+ {
+  "word": "of",
+  "start": 26.62,
+  "end": 26.7
+ },
+ {
+  "word": "singlethreaded.",
+  "start": 26.7,
+  "end": 27.5
+ },
+ {
+  "word": "You're",
+  "start": 27.5,
+  "end": 27.66
+ },
+ {
+  "word": "working",
+  "start": 27.66,
+  "end": 27.819
+ },
+ {
+  "word": "on",
+  "start": 27.819,
+  "end": 28.059
+ },
+ {
+  "word": "one",
+  "start": 28.059,
+  "end": 28.299
+ },
+ {
+  "word": "task.",
+  "start": 28.299,
+  "end": 28.939
+ },
+ {
+  "word": "Then",
+  "start": 28.939,
+  "end": 29.26
+ },
+ {
+  "word": "at",
+  "start": 29.26,
+  "end": 29.5
+ },
+ {
+  "word": "some",
+  "start": 29.5,
+  "end": 29.66
+ },
+ {
+  "word": "point",
+  "start": 29.66,
+  "end": 29.819
+ },
+ {
+  "word": "you",
+  "start": 29.819,
+  "end": 29.98
+ },
+ {
+  "word": "kind",
+  "start": 29.98,
+  "end": 30.14
+ },
+ {
+  "word": "of",
+  "start": 30.14,
+  "end": 30.22
+ },
+ {
+  "word": "get",
+  "start": 30.22,
+  "end": 30.299
+ },
+ {
+  "word": "to",
+  "start": 30.299,
+  "end": 30.46
+ },
+ {
+  "word": "the",
+  "start": 30.46,
+  "end": 30.54
+ },
+ {
+  "word": "point",
+  "start": 30.54,
+  "end": 30.7
+ },
+ {
+  "word": "where",
+  "start": 30.7,
+  "end": 30.86
+ },
+ {
+  "word": "you",
+  "start": 30.86,
+  "end": 30.939
+ },
+ {
+  "word": "kind",
+  "start": 30.939,
+  "end": 31.1
+ },
+ {
+  "word": "of",
+  "start": 31.1,
+  "end": 31.179
+ },
+ {
+  "word": "trust",
+  "start": 31.179,
+  "end": 31.34
+ },
+ {
+  "word": "the",
+  "start": 31.34,
+  "end": 31.5
+ },
+ {
+  "word": "agent",
+  "start": 31.5,
+  "end": 31.819
+ },
+ {
+  "word": "and",
+  "start": 31.819,
+  "end": 31.98
+ },
+ {
+  "word": "you're",
+  "start": 31.98,
+  "end": 32.14
+ },
+ {
+  "word": "like",
+  "start": 32.14,
+  "end": 32.38
+ },
+ {
+  "word": "okay",
+  "start": 32.38,
+  "end": 32.62
+ },
+ {
+  "word": "maybe",
+  "start": 32.62,
+  "end": 32.939
+ },
+ {
+  "word": "maybe",
+  "start": 32.939,
+  "end": 33.179
+ },
+ {
+  "word": "it's",
+  "start": 33.179,
+  "end": 33.5
+ },
+ {
+  "word": "actually",
+  "start": 33.5,
+  "end": 33.74
+ },
+ {
+  "word": "doing",
+  "start": 33.74,
+  "end": 33.9
+ },
+ {
+  "word": "the",
+  "start": 33.9,
+  "end": 34.059
+ },
+ {
+  "word": "right",
+  "start": 34.059,
+  "end": 34.22
+ },
+ {
+  "word": "thing.",
+  "start": 34.22,
+  "end": 34.46
+ },
+ {
+  "word": "Maybe",
+  "start": 34.46,
+  "end": 34.7
+ },
+ {
+  "word": "while",
+  "start": 34.7,
+  "end": 34.939
+ },
+ {
+  "word": "it",
+  "start": 34.939,
+  "end": 35.1
+ },
+ {
+  "word": "works",
+  "start": 35.1,
+  "end": 35.42
+ },
+ {
+  "word": "I",
+  "start": 35.42,
+  "end": 35.66
+ },
+ {
+  "word": "can",
+  "start": 35.66,
+  "end": 35.74
+ },
+ {
+  "word": "start",
+  "start": 35.74,
+  "end": 35.98
+ },
+ {
+  "word": "a",
+  "start": 35.98,
+  "end": 36.14
+ },
+ {
+  "word": "second",
+  "start": 36.14,
+  "end": 36.38
+ },
+ {
+  "word": "one.",
+  "start": 36.38,
+  "end": 36.78
+ },
+ {
+  "word": "Yeah.",
+  "start": 36.78,
+  "end": 37.179
+ },
+ {
+  "word": "And",
+  "start": 37.179,
+  "end": 37.42
+ },
+ {
+  "word": "engineers",
+  "start": 37.42,
+  "end": 37.98
+ },
+ {
+  "word": "kind",
+  "start": 37.98,
+  "end": 38.059
+ },
+ {
+  "word": "of",
+  "start": 38.059,
+  "end": 38.14
+ },
+ {
+  "word": "naturally",
+  "start": 38.14,
+  "end": 38.54
+ },
+ {
+  "word": "figure",
+  "start": 38.54,
+  "end": 38.7
+ },
+ {
+  "word": "this",
+  "start": 38.7,
+  "end": 38.78
+ },
+ {
+  "word": "out",
+  "start": 38.78,
+  "end": 38.939
+ },
+ {
+  "word": "like",
+  "start": 38.939,
+  "end": 39.1
+ },
+ {
+  "word": "maybe",
+  "start": 39.1,
+  "end": 39.26
+ },
+ {
+  "word": "you'll",
+  "start": 39.26,
+  "end": 39.5
+ },
+ {
+  "word": "have",
+  "start": 39.5,
+  "end": 39.58
+ },
+ {
+  "word": "like",
+  "start": 39.58,
+  "end": 39.74
+ },
+ {
+  "word": "multiple",
+  "start": 39.74,
+  "end": 40.14
+ },
+ {
+  "word": "checkouts",
+  "start": 40.14,
+  "end": 40.62
+ },
+ {
+  "word": "of",
+  "start": 40.62,
+  "end": 40.7
+ },
+ {
+  "word": "the",
+  "start": 40.7,
+  "end": 40.86
+ },
+ {
+  "word": "same",
+  "start": 40.86,
+  "end": 41.02
+ },
+ {
+  "word": "repository",
+  "start": 41.02,
+  "end": 41.66
+ },
+ {
+  "word": "or",
+  "start": 41.66,
+  "end": 42.14
+ },
+ {
+  "word": "you",
+  "start": 42.14,
+  "end": 42.22
+ },
+ {
+  "word": "know",
+  "start": 42.22,
+  "end": 42.38
+ },
+ {
+  "word": "multiple",
+  "start": 42.38,
+  "end": 42.78
+ },
+ {
+  "word": "views",
+  "start": 42.78,
+  "end": 43.02
+ },
+ {
+  "word": "of",
+  "start": 43.02,
+  "end": 43.179
+ },
+ {
+  "word": "the",
+  "start": 43.179,
+  "end": 43.26
+ },
+ {
+  "word": "same",
+  "start": 43.26,
+  "end": 43.42
+ },
+ {
+  "word": "code.",
+  "start": 43.42,
+  "end": 43.74
+ },
+ {
+  "word": "So",
+  "start": 43.74,
+  "end": 44.299
+ },
+ {
+  "word": "while",
+  "start": 44.299,
+  "end": 44.62
+ },
+ {
+  "word": "the",
+  "start": 44.62,
+  "end": 44.78
+ },
+ {
+  "word": "agent",
+  "start": 44.78,
+  "end": 45.1
+ },
+ {
+  "word": "works",
+  "start": 45.1,
+  "end": 45.58
+ },
+ {
+  "word": "you",
+  "start": 45.58,
+  "end": 45.819
+ },
+ {
+  "word": "can",
+  "start": 45.819,
+  "end": 46.22
+ },
+ {
+  "word": "uh",
+  "start": 46.22,
+  "end": 46.38
+ },
+ {
+  "word": "you",
+  "start": 46.38,
+  "end": 46.54
+ },
+ {
+  "word": "know",
+  "start": 46.54,
+  "end": 46.7
+ },
+ {
+  "word": "work",
+  "start": 46.7,
+  "end": 46.86
+ },
+ {
+  "word": "on",
+  "start": 46.86,
+  "end": 47.1
+ },
+ {
+  "word": "something",
+  "start": 47.1,
+  "end": 47.34
+ },
+ {
+  "word": "else",
+  "start": 47.34,
+  "end": 47.5
+ },
+ {
+  "word": "and",
+  "start": 47.5,
+  "end": 48.059
+ },
+ {
+  "word": "maybe",
+  "start": 48.059,
+  "end": 48.299
+ },
+ {
+  "word": "you",
+  "start": 48.299,
+  "end": 48.54
+ },
+ {
+  "word": "can",
+  "start": 48.54,
+  "end": 48.62
+ },
+ {
+  "word": "scale",
+  "start": 48.62,
+  "end": 48.86
+ },
+ {
+  "word": "up",
+  "start": 48.86,
+  "end": 48.939
+ },
+ {
+  "word": "to",
+  "start": 48.939,
+  "end": 49.1
+ },
+ {
+  "word": "like",
+  "start": 49.1,
+  "end": 49.26
+ },
+ {
+  "word": "10",
+  "start": 49.26,
+  "end": 49.42
+ },
+ {
+  "word": "agents.",
+  "start": 49.42,
+  "end": 49.74
+ },
+ {
+  "word": "This",
+  "start": 49.74,
+  "end": 49.9
+ },
+ {
+  "word": "way",
+  "start": 49.9,
+  "end": 50.14
+ },
+ {
+  "word": "what",
+  "start": 50.14,
+  "end": 50.299
+ },
+ {
+  "word": "you're",
+  "start": 50.299,
+  "end": 50.38
+ },
+ {
+  "word": "doing",
+  "start": 50.38,
+  "end": 50.54
+ },
+ {
+  "word": "is",
+  "start": 50.54,
+  "end": 50.7
+ },
+ {
+  "word": "you're",
+  "start": 50.7,
+  "end": 50.939
+ },
+ {
+  "word": "essentially",
+  "start": 50.939,
+  "end": 51.1
+ },
+ {
+  "word": "roundroining",
+  "start": 51.1,
+  "end": 51.819
+ },
+ {
+  "word": "through",
+  "start": 51.819,
+  "end": 51.9
+ },
+ {
+  "word": "the",
+  "start": 51.9,
+  "end": 51.98
+ },
+ {
+  "word": "agents.",
+  "start": 51.98,
+  "end": 52.299
+ },
+ {
+  "word": "You",
+  "start": 52.299,
+  "end": 52.46
+ },
+ {
+  "word": "start",
+  "start": 52.46,
+  "end": 52.54
+ },
+ {
+  "word": "the",
+  "start": 52.54,
+  "end": 52.7
+ },
+ {
+  "word": "work",
+  "start": 52.7,
+  "end": 52.78
+ },
+ {
+  "word": "in",
+  "start": 52.78,
+  "end": 52.939
+ },
+ {
+  "word": "one",
+  "start": 52.939,
+  "end": 53.179
+ },
+ {
+  "word": "you",
+  "start": 53.179,
+  "end": 53.26
+ },
+ {
+  "word": "move",
+  "start": 53.26,
+  "end": 53.34
+ },
+ {
+  "word": "on",
+  "start": 53.34,
+  "end": 53.5
+ },
+ {
+  "word": "to",
+  "start": 53.5,
+  "end": 53.58
+ },
+ {
+  "word": "the",
+  "start": 53.58,
+  "end": 53.74
+ },
+ {
+  "word": "second",
+  "start": 53.74,
+  "end": 54.299
+ },
+ {
+  "word": "you",
+  "start": 54.299,
+  "end": 54.46
+ },
+ {
+  "word": "you",
+  "start": 54.46,
+  "end": 54.7
+ },
+ {
+  "word": "do",
+  "start": 54.7,
+  "end": 54.78
+ },
+ {
+  "word": "the",
+  "start": 54.78,
+  "end": 54.86
+ },
+ {
+  "word": "work",
+  "start": 54.86,
+  "end": 55.02
+ },
+ {
+  "word": "there",
+  "start": 55.02,
+  "end": 55.34
+ },
+ {
+  "word": "you",
+  "start": 55.34,
+  "end": 55.42
+ },
+ {
+  "word": "move",
+  "start": 55.42,
+  "end": 55.5
+ },
+ {
+  "word": "on",
+  "start": 55.5,
+  "end": 55.66
+ },
+ {
+  "word": "to",
+  "start": 55.66,
+  "end": 55.74
+ },
+ {
+  "word": "the",
+  "start": 55.74,
+  "end": 55.9
+ },
+ {
+  "word": "third.",
+  "start": 55.9,
+  "end": 56.54
+ },
+ {
+  "word": "And",
+  "start": 56.54,
+  "end": 56.939
+ },
+ {
+  "word": "this",
+  "start": 56.939,
+  "end": 57.1
+ },
+ {
+  "word": "is",
+  "start": 57.1,
+  "end": 57.26
+ },
+ {
+  "word": "kind",
+  "start": 57.26,
+  "end": 57.34
+ },
+ {
+  "word": "of",
+  "start": 57.34,
+  "end": 57.42
+ },
+ {
+  "word": "the",
+  "start": 57.42,
+  "end": 57.58
+ },
+ {
+  "word": "workflow",
+  "start": 57.58,
+  "end": 57.9
+ },
+ {
+  "word": "that",
+  "start": 57.9,
+  "end": 58.14
+ },
+ {
+  "word": "we've",
+  "start": 58.14,
+  "end": 58.46
+ },
+ {
+  "word": "now",
+  "start": 58.46,
+  "end": 58.7
+ },
+ {
+  "word": "support",
+  "start": 58.7,
+  "end": 59.02
+ },
+ {
+  "word": "really",
+  "start": 59.02,
+  "end": 59.34
+ },
+ {
+  "word": "well",
+  "start": 59.34,
+  "end": 59.5
+ },
+ {
+  "word": "in",
+  "start": 59.5,
+  "end": 59.9
+ },
+ {
+  "word": "uh",
+  "start": 59.9,
+  "end": 60.059
+ },
+ {
+  "word": "the",
+  "start": 60.059,
+  "end": 60.14
+ },
+ {
+  "word": "the",
+  "start": 60.14,
+  "end": 60.46
+ },
+ {
+  "word": "desktop",
+  "start": 60.46,
+  "end": 60.78
+ },
+ {
+  "word": "app.",
+  "start": 60.78,
+  "end": 61.58
+ },
+ {
+  "word": "Um",
+  "start": 61.58,
+  "end": 62.14
+ },
+ {
+  "word": "so",
+  "start": 62.14,
+  "end": 62.54
+ },
+ {
+  "word": "both",
+  "start": 62.54,
+  "end": 62.7
+ },
+ {
+  "word": "for",
+  "start": 62.7,
+  "end": 62.86
+ },
+ {
+  "word": "quad",
+  "start": 62.86,
+  "end": 63.26
+ },
+ {
+  "word": "code",
+  "start": 63.26,
+  "end": 63.5
+ },
+ {
+  "word": "and",
+  "start": 63.5,
+  "end": 63.74
+ },
+ {
+  "word": "for",
+  "start": 63.74,
+  "end": 63.9
+ },
+ {
+  "word": "co-work",
+  "start": 63.9,
+  "end": 64.46
+ },
+ {
+  "word": "you",
+  "start": 64.46,
+  "end": 64.54
+ },
+ {
+  "word": "start",
+  "start": 64.54,
+  "end": 64.7
+ },
+ {
+  "word": "a",
+  "start": 64.7,
+  "end": 64.86
+ },
+ {
+  "word": "session",
+  "start": 64.86,
+  "end": 65.58
+ },
+ {
+  "word": "you",
+  "start": 65.58,
+  "end": 65.74
+ },
+ {
+  "word": "just",
+  "start": 65.74,
+  "end": 65.9
+ },
+ {
+  "word": "start",
+  "start": 65.9,
+  "end": 66.059
+ },
+ {
+  "word": "a",
+  "start": 66.059,
+  "end": 66.299
+ },
+ {
+  "word": "second",
+  "start": 66.299,
+  "end": 66.54
+ },
+ {
+  "word": "session",
+  "start": 66.54,
+  "end": 66.939
+ },
+ {
+  "word": "you",
+  "start": 66.939,
+  "end": 67.02
+ },
+ {
+  "word": "can",
+  "start": 67.02,
+  "end": 67.26
+ },
+ {
+  "word": "you",
+  "start": 67.26,
+  "end": 67.42
+ },
+ {
+  "word": "can",
+  "start": 67.42,
+  "end": 67.5
+ },
+ {
+  "word": "move",
+  "start": 67.5,
+  "end": 67.58
+ },
+ {
+  "word": "on",
+  "start": 67.58,
+  "end": 67.9
+ },
+ {
+  "word": "you",
+  "start": 67.9,
+  "end": 67.98
+ },
+ {
+  "word": "can",
+  "start": 67.98,
+  "end": 68.059
+ },
+ {
+  "word": "have",
+  "start": 68.059,
+  "end": 68.22
+ },
+ {
+  "word": "multiple",
+  "start": 68.22,
+  "end": 68.54
+ },
+ {
+  "word": "stuff",
+  "start": 68.54,
+  "end": 68.7
+ },
+ {
+  "word": "running",
+  "start": 68.7,
+  "end": 68.86
+ },
+ {
+  "word": "in",
+  "start": 68.86,
+  "end": 69.1
+ },
+ {
+  "word": "parallel",
+  "start": 69.1,
+  "end": 69.42
+ },
+ {
+  "word": "but",
+  "start": 69.42,
+  "end": 69.58
+ },
+ {
+  "word": "then",
+  "start": 69.58,
+  "end": 69.74
+ },
+ {
+  "word": "it",
+  "start": 69.74,
+  "end": 69.9
+ },
+ {
+  "word": "gets",
+  "start": 69.9,
+  "end": 70.14
+ },
+ {
+  "word": "really",
+  "start": 70.14,
+  "end": 70.38
+ },
+ {
+  "word": "interesting",
+  "start": 70.38,
+  "end": 70.7
+ },
+ {
+  "word": "once",
+  "start": 70.7,
+  "end": 70.939
+ },
+ {
+  "word": "you",
+  "start": 70.939,
+  "end": 71.1
+ },
+ {
+  "word": "scale",
+  "start": 71.1,
+  "end": 71.42
+ },
+ {
+  "word": "this",
+  "start": 71.42,
+  "end": 71.58
+ },
+ {
+  "word": "up",
+  "start": 71.58,
+  "end": 71.74
+ },
+ {
+  "word": "a",
+  "start": 71.74,
+  "end": 72.059
+ },
+ {
+  "word": "little",
+  "start": 72.059,
+  "end": 72.14
+ },
+ {
+  "word": "bit",
+  "start": 72.14,
+  "end": 72.299
+ },
+ {
+  "word": "more",
+  "start": 72.299,
+  "end": 72.939
+ },
+ {
+  "word": "and",
+  "start": 72.939,
+  "end": 73.179
+ },
+ {
+  "word": "I",
+  "start": 73.179,
+  "end": 73.34
+ },
+ {
+  "word": "I",
+  "start": 73.34,
+  "end": 73.5
+ },
+ {
+  "word": "think",
+  "start": 73.5,
+  "end": 73.66
+ },
+ {
+  "word": "like",
+  "start": 73.66,
+  "end": 73.819
+ },
+ {
+  "word": "when",
+  "start": 73.819,
+  "end": 73.98
+ },
+ {
+  "word": "I",
+  "start": 73.98,
+  "end": 74.14
+ },
+ {
+  "word": "look",
+  "start": 74.14,
+  "end": 74.299
+ },
+ {
+  "word": "at",
+  "start": 74.299,
+  "end": 74.46
+ },
+ {
+  "word": "most",
+  "start": 74.46,
+  "end": 74.7
+ },
+ {
+  "word": "companies",
+  "start": 74.7,
+  "end": 75.179
+ },
+ {
+  "word": "they're",
+  "start": 75.179,
+  "end": 75.42
+ },
+ {
+  "word": "still",
+  "start": 75.42,
+  "end": 75.58
+ },
+ {
+  "word": "somewhere",
+  "start": 75.58,
+  "end": 75.9
+ },
+ {
+  "word": "between",
+  "start": 75.9,
+  "end": 76.22
+ },
+ {
+  "word": "step",
+  "start": 76.22,
+  "end": 76.38
+ },
+ {
+  "word": "one",
+  "start": 76.38,
+  "end": 76.54
+ },
+ {
+  "word": "and",
+  "start": 76.54,
+  "end": 76.78
+ },
+ {
+  "word": "two.",
+  "start": 76.78,
+  "end": 77.179
+ },
+ {
+  "word": "Yes.",
+  "start": 77.179,
+  "end": 77.819
+ },
+ {
+  "word": "And",
+  "start": 77.819,
+  "end": 78.299
+ },
+ {
+  "word": "uh",
+  "start": 78.299,
+  "end": 78.46
+ },
+ {
+  "word": "when",
+  "start": 78.46,
+  "end": 78.62
+ },
+ {
+  "word": "I",
+  "start": 78.62,
+  "end": 78.78
+ },
+ {
+  "word": "look",
+  "start": 78.78,
+  "end": 78.86
+ },
+ {
+  "word": "at",
+  "start": 78.86,
+  "end": 79.179
+ },
+ {
+  "word": "anthropic",
+  "start": 79.179,
+  "end": 79.74
+ },
+ {
+  "word": "we're",
+  "start": 79.74,
+  "end": 80.059
+ },
+ {
+  "word": "probably",
+  "start": 80.059,
+  "end": 80.299
+ },
+ {
+  "word": "somewhere",
+  "start": 80.299,
+  "end": 80.62
+ },
+ {
+  "word": "around",
+  "start": 80.62,
+  "end": 80.939
+ },
+ {
+  "word": "step",
+  "start": 80.939,
+  "end": 81.179
+ },
+ {
+  "word": "three",
+  "start": 81.179,
+  "end": 81.5
+ },
+ {
+  "word": "on",
+  "start": 81.5,
+  "end": 81.74
+ },
+ {
+  "word": "average.",
+  "start": 81.74,
+  "end": 82.46
+ },
+ {
+  "word": "So",
+  "start": 82.46,
+  "end": 82.7
+ },
+ {
+  "word": "most",
+  "start": 82.7,
+  "end": 82.939
+ },
+ {
+  "word": "engineers",
+  "start": 82.939,
+  "end": 83.34
+ },
+ {
+  "word": "are",
+  "start": 83.34,
+  "end": 83.58
+ },
+ {
+  "word": "running",
+  "start": 83.58,
+  "end": 83.74
+ },
+ {
+  "word": "dozens",
+  "start": 83.74,
+  "end": 84.14
+ },
+ {
+  "word": "or",
+  "start": 84.14,
+  "end": 84.299
+ },
+ {
+  "word": "hundreds",
+  "start": 84.299,
+  "end": 84.62
+ },
+ {
+  "word": "of",
+  "start": 84.62,
+  "end": 84.78
+ },
+ {
+  "word": "agents",
+  "start": 84.78,
+  "end": 85.26
+ }
+]

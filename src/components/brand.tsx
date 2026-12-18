@@ -7,7 +7,9 @@
 
 import React from "react";
 import { useCurrentFrame, useVideoConfig, interpolate, spring, AbsoluteFill } from "remotion";
+import { ensureFontsLoaded } from "./fonts";
 
+ensureFontsLoaded();
 
 // ============================================
 // BRAND THEME — Central palette
@@ -26,6 +28,10 @@ export interface BrandTheme {
   logoFont: string;
 }
 
+// Figtree pipeline-wide default (2026-08-06) — was Geist Sans/Geist Mono.
+// font/fontMono/logoFont all resolve to the same family now; weight (see
+// each callsite's fontWeight, typically 700-900 for the logo/section-number
+// roles) carries the distinction Geist Sans vs Geist Mono used to.
 export const DEFAULT_BRAND: BrandTheme = {
   primary: "#00ff88",
   secondary: "#06b6d4",
@@ -33,10 +39,10 @@ export const DEFAULT_BRAND: BrandTheme = {
   background: "#000000",
   text: "#ffffff",
   muted: "rgba(255,255,255,0.5)",
-  font: "'Geist Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-  fontMono: "'Geist Mono', 'SF Mono', 'Fira Code', monospace",
+  font: "'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+  fontMono: "'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
   logoText: "StudioOS",
-  logoFont: "'Geist Mono', monospace",
+  logoFont: "'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
 };
 
 // ============================================

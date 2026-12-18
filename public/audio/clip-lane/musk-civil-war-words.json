@@ -1,0 +1,417 @@
+[
+ {
+  "word": "you",
+  "start": 0.239,
+  "end": 0.4
+ },
+ {
+  "word": "say",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "word": "civil",
+  "start": 0.64,
+  "end": 0.959
+ },
+ {
+  "word": "war",
+  "start": 0.959,
+  "end": 1.12
+ },
+ {
+  "word": "in",
+  "start": 1.12,
+  "end": 1.36
+ },
+ {
+  "word": "Britain",
+  "start": 1.36,
+  "end": 1.6
+ },
+ {
+  "word": "is",
+  "start": 1.6,
+  "end": 1.759
+ },
+ {
+  "word": "inevitable.",
+  "start": 1.759,
+  "end": 2.479
+ },
+ {
+  "word": "Yes,",
+  "start": 2.479,
+  "end": 2.64
+ },
+ {
+  "word": "if",
+  "start": 2.64,
+  "end": 2.8
+ },
+ {
+  "word": "current",
+  "start": 2.8,
+  "end": 3.039
+ },
+ {
+  "word": "trends",
+  "start": 3.039,
+  "end": 3.36
+ },
+ {
+  "word": "continue,",
+  "start": 3.36,
+  "end": 3.84
+ },
+ {
+  "word": "it",
+  "start": 3.84,
+  "end": 4.08
+ },
+ {
+  "word": "is",
+  "start": 4.08,
+  "end": 4.8
+ },
+ {
+  "word": "why?",
+  "start": 4.8,
+  "end": 5.999
+ },
+ {
+  "word": "Well,",
+  "start": 5.999,
+  "end": 6.32
+ },
+ {
+  "word": "if",
+  "start": 6.32,
+  "end": 6.56
+ },
+ {
+  "word": "if",
+  "start": 6.56,
+  "end": 6.88
+ },
+ {
+  "word": "you",
+  "start": 6.88,
+  "end": 7.12
+ },
+ {
+  "word": "have",
+  "start": 7.12,
+  "end": 7.999
+ },
+ {
+  "word": "uh",
+  "start": 7.999,
+  "end": 8.56
+ },
+ {
+  "word": "a",
+  "start": 8.56,
+  "end": 9.68
+ },
+ {
+  "word": "large",
+  "start": 9.68,
+  "end": 11.12
+ },
+ {
+  "word": "uh",
+  "start": 11.12,
+  "end": 11.2
+ },
+ {
+  "word": "and",
+  "start": 11.2,
+  "end": 11.519
+ },
+ {
+  "word": "growing",
+  "start": 11.519,
+  "end": 11.999
+ },
+ {
+  "word": "rapidly",
+  "start": 11.999,
+  "end": 12.4
+ },
+ {
+  "word": "growing",
+  "start": 12.4,
+  "end": 13.519
+ },
+ {
+  "word": "uh",
+  "start": 13.519,
+  "end": 13.92
+ },
+ {
+  "word": "group",
+  "start": 13.92,
+  "end": 14.16
+ },
+ {
+  "word": "of",
+  "start": 14.16,
+  "end": 14.32
+ },
+ {
+  "word": "of",
+  "start": 14.32,
+  "end": 14.719
+ },
+ {
+  "word": "people",
+  "start": 14.719,
+  "end": 15.2
+ },
+ {
+  "word": "whose",
+  "start": 15.2,
+  "end": 16.16
+ },
+ {
+  "word": "beliefs",
+  "start": 16.16,
+  "end": 16.719
+ },
+ {
+  "word": "are",
+  "start": 16.719,
+  "end": 16.959
+ },
+ {
+  "word": "antithetical",
+  "start": 16.959,
+  "end": 18.16
+ },
+ {
+  "word": "to",
+  "start": 18.16,
+  "end": 18.56
+ },
+ {
+  "word": "western",
+  "start": 18.56,
+  "end": 18.959
+ },
+ {
+  "word": "beliefs.",
+  "start": 18.959,
+  "end": 19.92
+ },
+ {
+  "word": "Um",
+  "start": 19.92,
+  "end": 20.32
+ },
+ {
+  "word": "at",
+  "start": 20.32,
+  "end": 20.56
+ },
+ {
+  "word": "some",
+  "start": 20.56,
+  "end": 20.8
+ },
+ {
+  "word": "point",
+  "start": 20.8,
+  "end": 21.519
+ },
+ {
+  "word": "there",
+  "start": 21.519,
+  "end": 21.759
+ },
+ {
+  "word": "will",
+  "start": 21.759,
+  "end": 21.92
+ },
+ {
+  "word": "be",
+  "start": 21.92,
+  "end": 22.08
+ },
+ {
+  "word": "a",
+  "start": 22.08,
+  "end": 22.32
+ },
+ {
+  "word": "reckoning",
+  "start": 22.32,
+  "end": 23.44
+ },
+ {
+  "word": "that",
+  "start": 23.44,
+  "end": 23.759
+ },
+ {
+  "word": "that",
+  "start": 23.759,
+  "end": 23.999
+ },
+ {
+  "word": "they",
+  "start": 23.999,
+  "end": 24.16
+ },
+ {
+  "word": "they",
+  "start": 24.16,
+  "end": 24.479
+ },
+ {
+  "word": "will",
+  "start": 24.479,
+  "end": 25.039
+ },
+ {
+  "word": "they",
+  "start": 25.039,
+  "end": 25.279
+ },
+ {
+  "word": "will",
+  "start": 25.279,
+  "end": 25.44
+ },
+ {
+  "word": "try",
+  "start": 25.44,
+  "end": 25.6
+ },
+ {
+  "word": "to",
+  "start": 25.6,
+  "end": 25.759
+ },
+ {
+  "word": "implement",
+  "start": 25.759,
+  "end": 26.08
+ },
+ {
+  "word": "their",
+  "start": 26.08,
+  "end": 26.4
+ },
+ {
+  "word": "views",
+  "start": 26.4,
+  "end": 27.12
+ },
+ {
+  "word": "and",
+  "start": 27.12,
+  "end": 27.44
+ },
+ {
+  "word": "those",
+  "start": 27.44,
+  "end": 27.68
+ },
+ {
+  "word": "who",
+  "start": 27.68,
+  "end": 27.92
+ },
+ {
+  "word": "oppose",
+  "start": 27.92,
+  "end": 28.239
+ },
+ {
+  "word": "it",
+  "start": 28.239,
+  "end": 28.56
+ },
+ {
+  "word": "will",
+  "start": 28.56,
+  "end": 29.36
+ },
+ {
+  "word": "oppose",
+  "start": 29.36,
+  "end": 29.68
+ },
+ {
+  "word": "it",
+  "start": 29.68,
+  "end": 29.92
+ },
+ {
+  "word": "and",
+  "start": 29.92,
+  "end": 30.08
+ },
+ {
+  "word": "that's",
+  "start": 30.08,
+  "end": 30.239
+ },
+ {
+  "word": "what",
+  "start": 30.239,
+  "end": 30.4
+ },
+ {
+  "word": "you",
+  "start": 30.4,
+  "end": 30.56
+ },
+ {
+  "word": "call",
+  "start": 30.56,
+  "end": 30.8
+ },
+ {
+  "word": "civil",
+  "start": 30.8,
+  "end": 31.12
+ },
+ {
+  "word": "war.",
+  "start": 31.12,
+  "end": 32.16
+ },
+ {
+  "word": "And",
+  "start": 32.16,
+  "end": 32.479
+ },
+ {
+  "word": "obviously",
+  "start": 32.479,
+  "end": 33.279
+ },
+ {
+  "word": "this",
+  "start": 33.279,
+  "end": 33.519
+ },
+ {
+  "word": "is",
+  "start": 33.519,
+  "end": 33.68
+ },
+ {
+  "word": "the",
+  "start": 33.68,
+  "end": 33.84
+ },
+ {
+  "word": "trend.",
+  "start": 33.84,
+  "end": 34.19
+ }
+]

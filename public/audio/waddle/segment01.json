@@ -1,0 +1,167 @@
+[
+  {
+    "word": "Waddle's",
+    "start": 0.163,
+    "end": 0.534
+  },
+  {
+    "word": "fix:",
+    "start": 0.534,
+    "end": 0.975
+  },
+  {
+    "word": "let",
+    "start": 1.95,
+    "end": 2.09
+  },
+  {
+    "word": "an",
+    "start": 2.09,
+    "end": 2.206
+  },
+  {
+    "word": "AI",
+    "start": 2.206,
+    "end": 2.508
+  },
+  {
+    "word": "agent",
+    "start": 2.508,
+    "end": 2.902
+  },
+  {
+    "word": "write",
+    "start": 2.902,
+    "end": 3.065
+  },
+  {
+    "word": "the",
+    "start": 3.065,
+    "end": 3.158
+  },
+  {
+    "word": "robot's",
+    "start": 3.158,
+    "end": 3.529
+  },
+  {
+    "word": "code",
+    "start": 3.529,
+    "end": 3.715
+  },
+  {
+    "word": "itself.",
+    "start": 3.715,
+    "end": 4.156
+  },
+  {
+    "word": "Give",
+    "start": 4.551,
+    "end": 4.667
+  },
+  {
+    "word": "it",
+    "start": 4.667,
+    "end": 4.76
+  },
+  {
+    "word": "a",
+    "start": 4.76,
+    "end": 4.83
+  },
+  {
+    "word": "camera",
+    "start": 4.83,
+    "end": 5.248
+  },
+  {
+    "word": "feed",
+    "start": 5.248,
+    "end": 5.689
+  },
+  {
+    "word": "and",
+    "start": 5.875,
+    "end": 5.991
+  },
+  {
+    "word": "a",
+    "start": 5.991,
+    "end": 6.06
+  },
+  {
+    "word": "goal,",
+    "start": 6.06,
+    "end": 6.548
+  },
+  {
+    "word": "and",
+    "start": 7.036,
+    "end": 7.221
+  },
+  {
+    "word": "it",
+    "start": 7.221,
+    "end": 7.407
+  },
+  {
+    "word": "plans,",
+    "start": 7.407,
+    "end": 7.918
+  },
+  {
+    "word": "writes,",
+    "start": 7.988,
+    "end": 8.452
+  },
+  {
+    "word": "and",
+    "start": 8.916,
+    "end": 9.056
+  },
+  {
+    "word": "checks",
+    "start": 9.056,
+    "end": 9.381
+  },
+  {
+    "word": "its",
+    "start": 9.381,
+    "end": 9.52
+  },
+  {
+    "word": "own",
+    "start": 9.543,
+    "end": 9.776
+  },
+  {
+    "word": "program",
+    "start": 9.776,
+    "end": 10.194
+  },
+  {
+    "word": "to",
+    "start": 10.194,
+    "end": 10.286
+  },
+  {
+    "word": "get",
+    "start": 10.286,
+    "end": 10.449
+  },
+  {
+    "word": "the",
+    "start": 10.449,
+    "end": 10.542
+  },
+  {
+    "word": "job",
+    "start": 10.542,
+    "end": 10.82
+  },
+  {
+    "word": "done.",
+    "start": 10.82,
+    "end": 11.146
+  }
+]

@@ -1,0 +1,842 @@
+[
+ {
+  "word": "well,",
+  "start": 0.4,
+  "end": 0.72
+ },
+ {
+  "word": "first",
+  "start": 0.72,
+  "end": 0.879
+ },
+ {
+  "word": "of",
+  "start": 0.879,
+  "end": 0.96
+ },
+ {
+  "word": "all,",
+  "start": 0.96,
+  "end": 1.2
+ },
+ {
+  "word": "I",
+  "start": 1.2,
+  "end": 1.44
+ },
+ {
+  "word": "love",
+  "start": 1.44,
+  "end": 1.92
+ },
+ {
+  "word": "that",
+  "start": 1.92,
+  "end": 2.16
+ },
+ {
+  "word": "scene",
+  "start": 2.16,
+  "end": 2.4
+ },
+ {
+  "word": "from",
+  "start": 2.4,
+  "end": 2.56
+ },
+ {
+  "word": "the",
+  "start": 2.56,
+  "end": 2.72
+ },
+ {
+  "word": "movie.",
+  "start": 2.72,
+  "end": 3.04
+ },
+ {
+  "word": "Like",
+  "start": 3.04,
+  "end": 3.2
+ },
+ {
+  "word": "the",
+  "start": 3.2,
+  "end": 3.52
+ },
+ {
+  "word": "Death",
+  "start": 3.52,
+  "end": 3.76
+ },
+ {
+  "word": "Star",
+  "start": 3.76,
+  "end": 3.92
+ },
+ {
+  "word": "is",
+  "start": 3.92,
+  "end": 4.079
+ },
+ {
+  "word": "coming",
+  "start": 4.079,
+  "end": 4.24
+ },
+ {
+  "word": "out",
+  "start": 4.24,
+  "end": 4.4
+ },
+ {
+  "word": "of",
+  "start": 4.4,
+  "end": 4.48
+ },
+ {
+  "word": "hyperspace",
+  "start": 4.48,
+  "end": 4.96
+ },
+ {
+  "word": "and",
+  "start": 4.96,
+  "end": 5.119
+ },
+ {
+  "word": "there's",
+  "start": 5.119,
+  "end": 5.28
+ },
+ {
+  "word": "this",
+  "start": 5.28,
+  "end": 5.44
+ },
+ {
+  "word": "dramatic",
+  "start": 5.44,
+  "end": 5.839
+ },
+ {
+  "word": "music",
+  "start": 5.839,
+  "end": 6.079
+ },
+ {
+  "word": "and",
+  "start": 6.079,
+  "end": 6.24
+ },
+ {
+  "word": "it's",
+  "start": 6.24,
+  "end": 6.48
+ },
+ {
+  "word": "like",
+  "start": 6.48,
+  "end": 6.56
+ },
+ {
+  "word": "a",
+  "start": 6.56,
+  "end": 6.72
+ },
+ {
+  "word": "great",
+  "start": 6.72,
+  "end": 7.52
+ },
+ {
+  "word": "it's",
+  "start": 7.52,
+  "end": 7.839
+ },
+ {
+  "word": "like",
+  "start": 7.839,
+  "end": 8.0
+ },
+ {
+  "word": "a",
+  "start": 8.0,
+  "end": 8.16
+ },
+ {
+  "word": "great",
+  "start": 8.16,
+  "end": 8.64
+ },
+ {
+  "word": "scene.",
+  "start": 8.64,
+  "end": 9.44
+ },
+ {
+  "word": "Um,",
+  "start": 9.44,
+  "end": 10.72
+ },
+ {
+  "word": "I",
+  "start": 10.72,
+  "end": 11.04
+ },
+ {
+  "word": "thought",
+  "start": 11.04,
+  "end": 11.119
+ },
+ {
+  "word": "it",
+  "start": 11.119,
+  "end": 11.359
+ },
+ {
+  "word": "was",
+  "start": 11.359,
+  "end": 11.44
+ },
+ {
+  "word": "a",
+  "start": 11.44,
+  "end": 11.599
+ },
+ {
+  "word": "funny",
+  "start": 11.599,
+  "end": 11.92
+ },
+ {
+  "word": "like",
+  "start": 11.92,
+  "end": 12.16
+ },
+ {
+  "word": "I",
+  "start": 12.16,
+  "end": 12.4
+ },
+ {
+  "word": "was",
+  "start": 12.4,
+  "end": 12.64
+ },
+ {
+  "word": "it",
+  "start": 12.64,
+  "end": 12.879
+ },
+ {
+  "word": "was",
+  "start": 12.879,
+  "end": 13.04
+ },
+ {
+  "word": "like,",
+  "start": 13.04,
+  "end": 13.76
+ },
+ {
+  "word": "you",
+  "start": 13.76,
+  "end": 13.92
+ },
+ {
+  "word": "know,",
+  "start": 13.92,
+  "end": 14.16
+ },
+ {
+  "word": "I",
+  "start": 14.16,
+  "end": 14.4
+ },
+ {
+  "word": "was",
+  "start": 14.4,
+  "end": 14.56
+ },
+ {
+  "word": "scrolling",
+  "start": 14.56,
+  "end": 14.96
+ },
+ {
+  "word": "Twitter.",
+  "start": 14.96,
+  "end": 15.2
+ },
+ {
+  "word": "I",
+  "start": 15.2,
+  "end": 15.359
+ },
+ {
+  "word": "think",
+  "start": 15.359,
+  "end": 15.44
+ },
+ {
+  "word": "it",
+  "start": 15.44,
+  "end": 15.599
+ },
+ {
+  "word": "was",
+  "start": 15.599,
+  "end": 15.68
+ },
+ {
+  "word": "late",
+  "start": 15.68,
+  "end": 15.839
+ },
+ {
+  "word": "at",
+  "start": 15.839,
+  "end": 16.0
+ },
+ {
+  "word": "night.",
+  "start": 16.0,
+  "end": 16.16
+ },
+ {
+  "word": "I",
+  "start": 16.16,
+  "end": 16.32
+ },
+ {
+  "word": "don't",
+  "start": 16.32,
+  "end": 16.4
+ },
+ {
+  "word": "really",
+  "start": 16.4,
+  "end": 16.56
+ },
+ {
+  "word": "remember.",
+  "start": 16.56,
+  "end": 17.44
+ },
+ {
+  "word": "This",
+  "start": 17.44,
+  "end": 17.68
+ },
+ {
+  "word": "is",
+  "start": 17.68,
+  "end": 17.76
+ },
+ {
+  "word": "where",
+  "start": 17.76,
+  "end": 17.92
+ },
+ {
+  "word": "the",
+  "start": 17.92,
+  "end": 18.079
+ },
+ {
+  "word": "conspiracy",
+  "start": 18.079,
+  "end": 18.56
+ },
+ {
+  "word": "theories",
+  "start": 18.56,
+  "end": 19.04
+ },
+ {
+  "word": "happen.",
+  "start": 19.04,
+  "end": 19.359
+ },
+ {
+  "word": "Like",
+  "start": 19.359,
+  "end": 19.599
+ },
+ {
+  "word": "that",
+  "start": 19.599,
+  "end": 19.76
+ },
+ {
+  "word": "you're",
+  "start": 19.76,
+  "end": 20.0
+ },
+ {
+  "word": "you're",
+  "start": 20.0,
+  "end": 20.32
+ },
+ {
+  "word": "like",
+  "start": 20.32,
+  "end": 21.2
+ },
+ {
+  "word": "you're",
+  "start": 21.2,
+  "end": 21.44
+ },
+ {
+  "word": "feeding",
+  "start": 21.44,
+  "end": 21.839
+ },
+ {
+  "word": "the",
+  "start": 21.839,
+  "end": 22.079
+ },
+ {
+  "word": "fire",
+  "start": 22.079,
+  "end": 22.4
+ },
+ {
+  "word": "here.",
+  "start": 22.4,
+  "end": 24.64
+ },
+ {
+  "word": "I",
+  "start": 24.64,
+  "end": 24.96
+ },
+ {
+  "word": "just",
+  "start": 24.96,
+  "end": 25.119
+ },
+ {
+  "word": "thought",
+  "start": 25.119,
+  "end": 25.28
+ },
+ {
+  "word": "it",
+  "start": 25.28,
+  "end": 25.52
+ },
+ {
+  "word": "was",
+  "start": 25.52,
+  "end": 25.76
+ },
+ {
+  "word": "it",
+  "start": 25.76,
+  "end": 25.92
+ },
+ {
+  "word": "amused",
+  "start": 25.92,
+  "end": 26.24
+ },
+ {
+  "word": "me",
+  "start": 26.24,
+  "end": 26.4
+ },
+ {
+  "word": "at",
+  "start": 26.4,
+  "end": 26.56
+ },
+ {
+  "word": "the",
+  "start": 26.56,
+  "end": 26.72
+ },
+ {
+  "word": "time.",
+  "start": 26.72,
+  "end": 26.96
+ },
+ {
+  "word": "There",
+  "start": 26.96,
+  "end": 27.2
+ },
+ {
+  "word": "was",
+  "start": 27.2,
+  "end": 27.359
+ },
+ {
+  "word": "like",
+  "start": 27.359,
+  "end": 27.599
+ },
+ {
+  "word": "it",
+  "start": 27.599,
+  "end": 27.76
+ },
+ {
+  "word": "was",
+  "start": 27.76,
+  "end": 28.64
+ },
+ {
+  "word": "I",
+  "start": 28.64,
+  "end": 28.879
+ },
+ {
+  "word": "don't",
+  "start": 28.879,
+  "end": 29.04
+ },
+ {
+  "word": "know.",
+  "start": 29.04,
+  "end": 30.48
+ },
+ {
+  "word": "It",
+  "start": 30.48,
+  "end": 30.72
+ },
+ {
+  "word": "was",
+  "start": 30.72,
+  "end": 30.8
+ },
+ {
+  "word": "not",
+  "start": 30.8,
+  "end": 30.96
+ },
+ {
+  "word": "a",
+  "start": 30.96,
+  "end": 31.119
+ },
+ {
+  "word": "great",
+  "start": 31.119,
+  "end": 31.28
+ },
+ {
+  "word": "tweet",
+  "start": 31.28,
+  "end": 31.76
+ },
+ {
+  "word": "to",
+  "start": 31.76,
+  "end": 32.0
+ },
+ {
+  "word": "be",
+  "start": 32.0,
+  "end": 32.079
+ },
+ {
+  "word": "honest",
+  "start": 32.079,
+  "end": 32.64
+ },
+ {
+  "word": "to",
+  "start": 32.64,
+  "end": 32.8
+ },
+ {
+  "word": "be",
+  "start": 32.8,
+  "end": 32.96
+ },
+ {
+  "word": "clear.",
+  "start": 32.96,
+  "end": 34.0
+ },
+ {
+  "word": "Uh",
+  "start": 34.0,
+  "end": 34.48
+ },
+ {
+  "word": "I",
+  "start": 34.48,
+  "end": 34.64
+ },
+ {
+  "word": "actually",
+  "start": 34.64,
+  "end": 34.879
+ },
+ {
+  "word": "thought",
+  "start": 34.879,
+  "end": 35.04
+ },
+ {
+  "word": "it",
+  "start": 35.04,
+  "end": 35.2
+ },
+ {
+  "word": "was",
+  "start": 35.2,
+  "end": 35.28
+ },
+ {
+  "word": "great.",
+  "start": 35.28,
+  "end": 35.68
+ },
+ {
+  "word": "I",
+  "start": 35.68,
+  "end": 35.839
+ },
+ {
+  "word": "thought",
+  "start": 35.839,
+  "end": 36.0
+ },
+ {
+  "word": "it",
+  "start": 36.0,
+  "end": 36.16
+ },
+ {
+  "word": "was",
+  "start": 36.16,
+  "end": 36.24
+ },
+ {
+  "word": "funny.",
+  "start": 36.24,
+  "end": 36.64
+ },
+ {
+  "word": "I",
+  "start": 36.64,
+  "end": 36.8
+ },
+ {
+  "word": "thought",
+  "start": 36.8,
+  "end": 36.879
+ },
+ {
+  "word": "it",
+  "start": 36.879,
+  "end": 37.119
+ },
+ {
+  "word": "was",
+  "start": 37.119,
+  "end": 37.2
+ },
+ {
+  "word": "funny.",
+  "start": 37.2,
+  "end": 37.52
+ },
+ {
+  "word": "I",
+  "start": 37.52,
+  "end": 37.76
+ },
+ {
+  "word": "think",
+  "start": 37.76,
+  "end": 38.32
+ },
+ {
+  "word": "I",
+  "start": 38.32,
+  "end": 38.56
+ },
+ {
+  "word": "thought",
+  "start": 38.56,
+  "end": 38.72
+ },
+ {
+  "word": "it",
+  "start": 38.72,
+  "end": 38.879
+ },
+ {
+  "word": "was",
+  "start": 38.879,
+  "end": 39.04
+ },
+ {
+  "word": "funny.",
+  "start": 39.04,
+  "end": 39.28
+ },
+ {
+  "word": "Yeah.",
+  "start": 39.28,
+  "end": 39.76
+ },
+ {
+  "word": "Um",
+  "start": 39.76,
+  "end": 40.72
+ },
+ {
+  "word": "I",
+  "start": 40.72,
+  "end": 40.96
+ },
+ {
+  "word": "do",
+  "start": 40.96,
+  "end": 41.119
+ },
+ {
+  "word": "feel",
+  "start": 41.119,
+  "end": 41.359
+ },
+ {
+  "word": "like",
+  "start": 41.359,
+  "end": 41.599
+ },
+ {
+  "word": "this",
+  "start": 41.599,
+  "end": 41.839
+ },
+ {
+  "word": "is",
+  "start": 41.839,
+  "end": 42.16
+ },
+ {
+  "word": "more",
+  "start": 42.16,
+  "end": 42.4
+ },
+ {
+  "word": "and",
+  "start": 42.4,
+  "end": 42.64
+ },
+ {
+  "word": "more",
+  "start": 42.64,
+  "end": 43.04
+ },
+ {
+  "word": "what",
+  "start": 43.04,
+  "end": 43.28
+ },
+ {
+  "word": "the",
+  "start": 43.28,
+  "end": 43.599
+ },
+ {
+  "word": "world",
+  "start": 43.599,
+  "end": 44.0
+ },
+ {
+  "word": "feels",
+  "start": 44.0,
+  "end": 44.32
+ },
+ {
+  "word": "like.",
+  "start": 44.32,
+  "end": 45.119
+ },
+ {
+  "word": "Uh",
+  "start": 45.119,
+  "end": 48.72
+ },
+ {
+  "word": "yes.",
+  "start": 48.72,
+  "end": 49.44
+ },
+ {
+  "word": "Uh",
+  "start": 49.44,
+  "end": 49.92
+ },
+ {
+  "word": "yes.",
+  "start": 49.92,
+  "end": 50.64
+ },
+ {
+  "word": "Okay.",
+  "start": 50.64,
+  "end": 52.079
+ },
+ {
+  "word": "Yes.",
+  "start": 52.079,
+  "end": 53.2
+ },
+ {
+  "word": "That's",
+  "start": 53.2,
+  "end": 53.359
+ },
+ {
+  "word": "a",
+  "start": 53.359,
+  "end": 53.52
+ },
+ {
+  "word": "good",
+  "start": 53.52,
+  "end": 53.68
+ },
+ {
+  "word": "That's",
+  "start": 53.68,
+  "end": 53.92
+ },
+ {
+  "word": "a",
+  "start": 53.92,
+  "end": 54.079
+ },
+ {
+  "word": "good",
+  "start": 54.079,
+  "end": 54.16
+ },
+ {
+  "word": "meme.",
+  "start": 54.16,
+  "end": 55.2
+ },
+ {
+  "word": "The",
+  "start": 55.2,
+  "end": 55.44
+ },
+ {
+  "word": "way",
+  "start": 55.44,
+  "end": 55.74
+ }
+]

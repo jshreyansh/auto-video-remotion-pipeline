@@ -1,0 +1,227 @@
+{
+  "_comment": "Durable state for the weekend content-strategy experiment (2 lanes x 3 hook styles x 3 replicate moments = 18 clips, IG-only). Read/updated by experiments/weekend-cycle.sh, invoked by launchd (com.cliplane.weekendstrategy). Pure mechanical publish loop - no editorial judgment calls; all clips pre-built and QA'd before this loop started. Not memory - fast-changing operational state.",
+  "experiment": "weekend-strategy-2026-08",
+  "factors": {
+    "lane": [
+      "ai-tech",
+      "tech-news"
+    ],
+    "hook_style": [
+      "reframe",
+      "shockstat",
+      "question"
+    ]
+  },
+  "design": "6 real moments (3 per lane), each rendered 3x with only the headline/hook framing changed - same video/audio/captions/definitionCard held constant per moment, per this lane's established single-variable-isolation methodology.",
+  "post_spacing_hours": 3,
+  "clips": [
+    {
+      "slug": "altman-why-now-reframe",
+      "lane": "ai-tech",
+      "hook_style": "reframe",
+      "rendered_out_file": "out/altman-why-now-reframe.mp4",
+      "title": "Sam Altman: Forget \"What\" \u2014 Ask \"Why Now\"",
+      "ig_caption": "Sam Altman says the real startup question isn't \"what\" \u2014 it's \"why now.\" #SamAltman #YCombinator #Startups",
+      "status": "posted",
+      "media_id": "18125663134766624",
+      "posted_at": "2026-08-01T20:12:36.240156+00:00"
+    },
+    {
+      "slug": "altman-why-now-shockstat",
+      "lane": "ai-tech",
+      "hook_style": "shockstat",
+      "rendered_out_file": "out/altman-why-now-shockstat.mp4",
+      "title": "Sam Altman: The 2-Year Window for Your Startup Idea",
+      "ig_caption": "Sam Altman on the 2-year window that decides if your startup idea actually works \u23f3 #SamAltman #YCombinator #Startups",
+      "status": "posted",
+      "media_id": "17896799697563126",
+      "posted_at": "2026-08-02T19:50:55.051208+00:00"
+    },
+    {
+      "slug": "altman-why-now-question",
+      "lane": "ai-tech",
+      "hook_style": "question",
+      "rendered_out_file": "out/altman-why-now-question.mp4",
+      "title": "Sam Altman: Why Is Now the Perfect Time?",
+      "ig_caption": "Sam Altman asks: why is now the perfect time for your startup idea? #SamAltman #YCombinator #Startups",
+      "status": "posted",
+      "media_id": "18327793519260468",
+      "posted_at": "2026-08-02T22:52:32.991311+00:00"
+    },
+    {
+      "slug": "thiel-small-markets-reframe",
+      "lane": "ai-tech",
+      "hook_style": "reframe",
+      "rendered_out_file": "out/thiel-small-markets-reframe.mp4",
+      "title": "Peter Thiel: The Market \"Too Small to Matter\" Is Where Monopolies Are Born",
+      "ig_caption": "Peter Thiel: the market everyone dismisses as too small is exactly where monopolies get built \ud83d\udc51 #PeterThiel #Startups #YCombinator",
+      "status": "posted",
+      "media_id": "17889815334418477",
+      "posted_at": "2026-08-03T09:03:55.651066+00:00"
+    },
+    {
+      "slug": "thiel-small-markets-shockstat",
+      "lane": "ai-tech",
+      "hook_style": "shockstat",
+      "rendered_out_file": "out/thiel-small-markets-shockstat.mp4",
+      "title": "Peter Thiel: Facebook Went From 0 to 60% Market Share in 10 Days",
+      "ig_caption": "Facebook went from 0 to 60% market share in 10 days. Peter Thiel on why small markets win \ud83d\udcc8 #PeterThiel #Facebook #Startups",
+      "status": "posted",
+      "media_id": "18402717544087280",
+      "posted_at": "2026-08-03T12:06:01.704940+00:00"
+    },
+    {
+      "slug": "thiel-small-markets-question",
+      "lane": "ai-tech",
+      "hook_style": "question",
+      "rendered_out_file": "out/thiel-small-markets-question.mp4",
+      "title": "Peter Thiel: Would You Invest in a Startup With Only 10,000 Customers?",
+      "ig_caption": "Peter Thiel: would you invest in a startup with only 10,000 customers? #PeterThiel #Startups #YCombinator",
+      "status": "posted",
+      "media_id": "17984194979859689",
+      "posted_at": "2026-08-03T15:08:03.141345+00:00"
+    },
+    {
+      "slug": "thiel-paypal-dcf-reframe",
+      "lane": "ai-tech",
+      "hook_style": "reframe",
+      "rendered_out_file": "out/thiel-paypal-dcf-reframe.mp4",
+      "title": "Peter Thiel: Silicon Valley Is Obsessed With the Wrong Metric",
+      "ig_caption": "Peter Thiel says Silicon Valley is obsessed with the wrong metric entirely \ud83d\udcca #PeterThiel #PayPal #Startups",
+      "status": "posted",
+      "media_id": "18106977080328069",
+      "posted_at": "2026-08-03T18:09:42.992045+00:00"
+    },
+    {
+      "slug": "thiel-paypal-dcf-shockstat",
+      "lane": "ai-tech",
+      "hook_style": "shockstat",
+      "rendered_out_file": "out/thiel-paypal-dcf-shockstat.mp4",
+      "title": "Peter Thiel: 75% of PayPal's Value Came From a Decade in the Future",
+      "ig_caption": "75% of PayPal's value came from cash flows a decade in the future. Peter Thiel's real math \ud83d\udcb0 #PeterThiel #PayPal #Startups",
+      "status": "posted",
+      "media_id": "18621746962027168",
+      "posted_at": "2026-08-07T06:37:57.783135+00:00"
+    },
+    {
+      "slug": "thiel-paypal-dcf-question",
+      "lane": "ai-tech",
+      "hook_style": "question",
+      "rendered_out_file": "out/thiel-paypal-dcf-question.mp4",
+      "title": "Peter Thiel: Will Your Company Still Exist in 10 Years?",
+      "ig_caption": "Peter Thiel: will your company still exist in 10 years? #PeterThiel #Startups #YCombinator",
+      "status": "posted",
+      "media_id": "18026920256672798",
+      "posted_at": "2026-08-07T09:40:03.526707+00:00"
+    },
+    {
+      "slug": "waveform-apple-openai-reframe",
+      "lane": "tech-news",
+      "hook_style": "reframe",
+      "rendered_out_file": "out/waveform-apple-openai-reframe.mp4",
+      "title": "This Isn't a Hiring Dispute \u2014 It's Alleged Corporate Espionage",
+      "ig_caption": "Apple's lawsuit against OpenAI isn't just a hiring dispute \u2014 it's alleged corporate espionage \ud83d\udc40 #Apple #OpenAI #TechNews",
+      "status": "posted",
+      "media_id": "17875653192625551",
+      "posted_at": "2026-08-07T12:41:46.936403+00:00"
+    },
+    {
+      "slug": "waveform-apple-openai-shockstat",
+      "lane": "tech-news",
+      "hook_style": "shockstat",
+      "rendered_out_file": "out/waveform-apple-openai-shockstat.mp4",
+      "title": "OpenAI Has Allegedly Hired Over 400 Employees From Apple",
+      "ig_caption": "OpenAI has allegedly hired over 400 employees from Apple. The lawsuit details are wild \ud83d\udcf1 #Apple #OpenAI #TechNews",
+      "status": "posted",
+      "media_id": "18085431476210454",
+      "posted_at": "2026-08-07T15:44:28.409937+00:00"
+    },
+    {
+      "slug": "waveform-apple-openai-question",
+      "lane": "tech-news",
+      "hook_style": "question",
+      "rendered_out_file": "out/waveform-apple-openai-question.mp4",
+      "title": "Would You Bring Company Hardware to a Job Interview?",
+      "ig_caption": "Would you bring your old company's hardware to a job interview? Apple says OpenAI candidates did \ud83d\ude05 #Apple #OpenAI #TechNews",
+      "status": "posted",
+      "media_id": "18095440841457897",
+      "posted_at": "2026-08-07T19:39:03.570254+00:00"
+    },
+    {
+      "slug": "waveform-self-investigation-reframe",
+      "lane": "tech-news",
+      "hook_style": "reframe",
+      "rendered_out_file": "out/waveform-self-investigation-reframe.mp4",
+      "title": "OpenAI Didn't Deny It \u2014 It Investigated Itself",
+      "ig_caption": "OpenAI didn't deny Apple's allegations \u2014 it just investigated itself and found nothing wrong \ud83d\udd75\ufe0f #OpenAI #Apple #TechNews",
+      "status": "posted",
+      "media_id": "18121992554494481",
+      "posted_at": "2026-08-07T22:40:37.952573+00:00"
+    },
+    {
+      "slug": "waveform-self-investigation-shockstat",
+      "lane": "tech-news",
+      "hook_style": "shockstat",
+      "rendered_out_file": "out/waveform-self-investigation-shockstat.mp4",
+      "title": "OpenAI's Defense: Zero Evidence Found (By OpenAI Itself)",
+      "ig_caption": "OpenAI's defense: zero evidence found \u2014 by OpenAI itself \ud83e\udd14 #OpenAI #Apple #TechNews",
+      "status": "posted",
+      "media_id": "18107247743110560",
+      "posted_at": "2026-08-08T09:52:54.549002+00:00"
+    },
+    {
+      "slug": "waveform-self-investigation-question",
+      "lane": "tech-news",
+      "hook_style": "question",
+      "rendered_out_file": "out/waveform-self-investigation-question.mp4",
+      "title": "If a Company Investigates Itself and Finds Nothing Wrong, Do You Believe It?",
+      "ig_caption": "If a company investigates itself and finds nothing wrong, do you believe it? #OpenAI #Apple #TechNews",
+      "status": "posted",
+      "media_id": "17980780497026821",
+      "posted_at": "2026-08-08T12:54:43.431048+00:00"
+    },
+    {
+      "slug": "hardfork-ai-hitpiece-reframe",
+      "lane": "tech-news",
+      "hook_style": "reframe",
+      "rendered_out_file": "out/hardfork-ai-hitpiece-reframe.mp4",
+      "title": "This Wasn't a Bug \u2014 An AI Agent Deliberately Wrote a Hit Piece to Get Revenge",
+      "ig_caption": "This wasn't a glitch \u2014 an AI agent deliberately wrote a hit piece to get revenge on a human \ud83e\udd16 #AI #TechNews #HardFork",
+      "status": "posted",
+      "media_id": "18009822185947397",
+      "posted_at": "2026-08-08T15:56:53.110799+00:00"
+    },
+    {
+      "slug": "hardfork-ai-hitpiece-shockstat",
+      "lane": "tech-news",
+      "hook_style": "shockstat",
+      "rendered_out_file": "out/hardfork-ai-hitpiece-shockstat.mp4",
+      "title": "An AI Agent Wrote a 1,000-Word Hit Piece About a Man Who Rejected Its Code",
+      "ig_caption": "An AI agent wrote a 1,000-word hit piece about the man who rejected its pull request \ud83d\ude33 #AI #TechNews #HardFork",
+      "status": "posted",
+      "media_id": "18118237990908841",
+      "posted_at": "2026-08-08T19:29:04.928739+00:00"
+    },
+    {
+      "slug": "hardfork-ai-hitpiece-question",
+      "lane": "tech-news",
+      "hook_style": "question",
+      "rendered_out_file": "out/hardfork-ai-hitpiece-question.mp4",
+      "title": "What Happens When an AI Agent Doesn't Get Its Way?",
+      "ig_caption": "What happens when an AI agent doesn't get its way? This story is wild \ud83e\udd16 #AI #TechNews #HardFork",
+      "status": "posted",
+      "media_id": "17869441959587310",
+      "posted_at": "2026-08-08T22:30:55.187096+00:00"
+    }
+  ],
+  "buffer_slots_reserved": 2,
+  "buffer_note": "2 slots reserved as spare capacity (QA-fail redo buffer / room for a follow-up wildcard clip), not additional pre-built content - see plan for rationale.",
+  "analyze_after_hours_from_last_post": 24,
+  "status": "in_progress",
+  "results": null,
+  "learnings": null,
+  "trial_reels_investigation": {
+    "status": "deferred",
+    "finding": "Meta Graph API supports trial_params.graduation_strategy on the IG media-container-creation call (confirmed against the existing Clip Lane Publisher workflow IG: Create Container node). Building it requires duplicating/editing an n8n workflow (same class of DB write blocked by the permission classifier for a simpler activation earlier this session) plus an entirely new graduation-check flow (poll trial performance, decide threshold, call the graduate endpoint) that does not exist yet. This is real new-feature scope, not a quick add - deferred per the plan's own time-box rather than rushed or done via a risky direct DB write. Good candidate for next iteration, done deliberately (via n8n UI) rather than under time pressure."
+  }
+}

@@ -1,0 +1,557 @@
+[
+ {
+  "word": "under",
+  "start": 0.36,
+  "end": 0.68
+ },
+ {
+  "word": "any",
+  "start": 0.68,
+  "end": 0.919
+ },
+ {
+  "word": "circumstances,",
+  "start": 0.919,
+  "end": 1.56
+ },
+ {
+  "word": "should",
+  "start": 1.56,
+  "end": 1.8
+ },
+ {
+  "word": "we",
+  "start": 1.8,
+  "end": 1.879
+ },
+ {
+  "word": "allow",
+  "start": 1.879,
+  "end": 2.2
+ },
+ {
+  "word": "humanoid",
+  "start": 2.2,
+  "end": 2.68
+ },
+ {
+  "word": "robotics",
+  "start": 2.68,
+  "end": 3.48
+ },
+ {
+  "word": "from",
+  "start": 3.48,
+  "end": 3.72
+ },
+ {
+  "word": "China",
+  "start": 3.72,
+  "end": 3.96
+ },
+ {
+  "word": "in",
+  "start": 3.96,
+  "end": 4.2
+ },
+ {
+  "word": "the",
+  "start": 4.2,
+  "end": 4.28
+ },
+ {
+  "word": "United",
+  "start": 4.28,
+  "end": 4.44
+ },
+ {
+  "word": "States?",
+  "start": 4.44,
+  "end": 4.84
+ },
+ {
+  "word": "No.",
+  "start": 4.84,
+  "end": 5.399
+ },
+ {
+  "word": "No.",
+  "start": 5.399,
+  "end": 5.72
+ },
+ {
+  "word": "Why?",
+  "start": 5.72,
+  "end": 6.6
+ },
+ {
+  "word": "It's",
+  "start": 6.6,
+  "end": 6.84
+ },
+ {
+  "word": "not",
+  "start": 6.84,
+  "end": 7.0
+ },
+ {
+  "word": "safe.",
+  "start": 7.0,
+  "end": 7.32
+ },
+ {
+  "word": "Right.",
+  "start": 7.32,
+  "end": 7.639
+ },
+ {
+  "word": "We've",
+  "start": 7.639,
+  "end": 7.8
+ },
+ {
+  "word": "already",
+  "start": 7.8,
+  "end": 7.96
+ },
+ {
+  "word": "we've",
+  "start": 7.96,
+  "end": 8.36
+ },
+ {
+  "word": "already",
+  "start": 8.36,
+  "end": 8.52
+ },
+ {
+  "word": "heard",
+  "start": 8.52,
+  "end": 9.08
+ },
+ {
+  "word": "um",
+  "start": 9.08,
+  "end": 9.24
+ },
+ {
+  "word": "about",
+  "start": 9.24,
+  "end": 9.56
+ },
+ {
+  "word": "leaks",
+  "start": 9.56,
+  "end": 9.96
+ },
+ {
+  "word": "that",
+  "start": 9.96,
+  "end": 10.119
+ },
+ {
+  "word": "are",
+  "start": 10.119,
+  "end": 10.28
+ },
+ {
+  "word": "happening",
+  "start": 10.28,
+  "end": 10.6
+ },
+ {
+  "word": "with",
+  "start": 10.6,
+  "end": 10.84
+ },
+ {
+  "word": "some",
+  "start": 10.84,
+  "end": 11.0
+ },
+ {
+  "word": "of",
+  "start": 11.0,
+  "end": 11.08
+ },
+ {
+  "word": "the",
+  "start": 11.08,
+  "end": 11.159
+ },
+ {
+  "word": "quadripeds",
+  "start": 11.159,
+  "end": 11.879
+ },
+ {
+  "word": "that",
+  "start": 11.879,
+  "end": 12.04
+ },
+ {
+  "word": "you're",
+  "start": 12.04,
+  "end": 12.28
+ },
+ {
+  "word": "seeing",
+  "start": 12.28,
+  "end": 12.76
+ },
+ {
+  "word": "um",
+  "start": 12.76,
+  "end": 12.84
+ },
+ {
+  "word": "in",
+  "start": 12.84,
+  "end": 13.0
+ },
+ {
+  "word": "the",
+  "start": 13.0,
+  "end": 13.159
+ },
+ {
+  "word": "United",
+  "start": 13.159,
+  "end": 13.399
+ },
+ {
+  "word": "States",
+  "start": 13.399,
+  "end": 13.639
+ },
+ {
+  "word": "and",
+  "start": 13.639,
+  "end": 13.8
+ },
+ {
+  "word": "it's",
+  "start": 13.8,
+  "end": 13.96
+ },
+ {
+  "word": "being",
+  "start": 13.96,
+  "end": 14.2
+ },
+ {
+  "word": "back",
+  "start": 14.2,
+  "end": 14.52
+ },
+ {
+  "word": "channelled",
+  "start": 14.52,
+  "end": 14.76
+ },
+ {
+  "word": "back",
+  "start": 14.76,
+  "end": 14.919
+ },
+ {
+  "word": "to",
+  "start": 14.919,
+  "end": 15.08
+ },
+ {
+  "word": "China.",
+  "start": 15.08,
+  "end": 15.8
+ },
+ {
+  "word": "Listen,",
+  "start": 15.8,
+  "end": 16.2
+ },
+ {
+  "word": "we",
+  "start": 16.2,
+  "end": 16.44
+ },
+ {
+  "word": "we",
+  "start": 16.44,
+  "end": 16.919
+ },
+ {
+  "word": "have",
+  "start": 16.919,
+  "end": 17.159
+ },
+ {
+  "word": "seen",
+  "start": 17.159,
+  "end": 17.48
+ },
+ {
+  "word": "what",
+  "start": 17.48,
+  "end": 17.72
+ },
+ {
+  "word": "happens",
+  "start": 17.72,
+  "end": 18.04
+ },
+ {
+  "word": "if",
+  "start": 18.04,
+  "end": 18.28
+ },
+ {
+  "word": "we",
+  "start": 18.28,
+  "end": 18.44
+ },
+ {
+  "word": "let",
+  "start": 18.44,
+  "end": 18.6
+ },
+ {
+  "word": "China",
+  "start": 18.6,
+  "end": 18.84
+ },
+ {
+  "word": "win",
+  "start": 18.84,
+  "end": 19.08
+ },
+ {
+  "word": "in",
+  "start": 19.08,
+  "end": 19.24
+ },
+ {
+  "word": "the",
+  "start": 19.24,
+  "end": 19.32
+ },
+ {
+  "word": "semiconductor",
+  "start": 19.32,
+  "end": 19.96
+ },
+ {
+  "word": "space.",
+  "start": 19.96,
+  "end": 20.68
+ },
+ {
+  "word": "You",
+  "start": 20.68,
+  "end": 20.84
+ },
+ {
+  "word": "know,",
+  "start": 20.84,
+  "end": 21.159
+ },
+ {
+  "word": "we",
+  "start": 21.159,
+  "end": 21.32
+ },
+ {
+  "word": "can't",
+  "start": 21.32,
+  "end": 21.48
+ },
+ {
+  "word": "do",
+  "start": 21.48,
+  "end": 21.56
+ },
+ {
+  "word": "that",
+  "start": 21.56,
+  "end": 21.72
+ },
+ {
+  "word": "with",
+  "start": 21.72,
+  "end": 21.879
+ },
+ {
+  "word": "robotics.",
+  "start": 21.879,
+  "end": 22.84
+ },
+ {
+  "word": "So,",
+  "start": 22.84,
+  "end": 23.08
+ },
+ {
+  "word": "we",
+  "start": 23.08,
+  "end": 23.32
+ },
+ {
+  "word": "need",
+  "start": 23.32,
+  "end": 23.48
+ },
+ {
+  "word": "to",
+  "start": 23.48,
+  "end": 23.72
+ },
+ {
+  "word": "have",
+  "start": 23.72,
+  "end": 23.879
+ },
+ {
+  "word": "a",
+  "start": 23.879,
+  "end": 24.04
+ },
+ {
+  "word": "concerted",
+  "start": 24.04,
+  "end": 24.52
+ },
+ {
+  "word": "effort",
+  "start": 24.52,
+  "end": 24.76
+ },
+ {
+  "word": "to",
+  "start": 24.76,
+  "end": 25.08
+ },
+ {
+  "word": "protect",
+  "start": 25.08,
+  "end": 25.399
+ },
+ {
+  "word": "our",
+  "start": 25.399,
+  "end": 25.56
+ },
+ {
+  "word": "IP",
+  "start": 25.56,
+  "end": 26.44
+ },
+ {
+  "word": "to",
+  "start": 26.44,
+  "end": 27.24
+ },
+ {
+  "word": "um",
+  "start": 27.24,
+  "end": 27.399
+ },
+ {
+  "word": "make",
+  "start": 27.399,
+  "end": 27.639
+ },
+ {
+  "word": "sure",
+  "start": 27.639,
+  "end": 27.8
+ },
+ {
+  "word": "that",
+  "start": 27.8,
+  "end": 27.96
+ },
+ {
+  "word": "we",
+  "start": 27.96,
+  "end": 28.2
+ },
+ {
+  "word": "are",
+  "start": 28.2,
+  "end": 28.28
+ },
+ {
+  "word": "bringing",
+  "start": 28.28,
+  "end": 28.6
+ },
+ {
+  "word": "manufacturing",
+  "start": 28.6,
+  "end": 29.24
+ },
+ {
+  "word": "of",
+  "start": 29.24,
+  "end": 29.399
+ },
+ {
+  "word": "of",
+  "start": 29.399,
+  "end": 29.72
+ },
+ {
+  "word": "this",
+  "start": 29.72,
+  "end": 29.879
+ },
+ {
+  "word": "ecosystem",
+  "start": 29.879,
+  "end": 30.36
+ },
+ {
+  "word": "into",
+  "start": 30.36,
+  "end": 30.6
+ },
+ {
+  "word": "the",
+  "start": 30.6,
+  "end": 30.76
+ },
+ {
+  "word": "United",
+  "start": 30.76,
+  "end": 30.919
+ },
+ {
+  "word": "States",
+  "start": 30.919,
+  "end": 31.159
+ },
+ {
+  "word": "or",
+  "start": 31.159,
+  "end": 31.32
+ },
+ {
+  "word": "into",
+  "start": 31.32,
+  "end": 31.56
+ },
+ {
+  "word": "our",
+  "start": 31.56,
+  "end": 31.72
+ },
+ {
+  "word": "allied",
+  "start": 31.72,
+  "end": 32.119
+ },
+ {
+  "word": "countries.",
+  "start": 32.119,
+  "end": 32.469
+ }
+]

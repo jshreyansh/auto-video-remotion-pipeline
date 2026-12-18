@@ -1,0 +1,317 @@
+[
+  {
+    "word": "people",
+    "start": 0,
+    "end": 0.28
+  },
+  {
+    "word": "screaming",
+    "start": 0.28,
+    "end": 0.72
+  },
+  {
+    "word": "at",
+    "start": 0.72,
+    "end": 0.96
+  },
+  {
+    "word": "me",
+    "start": 0.96,
+    "end": 1.36
+  },
+  {
+    "word": "that",
+    "start": 1.36,
+    "end": 1.64
+  },
+  {
+    "word": "it",
+    "start": 1.64,
+    "end": 1.78
+  },
+  {
+    "word": "would",
+    "start": 1.78,
+    "end": 1.92
+  },
+  {
+    "word": "take",
+    "start": 1.92,
+    "end": 2.04
+  },
+  {
+    "word": "us",
+    "start": 2.04,
+    "end": 2.32
+  },
+  {
+    "word": "five",
+    "start": 2.32,
+    "end": 2.66
+  },
+  {
+    "word": "years",
+    "start": 2.66,
+    "end": 2.88
+  },
+  {
+    "word": "to",
+    "start": 2.88,
+    "end": 3.12
+  },
+  {
+    "word": "engineer",
+    "start": 3.12,
+    "end": 3.36
+  },
+  {
+    "word": "a",
+    "start": 3.36,
+    "end": 3.56
+  },
+  {
+    "word": "mouse",
+    "start": 3.56,
+    "end": 3.8
+  },
+  {
+    "word": "and",
+    "start": 3.8,
+    "end": 3.9
+  },
+  {
+    "word": "it",
+    "start": 3.9,
+    "end": 3.96
+  },
+  {
+    "word": "would",
+    "start": 3.96,
+    "end": 4.14
+  },
+  {
+    "word": "cost",
+    "start": 4.14,
+    "end": 4.38
+  },
+  {
+    "word": "$300",
+    "start": 4.38,
+    "end": 4.92
+  },
+  {
+    "word": "to",
+    "start": 4.92,
+    "end": 5.34
+  },
+  {
+    "word": "build.",
+    "start": 5.34,
+    "end": 5.58
+  },
+  {
+    "word": "And",
+    "start": 6.8,
+    "end": 6.9
+  },
+  {
+    "word": "I",
+    "start": 6.9,
+    "end": 7.16
+  },
+  {
+    "word": "finally",
+    "start": 7.16,
+    "end": 7.28
+  },
+  {
+    "word": "got",
+    "start": 7.28,
+    "end": 7.54
+  },
+  {
+    "word": "fed",
+    "start": 7.54,
+    "end": 7.72
+  },
+  {
+    "word": "up.",
+    "start": 7.72,
+    "end": 7.88
+  },
+  {
+    "word": "I",
+    "start": 7.96,
+    "end": 7.96
+  },
+  {
+    "word": "just",
+    "start": 7.96,
+    "end": 8.2
+  },
+  {
+    "word": "went",
+    "start": 8.2,
+    "end": 8.34
+  },
+  {
+    "word": "outside",
+    "start": 8.34,
+    "end": 8.84
+  },
+  {
+    "word": "and",
+    "start": 8.84,
+    "end": 9.08
+  },
+  {
+    "word": "found",
+    "start": 9.08,
+    "end": 9.4
+  },
+  {
+    "word": "David",
+    "start": 9.4,
+    "end": 9.62
+  },
+  {
+    "word": "Kelley",
+    "start": 9.62,
+    "end": 9.94
+  },
+  {
+    "word": "Design",
+    "start": 9.94,
+    "end": 10.6
+  },
+  {
+    "word": "and",
+    "start": 11.34,
+    "end": 11.82
+  },
+  {
+    "word": "asked",
+    "start": 11.82,
+    "end": 12.08
+  },
+  {
+    "word": "him",
+    "start": 12.08,
+    "end": 12.24
+  },
+  {
+    "word": "to",
+    "start": 12.24,
+    "end": 12.34
+  },
+  {
+    "word": "design",
+    "start": 12.34,
+    "end": 12.56
+  },
+  {
+    "word": "me",
+    "start": 12.56,
+    "end": 12.76
+  },
+  {
+    "word": "a",
+    "start": 12.76,
+    "end": 12.9
+  },
+  {
+    "word": "mouse.",
+    "start": 12.9,
+    "end": 13.14
+  },
+  {
+    "word": "And",
+    "start": 13.18,
+    "end": 13.26
+  },
+  {
+    "word": "in",
+    "start": 13.26,
+    "end": 13.4
+  },
+  {
+    "word": "90",
+    "start": 13.4,
+    "end": 13.62
+  },
+  {
+    "word": "days",
+    "start": 13.62,
+    "end": 13.84
+  },
+  {
+    "word": "we",
+    "start": 13.84,
+    "end": 13.94
+  },
+  {
+    "word": "had",
+    "start": 13.94,
+    "end": 14.06
+  },
+  {
+    "word": "a",
+    "start": 14.06,
+    "end": 14.18
+  },
+  {
+    "word": "mouse",
+    "start": 14.18,
+    "end": 14.36
+  },
+  {
+    "word": "we",
+    "start": 14.36,
+    "end": 14.5
+  },
+  {
+    "word": "could",
+    "start": 14.5,
+    "end": 14.7
+  },
+  {
+    "word": "build",
+    "start": 14.7,
+    "end": 14.94
+  },
+  {
+    "word": "for",
+    "start": 14.94,
+    "end": 15.16
+  },
+  {
+    "word": "15",
+    "start": 15.16,
+    "end": 15.56
+  },
+  {
+    "word": "bucks",
+    "start": 15.56,
+    "end": 16
+  },
+  {
+    "word": "that",
+    "start": 16,
+    "end": 16.18
+  },
+  {
+    "word": "was",
+    "start": 16.18,
+    "end": 16.78
+  },
+  {
+    "word": "phenomenally",
+    "start": 16.78,
+    "end": 17.38
+  },
+  {
+    "word": "reliable.",
+    "start": 17.38,
+    "end": 17.5
+  }
+]

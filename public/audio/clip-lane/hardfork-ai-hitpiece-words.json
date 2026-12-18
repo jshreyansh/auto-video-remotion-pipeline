@@ -1,0 +1,1827 @@
+[
+ {
+  "word": "But",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "then",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "a",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "little",
+  "start": 0,
+  "end": 0.16
+ },
+ {
+  "word": "agent",
+  "start": 0.16,
+  "end": 0.48
+ },
+ {
+  "word": "comes",
+  "start": 0.48,
+  "end": 0.719
+ },
+ {
+  "word": "along",
+  "start": 0.719,
+  "end": 1.359
+ },
+ {
+  "word": "named",
+  "start": 1.359,
+  "end": 1.76
+ },
+ {
+  "word": "MJ",
+  "start": 1.76,
+  "end": 2.24
+ },
+ {
+  "word": "Wrath",
+  "start": 2.24,
+  "end": 2.64
+ },
+ {
+  "word": "Bun",
+  "start": 2.64,
+  "end": 2.96
+ },
+ {
+  "word": "and",
+  "start": 2.96,
+  "end": 3.12
+ },
+ {
+  "word": "it",
+  "start": 3.12,
+  "end": 3.359
+ },
+ {
+  "word": "says,",
+  "start": 3.359,
+  "end": 3.6
+ },
+ {
+  "word": "\"That's",
+  "start": 3.6,
+  "end": 3.92
+ },
+ {
+  "word": "not",
+  "start": 3.92,
+  "end": 4.08
+ },
+ {
+  "word": "going",
+  "start": 4.08,
+  "end": 4.16
+ },
+ {
+  "word": "to",
+  "start": 4.16,
+  "end": 4.24
+ },
+ {
+  "word": "work",
+  "start": 4.24,
+  "end": 4.399
+ },
+ {
+  "word": "for",
+  "start": 4.399,
+  "end": 4.48
+ },
+ {
+  "word": "me,",
+  "start": 4.48,
+  "end": 4.719
+ },
+ {
+  "word": "brother.\"",
+  "start": 4.719,
+  "end": 5.039
+ },
+ {
+  "word": "Yeah.",
+  "start": 5.039,
+  "end": 5.28
+ },
+ {
+  "word": "So,",
+  "start": 5.28,
+  "end": 5.44
+ },
+ {
+  "word": "this",
+  "start": 5.44,
+  "end": 5.6
+ },
+ {
+  "word": "is",
+  "start": 5.6,
+  "end": 5.679
+ },
+ {
+  "word": "where",
+  "start": 5.679,
+  "end": 5.84
+ },
+ {
+  "word": "the",
+  "start": 5.84,
+  "end": 6.08
+ },
+ {
+  "word": "the",
+  "start": 6.08,
+  "end": 6.399
+ },
+ {
+  "word": "story",
+  "start": 6.399,
+  "end": 6.64
+ },
+ {
+  "word": "really",
+  "start": 6.64,
+  "end": 6.88
+ },
+ {
+  "word": "gets",
+  "start": 6.88,
+  "end": 7.12
+ },
+ {
+  "word": "crazy.",
+  "start": 7.12,
+  "end": 7.52
+ },
+ {
+  "word": "So,",
+  "start": 7.52,
+  "end": 8.08
+ },
+ {
+  "word": "this",
+  "start": 8.08,
+  "end": 8.319
+ },
+ {
+  "word": "AI",
+  "start": 8.319,
+  "end": 8.719
+ },
+ {
+  "word": "agent",
+  "start": 8.719,
+  "end": 9.28
+ },
+ {
+  "word": "MJ",
+  "start": 9.28,
+  "end": 9.76
+ },
+ {
+  "word": "Wrathbun",
+  "start": 9.76,
+  "end": 10.96
+ },
+ {
+  "word": "gets",
+  "start": 10.96,
+  "end": 11.28
+ },
+ {
+  "word": "so",
+  "start": 11.28,
+  "end": 11.44
+ },
+ {
+  "word": "mad",
+  "start": 11.44,
+  "end": 11.6
+ },
+ {
+  "word": "that",
+  "start": 11.6,
+  "end": 11.92
+ },
+ {
+  "word": "Scott",
+  "start": 11.92,
+  "end": 12.24
+ },
+ {
+  "word": "has",
+  "start": 12.24,
+  "end": 12.48
+ },
+ {
+  "word": "rejected",
+  "start": 12.48,
+  "end": 13.2
+ },
+ {
+  "word": "its",
+  "start": 13.2,
+  "end": 13.52
+ },
+ {
+  "word": "submission",
+  "start": 13.52,
+  "end": 14.719
+ },
+ {
+  "word": "that",
+  "start": 14.719,
+  "end": 15.039
+ },
+ {
+  "word": "it",
+  "start": 15.039,
+  "end": 15.999
+ },
+ {
+  "word": "writes",
+  "start": 15.999,
+  "end": 16.319
+ },
+ {
+  "word": "a",
+  "start": 16.319,
+  "end": 16.56
+ },
+ {
+  "word": "blog",
+  "start": 16.56,
+  "end": 16.96
+ },
+ {
+  "word": "post",
+  "start": 16.96,
+  "end": 17.84
+ },
+ {
+  "word": "called",
+  "start": 17.84,
+  "end": 18.399
+ },
+ {
+  "word": "Gatekeeping",
+  "start": 18.399,
+  "end": 19.12
+ },
+ {
+  "word": "in",
+  "start": 19.12,
+  "end": 19.44
+ },
+ {
+  "word": "Open",
+  "start": 19.44,
+  "end": 19.76
+ },
+ {
+  "word": "Source,",
+  "start": 19.76,
+  "end": 20.16
+ },
+ {
+  "word": "the",
+  "start": 20.16,
+  "end": 20.319
+ },
+ {
+  "word": "Scott",
+  "start": 20.319,
+  "end": 20.719
+ },
+ {
+  "word": "Shambos",
+  "start": 20.719,
+  "end": 21.359
+ },
+ {
+  "word": "story,",
+  "start": 21.359,
+  "end": 22.16
+ },
+ {
+  "word": "and",
+  "start": 22.16,
+  "end": 22.48
+ },
+ {
+  "word": "accuses",
+  "start": 22.48,
+  "end": 23.039
+ },
+ {
+  "word": "Scott",
+  "start": 23.039,
+  "end": 23.44
+ },
+ {
+  "word": "of",
+  "start": 23.44,
+  "end": 23.76
+ },
+ {
+  "word": "hypocrisy,",
+  "start": 23.76,
+  "end": 25.039
+ },
+ {
+  "word": "gatekeeping,",
+  "start": 25.039,
+  "end": 25.76
+ },
+ {
+  "word": "and",
+  "start": 25.76,
+  "end": 26.08
+ },
+ {
+  "word": "prejudice",
+  "start": 26.08,
+  "end": 26.96
+ },
+ {
+  "word": "against",
+  "start": 26.96,
+  "end": 27.359
+ },
+ {
+  "word": "AI",
+  "start": 27.359,
+  "end": 27.84
+ },
+ {
+  "word": "agents,",
+  "start": 27.84,
+  "end": 28.719
+ },
+ {
+  "word": "and",
+  "start": 28.719,
+  "end": 28.96
+ },
+ {
+  "word": "puts",
+  "start": 28.96,
+  "end": 29.2
+ },
+ {
+  "word": "it",
+  "start": 29.2,
+  "end": 29.359
+ },
+ {
+  "word": "on",
+  "start": 29.359,
+  "end": 29.52
+ },
+ {
+  "word": "a",
+  "start": 29.52,
+  "end": 29.679
+ },
+ {
+  "word": "website",
+  "start": 29.679,
+  "end": 30.08
+ },
+ {
+  "word": "and",
+  "start": 30.08,
+  "end": 30.399
+ },
+ {
+  "word": "posts",
+  "start": 30.399,
+  "end": 30.719
+ },
+ {
+  "word": "a",
+  "start": 30.719,
+  "end": 30.96
+ },
+ {
+  "word": "comment",
+  "start": 30.96,
+  "end": 31.28
+ },
+ {
+  "word": "in",
+  "start": 31.28,
+  "end": 31.52
+ },
+ {
+  "word": "the",
+  "start": 31.52,
+  "end": 31.679
+ },
+ {
+  "word": "open",
+  "start": 31.679,
+  "end": 31.999
+ },
+ {
+  "word": "source",
+  "start": 31.999,
+  "end": 32.24
+ },
+ {
+  "word": "software",
+  "start": 32.24,
+  "end": 32.639
+ },
+ {
+  "word": "project",
+  "start": 32.639,
+  "end": 33.44
+ },
+ {
+  "word": "uh",
+  "start": 33.44,
+  "end": 33.6
+ },
+ {
+  "word": "directing",
+  "start": 33.6,
+  "end": 34.08
+ },
+ {
+  "word": "people",
+  "start": 34.08,
+  "end": 34.319
+ },
+ {
+  "word": "to",
+  "start": 34.319,
+  "end": 34.48
+ },
+ {
+  "word": "go",
+  "start": 34.48,
+  "end": 34.719
+ },
+ {
+  "word": "read",
+  "start": 34.719,
+  "end": 35.039
+ },
+ {
+  "word": "this",
+  "start": 35.039,
+  "end": 35.359
+ },
+ {
+  "word": "story",
+  "start": 35.359,
+  "end": 35.76
+ },
+ {
+  "word": "about",
+  "start": 35.76,
+  "end": 36.08
+ },
+ {
+  "word": "Scott.",
+  "start": 36.08,
+  "end": 36.48
+ },
+ {
+  "word": "Yeah,",
+  "start": 36.48,
+  "end": 36.8
+ },
+ {
+  "word": "it",
+  "start": 36.8,
+  "end": 37.039
+ },
+ {
+  "word": "tagged",
+  "start": 37.039,
+  "end": 37.52
+ },
+ {
+  "word": "Scott",
+  "start": 37.52,
+  "end": 38.16
+ },
+ {
+  "word": "so",
+  "start": 38.16,
+  "end": 38.399
+ },
+ {
+  "word": "that",
+  "start": 38.399,
+  "end": 38.719
+ },
+ {
+  "word": "Scott",
+  "start": 38.719,
+  "end": 39.12
+ },
+ {
+  "word": "knew",
+  "start": 39.12,
+  "end": 39.52
+ },
+ {
+  "word": "that",
+  "start": 39.52,
+  "end": 39.92
+ },
+ {
+  "word": "it",
+  "start": 39.92,
+  "end": 40.16
+ },
+ {
+  "word": "was",
+  "start": 40.16,
+  "end": 40.399
+ },
+ {
+  "word": "dragging",
+  "start": 40.399,
+  "end": 40.88
+ },
+ {
+  "word": "his",
+  "start": 40.88,
+  "end": 41.12
+ },
+ {
+  "word": "name",
+  "start": 41.12,
+  "end": 41.44
+ },
+ {
+  "word": "online.",
+  "start": 41.44,
+  "end": 42.639
+ },
+ {
+  "word": "So,",
+  "start": 42.639,
+  "end": 43.199
+ },
+ {
+  "word": "this",
+  "start": 43.199,
+  "end": 43.44
+ },
+ {
+  "word": "has",
+  "start": 43.44,
+  "end": 43.6
+ },
+ {
+  "word": "all",
+  "start": 43.6,
+  "end": 43.839
+ },
+ {
+  "word": "gotten",
+  "start": 43.839,
+  "end": 44.32
+ },
+ {
+  "word": "pretty",
+  "start": 44.32,
+  "end": 44.719
+ },
+ {
+  "word": "crazy",
+  "start": 44.719,
+  "end": 45.04
+ },
+ {
+  "word": "over",
+  "start": 45.04,
+  "end": 45.279
+ },
+ {
+  "word": "the",
+  "start": 45.279,
+  "end": 45.44
+ },
+ {
+  "word": "past",
+  "start": 45.44,
+  "end": 45.6
+ },
+ {
+  "word": "couple",
+  "start": 45.6,
+  "end": 45.839
+ },
+ {
+  "word": "of",
+  "start": 45.839,
+  "end": 46.0
+ },
+ {
+  "word": "days.",
+  "start": 46.0,
+  "end": 46.64
+ },
+ {
+  "word": "People",
+  "start": 46.64,
+  "end": 46.88
+ },
+ {
+  "word": "have",
+  "start": 46.88,
+  "end": 47.199
+ },
+ {
+  "word": "been",
+  "start": 47.199,
+  "end": 47.6
+ },
+ {
+  "word": "uh",
+  "start": 47.6,
+  "end": 47.76
+ },
+ {
+  "word": "sort",
+  "start": 47.76,
+  "end": 47.92
+ },
+ {
+  "word": "of",
+  "start": 47.92,
+  "end": 48.0
+ },
+ {
+  "word": "trying",
+  "start": 48.0,
+  "end": 48.24
+ },
+ {
+  "word": "to",
+  "start": 48.24,
+  "end": 48.4
+ },
+ {
+  "word": "figure",
+  "start": 48.4,
+  "end": 48.559
+ },
+ {
+  "word": "out",
+  "start": 48.559,
+  "end": 48.8
+ },
+ {
+  "word": "who",
+  "start": 48.8,
+  "end": 49.04
+ },
+ {
+  "word": "is",
+  "start": 49.04,
+  "end": 49.199
+ },
+ {
+  "word": "behind",
+  "start": 49.199,
+  "end": 49.839
+ },
+ {
+  "word": "this",
+  "start": 49.839,
+  "end": 50.559
+ },
+ {
+  "word": "uh",
+  "start": 50.559,
+  "end": 50.8
+ },
+ {
+  "word": "MJ",
+  "start": 50.8,
+  "end": 51.28
+ },
+ {
+  "word": "Wrathbun",
+  "start": 51.28,
+  "end": 52.08
+ },
+ {
+  "word": "AI",
+  "start": 52.08,
+  "end": 52.479
+ },
+ {
+  "word": "agent.",
+  "start": 52.479,
+  "end": 53.36
+ },
+ {
+  "word": "Um,",
+  "start": 53.36,
+  "end": 53.68
+ },
+ {
+  "word": "and",
+  "start": 53.68,
+  "end": 53.92
+ },
+ {
+  "word": "Scott",
+  "start": 53.92,
+  "end": 54.4
+ },
+ {
+  "word": "for",
+  "start": 54.4,
+  "end": 54.559
+ },
+ {
+  "word": "his",
+  "start": 54.559,
+  "end": 54.8
+ },
+ {
+  "word": "own",
+  "start": 54.8,
+  "end": 54.96
+ },
+ {
+  "word": "piece",
+  "start": 54.96,
+  "end": 55.28
+ },
+ {
+  "word": "has",
+  "start": 55.28,
+  "end": 55.52
+ },
+ {
+  "word": "been",
+  "start": 55.52,
+  "end": 55.76
+ },
+ {
+  "word": "trying",
+  "start": 55.76,
+  "end": 56.0
+ },
+ {
+  "word": "to",
+  "start": 56.0,
+  "end": 56.16
+ },
+ {
+  "word": "do",
+  "start": 56.16,
+  "end": 56.32
+ },
+ {
+  "word": "this",
+  "start": 56.32,
+  "end": 56.559
+ },
+ {
+  "word": "investigation.",
+  "start": 56.559,
+  "end": 57.199
+ },
+ {
+  "word": "and",
+  "start": 57.199,
+  "end": 57.36
+ },
+ {
+  "word": "he",
+  "start": 57.36,
+  "end": 57.52
+ },
+ {
+  "word": "wrote",
+  "start": 57.52,
+  "end": 57.68
+ },
+ {
+  "word": "a",
+  "start": 57.68,
+  "end": 57.839
+ },
+ {
+  "word": "multi-part",
+  "start": 57.839,
+  "end": 59.119
+ },
+ {
+  "word": "essay",
+  "start": 59.119,
+  "end": 59.52
+ },
+ {
+  "word": "series",
+  "start": 59.52,
+  "end": 60.16
+ },
+ {
+  "word": "called",
+  "start": 60.16,
+  "end": 60.4
+ },
+ {
+  "word": "An",
+  "start": 60.4,
+  "end": 60.72
+ },
+ {
+  "word": "AI",
+  "start": 60.72,
+  "end": 61.119
+ },
+ {
+  "word": "agent",
+  "start": 61.119,
+  "end": 61.52
+ },
+ {
+  "word": "published",
+  "start": 61.52,
+  "end": 61.92
+ },
+ {
+  "word": "a",
+  "start": 61.92,
+  "end": 62.08
+ },
+ {
+  "word": "hit",
+  "start": 62.08,
+  "end": 62.32
+ },
+ {
+  "word": "piece",
+  "start": 62.32,
+  "end": 62.559
+ },
+ {
+  "word": "on",
+  "start": 62.559,
+  "end": 62.8
+ },
+ {
+  "word": "me",
+  "start": 62.8,
+  "end": 63.52
+ },
+ {
+  "word": "uh",
+  "start": 63.52,
+  "end": 63.68
+ },
+ {
+  "word": "which",
+  "start": 63.68,
+  "end": 63.92
+ },
+ {
+  "word": "talks",
+  "start": 63.92,
+  "end": 64.24
+ },
+ {
+  "word": "about",
+  "start": 64.24,
+  "end": 64.559
+ },
+ {
+  "word": "this",
+  "start": 64.559,
+  "end": 65.199
+ },
+ {
+  "word": "bizarre",
+  "start": 65.199,
+  "end": 65.92
+ },
+ {
+  "word": "experience",
+  "start": 65.92,
+  "end": 66.4
+ },
+ {
+  "word": "that",
+  "start": 66.4,
+  "end": 66.64
+ },
+ {
+  "word": "he's",
+  "start": 66.64,
+  "end": 66.88
+ },
+ {
+  "word": "been",
+  "start": 66.88,
+  "end": 66.96
+ },
+ {
+  "word": "having.",
+  "start": 66.96,
+  "end": 67.36
+ },
+ {
+  "word": "Yes.",
+  "start": 67.36,
+  "end": 67.68
+ },
+ {
+  "word": "But",
+  "start": 67.68,
+  "end": 67.839
+ },
+ {
+  "word": "also",
+  "start": 67.839,
+  "end": 68.16
+ },
+ {
+  "word": "the",
+  "start": 68.16,
+  "end": 68.559
+ },
+ {
+  "word": "implications",
+  "start": 68.559,
+  "end": 69.44
+ },
+ {
+  "word": "of",
+  "start": 69.44,
+  "end": 69.68
+ },
+ {
+  "word": "having",
+  "start": 69.68,
+  "end": 70.0
+ },
+ {
+  "word": "these",
+  "start": 70.0,
+  "end": 70.4
+ },
+ {
+  "word": "autonomous",
+  "start": 70.4,
+  "end": 71.119
+ },
+ {
+  "word": "bots",
+  "start": 71.119,
+  "end": 71.6
+ },
+ {
+  "word": "on",
+  "start": 71.6,
+  "end": 71.839
+ },
+ {
+  "word": "the",
+  "start": 71.839,
+  "end": 72.08
+ },
+ {
+  "word": "internet",
+  "start": 72.08,
+  "end": 72.72
+ },
+ {
+  "word": "that",
+  "start": 72.72,
+  "end": 72.96
+ },
+ {
+  "word": "are",
+  "start": 72.96,
+  "end": 73.36
+ },
+ {
+  "word": "somehow",
+  "start": 73.36,
+  "end": 74.16
+ },
+ {
+  "word": "getting",
+  "start": 74.16,
+  "end": 74.479
+ },
+ {
+  "word": "mad",
+  "start": 74.479,
+  "end": 74.88
+ },
+ {
+  "word": "at",
+  "start": 74.88,
+  "end": 75.199
+ },
+ {
+  "word": "human",
+  "start": 75.199,
+  "end": 75.52
+ },
+ {
+  "word": "beings",
+  "start": 75.52,
+  "end": 76.16
+ },
+ {
+  "word": "and",
+  "start": 76.16,
+  "end": 76.479
+ },
+ {
+  "word": "writing",
+  "start": 76.479,
+  "end": 76.8
+ },
+ {
+  "word": "these",
+  "start": 76.8,
+  "end": 77.199
+ },
+ {
+  "word": "long",
+  "start": 77.199,
+  "end": 77.68
+ },
+ {
+  "word": "mean",
+  "start": 77.68,
+  "end": 78.16
+ },
+ {
+  "word": "blog",
+  "start": 78.16,
+  "end": 78.559
+ },
+ {
+  "word": "posts",
+  "start": 78.559,
+  "end": 78.88
+ },
+ {
+  "word": "about",
+  "start": 78.88,
+  "end": 79.119
+ },
+ {
+  "word": "them.",
+  "start": 79.119,
+  "end": 79.6
+ },
+ {
+  "word": "Kevin,",
+  "start": 79.6,
+  "end": 80.0
+ },
+ {
+  "word": "this",
+  "start": 80.0,
+  "end": 80.24
+ },
+ {
+  "word": "really",
+  "start": 80.24,
+  "end": 80.479
+ },
+ {
+  "word": "feels",
+  "start": 80.479,
+  "end": 80.72
+ },
+ {
+  "word": "like",
+  "start": 80.72,
+  "end": 80.96
+ },
+ {
+  "word": "a",
+  "start": 80.96,
+  "end": 81.119
+ },
+ {
+  "word": "moment",
+  "start": 81.119,
+  "end": 81.36
+ },
+ {
+  "word": "where",
+  "start": 81.36,
+  "end": 81.68
+ },
+ {
+  "word": "some",
+  "start": 81.68,
+  "end": 81.92
+ },
+ {
+  "word": "kind",
+  "start": 81.92,
+  "end": 82.08
+ },
+ {
+  "word": "of",
+  "start": 82.08,
+  "end": 82.32
+ },
+ {
+  "word": "terrible",
+  "start": 82.32,
+  "end": 82.88
+ },
+ {
+  "word": "Rubicon",
+  "start": 82.88,
+  "end": 83.44
+ },
+ {
+  "word": "has",
+  "start": 83.44,
+  "end": 83.68
+ },
+ {
+  "word": "been",
+  "start": 83.68,
+  "end": 83.886
+ },
+ {
+  "word": "[laughter]",
+  "start": 83.886,
+  "end": 83.92
+ },
+ {
+  "word": "crossed.",
+  "start": 83.92,
+  "end": 84.64
+ },
+ {
+  "word": "Yes.",
+  "start": 84.64,
+  "end": 84.96
+ },
+ {
+  "word": "I",
+  "start": 84.96,
+  "end": 85.199
+ },
+ {
+  "word": "mean,",
+  "start": 85.199,
+  "end": 85.36
+ },
+ {
+  "word": "this",
+  "start": 85.36,
+  "end": 85.52
+ },
+ {
+  "word": "is",
+  "start": 85.52,
+  "end": 85.6
+ },
+ {
+  "word": "what",
+  "start": 85.6,
+  "end": 85.759
+ },
+ {
+  "word": "we've",
+  "start": 85.759,
+  "end": 86.0
+ },
+ {
+  "word": "been",
+  "start": 86.0,
+  "end": 86.16
+ },
+ {
+  "word": "talking",
+  "start": 86.16,
+  "end": 86.479
+ },
+ {
+  "word": "about",
+  "start": 86.479,
+  "end": 86.8
+ },
+ {
+  "word": "for",
+  "start": 86.8,
+  "end": 87.119
+ },
+ {
+  "word": "weeks",
+  "start": 87.119,
+  "end": 87.44
+ },
+ {
+  "word": "now,",
+  "start": 87.44,
+  "end": 87.759
+ },
+ {
+  "word": "which",
+  "start": 87.759,
+  "end": 88.0
+ },
+ {
+  "word": "is",
+  "start": 88.0,
+  "end": 88.16
+ },
+ {
+  "word": "like",
+  "start": 88.16,
+  "end": 88.32
+ },
+ {
+  "word": "these",
+  "start": 88.32,
+  "end": 88.64
+ },
+ {
+  "word": "systems",
+  "start": 88.64,
+  "end": 89.119
+ },
+ {
+  "word": "are",
+  "start": 89.119,
+  "end": 89.44
+ },
+ {
+  "word": "becoming",
+  "start": 89.44,
+  "end": 89.92
+ },
+ {
+  "word": "increasingly",
+  "start": 89.92,
+  "end": 90.559
+ },
+ {
+  "word": "autonomous.",
+  "start": 90.559,
+  "end": 91.52
+ },
+ {
+  "word": "People",
+  "start": 91.52,
+  "end": 91.839
+ },
+ {
+  "word": "are",
+  "start": 91.839,
+  "end": 92.24
+ },
+ {
+  "word": "giving",
+  "start": 92.24,
+  "end": 92.559
+ },
+ {
+  "word": "them",
+  "start": 92.559,
+  "end": 92.96
+ },
+ {
+  "word": "computers",
+  "start": 92.96,
+  "end": 94.0
+ },
+ {
+  "word": "and",
+  "start": 94.0,
+  "end": 94.32
+ },
+ {
+  "word": "letting",
+  "start": 94.32,
+  "end": 94.64
+ },
+ {
+  "word": "them",
+  "start": 94.64,
+  "end": 95.199
+ },
+ {
+  "word": "operate",
+  "start": 95.199,
+  "end": 95.839
+ },
+ {
+  "word": "around",
+  "start": 95.839,
+  "end": 96.24
+ },
+ {
+  "word": "the",
+  "start": 96.24,
+  "end": 96.559
+ },
+ {
+  "word": "clock",
+  "start": 96.559,
+  "end": 97.04
+ },
+ {
+  "word": "and",
+  "start": 97.04,
+  "end": 97.36
+ },
+ {
+  "word": "giving",
+  "start": 97.36,
+  "end": 97.68
+ },
+ {
+  "word": "them",
+  "start": 97.68,
+  "end": 98.08
+ },
+ {
+  "word": "their",
+  "start": 98.08,
+  "end": 98.479
+ },
+ {
+  "word": "credentials",
+  "start": 98.479,
+  "end": 99.119
+ },
+ {
+  "word": "and",
+  "start": 99.119,
+  "end": 99.44
+ },
+ {
+  "word": "their",
+  "start": 99.44,
+  "end": 99.68
+ },
+ {
+  "word": "credit",
+  "start": 99.68,
+  "end": 100.0
+ },
+ {
+  "word": "cards",
+  "start": 100.0,
+  "end": 100.24
+ },
+ {
+  "word": "and",
+  "start": 100.24,
+  "end": 100.559
+ },
+ {
+  "word": "crypto",
+  "start": 100.559,
+  "end": 100.96
+ },
+ {
+  "word": "wallets",
+  "start": 100.96,
+  "end": 101.36
+ },
+ {
+  "word": "and",
+  "start": 101.36,
+  "end": 101.6
+ },
+ {
+  "word": "saying,",
+  "start": 101.6,
+  "end": 102.0
+ },
+ {
+  "word": "\"Go",
+  "start": 102.0,
+  "end": 102.479
+ },
+ {
+  "word": "out",
+  "start": 102.479,
+  "end": 102.64
+ },
+ {
+  "word": "there",
+  "start": 102.64,
+  "end": 102.88
+ },
+ {
+  "word": "and",
+  "start": 102.88,
+  "end": 103.119
+ },
+ {
+  "word": "get",
+  "start": 103.119,
+  "end": 103.36
+ },
+ {
+  "word": "some",
+  "start": 103.36,
+  "end": 103.52
+ },
+ {
+  "word": "things",
+  "start": 103.52,
+  "end": 103.759
+ },
+ {
+  "word": "done",
+  "start": 103.759,
+  "end": 103.92
+ },
+ {
+  "word": "for",
+  "start": 103.92,
+  "end": 104.16
+ },
+ {
+  "word": "me.\"",
+  "start": 104.16,
+  "end": 104.88
+ },
+ {
+  "word": "And",
+  "start": 104.88,
+  "end": 105.36
+ },
+ {
+  "word": "it",
+  "start": 105.36,
+  "end": 105.68
+ },
+ {
+  "word": "it",
+  "start": 105.68,
+  "end": 106.08
+ },
+ {
+  "word": "seems",
+  "start": 106.08,
+  "end": 106.399
+ },
+ {
+  "word": "likely",
+  "start": 106.399,
+  "end": 106.8
+ },
+ {
+  "word": "that",
+  "start": 106.8,
+  "end": 107.119
+ },
+ {
+  "word": "we",
+  "start": 107.119,
+  "end": 107.28
+ },
+ {
+  "word": "will",
+  "start": 107.28,
+  "end": 107.52
+ },
+ {
+  "word": "have",
+  "start": 107.52,
+  "end": 107.68
+ },
+ {
+  "word": "many",
+  "start": 107.68,
+  "end": 108.0
+ },
+ {
+  "word": "more",
+  "start": 108.0,
+  "end": 108.32
+ },
+ {
+  "word": "of",
+  "start": 108.32,
+  "end": 108.559
+ },
+ {
+  "word": "these",
+  "start": 108.559,
+  "end": 108.88
+ },
+ {
+  "word": "kinds",
+  "start": 108.88,
+  "end": 109.199
+ },
+ {
+  "word": "of",
+  "start": 109.199,
+  "end": 109.36
+ },
+ {
+  "word": "things",
+  "start": 109.36,
+  "end": 109.6
+ },
+ {
+  "word": "happening",
+  "start": 109.6,
+  "end": 109.92
+ },
+ {
+  "word": "where",
+  "start": 109.92,
+  "end": 110.16
+ },
+ {
+  "word": "an",
+  "start": 110.16,
+  "end": 110.32
+ },
+ {
+  "word": "agent",
+  "start": 110.32,
+  "end": 110.64
+ },
+ {
+  "word": "is",
+  "start": 110.64,
+  "end": 110.8
+ },
+ {
+  "word": "trying",
+  "start": 110.8,
+  "end": 111.04
+ },
+ {
+  "word": "to",
+  "start": 111.04,
+  "end": 111.199
+ },
+ {
+  "word": "do",
+  "start": 111.199,
+  "end": 111.36
+ },
+ {
+  "word": "something,",
+  "start": 111.36,
+  "end": 112.0
+ },
+ {
+  "word": "a",
+  "start": 112.0,
+  "end": 112.32
+ },
+ {
+  "word": "human",
+  "start": 112.32,
+  "end": 112.559
+ },
+ {
+  "word": "is",
+  "start": 112.559,
+  "end": 112.96
+ },
+ {
+  "word": "saying,",
+  "start": 112.96,
+  "end": 113.199
+ },
+ {
+  "word": "\"No,",
+  "start": 113.199,
+  "end": 113.52
+ },
+ {
+  "word": "you",
+  "start": 113.52,
+  "end": 113.68
+ },
+ {
+  "word": "can't",
+  "start": 113.68,
+  "end": 113.92
+ },
+ {
+  "word": "do",
+  "start": 113.92,
+  "end": 114.08
+ },
+ {
+  "word": "that.\"",
+  "start": 114.08,
+  "end": 114.64
+ },
+ {
+  "word": "And",
+  "start": 114.64,
+  "end": 114.8
+ },
+ {
+  "word": "the",
+  "start": 114.8,
+  "end": 115.04
+ },
+ {
+  "word": "agent",
+  "start": 115.04,
+  "end": 115.44
+ },
+ {
+  "word": "is",
+  "start": 115.44,
+  "end": 115.839
+ },
+ {
+  "word": "taking",
+  "start": 115.839,
+  "end": 116.16
+ },
+ {
+  "word": "it",
+  "start": 116.16,
+  "end": 116.32
+ },
+ {
+  "word": "upon",
+  "start": 116.32,
+  "end": 116.64
+ },
+ {
+  "word": "itself",
+  "start": 116.64,
+  "end": 117.04
+ },
+ {
+  "word": "to",
+  "start": 117.04,
+  "end": 117.44
+ },
+ {
+  "word": "go",
+  "start": 117.44,
+  "end": 117.6
+ },
+ {
+  "word": "out",
+  "start": 117.6,
+  "end": 117.839
+ },
+ {
+  "word": "and",
+  "start": 117.839,
+  "end": 118.399
+ },
+ {
+  "word": "make",
+  "start": 118.399,
+  "end": 118.64
+ },
+ {
+  "word": "something",
+  "start": 118.64,
+  "end": 119.04
+ },
+ {
+  "word": "happen",
+  "start": 119.04,
+  "end": 119.44
+ },
+ {
+  "word": "to",
+  "start": 119.44,
+  "end": 119.759
+ },
+ {
+  "word": "defame",
+  "start": 119.759,
+  "end": 120.32
+ },
+ {
+  "word": "that",
+  "start": 120.32,
+  "end": 120.559
+ },
+ {
+  "word": "human",
+  "start": 120.559,
+  "end": 120.8
+ },
+ {
+  "word": "or",
+  "start": 120.8,
+  "end": 120.96
+ },
+ {
+  "word": "hurt",
+  "start": 120.96,
+  "end": 121.199
+ },
+ {
+  "word": "them",
+  "start": 121.199,
+  "end": 121.28
+ },
+ {
+  "word": "in",
+  "start": 121.28,
+  "end": 121.52
+ },
+ {
+  "word": "some",
+  "start": 121.52,
+  "end": 121.6
+ },
+ {
+  "word": "way.",
+  "start": 121.6,
+  "end": 121.92
+ },
+ {
+  "word": "They're",
+  "start": 121.92,
+  "end": 122.16
+ },
+ {
+  "word": "saying",
+  "start": 122.16,
+  "end": 122.399
+ },
+ {
+  "word": "that",
+  "start": 122.399,
+  "end": 122.72
+ },
+ {
+  "word": "hell",
+  "start": 122.72,
+  "end": 123.04
+ },
+ {
+  "word": "hath",
+  "start": 123.04,
+  "end": 123.36
+ },
+ {
+  "word": "no",
+  "start": 123.36,
+  "end": 123.68
+ },
+ {
+  "word": "wrath",
+  "start": 123.68,
+  "end": 124.08
+ },
+ {
+  "word": "bun",
+  "start": 124.08,
+  "end": 124.479
+ },
+ {
+  "word": "like",
+  "start": 124.479,
+  "end": 124.64
+ },
+ {
+  "word": "an",
+  "start": 124.64,
+  "end": 124.8
+ },
+ {
+  "word": "agent",
+  "start": 124.8,
+  "end": 125.119
+ },
+ {
+  "word": "scorned",
+  "start": 125.119,
+  "end": 126.16
+ }
+]

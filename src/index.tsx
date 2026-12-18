@@ -1,4 +1,5 @@
 import {registerRoot, Composition} from "remotion";
+import { ClipSkydiveSamYourComputer, ClipSkydiveTwoHours, ClipSkydiveEntireScreen, ClipSkydiveWeeksOfPain, ClipSkydiveRipKeyboard, ClipSkydiveNeverUsedIllustrator, ClipSkydiveLostForever, SKYDIVE_DURATIONS } from "./clip-skydive";
 import { MangaVideo, DURATION_FRAMES as MANGA_FRAMES, FPS as MANGA_FPS } from "./manga-video-pdf";
 import { TutorialVideo, DURATION_FRAMES as TUTORIAL_FRAMES, FPS as TUTORIAL_FPS } from "./inference-video";
 import { V4LibraryDemo } from "./v4-library-demo";
@@ -19,6 +20,9 @@ import { Fable5BanBlueprint, DURATION as FABLE5_BAN_DURATION, FPS as FABLE5_BAN_
 import { MeeshoStoryBlueprint, DURATION as MEESHO_STORY_DURATION, FPS as MEESHO_STORY_FPS } from "./meesho-story-blueprint";
 import { HassabisStoryBlueprint, DURATION as HASSABIS_STORY_DURATION, FPS as HASSABIS_STORY_FPS } from "./hassabis-story-blueprint";
 import { KimiK3Blueprint, DURATION as KIMI_K3_DURATION, FPS as KIMI_K3_FPS } from "./kimi-k3-blueprint";
+import { RobloxAiBlueprint, DURATION as ROBLOX_AI_DURATION, FPS as ROBLOX_AI_FPS } from "./roblox-ai-blueprint";
+import { AstryxBlueprint, DURATION as ASTRYX_DURATION, FPS as ASTRYX_FPS } from "./astryx-blueprint";
+import { BuzzBlueprint, DURATION as BUZZ_DURATION, FPS as BUZZ_FPS } from "./buzz-blueprint";
 import { ClipSpacexMoondriver, DURATION as CLIP_SPACEX_DURATION } from "./clip-spacex-moondriver";
 import { ClipSpacexStarship, DURATION as CLIP_STARSHIP_DURATION } from "./clip-spacex-starship";
 import { ClipSpacexMarketshare, DURATION as CLIP_MARKETSHARE_DURATION } from "./clip-spacex-marketshare";
@@ -48,6 +52,16 @@ import { ClipOlahlexGrowVsProgram, DURATION as CLIP_OLAHLEX_GROW_DURATION } from
 import { ClipOlahlexTrumpNeuron, DURATION as CLIP_OLAHLEX_TRUMP_DURATION } from "./clip-olahlex-trump-neuron";
 import { ClipOlahlexWord2vecQuiz, DURATION as CLIP_OLAHLEX_W2V_DURATION } from "./clip-olahlex-word2vec-quiz";
 import { ClipOlahlexSuperposition, DURATION as CLIP_OLAHLEX_SUPERPOS_DURATION } from "./clip-olahlex-superposition";
+import { ClipOlahlexCardTestA, DURATION as CLIP_OLAHLEX_CARD_A_DURATION } from "./clip-olahlex-card-test-a";
+import { ClipOlahlexCardTestB, DURATION as CLIP_OLAHLEX_CARD_B_DURATION } from "./clip-olahlex-card-test-b";
+import { ClipOlahlexCardTestC, DURATION as CLIP_OLAHLEX_CARD_C_DURATION } from "./clip-olahlex-card-test-c";
+import { ClipMuskCaptionTestA, DURATION as CLIP_MUSK_CAPTION_A_DURATION } from "./clip-musk-caption-test-a";
+import { ClipMuskCaptionTestB, DURATION as CLIP_MUSK_CAPTION_B_DURATION } from "./clip-musk-caption-test-b";
+import { ClipMuskCaptionTestC, DURATION as CLIP_MUSK_CAPTION_C_DURATION } from "./clip-musk-caption-test-c";
+import { ClipLovableDurTestA1, DURATION as CLIP_LOVABLE_DUR_A1_DURATION } from "./clip-lovable-dur-test-a1";
+import { ClipLovableDurTestA2, DURATION as CLIP_LOVABLE_DUR_A2_DURATION } from "./clip-lovable-dur-test-a2";
+import { ClipLovableDurTestB1, DURATION as CLIP_LOVABLE_DUR_B1_DURATION } from "./clip-lovable-dur-test-b1";
+import { ClipLovableDurTestB2, DURATION as CLIP_LOVABLE_DUR_B2_DURATION } from "./clip-lovable-dur-test-b2";
 import { ClipOlahlexCaloricTheory, DURATION as CLIP_OLAHLEX_CALORIC_DURATION } from "./clip-olahlex-caloric-theory";
 import { ClipOlahlexHintonJoke, DURATION as CLIP_OLAHLEX_HINTON_DURATION } from "./clip-olahlex-hinton-joke";
 import { ClipSpotifyIdePrediction, DURATION as CLIP_SPOTIFY_IDE_DURATION } from "./clip-spotify-ide-prediction";
@@ -112,6 +126,114 @@ import { ClipKarpathyAtoms, DURATION as CLIP_KARPATHY_ATOMS } from "./clip-karpa
 import { ClipArmstrongBitcoinOrigin, DURATION as CLIP_ARMSTRONG_BITCOIN } from "./clip-armstrong-bitcoin-origin";
 import { ClipArmstrongIndiaTax, DURATION as CLIP_ARMSTRONG_INDIATAX } from "./clip-armstrong-india-tax";
 import { ClipArmstrongHedonicTreadmill, DURATION as CLIP_ARMSTRONG_TREADMILL } from "./clip-armstrong-hedonic-treadmill";
+import { ClipMuskWorstPerson, DURATION as CLIP_MUSK_WORST_PERSON } from "./clip-musk-worst-person";
+import { ClipMuskEmptyShell, DURATION as CLIP_MUSK_EMPTY_SHELL } from "./clip-musk-empty-shell";
+import { ClipMuskFlatOutLied, DURATION as CLIP_MUSK_FLAT_OUT_LIED } from "./clip-musk-flat-out-lied";
+import { ClipMuskPureHell, DURATION as CLIP_MUSK_PURE_HELL } from "./clip-musk-pure-hell";
+import { ClipMuskNotOnePerson, DURATION as CLIP_MUSK_NOT_ONE_PERSON } from "./clip-musk-not-one-person";
+import { ClipMuskBarbecueFactory, DURATION as CLIP_MUSK_BARBECUE_FACTORY } from "./clip-musk-barbecue-factory";
+import { ClipFounderyEquitySplit, DURATION as CLIP_FOUNDERY_EQUITY_SPLIT } from "./clip-foundery-equity-split";
+import { ClipFounderyOurFault, DURATION as CLIP_FOUNDERY_OUR_FAULT } from "./clip-foundery-our-fault";
+import { ClipFounderyDrugsAnalogy, DURATION as CLIP_FOUNDERY_DRUGS_ANALOGY } from "./clip-foundery-drugs-analogy";
+import { ClipFounderyRichKid, DURATION as CLIP_FOUNDERY_RICH_KID } from "./clip-foundery-rich-kid";
+import { ClipFounderyComeback, DURATION as CLIP_FOUNDERY_COMEBACK } from "./clip-foundery-comeback";
+import { ClipFounderyPhilosophicalHigh, DURATION as CLIP_FOUNDERY_PHILOSOPHICAL_HIGH } from "./clip-foundery-philosophical-high";
+import { ClipMrbeastDeafDaddy, DURATION as CLIP_MRBEAST_DEAF_DADDY } from "./clip-mrbeast-deaf-daddy";
+import { ClipMrbeastChildLaborReveal, DURATION as CLIP_MRBEAST_CHILDLABOR_REVEAL } from "./clip-mrbeast-child-labor-reveal";
+import { ClipMrbeastChildLaborResults, DURATION as CLIP_MRBEAST_CHILDLABOR_RESULTS } from "./clip-mrbeast-child-labor-results";
+import { ClipMrbeast850mViewers, DURATION as CLIP_MRBEAST_850M_VIEWERS } from "./clip-mrbeast-850m-viewers";
+import { ClipMrbeastOnlyfansStat, DURATION as CLIP_MRBEAST_ONLYFANS } from "./clip-mrbeast-onlyfans-stat";
+import { ClipMrbeastDinoAiClone, DURATION as CLIP_MRBEAST_DINO } from "./clip-mrbeast-dino-ai-clone";
+import { ClipMrbeastZuckColosseum, DURATION as CLIP_MRBEAST_ZUCK_COLOSSEUM } from "./clip-mrbeast-zuck-colosseum";
+import { ClipKalanickPirateNavy, DURATION as CLIP_KALANICK_PIRATE_NAVY } from "./clip-kalanick-pirate-navy";
+import { ClipKalanickShoplifting, DURATION as CLIP_KALANICK_SHOPLIFTING } from "./clip-kalanick-shoplifting";
+import { ClipKalanickAnchorFundraise, DURATION as CLIP_KALANICK_ANCHOR_FUNDRAISE } from "./clip-kalanick-anchor-fundraise";
+import { ClipKalanickScaleCollapse, DURATION as CLIP_KALANICK_SCALE_COLLAPSE } from "./clip-kalanick-scale-collapse";
+import { ClipKalanickBezosAmazons, DURATION as CLIP_KALANICK_BEZOS_AMAZONS } from "./clip-kalanick-bezos-amazons";
+import { ClipKalanickFoodComputer, DURATION as CLIP_KALANICK_FOOD_COMPUTER } from "./clip-kalanick-food-computer";
+import { ClipKalanickBreakupMetaphor, DURATION as CLIP_KALANICK_BREAKUP_METAPHOR } from "./clip-kalanick-breakup-metaphor";
+import { ClipMuskChimps, DURATION as CLIP_MUSK_CHIMPS } from "./clip-musk-chimps";
+import { ClipMuskDoomAccept, DURATION as CLIP_MUSK_DOOM_ACCEPT } from "./clip-musk-doom-accept";
+import { ClipMuskHeatDeath, DURATION as CLIP_MUSK_HEAT_DEATH } from "./clip-musk-heat-death";
+import { ClipMuskRocketRisk, DURATION as CLIP_MUSK_ROCKET_RISK } from "./clip-musk-rocket-risk";
+import { ClipMuskAltmanBetrayal, DURATION as CLIP_MUSK_ALTMAN_BETRAYAL } from "./clip-musk-altman-betrayal";
+import { ClipMuskRoadToHell, DURATION as CLIP_MUSK_ROAD_TO_HELL } from "./clip-musk-road-to-hell";
+import { ClipAltmanAuthoritarianism, DURATION as CLIP_ALTMAN_AUTHORITARIANISM } from "./clip-altman-authoritarianism";
+import { ClipAltmanDeathStar, DURATION as CLIP_ALTMAN_DEATH_STAR } from "./clip-altman-death-star";
+import { ClipAltmanGoogleSurvive, DURATION as CLIP_ALTMAN_GOOGLE_SURVIVE } from "./clip-altman-google-survive";
+import { ClipAltmanTiktok, DURATION as CLIP_ALTMAN_TIKTOK } from "./clip-altman-tiktok";
+import { ClipAltmanSingularity, DURATION as CLIP_ALTMAN_SINGULARITY } from "./clip-altman-singularity";
+import { ClipAltmanCannon, DURATION as CLIP_ALTMAN_CANNON } from "./clip-altman-cannon";
+import { ClipAltmanMasa, DURATION as CLIP_ALTMAN_MASA } from "./clip-altman-masa";
+import { ClipJensenFryTextbooks, DURATION as CLIP_JENSEN_FRY_TEXTBOOKS } from "./clip-jensen-fry-textbooks";
+import { ClipJensenSegaYouGotIt, DURATION as CLIP_JENSEN_SEGA_YOU_GOT_IT } from "./clip-jensen-sega-you-got-it";
+import { ClipJensenFounderMode, DURATION as CLIP_JENSEN_FOUNDER_MODE } from "./clip-jensen-founder-mode";
+import { ClipJensenAiBackwards, DURATION as CLIP_JENSEN_AI_BACKWARDS } from "./clip-jensen-ai-backwards";
+import { ClipJensenLongDivision, DURATION as CLIP_JENSEN_LONG_DIVISION } from "./clip-jensen-long-division";
+import { ClipJensenBarelyKnow, DURATION as CLIP_JENSEN_BARELY_KNOW } from "./clip-jensen-barely-know";
+import { ClipJensenOvercomeToday, DURATION as CLIP_JENSEN_OVERCOME_TODAY } from "./clip-jensen-overcome-today";
+import { ClipBorisNeuronsInjection, DURATION as CLIP_BORIS_NEURONS_INJECTION } from "./clip-boris-neurons-injection";
+import { ClipBorisDeleted80, DURATION as CLIP_BORIS_DELETED_80 } from "./clip-boris-deleted-80";
+import { ClipBorisBirthStory, DURATION as CLIP_BORIS_BIRTH_STORY } from "./clip-boris-birth-story";
+import { ClipBorisBunRewrite, DURATION as CLIP_BORIS_BUN_REWRITE } from "./clip-boris-bun-rewrite";
+import { ClipBorisOpusDraws, DURATION as CLIP_BORIS_OPUS_DRAWS } from "./clip-boris-opus-draws";
+import { ClipBorisTwoWeekTask, DURATION as CLIP_BORIS_TWO_WEEK_TASK } from "./clip-boris-two-week-task";
+import { ClipBorisAbstractionPolice, DURATION as CLIP_BORIS_ABSTRACTION_POLICE } from "./clip-boris-abstraction-police";
+import { ClipAltman3moTo7min, DURATION as CLIP_ALTMAN_3MO_7MIN } from "./clip-altman-3mo-7min";
+import { ClipAltmanBiggestSecret, DURATION as CLIP_ALTMAN_BIGGEST_SECRET } from "./clip-altman-biggest-secret";
+import { ClipAltmanAgi5045, DURATION as CLIP_ALTMAN_AGI_5045 } from "./clip-altman-agi-5045";
+import { ClipAltmanHfRealdeal, DURATION as CLIP_ALTMAN_HF_REALDEAL } from "./clip-altman-hf-realdeal";
+import { ClipAltmanTwitterHaters, DURATION as CLIP_ALTMAN_TWITTER_HATERS } from "./clip-altman-twitter-haters";
+import { ClipAltmanTokenGrowth, DURATION as CLIP_ALTMAN_TOKEN_GROWTH } from "./clip-altman-token-growth";
+import { ClipAltmanMessageBottle, DURATION as CLIP_ALTMAN_MESSAGE_BOTTLE } from "./clip-altman-message-bottle";
+import { ClipThielAirlinesGoogle, DURATION as CLIP_THIEL_AIRLINES_GOOGLE } from "./clip-thiel-airlines-google";
+import { ClipMuskFirstPrinciples, DURATION as CLIP_MUSK_FIRST_PRINCIPLES } from "./clip-musk-first-principles";
+import { ClipAltmanIdeaFormula, DURATION as CLIP_ALTMAN_IDEA_FORMULA } from "./clip-altman-idea-formula";
+import { ClipAltmanBadIdeas, DURATION as CLIP_ALTMAN_BAD_IDEAS } from "./clip-altman-bad-ideas";
+import { ClipAltmanLoveUsers, DURATION as CLIP_ALTMAN_LOVE_USERS } from "./clip-altman-love-users";
+import { ClipAltmanFanaticalPinterest, DURATION as CLIP_ALTMAN_FANATICAL_PINTEREST } from "./clip-altman-fanatical-pinterest";
+import { ClipMoskovitzSocialNetworkMyth, DURATION as CLIP_MOSKOVITZ_SOCIAL_NETWORK_MYTH } from "./clip-moskovitz-social-network-myth";
+import { ClipMoskovitzMoreCommitted, DURATION as CLIP_MOSKOVITZ_MORE_COMMITTED } from "./clip-moskovitz-more-committed";
+import { ClipMoskovitzEquityMath, DURATION as CLIP_MOSKOVITZ_EQUITY_MATH } from "./clip-moskovitz-equity-math";
+import { ClipAltmanWhyNowReframe, DURATION as CLIP_ALTMAN_WHY_NOW_REFRAME } from "./clip-altman-why-now-reframe";
+import { ClipAltmanWhyNowShockstat, DURATION as CLIP_ALTMAN_WHY_NOW_SHOCKSTAT } from "./clip-altman-why-now-shockstat";
+import { ClipAltmanWhyNowQuestion, DURATION as CLIP_ALTMAN_WHY_NOW_QUESTION } from "./clip-altman-why-now-question";
+import { ClipThielSmallMarketsReframe, DURATION as CLIP_THIEL_SMALL_MARKETS_REFRAME } from "./clip-thiel-small-markets-reframe";
+import { ClipThielSmallMarketsShockstat, DURATION as CLIP_THIEL_SMALL_MARKETS_SHOCKSTAT } from "./clip-thiel-small-markets-shockstat";
+import { ClipThielSmallMarketsQuestion, DURATION as CLIP_THIEL_SMALL_MARKETS_QUESTION } from "./clip-thiel-small-markets-question";
+import { ClipThielPaypalDcfReframe, DURATION as CLIP_THIEL_PAYPAL_DCF_REFRAME } from "./clip-thiel-paypal-dcf-reframe";
+import { ClipThielPaypalDcfShockstat, DURATION as CLIP_THIEL_PAYPAL_DCF_SHOCKSTAT } from "./clip-thiel-paypal-dcf-shockstat";
+import { ClipThielPaypalDcfQuestion, DURATION as CLIP_THIEL_PAYPAL_DCF_QUESTION } from "./clip-thiel-paypal-dcf-question";
+import { ClipWaveformAppleOpenaiReframe, DURATION as CLIP_WAVEFORM_APPLE_OPENAI_REFRAME } from "./clip-waveform-apple-openai-reframe";
+import { ClipWaveformAppleOpenaiShockstat, DURATION as CLIP_WAVEFORM_APPLE_OPENAI_SHOCKSTAT } from "./clip-waveform-apple-openai-shockstat";
+import { ClipWaveformAppleOpenaiQuestion, DURATION as CLIP_WAVEFORM_APPLE_OPENAI_QUESTION } from "./clip-waveform-apple-openai-question";
+import { ClipWaveformSelfInvestigationReframe, DURATION as CLIP_WAVEFORM_SELF_INVESTIGATION_REFRAME } from "./clip-waveform-self-investigation-reframe";
+import { ClipWaveformSelfInvestigationShockstat, DURATION as CLIP_WAVEFORM_SELF_INVESTIGATION_SHOCKSTAT } from "./clip-waveform-self-investigation-shockstat";
+import { ClipWaveformSelfInvestigationQuestion, DURATION as CLIP_WAVEFORM_SELF_INVESTIGATION_QUESTION } from "./clip-waveform-self-investigation-question";
+import { ClipHardforkAiHitpieceReframe, DURATION as CLIP_HARDFORK_AI_HITPIECE_REFRAME } from "./clip-hardfork-ai-hitpiece-reframe";
+import { ClipHardforkAiHitpieceShockstat, DURATION as CLIP_HARDFORK_AI_HITPIECE_SHOCKSTAT } from "./clip-hardfork-ai-hitpiece-shockstat";
+import { ClipHardforkAiHitpieceQuestion, DURATION as CLIP_HARDFORK_AI_HITPIECE_QUESTION } from "./clip-hardfork-ai-hitpiece-question";
+import { ClipBorisLoopsAbstraction, DURATION as CLIP_BORIS_LOOPS_ABSTRACTION } from "./clip-boris-loops-abstraction";
+import { ClipBoris8xBottleneck, DURATION as CLIP_BORIS_8X_BOTTLENECK } from "./clip-boris-8x-bottleneck";
+import { ClipBorisScalingAgents, DURATION as CLIP_BORIS_SCALING_AGENTS } from "./clip-boris-scaling-agents";
+import { ClipBorisSubagents, DURATION as CLIP_BORIS_SUBAGENTS } from "./clip-boris-subagents";
+import { ClipBorisDynamicWorkflows, DURATION as CLIP_BORIS_DYNAMIC_WORKFLOWS } from "./clip-boris-dynamic-workflows";
+import { ClipBorisRoi, DURATION as CLIP_BORIS_ROI } from "./clip-boris-roi";
+import { ClipBorisEvalsVibes, DURATION as CLIP_BORIS_EVALS_VIBES } from "./clip-boris-evals-vibes";
+import { ClipWangGoliathGoliath, DURATION as CLIP_WANG_GOLIATH_GOLIATH } from "./clip-wang-goliath-goliath";
+import { ClipWangCatsDigitalGod, DURATION as CLIP_WANG_CATS_DIGITAL_GOD } from "./clip-wang-cats-digital-god";
+import { ClipWangVisionScarce, DURATION as CLIP_WANG_VISION_SCARCE } from "./clip-wang-vision-scarce";
+import { ClipWang8xCheaperOpus, DURATION as CLIP_WANG_8X_CHEAPER_OPUS } from "./clip-wang-8x-cheaper-opus";
+import { ClipWangTalentDensity, DURATION as CLIP_WANG_TALENT_DENSITY } from "./clip-wang-talent-density";
+import { ClipWangOnceInCiv, DURATION as CLIP_WANG_ONCE_IN_CIV } from "./clip-wang-once-in-civ";
+import { ClipWangTrillionAgents, DURATION as CLIP_WANG_TRILLION_AGENTS } from "./clip-wang-trillion-agents";
+import { ClipThielHollywoodPitch, DURATION as CLIP_THIEL_HOLLYWOOD_PITCH } from "./clip-thiel-hollywood-pitch";
+import { ClipThielAnnaKarenina, DURATION as CLIP_THIEL_ANNA_KARENINA } from "./clip-thiel-anna-karenina";
+import { ClipThielLastMover, DURATION as CLIP_THIEL_LAST_MOVER } from "./clip-thiel-last-mover";
+import { ClipThielPhysicistWright, DURATION as CLIP_THIEL_PHYSICIST_WRIGHT } from "./clip-thiel-physicist-wright";
+import { ClipThielMovieStarStat, DURATION as CLIP_THIEL_MOVIE_STAR_STAT } from "./clip-thiel-movie-star-stat";
+import { ClipThielAlcatrazStory, DURATION as CLIP_THIEL_ALCATRAZ_STORY } from "./clip-thiel-alcatraz-story";
+import { WaddleBlueprint, DURATION as WADDLE_DURATION } from "./waddle-blueprint";
 import { ClipArmstrongGuillotineParable, DURATION as CLIP_ARMSTRONG_GUILLOTINE } from "./clip-armstrong-guillotine-parable";
 import { ClipArmstrongShortAi, DURATION as CLIP_ARMSTRONG_SHORTAI } from "./clip-armstrong-short-ai";
 import { ClipArmstrongSleepDrug, DURATION as CLIP_ARMSTRONG_SLEEPDRUG } from "./clip-armstrong-sleep-drug";
@@ -158,7 +280,43 @@ import { ClipNavalPanelFortune500, DURATION as CLIP_NAVAL_FORTUNE500_DURATION } 
 import { ClipNavalPanelLsdMode, DURATION as CLIP_NAVAL_LSD_DURATION } from "./clip-naval-panel-lsd-mode";
 import { PageAgentBlueprint, DURATION as PAGE_AGENT_DURATION, FPS as PAGE_AGENT_FPS } from "./page-agent-blueprint";
 import { GalleryBrandAsset1 } from "./brand-gallery";
+import { OrbitshiftExplainerBlueprint, DURATION as ORBITSHIFT_EXPLAINER_DURATION, FPS as ORBITSHIFT_EXPLAINER_FPS } from "./orbitshift-explainer-blueprint";
 import { ClipLaneOutro, CLIP_LANE_OUTRO_DURATION_SECONDS } from "./components/clip-lane-outro";
+import { ClipMuskAi5Years, DURATION as CLIP_MUSK_AI_5YEARS } from "./clip-musk-ai-5years";
+import { ClipMuskMoney2036, DURATION as CLIP_MUSK_MONEY_2036 } from "./clip-musk-money-2036";
+import { ClipMuskPdoom, DURATION as CLIP_MUSK_PDOOM } from "./clip-musk-pdoom";
+import { ClipMuskStockfish, DURATION as CLIP_MUSK_STOCKFISH } from "./clip-musk-stockfish";
+import { ClipMuskCivilWar, DURATION as CLIP_MUSK_CIVIL_WAR } from "./clip-musk-civil-war";
+import { ClipMuskAppleJobs, DURATION as CLIP_MUSK_APPLE_JOBS } from "./clip-musk-apple-jobs";
+import { ClipSteveJobsBusinessFolklore, ClipSteveJobsMouse, ClipSteveJobsProcess, ClipSteveJobsAPlayers, ClipSteveJobsFeedback, ClipSteveJobsMicrosoft, ClipSteveJobsArtists, STEVE_JOBS_DURATIONS } from "./clip-steve-jobs-best-seven";
+import { ClipMuskRobotBattles, DURATION as CLIP_MUSK_ROBOT_BATTLES } from "./clip-musk-robot-battles";
+import { ClipAnyboticsRobotDogs, DURATION as CLIP_ANYBOTICS_ROBOT_DOGS } from "./clip-anybotics-robot-dogs";
+import { Clip1xHardTakeoff, DURATION as CLIP_1X_HARD_TAKEOFF } from "./clip-1x-hard-takeoff";
+import { ClipBdChinaNo, DURATION as CLIP_BD_CHINA_NO } from "./clip-bd-china-no";
+import { ClipAgilityDollarHour, DURATION as CLIP_AGILITY_DOLLAR_HOUR } from "./clip-agility-dollar-hour";
+import { ClipBdAtlasBattery, DURATION as CLIP_BD_ATLAS_BATTERY } from "./clip-bd-atlas-battery";
+import { ClipAgilityClanker, DURATION as CLIP_AGILITY_CLANKER } from "./clip-agility-clanker";
+import { ClipGarrytanPersonalAgiThesis, DURATION as CLIP_GARRYTAN_PERSONAL_AGI_THESIS } from "./clip-garrytan-personal-agi-thesis";
+import { ClipGarrytan400xProductivity, DURATION as CLIP_GARRYTAN_400X_PRODUCTIVITY } from "./clip-garrytan-400x-productivity";
+import { ClipGarrytan2x100xClaude, DURATION as CLIP_GARRYTAN_2X_100X_CLAUDE } from "./clip-garrytan-2x-100x-claude";
+import { ClipGarrytanHarryPotterMemory, DURATION as CLIP_GARRYTAN_HARRY_POTTER_MEMORY } from "./clip-garrytan-harry-potter-memory";
+import { ClipGarrytanGarbageDumpSearch, DURATION as CLIP_GARRYTAN_GARBAGE_DUMP_SEARCH } from "./clip-garrytan-garbage-dump-search";
+import { ClipGarrytanLoomBelongedMill, DURATION as CLIP_GARRYTAN_LOOM_BELONGED_MILL } from "./clip-garrytan-loom-belonged-mill";
+import { ClipGarrytanFatherLaptopLibrary, DURATION as CLIP_GARRYTAN_FATHER_LAPTOP_LIBRARY } from "./clip-garrytan-father-laptop-library";
+import { ClipGarrytanMadeUpCloser, DURATION as CLIP_GARRYTAN_MADE_UP_CLOSER } from "./clip-garrytan-made-up-closer";
+import { ClipLovableArrGrowth, DURATION as CLIP_LOVABLE_ARR_GROWTH } from "./clip-lovable-arr-growth";
+import { ClipLovableFixedPie, DURATION as CLIP_LOVABLE_FIXED_PIE } from "./clip-lovable-fixed-pie";
+import { ClipLovableDogPortraits, DURATION as CLIP_LOVABLE_DOG_PORTRAITS } from "./clip-lovable-dog-portraits";
+import { ClipLovableXrealitySaved, DURATION as CLIP_LOVABLE_XREALITY_SAVED } from "./clip-lovable-xreality-2m-saved";
+import { ClipLovableQroup48h, DURATION as CLIP_LOVABLE_QROUP_48H } from "./clip-lovable-qroup-3m-48h";
+import { ClipLovable99PercentThesis, DURATION as CLIP_LOVABLE_99_PERCENT_THESIS } from "./clip-lovable-99-percent-thesis";
+import { ClipCcTeamTwoMonths, DURATION as CLIP_CC_TEAM_TWO_MONTHS } from "./clip-cc-team-two-months";
+import { ClipCcTeam7080, DURATION as CLIP_CC_TEAM_7080 } from "./clip-cc-team-70-80";
+import { ClipCcTeamTodoList, DURATION as CLIP_CC_TEAM_TODO_LIST } from "./clip-cc-team-todo-list";
+import { ClipCcTeamDontObsess, DURATION as CLIP_CC_TEAM_DONT_OBSESS } from "./clip-cc-team-dont-obsess";
+import { ClipCcTeamAquaCss, DURATION as CLIP_CC_TEAM_AQUA_CSS } from "./clip-cc-team-aqua-css";
+import { ClipCcTeamPowerpoint, DURATION as CLIP_CC_TEAM_POWERPOINT } from "./clip-cc-team-powerpoint";
+
 import * as Gallery from "./component-gallery";
 import galleryManifest from "../scripts/gallery-manifest.json";
 
@@ -333,6 +491,30 @@ registerRoot(() => (
       component={KimiK3Blueprint}
       durationInFrames={KIMI_K3_DURATION}
       fps={KIMI_K3_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="RobloxAiBlueprint"
+      component={RobloxAiBlueprint}
+      durationInFrames={ROBLOX_AI_DURATION}
+      fps={ROBLOX_AI_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="AstryxBlueprint"
+      component={AstryxBlueprint}
+      durationInFrames={ASTRYX_DURATION}
+      fps={ASTRYX_FPS}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="BuzzBlueprint"
+      component={BuzzBlueprint}
+      durationInFrames={BUZZ_DURATION}
+      fps={BUZZ_FPS}
       width={1080}
       height={1920}
     />
@@ -572,6 +754,86 @@ registerRoot(() => (
       id="ClipOlahlexSuperposition"
       component={ClipOlahlexSuperposition}
       durationInFrames={CLIP_OLAHLEX_SUPERPOS_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipOlahlexCardTestA"
+      component={ClipOlahlexCardTestA}
+      durationInFrames={CLIP_OLAHLEX_CARD_A_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipOlahlexCardTestB"
+      component={ClipOlahlexCardTestB}
+      durationInFrames={CLIP_OLAHLEX_CARD_B_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipOlahlexCardTestC"
+      component={ClipOlahlexCardTestC}
+      durationInFrames={CLIP_OLAHLEX_CARD_C_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskCaptionTestA"
+      component={ClipMuskCaptionTestA}
+      durationInFrames={CLIP_MUSK_CAPTION_A_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskCaptionTestB"
+      component={ClipMuskCaptionTestB}
+      durationInFrames={CLIP_MUSK_CAPTION_B_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskCaptionTestC"
+      component={ClipMuskCaptionTestC}
+      durationInFrames={CLIP_MUSK_CAPTION_C_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipLovableDurTestA1"
+      component={ClipLovableDurTestA1}
+      durationInFrames={CLIP_LOVABLE_DUR_A1_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipLovableDurTestA2"
+      component={ClipLovableDurTestA2}
+      durationInFrames={CLIP_LOVABLE_DUR_A2_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipLovableDurTestB1"
+      component={ClipLovableDurTestB1}
+      durationInFrames={CLIP_LOVABLE_DUR_B1_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipLovableDurTestB2"
+      component={ClipLovableDurTestB2}
+      durationInFrames={CLIP_LOVABLE_DUR_B2_DURATION}
       fps={30}
       width={1080}
       height={1920}
@@ -1121,6 +1383,102 @@ registerRoot(() => (
       height={1920}
     />
     <Composition
+      id="ClipMuskWorstPerson"
+      component={ClipMuskWorstPerson}
+      durationInFrames={CLIP_MUSK_WORST_PERSON + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskEmptyShell"
+      component={ClipMuskEmptyShell}
+      durationInFrames={CLIP_MUSK_EMPTY_SHELL + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskFlatOutLied"
+      component={ClipMuskFlatOutLied}
+      durationInFrames={CLIP_MUSK_FLAT_OUT_LIED + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskPureHell"
+      component={ClipMuskPureHell}
+      durationInFrames={CLIP_MUSK_PURE_HELL + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskNotOnePerson"
+      component={ClipMuskNotOnePerson}
+      durationInFrames={CLIP_MUSK_NOT_ONE_PERSON + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskBarbecueFactory"
+      component={ClipMuskBarbecueFactory}
+      durationInFrames={CLIP_MUSK_BARBECUE_FACTORY + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipFounderyEquitySplit"
+      component={ClipFounderyEquitySplit}
+      durationInFrames={CLIP_FOUNDERY_EQUITY_SPLIT + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipFounderyOurFault"
+      component={ClipFounderyOurFault}
+      durationInFrames={CLIP_FOUNDERY_OUR_FAULT + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipFounderyDrugsAnalogy"
+      component={ClipFounderyDrugsAnalogy}
+      durationInFrames={CLIP_FOUNDERY_DRUGS_ANALOGY + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipFounderyRichKid"
+      component={ClipFounderyRichKid}
+      durationInFrames={CLIP_FOUNDERY_RICH_KID + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipFounderyComeback"
+      component={ClipFounderyComeback}
+      durationInFrames={CLIP_FOUNDERY_COMEBACK + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipFounderyPhilosophicalHigh"
+      component={ClipFounderyPhilosophicalHigh}
+      durationInFrames={CLIP_FOUNDERY_PHILOSOPHICAL_HIGH + clipLaneOutroDurationInFrames(30)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
       id="ClipArmstrongGuillotineParable"
       component={ClipArmstrongGuillotineParable}
       durationInFrames={CLIP_ARMSTRONG_GUILLOTINE + clipLaneOutroDurationInFrames(30)}
@@ -1433,6 +1791,1053 @@ registerRoot(() => (
       height={1920}
     />
     <Composition
+      id="ClipMrbeastDeafDaddy"
+      component={ClipMrbeastDeafDaddy}
+      durationInFrames={CLIP_MRBEAST_DEAF_DADDY + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMrbeastChildLaborReveal"
+      component={ClipMrbeastChildLaborReveal}
+      durationInFrames={CLIP_MRBEAST_CHILDLABOR_REVEAL + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMrbeastChildLaborResults"
+      component={ClipMrbeastChildLaborResults}
+      durationInFrames={CLIP_MRBEAST_CHILDLABOR_RESULTS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMrbeast850mViewers"
+      component={ClipMrbeast850mViewers}
+      durationInFrames={CLIP_MRBEAST_850M_VIEWERS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMrbeastOnlyfansStat"
+      component={ClipMrbeastOnlyfansStat}
+      durationInFrames={CLIP_MRBEAST_ONLYFANS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMrbeastDinoAiClone"
+      component={ClipMrbeastDinoAiClone}
+      durationInFrames={CLIP_MRBEAST_DINO + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMrbeastZuckColosseum"
+      component={ClipMrbeastZuckColosseum}
+      durationInFrames={CLIP_MRBEAST_ZUCK_COLOSSEUM + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipKalanickPirateNavy"
+      component={ClipKalanickPirateNavy}
+      durationInFrames={CLIP_KALANICK_PIRATE_NAVY + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipKalanickShoplifting"
+      component={ClipKalanickShoplifting}
+      durationInFrames={CLIP_KALANICK_SHOPLIFTING + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipKalanickAnchorFundraise"
+      component={ClipKalanickAnchorFundraise}
+      durationInFrames={CLIP_KALANICK_ANCHOR_FUNDRAISE + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipKalanickScaleCollapse"
+      component={ClipKalanickScaleCollapse}
+      durationInFrames={CLIP_KALANICK_SCALE_COLLAPSE + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipKalanickBezosAmazons"
+      component={ClipKalanickBezosAmazons}
+      durationInFrames={CLIP_KALANICK_BEZOS_AMAZONS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipKalanickFoodComputer"
+      component={ClipKalanickFoodComputer}
+      durationInFrames={CLIP_KALANICK_FOOD_COMPUTER + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipKalanickBreakupMetaphor"
+      component={ClipKalanickBreakupMetaphor}
+      durationInFrames={CLIP_KALANICK_BREAKUP_METAPHOR + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskChimps"
+      component={ClipMuskChimps}
+      durationInFrames={CLIP_MUSK_CHIMPS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskDoomAccept"
+      component={ClipMuskDoomAccept}
+      durationInFrames={CLIP_MUSK_DOOM_ACCEPT + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskHeatDeath"
+      component={ClipMuskHeatDeath}
+      durationInFrames={CLIP_MUSK_HEAT_DEATH + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskRocketRisk"
+      component={ClipMuskRocketRisk}
+      durationInFrames={CLIP_MUSK_ROCKET_RISK + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskAltmanBetrayal"
+      component={ClipMuskAltmanBetrayal}
+      durationInFrames={CLIP_MUSK_ALTMAN_BETRAYAL + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskRoadToHell"
+      component={ClipMuskRoadToHell}
+      durationInFrames={CLIP_MUSK_ROAD_TO_HELL + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanAuthoritarianism"
+      component={ClipAltmanAuthoritarianism}
+      durationInFrames={CLIP_ALTMAN_AUTHORITARIANISM + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanDeathStar"
+      component={ClipAltmanDeathStar}
+      durationInFrames={CLIP_ALTMAN_DEATH_STAR + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanGoogleSurvive"
+      component={ClipAltmanGoogleSurvive}
+      durationInFrames={CLIP_ALTMAN_GOOGLE_SURVIVE + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanTiktok"
+      component={ClipAltmanTiktok}
+      durationInFrames={CLIP_ALTMAN_TIKTOK + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanSingularity"
+      component={ClipAltmanSingularity}
+      durationInFrames={CLIP_ALTMAN_SINGULARITY + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanCannon"
+      component={ClipAltmanCannon}
+      durationInFrames={CLIP_ALTMAN_CANNON + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanMasa"
+      component={ClipAltmanMasa}
+      durationInFrames={CLIP_ALTMAN_MASA + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipJensenFryTextbooks"
+      component={ClipJensenFryTextbooks}
+      durationInFrames={CLIP_JENSEN_FRY_TEXTBOOKS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipJensenSegaYouGotIt"
+      component={ClipJensenSegaYouGotIt}
+      durationInFrames={CLIP_JENSEN_SEGA_YOU_GOT_IT + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipJensenFounderMode"
+      component={ClipJensenFounderMode}
+      durationInFrames={CLIP_JENSEN_FOUNDER_MODE + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipJensenAiBackwards"
+      component={ClipJensenAiBackwards}
+      durationInFrames={CLIP_JENSEN_AI_BACKWARDS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipJensenLongDivision"
+      component={ClipJensenLongDivision}
+      durationInFrames={CLIP_JENSEN_LONG_DIVISION + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipJensenBarelyKnow"
+      component={ClipJensenBarelyKnow}
+      durationInFrames={CLIP_JENSEN_BARELY_KNOW + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipJensenOvercomeToday"
+      component={ClipJensenOvercomeToday}
+      durationInFrames={CLIP_JENSEN_OVERCOME_TODAY + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisNeuronsInjection"
+      component={ClipBorisNeuronsInjection}
+      durationInFrames={CLIP_BORIS_NEURONS_INJECTION + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisDeleted80"
+      component={ClipBorisDeleted80}
+      durationInFrames={CLIP_BORIS_DELETED_80 + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisBirthStory"
+      component={ClipBorisBirthStory}
+      durationInFrames={CLIP_BORIS_BIRTH_STORY + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisBunRewrite"
+      component={ClipBorisBunRewrite}
+      durationInFrames={CLIP_BORIS_BUN_REWRITE + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisOpusDraws"
+      component={ClipBorisOpusDraws}
+      durationInFrames={CLIP_BORIS_OPUS_DRAWS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisTwoWeekTask"
+      component={ClipBorisTwoWeekTask}
+      durationInFrames={CLIP_BORIS_TWO_WEEK_TASK + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisAbstractionPolice"
+      component={ClipBorisAbstractionPolice}
+      durationInFrames={CLIP_BORIS_ABSTRACTION_POLICE + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltman3moTo7min"
+      component={ClipAltman3moTo7min}
+      durationInFrames={CLIP_ALTMAN_3MO_7MIN + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanBiggestSecret"
+      component={ClipAltmanBiggestSecret}
+      durationInFrames={CLIP_ALTMAN_BIGGEST_SECRET + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanAgi5045"
+      component={ClipAltmanAgi5045}
+      durationInFrames={CLIP_ALTMAN_AGI_5045 + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanHfRealdeal"
+      component={ClipAltmanHfRealdeal}
+      durationInFrames={CLIP_ALTMAN_HF_REALDEAL + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanTwitterHaters"
+      component={ClipAltmanTwitterHaters}
+      durationInFrames={CLIP_ALTMAN_TWITTER_HATERS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanTokenGrowth"
+      component={ClipAltmanTokenGrowth}
+      durationInFrames={CLIP_ALTMAN_TOKEN_GROWTH + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanMessageBottle"
+      component={ClipAltmanMessageBottle}
+      durationInFrames={CLIP_ALTMAN_MESSAGE_BOTTLE + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielAirlinesGoogle"
+      component={ClipThielAirlinesGoogle}
+      durationInFrames={CLIP_THIEL_AIRLINES_GOOGLE + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskFirstPrinciples"
+      component={ClipMuskFirstPrinciples}
+      durationInFrames={CLIP_MUSK_FIRST_PRINCIPLES + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanIdeaFormula"
+      component={ClipAltmanIdeaFormula}
+      durationInFrames={CLIP_ALTMAN_IDEA_FORMULA + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanBadIdeas"
+      component={ClipAltmanBadIdeas}
+      durationInFrames={CLIP_ALTMAN_BAD_IDEAS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanLoveUsers"
+      component={ClipAltmanLoveUsers}
+      durationInFrames={CLIP_ALTMAN_LOVE_USERS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanFanaticalPinterest"
+      component={ClipAltmanFanaticalPinterest}
+      durationInFrames={CLIP_ALTMAN_FANATICAL_PINTEREST + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMoskovitzSocialNetworkMyth"
+      component={ClipMoskovitzSocialNetworkMyth}
+      durationInFrames={CLIP_MOSKOVITZ_SOCIAL_NETWORK_MYTH + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMoskovitzMoreCommitted"
+      component={ClipMoskovitzMoreCommitted}
+      durationInFrames={CLIP_MOSKOVITZ_MORE_COMMITTED + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMoskovitzEquityMath"
+      component={ClipMoskovitzEquityMath}
+      durationInFrames={CLIP_MOSKOVITZ_EQUITY_MATH + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanWhyNowReframe"
+      component={ClipAltmanWhyNowReframe}
+      durationInFrames={CLIP_ALTMAN_WHY_NOW_REFRAME + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanWhyNowShockstat"
+      component={ClipAltmanWhyNowShockstat}
+      durationInFrames={CLIP_ALTMAN_WHY_NOW_SHOCKSTAT + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAltmanWhyNowQuestion"
+      component={ClipAltmanWhyNowQuestion}
+      durationInFrames={CLIP_ALTMAN_WHY_NOW_QUESTION + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielSmallMarketsReframe"
+      component={ClipThielSmallMarketsReframe}
+      durationInFrames={CLIP_THIEL_SMALL_MARKETS_REFRAME + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielSmallMarketsShockstat"
+      component={ClipThielSmallMarketsShockstat}
+      durationInFrames={CLIP_THIEL_SMALL_MARKETS_SHOCKSTAT + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielSmallMarketsQuestion"
+      component={ClipThielSmallMarketsQuestion}
+      durationInFrames={CLIP_THIEL_SMALL_MARKETS_QUESTION + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielPaypalDcfReframe"
+      component={ClipThielPaypalDcfReframe}
+      durationInFrames={CLIP_THIEL_PAYPAL_DCF_REFRAME + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielPaypalDcfShockstat"
+      component={ClipThielPaypalDcfShockstat}
+      durationInFrames={CLIP_THIEL_PAYPAL_DCF_SHOCKSTAT + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielPaypalDcfQuestion"
+      component={ClipThielPaypalDcfQuestion}
+      durationInFrames={CLIP_THIEL_PAYPAL_DCF_QUESTION + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWaveformAppleOpenaiReframe"
+      component={ClipWaveformAppleOpenaiReframe}
+      durationInFrames={CLIP_WAVEFORM_APPLE_OPENAI_REFRAME + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWaveformAppleOpenaiShockstat"
+      component={ClipWaveformAppleOpenaiShockstat}
+      durationInFrames={CLIP_WAVEFORM_APPLE_OPENAI_SHOCKSTAT + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWaveformAppleOpenaiQuestion"
+      component={ClipWaveformAppleOpenaiQuestion}
+      durationInFrames={CLIP_WAVEFORM_APPLE_OPENAI_QUESTION + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWaveformSelfInvestigationReframe"
+      component={ClipWaveformSelfInvestigationReframe}
+      durationInFrames={CLIP_WAVEFORM_SELF_INVESTIGATION_REFRAME + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWaveformSelfInvestigationShockstat"
+      component={ClipWaveformSelfInvestigationShockstat}
+      durationInFrames={CLIP_WAVEFORM_SELF_INVESTIGATION_SHOCKSTAT + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWaveformSelfInvestigationQuestion"
+      component={ClipWaveformSelfInvestigationQuestion}
+      durationInFrames={CLIP_WAVEFORM_SELF_INVESTIGATION_QUESTION + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipHardforkAiHitpieceReframe"
+      component={ClipHardforkAiHitpieceReframe}
+      durationInFrames={CLIP_HARDFORK_AI_HITPIECE_REFRAME + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipHardforkAiHitpieceShockstat"
+      component={ClipHardforkAiHitpieceShockstat}
+      durationInFrames={CLIP_HARDFORK_AI_HITPIECE_SHOCKSTAT + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipHardforkAiHitpieceQuestion"
+      component={ClipHardforkAiHitpieceQuestion}
+      durationInFrames={CLIP_HARDFORK_AI_HITPIECE_QUESTION + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisLoopsAbstraction"
+      component={ClipBorisLoopsAbstraction}
+      durationInFrames={CLIP_BORIS_LOOPS_ABSTRACTION + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBoris8xBottleneck"
+      component={ClipBoris8xBottleneck}
+      durationInFrames={CLIP_BORIS_8X_BOTTLENECK + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisScalingAgents"
+      component={ClipBorisScalingAgents}
+      durationInFrames={CLIP_BORIS_SCALING_AGENTS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisSubagents"
+      component={ClipBorisSubagents}
+      durationInFrames={CLIP_BORIS_SUBAGENTS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisDynamicWorkflows"
+      component={ClipBorisDynamicWorkflows}
+      durationInFrames={CLIP_BORIS_DYNAMIC_WORKFLOWS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisRoi"
+      component={ClipBorisRoi}
+      durationInFrames={CLIP_BORIS_ROI + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBorisEvalsVibes"
+      component={ClipBorisEvalsVibes}
+      durationInFrames={CLIP_BORIS_EVALS_VIBES + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWangGoliathGoliath"
+      component={ClipWangGoliathGoliath}
+      durationInFrames={CLIP_WANG_GOLIATH_GOLIATH + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWangCatsDigitalGod"
+      component={ClipWangCatsDigitalGod}
+      durationInFrames={CLIP_WANG_CATS_DIGITAL_GOD + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWangVisionScarce"
+      component={ClipWangVisionScarce}
+      durationInFrames={CLIP_WANG_VISION_SCARCE + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWang8xCheaperOpus"
+      component={ClipWang8xCheaperOpus}
+      durationInFrames={CLIP_WANG_8X_CHEAPER_OPUS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWangTalentDensity"
+      component={ClipWangTalentDensity}
+      durationInFrames={CLIP_WANG_TALENT_DENSITY + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWangOnceInCiv"
+      component={ClipWangOnceInCiv}
+      durationInFrames={CLIP_WANG_ONCE_IN_CIV + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipWangTrillionAgents"
+      component={ClipWangTrillionAgents}
+      durationInFrames={CLIP_WANG_TRILLION_AGENTS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielHollywoodPitch"
+      component={ClipThielHollywoodPitch}
+      durationInFrames={CLIP_THIEL_HOLLYWOOD_PITCH + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielAnnaKarenina"
+      component={ClipThielAnnaKarenina}
+      durationInFrames={CLIP_THIEL_ANNA_KARENINA + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielLastMover"
+      component={ClipThielLastMover}
+      durationInFrames={CLIP_THIEL_LAST_MOVER + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielPhysicistWright"
+      component={ClipThielPhysicistWright}
+      durationInFrames={CLIP_THIEL_PHYSICIST_WRIGHT + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielMovieStarStat"
+      component={ClipThielMovieStarStat}
+      durationInFrames={CLIP_THIEL_MOVIE_STAR_STAT + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipThielAlcatrazStory"
+      component={ClipThielAlcatrazStory}
+      durationInFrames={CLIP_THIEL_ALCATRAZ_STORY + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskAi5Years"
+      component={ClipMuskAi5Years}
+      durationInFrames={CLIP_MUSK_AI_5YEARS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskMoney2036"
+      component={ClipMuskMoney2036}
+      durationInFrames={CLIP_MUSK_MONEY_2036 + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskPdoom"
+      component={ClipMuskPdoom}
+      durationInFrames={CLIP_MUSK_PDOOM + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskStockfish"
+      component={ClipMuskStockfish}
+      durationInFrames={CLIP_MUSK_STOCKFISH + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskCivilWar"
+      component={ClipMuskCivilWar}
+      durationInFrames={CLIP_MUSK_CIVIL_WAR + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskAppleJobs"
+      component={ClipMuskAppleJobs}
+      durationInFrames={CLIP_MUSK_APPLE_JOBS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipMuskRobotBattles"
+      component={ClipMuskRobotBattles}
+      durationInFrames={CLIP_MUSK_ROBOT_BATTLES + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAnyboticsRobotDogs"
+      component={ClipAnyboticsRobotDogs}
+      durationInFrames={CLIP_ANYBOTICS_ROBOT_DOGS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="Clip1xHardTakeoff"
+      component={Clip1xHardTakeoff}
+      durationInFrames={CLIP_1X_HARD_TAKEOFF + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBdChinaNo"
+      component={ClipBdChinaNo}
+      durationInFrames={CLIP_BD_CHINA_NO + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAgilityDollarHour"
+      component={ClipAgilityDollarHour}
+      durationInFrames={CLIP_AGILITY_DOLLAR_HOUR + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipBdAtlasBattery"
+      component={ClipBdAtlasBattery}
+      durationInFrames={CLIP_BD_ATLAS_BATTERY + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipAgilityClanker"
+      component={ClipAgilityClanker}
+      durationInFrames={CLIP_AGILITY_CLANKER + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipGarrytanPersonalAgiThesis"
+      component={ClipGarrytanPersonalAgiThesis}
+      durationInFrames={CLIP_GARRYTAN_PERSONAL_AGI_THESIS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipGarrytan400xProductivity"
+      component={ClipGarrytan400xProductivity}
+      durationInFrames={CLIP_GARRYTAN_400X_PRODUCTIVITY + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipGarrytan2x100xClaude"
+      component={ClipGarrytan2x100xClaude}
+      durationInFrames={CLIP_GARRYTAN_2X_100X_CLAUDE + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipGarrytanHarryPotterMemory"
+      component={ClipGarrytanHarryPotterMemory}
+      durationInFrames={CLIP_GARRYTAN_HARRY_POTTER_MEMORY + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipGarrytanGarbageDumpSearch"
+      component={ClipGarrytanGarbageDumpSearch}
+      durationInFrames={CLIP_GARRYTAN_GARBAGE_DUMP_SEARCH + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipGarrytanLoomBelongedMill"
+      component={ClipGarrytanLoomBelongedMill}
+      durationInFrames={CLIP_GARRYTAN_LOOM_BELONGED_MILL + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipGarrytanFatherLaptopLibrary"
+      component={ClipGarrytanFatherLaptopLibrary}
+      durationInFrames={CLIP_GARRYTAN_FATHER_LAPTOP_LIBRARY + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipGarrytanMadeUpCloser"
+      component={ClipGarrytanMadeUpCloser}
+      durationInFrames={CLIP_GARRYTAN_MADE_UP_CLOSER + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipLovableArrGrowth"
+      component={ClipLovableArrGrowth}
+      durationInFrames={CLIP_LOVABLE_ARR_GROWTH + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CcTeamTwoMonths"
+      component={ClipCcTeamTwoMonths}
+      durationInFrames={CLIP_CC_TEAM_TWO_MONTHS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CcTeam7080"
+      component={ClipCcTeam7080}
+      durationInFrames={CLIP_CC_TEAM_7080 + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CcTeamTodoList"
+      component={ClipCcTeamTodoList}
+      durationInFrames={CLIP_CC_TEAM_TODO_LIST + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CcTeamDontObsess"
+      component={ClipCcTeamDontObsess}
+      durationInFrames={CLIP_CC_TEAM_DONT_OBSESS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CcTeamAquaCss"
+      component={ClipCcTeamAquaCss}
+      durationInFrames={CLIP_CC_TEAM_AQUA_CSS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="CcTeamPowerpoint"
+      component={ClipCcTeamPowerpoint}
+      durationInFrames={CLIP_CC_TEAM_POWERPOINT + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+
+    <Composition
+      id="ClipLovableFixedPie"
+      component={ClipLovableFixedPie}
+      durationInFrames={CLIP_LOVABLE_FIXED_PIE + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipLovableDogPortraits"
+      component={ClipLovableDogPortraits}
+      durationInFrames={CLIP_LOVABLE_DOG_PORTRAITS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipLovableXrealitySaved"
+      component={ClipLovableXrealitySaved}
+      durationInFrames={CLIP_LOVABLE_XREALITY_SAVED + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipLovableQroup48h"
+      component={ClipLovableQroup48h}
+      durationInFrames={CLIP_LOVABLE_QROUP_48H + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
+      id="ClipLovable99PercentThesis"
+      component={ClipLovable99PercentThesis}
+      durationInFrames={CLIP_LOVABLE_99_PERCENT_THESIS + clipLaneOutroDurationInFrames(30, true)}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition id="ClipSteveJobsBusinessFolklore" component={ClipSteveJobsBusinessFolklore} durationInFrames={STEVE_JOBS_DURATIONS.business + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSteveJobsMouse" component={ClipSteveJobsMouse} durationInFrames={STEVE_JOBS_DURATIONS.mouse + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSteveJobsProcess" component={ClipSteveJobsProcess} durationInFrames={STEVE_JOBS_DURATIONS.process + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSteveJobsAPlayers" component={ClipSteveJobsAPlayers} durationInFrames={STEVE_JOBS_DURATIONS.players + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSteveJobsFeedback" component={ClipSteveJobsFeedback} durationInFrames={STEVE_JOBS_DURATIONS.feedback + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSteveJobsMicrosoft" component={ClipSteveJobsMicrosoft} durationInFrames={STEVE_JOBS_DURATIONS.microsoft + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSteveJobsArtists" component={ClipSteveJobsArtists} durationInFrames={STEVE_JOBS_DURATIONS.artists + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSkydiveSamYourComputer" component={ClipSkydiveSamYourComputer} durationInFrames={SKYDIVE_DURATIONS.SamYourComputer + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSkydiveTwoHours" component={ClipSkydiveTwoHours} durationInFrames={SKYDIVE_DURATIONS.TwoHours + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSkydiveEntireScreen" component={ClipSkydiveEntireScreen} durationInFrames={SKYDIVE_DURATIONS.EntireScreen + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSkydiveWeeksOfPain" component={ClipSkydiveWeeksOfPain} durationInFrames={SKYDIVE_DURATIONS.WeeksOfPain + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSkydiveRipKeyboard" component={ClipSkydiveRipKeyboard} durationInFrames={SKYDIVE_DURATIONS.RipKeyboard + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSkydiveNeverUsedIllustrator" component={ClipSkydiveNeverUsedIllustrator} durationInFrames={SKYDIVE_DURATIONS.NeverUsedIllustrator + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition id="ClipSkydiveLostForever" component={ClipSkydiveLostForever} durationInFrames={SKYDIVE_DURATIONS.LostForever + clipLaneOutroDurationInFrames(30, true)} fps={30} width={1080} height={1920} />
+    <Composition
+      id="WaddleBlueprint"
+      component={WaddleBlueprint}
+      durationInFrames={WADDLE_DURATION}
+      fps={30}
+      width={1080}
+      height={1920}
+    />
+    <Composition
       id="ClipLaneOutroPreview"
       component={ClipLaneOutro}
       durationInFrames={Math.round(CLIP_LANE_OUTRO_DURATION_SECONDS * 30)}
@@ -1446,6 +2851,16 @@ registerRoot(() => (
       durationInFrames={90}
       fps={30}
       width={1080}
+      height={1080}
+    />
+    {/* Landscape (16:9) — first exception to this repo's "portrait
+        always" default, a friend's product-demo assignment deliverable. */}
+    <Composition
+      id="OrbitshiftExplainer"
+      component={OrbitshiftExplainerBlueprint}
+      durationInFrames={ORBITSHIFT_EXPLAINER_DURATION}
+      fps={ORBITSHIFT_EXPLAINER_FPS}
+      width={1920}
       height={1080}
     />
     {GALLERY_ITEMS.map(({ id, Component, width, height, duration }) => (

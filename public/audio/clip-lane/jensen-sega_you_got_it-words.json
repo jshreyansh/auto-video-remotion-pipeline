@@ -1,0 +1,1022 @@
+[
+ {
+  "word": "The",
+  "start": 0.4,
+  "end": 0.481
+ },
+ {
+  "word": "project",
+  "start": 0.481,
+  "end": 0.961
+ },
+ {
+  "word": "that",
+  "start": 0.961,
+  "end": 1.201
+ },
+ {
+  "word": "led",
+  "start": 1.201,
+  "end": 1.481
+ },
+ {
+  "word": "us",
+  "start": 1.481,
+  "end": 1.681
+ },
+ {
+  "word": "to",
+  "start": 1.681,
+  "end": 1.841
+ },
+ {
+  "word": "realize",
+  "start": 1.841,
+  "end": 2.641
+ },
+ {
+  "word": "the",
+  "start": 2.641,
+  "end": 2.801
+ },
+ {
+  "word": "algorithm",
+  "start": 2.801,
+  "end": 3.321
+ },
+ {
+  "word": "we",
+  "start": 3.321,
+  "end": 3.441
+ },
+ {
+  "word": "chose",
+  "start": 3.441,
+  "end": 3.881
+ },
+ {
+  "word": "was",
+  "start": 3.881,
+  "end": 4.121
+ },
+ {
+  "word": "wrong",
+  "start": 4.121,
+  "end": 4.601
+ },
+ {
+  "word": "was",
+  "start": 4.601,
+  "end": 4.801
+ },
+ {
+  "word": "a",
+  "start": 4.801,
+  "end": 4.881
+ },
+ {
+  "word": "partnership",
+  "start": 4.881,
+  "end": 5.401
+ },
+ {
+  "word": "with",
+  "start": 5.401,
+  "end": 5.521
+ },
+ {
+  "word": "Sega.",
+  "start": 5.521,
+  "end": 6.241
+ },
+ {
+  "word": "Sega",
+  "start": 6.241,
+  "end": 7.241
+ },
+ {
+  "word": "uh",
+  "start": 7.241,
+  "end": 7.761
+ },
+ {
+  "word": "had",
+  "start": 7.761,
+  "end": 8.121
+ },
+ {
+  "word": "contracted",
+  "start": 8.121,
+  "end": 8.761
+ },
+ {
+  "word": "us",
+  "start": 8.761,
+  "end": 9.641
+ },
+ {
+  "word": "to",
+  "start": 9.641,
+  "end": 9.801
+ },
+ {
+  "word": "build",
+  "start": 9.801,
+  "end": 10.601
+ },
+ {
+  "word": "the",
+  "start": 10.601,
+  "end": 11.681
+ },
+ {
+  "word": "uh",
+  "start": 11.681,
+  "end": 12.121
+ },
+ {
+  "word": "game",
+  "start": 12.121,
+  "end": 12.361
+ },
+ {
+  "word": "console",
+  "start": 12.361,
+  "end": 13.041
+ },
+ {
+  "word": "after",
+  "start": 13.041,
+  "end": 13.641
+ },
+ {
+  "word": "Saturn",
+  "start": 13.641,
+  "end": 15.001
+ },
+ {
+  "word": "that",
+  "start": 15.001,
+  "end": 15.161
+ },
+ {
+  "word": "turned",
+  "start": 15.161,
+  "end": 15.401
+ },
+ {
+  "word": "out",
+  "start": 15.401,
+  "end": 15.521
+ },
+ {
+  "word": "to",
+  "start": 15.521,
+  "end": 15.601
+ },
+ {
+  "word": "have",
+  "start": 15.601,
+  "end": 15.681
+ },
+ {
+  "word": "been",
+  "start": 15.681,
+  "end": 15.841
+ },
+ {
+  "word": "Dreamcast.",
+  "start": 15.841,
+  "end": 16.881
+ },
+ {
+  "word": "I",
+  "start": 16.881,
+  "end": 16.921
+ },
+ {
+  "word": "don't",
+  "start": 16.921,
+  "end": 17.041
+ },
+ {
+  "word": "know",
+  "start": 17.041,
+  "end": 17.121
+ },
+ {
+  "word": "if",
+  "start": 17.121,
+  "end": 17.401
+ },
+ {
+  "word": "Does",
+  "start": 17.401,
+  "end": 17.601
+ },
+ {
+  "word": "anybody",
+  "start": 17.601,
+  "end": 17.841
+ },
+ {
+  "word": "know",
+  "start": 17.841,
+  "end": 17.961
+ },
+ {
+  "word": "what",
+  "start": 17.961,
+  "end": 18.081
+ },
+ {
+  "word": "Dreamcast",
+  "start": 18.081,
+  "end": 18.641
+ },
+ {
+  "word": "is?",
+  "start": 18.641,
+  "end": 19.721
+ },
+ {
+  "word": "Okay.",
+  "start": 19.721,
+  "end": 21.961
+ },
+ {
+  "word": "So,",
+  "start": 21.961,
+  "end": 22.561
+ },
+ {
+  "word": "we",
+  "start": 22.561,
+  "end": 22.761
+ },
+ {
+  "word": "did",
+  "start": 22.761,
+  "end": 23.001
+ },
+ {
+  "word": "not",
+  "start": 23.001,
+  "end": 23.201
+ },
+ {
+  "word": "build",
+  "start": 23.201,
+  "end": 23.441
+ },
+ {
+  "word": "Dreamcast.",
+  "start": 23.441,
+  "end": 24.601
+ },
+ {
+  "word": "We",
+  "start": 24.601,
+  "end": 24.761
+ },
+ {
+  "word": "were",
+  "start": 24.761,
+  "end": 24.961
+ },
+ {
+  "word": "originally",
+  "start": 24.961,
+  "end": 25.601
+ },
+ {
+  "word": "supposed",
+  "start": 25.601,
+  "end": 26.001
+ },
+ {
+  "word": "to",
+  "start": 26.001,
+  "end": 26.041
+ },
+ {
+  "word": "build",
+  "start": 26.041,
+  "end": 26.241
+ },
+ {
+  "word": "Dreamcast.",
+  "start": 26.241,
+  "end": 27.761
+ },
+ {
+  "word": "But",
+  "start": 27.761,
+  "end": 28.081
+ },
+ {
+  "word": "because",
+  "start": 28.081,
+  "end": 28.521
+ },
+ {
+  "word": "our",
+  "start": 28.521,
+  "end": 28.721
+ },
+ {
+  "word": "algorithm",
+  "start": 28.721,
+  "end": 29.241
+ },
+ {
+  "word": "and",
+  "start": 29.241,
+  "end": 29.321
+ },
+ {
+  "word": "our",
+  "start": 29.321,
+  "end": 29.401
+ },
+ {
+  "word": "technology",
+  "start": 29.401,
+  "end": 29.961
+ },
+ {
+  "word": "was",
+  "start": 29.961,
+  "end": 30.201
+ },
+ {
+  "word": "fundamentally",
+  "start": 30.201,
+  "end": 30.801
+ },
+ {
+  "word": "flawed,",
+  "start": 30.801,
+  "end": 31.801
+ },
+ {
+  "word": "I",
+  "start": 31.801,
+  "end": 31.961
+ },
+ {
+  "word": "went",
+  "start": 31.961,
+  "end": 32.161
+ },
+ {
+  "word": "to",
+  "start": 32.161,
+  "end": 32.241
+ },
+ {
+  "word": "Japan",
+  "start": 32.241,
+  "end": 33.241
+ },
+ {
+  "word": "and",
+  "start": 33.241,
+  "end": 33.641
+ },
+ {
+  "word": "I",
+  "start": 33.641,
+  "end": 33.721
+ },
+ {
+  "word": "told",
+  "start": 33.721,
+  "end": 34.121
+ },
+ {
+  "word": "Irimajiri-san,",
+  "start": 34.121,
+  "end": 34.881
+ },
+ {
+  "word": "the",
+  "start": 34.881,
+  "end": 34.961
+ },
+ {
+  "word": "CEO",
+  "start": 34.961,
+  "end": 35.241
+ },
+ {
+  "word": "at",
+  "start": 35.241,
+  "end": 35.321
+ },
+ {
+  "word": "the",
+  "start": 35.321,
+  "end": 35.4
+ },
+ {
+  "word": "time,",
+  "start": 35.4,
+  "end": 36.361
+ },
+ {
+  "word": "that",
+  "start": 36.361,
+  "end": 37.361
+ },
+ {
+  "word": "that",
+  "start": 37.361,
+  "end": 37.681
+ },
+ {
+  "word": "the",
+  "start": 37.681,
+  "end": 37.801
+ },
+ {
+  "word": "contract",
+  "start": 37.801,
+  "end": 38.641
+ },
+ {
+  "word": "that",
+  "start": 38.641,
+  "end": 38.801
+ },
+ {
+  "word": "they",
+  "start": 38.801,
+  "end": 38.921
+ },
+ {
+  "word": "gave",
+  "start": 38.921,
+  "end": 39.201
+ },
+ {
+  "word": "us",
+  "start": 39.201,
+  "end": 39.841
+ },
+ {
+  "word": "was",
+  "start": 39.841,
+  "end": 40.001
+ },
+ {
+  "word": "a",
+  "start": 40.001,
+  "end": 40.201
+ },
+ {
+  "word": "like",
+  "start": 40.201,
+  "end": 40.4
+ },
+ {
+  "word": "$12",
+  "start": 40.4,
+  "end": 40.721
+ },
+ {
+  "word": "million",
+  "start": 40.721,
+  "end": 41.521
+ },
+ {
+  "word": "contract,",
+  "start": 41.521,
+  "end": 42.561
+ },
+ {
+  "word": "um",
+  "start": 42.561,
+  "end": 43.521
+ },
+ {
+  "word": "we",
+  "start": 43.521,
+  "end": 43.681
+ },
+ {
+  "word": "will",
+  "start": 43.681,
+  "end": 43.841
+ },
+ {
+  "word": "not",
+  "start": 43.841,
+  "end": 44.081
+ },
+ {
+  "word": "be",
+  "start": 44.081,
+  "end": 44.201
+ },
+ {
+  "word": "able",
+  "start": 44.201,
+  "end": 44.361
+ },
+ {
+  "word": "to",
+  "start": 44.361,
+  "end": 44.801
+ },
+ {
+  "word": "to",
+  "start": 44.801,
+  "end": 45.001
+ },
+ {
+  "word": "fulfill",
+  "start": 45.001,
+  "end": 45.481
+ },
+ {
+  "word": "because",
+  "start": 45.481,
+  "end": 45.841
+ },
+ {
+  "word": "the",
+  "start": 45.841,
+  "end": 45.961
+ },
+ {
+  "word": "technology",
+  "start": 45.961,
+  "end": 46.4
+ },
+ {
+  "word": "doesn't",
+  "start": 46.4,
+  "end": 46.681
+ },
+ {
+  "word": "work.",
+  "start": 46.681,
+  "end": 47.881
+ },
+ {
+  "word": "And",
+  "start": 47.881,
+  "end": 48.521
+ },
+ {
+  "word": "I",
+  "start": 48.521,
+  "end": 48.601
+ },
+ {
+  "word": "told",
+  "start": 48.601,
+  "end": 48.841
+ },
+ {
+  "word": "him",
+  "start": 48.841,
+  "end": 48.921
+ },
+ {
+  "word": "the",
+  "start": 48.921,
+  "end": 49.001
+ },
+ {
+  "word": "reasons",
+  "start": 49.001,
+  "end": 49.361
+ },
+ {
+  "word": "why.",
+  "start": 49.361,
+  "end": 50.321
+ },
+ {
+  "word": "And",
+  "start": 50.321,
+  "end": 50.441
+ },
+ {
+  "word": "then",
+  "start": 50.441,
+  "end": 50.601
+ },
+ {
+  "word": "I",
+  "start": 50.601,
+  "end": 50.961
+ },
+ {
+  "word": "advised",
+  "start": 50.961,
+  "end": 51.481
+ },
+ {
+  "word": "that",
+  "start": 51.481,
+  "end": 52.521
+ },
+ {
+  "word": "that",
+  "start": 52.521,
+  "end": 52.961
+ },
+ {
+  "word": "uh",
+  "start": 52.961,
+  "end": 53.081
+ },
+ {
+  "word": "they",
+  "start": 53.081,
+  "end": 53.241
+ },
+ {
+  "word": "choose",
+  "start": 53.241,
+  "end": 53.481
+ },
+ {
+  "word": "somebody",
+  "start": 53.481,
+  "end": 53.761
+ },
+ {
+  "word": "else",
+  "start": 53.761,
+  "end": 53.921
+ },
+ {
+  "word": "to",
+  "start": 53.921,
+  "end": 54.041
+ },
+ {
+  "word": "do",
+  "start": 54.041,
+  "end": 54.241
+ },
+ {
+  "word": "it.",
+  "start": 54.241,
+  "end": 55.121
+ },
+ {
+  "word": "Uh",
+  "start": 55.121,
+  "end": 55.601
+ },
+ {
+  "word": "but",
+  "start": 55.601,
+  "end": 55.801
+ },
+ {
+  "word": "then",
+  "start": 55.801,
+  "end": 56.001
+ },
+ {
+  "word": "I",
+  "start": 56.001,
+  "end": 56.161
+ },
+ {
+  "word": "asked",
+  "start": 56.161,
+  "end": 56.441
+ },
+ {
+  "word": "them",
+  "start": 56.441,
+  "end": 57.4
+ },
+ {
+  "word": "uh",
+  "start": 57.4,
+  "end": 57.761
+ },
+ {
+  "word": "I",
+  "start": 57.761,
+  "end": 57.841
+ },
+ {
+  "word": "told",
+  "start": 57.841,
+  "end": 58.08
+ },
+ {
+  "word": "him",
+  "start": 58.08,
+  "end": 58.2
+ },
+ {
+  "word": "that",
+  "start": 58.2,
+  "end": 58.52
+ },
+ {
+  "word": "I",
+  "start": 58.52,
+  "end": 59.08
+ },
+ {
+  "word": "unfortunately",
+  "start": 59.08,
+  "end": 59.681
+ },
+ {
+  "word": "still",
+  "start": 59.681,
+  "end": 59.96
+ },
+ {
+  "word": "need",
+  "start": 59.96,
+  "end": 60.121
+ },
+ {
+  "word": "the",
+  "start": 60.121,
+  "end": 60.2
+ },
+ {
+  "word": "money.",
+  "start": 60.2,
+  "end": 60.921
+ },
+ {
+  "word": "And",
+  "start": 60.921,
+  "end": 61.08
+ },
+ {
+  "word": "he",
+  "start": 61.08,
+  "end": 61.281
+ },
+ {
+  "word": "he",
+  "start": 61.281,
+  "end": 61.52
+ },
+ {
+  "word": "asked",
+  "start": 61.52,
+  "end": 61.721
+ },
+ {
+  "word": "me,",
+  "start": 61.721,
+  "end": 62.041
+ },
+ {
+  "word": "\"Hey,",
+  "start": 62.041,
+  "end": 62.601
+ },
+ {
+  "word": "you",
+  "start": 62.601,
+  "end": 62.681
+ },
+ {
+  "word": "know,",
+  "start": 62.681,
+  "end": 62.761
+ },
+ {
+  "word": "the",
+  "start": 62.761,
+  "end": 62.881
+ },
+ {
+  "word": "conver-",
+  "start": 62.881,
+  "end": 63.161
+ },
+ {
+  "word": "You",
+  "start": 63.161,
+  "end": 63.281
+ },
+ {
+  "word": "could",
+  "start": 63.281,
+  "end": 63.4
+ },
+ {
+  "word": "just",
+  "start": 63.4,
+  "end": 63.561
+ },
+ {
+  "word": "imagine",
+  "start": 63.561,
+  "end": 63.841
+ },
+ {
+  "word": "the",
+  "start": 63.841,
+  "end": 63.881
+ },
+ {
+  "word": "conversation.",
+  "start": 63.881,
+  "end": 65.041
+ },
+ {
+  "word": "So,",
+  "start": 65.041,
+  "end": 65.2
+ },
+ {
+  "word": "what",
+  "start": 65.2,
+  "end": 65.361
+ },
+ {
+  "word": "you're",
+  "start": 65.361,
+  "end": 65.481
+ },
+ {
+  "word": "telling",
+  "start": 65.481,
+  "end": 65.841
+ },
+ {
+  "word": "me",
+  "start": 65.841,
+  "end": 66.001
+ },
+ {
+  "word": "is",
+  "start": 66.001,
+  "end": 67.201
+ },
+ {
+  "word": "what",
+  "start": 67.201,
+  "end": 67.361
+ },
+ {
+  "word": "I",
+  "start": 67.361,
+  "end": 67.441
+ },
+ {
+  "word": "contracted",
+  "start": 67.441,
+  "end": 67.921
+ },
+ {
+  "word": "you",
+  "start": 67.921,
+  "end": 68.001
+ },
+ {
+  "word": "to",
+  "start": 68.001,
+  "end": 68.241
+ },
+ {
+  "word": "to",
+  "start": 68.241,
+  "end": 68.401
+ },
+ {
+  "word": "do,",
+  "start": 68.401,
+  "end": 69.081
+ },
+ {
+  "word": "uh",
+  "start": 69.081,
+  "end": 69.201
+ },
+ {
+  "word": "you",
+  "start": 69.201,
+  "end": 69.361
+ },
+ {
+  "word": "can't",
+  "start": 69.361,
+  "end": 69.681
+ },
+ {
+  "word": "do,",
+  "start": 69.681,
+  "end": 70.441
+ },
+ {
+  "word": "uh",
+  "start": 70.441,
+  "end": 70.641
+ },
+ {
+  "word": "but",
+  "start": 70.641,
+  "end": 70.921
+ },
+ {
+  "word": "you",
+  "start": 70.921,
+  "end": 71.041
+ },
+ {
+  "word": "would",
+  "start": 71.041,
+  "end": 71.161
+ },
+ {
+  "word": "like",
+  "start": 71.161,
+  "end": 71.441
+ },
+ {
+  "word": "all",
+  "start": 71.441,
+  "end": 71.601
+ },
+ {
+  "word": "the",
+  "start": 71.601,
+  "end": 71.681
+ },
+ {
+  "word": "money",
+  "start": 71.681,
+  "end": 72.841
+ },
+ {
+  "word": "on",
+  "start": 72.841,
+  "end": 72.921
+ },
+ {
+  "word": "the",
+  "start": 72.921,
+  "end": 73.001
+ },
+ {
+  "word": "contract.\"",
+  "start": 73.001,
+  "end": 74.001
+ },
+ {
+  "word": "And",
+  "start": 74.001,
+  "end": 74.041
+ },
+ {
+  "word": "I",
+  "start": 74.041,
+  "end": 74.121
+ },
+ {
+  "word": "said,",
+  "start": 74.121,
+  "end": 74.281
+ },
+ {
+  "word": "\"You",
+  "start": 74.281,
+  "end": 74.401
+ },
+ {
+  "word": "got",
+  "start": 74.401,
+  "end": 74.641
+ },
+ {
+  "word": "it.",
+  "start": 74.641,
+  "end": 74.761
+ },
+ {
+  "word": "That's",
+  "start": 74.761,
+  "end": 74.961
+ },
+ {
+  "word": "exactly",
+  "start": 74.961,
+  "end": 75.401
+ },
+ {
+  "word": "right.\"",
+  "start": 75.401,
+  "end": 75.701
+ }
+]

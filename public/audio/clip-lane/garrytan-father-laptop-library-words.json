@@ -1,0 +1,512 @@
+[
+ {
+  "word": "I",
+  "start": 0.4,
+  "end": 0.72
+ },
+ {
+  "word": "have",
+  "start": 0.72,
+  "end": 0.799
+ },
+ {
+  "word": "a",
+  "start": 0.799,
+  "end": 1.039
+ },
+ {
+  "word": "friend",
+  "start": 1.039,
+  "end": 1.44
+ },
+ {
+  "word": "whose",
+  "start": 1.44,
+  "end": 1.84
+ },
+ {
+  "word": "son",
+  "start": 1.84,
+  "end": 2.08
+ },
+ {
+  "word": "has",
+  "start": 2.08,
+  "end": 2.24
+ },
+ {
+  "word": "a",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "word": "rare",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "word": "form",
+  "start": 2.64,
+  "end": 2.88
+ },
+ {
+  "word": "of",
+  "start": 2.88,
+  "end": 3.039
+ },
+ {
+  "word": "epilepsy.",
+  "start": 3.039,
+  "end": 5.84
+ },
+ {
+  "word": "No",
+  "start": 5.84,
+  "end": 6.08
+ },
+ {
+  "word": "lab,",
+  "start": 6.08,
+  "end": 6.48
+ },
+ {
+  "word": "no",
+  "start": 6.48,
+  "end": 6.64
+ },
+ {
+  "word": "grant,",
+  "start": 6.64,
+  "end": 7.039
+ },
+ {
+  "word": "no",
+  "start": 7.039,
+  "end": 7.2
+ },
+ {
+  "word": "permission.",
+  "start": 7.2,
+  "end": 8.0
+ },
+ {
+  "word": "He",
+  "start": 8.0,
+  "end": 8.24
+ },
+ {
+  "word": "just",
+  "start": 8.24,
+  "end": 8.48
+ },
+ {
+  "word": "went",
+  "start": 8.48,
+  "end": 8.96
+ },
+ {
+  "word": "and",
+  "start": 8.96,
+  "end": 9.2
+ },
+ {
+  "word": "you",
+  "start": 9.2,
+  "end": 9.44
+ },
+ {
+  "word": "can",
+  "start": 9.44,
+  "end": 9.52
+ },
+ {
+  "word": "just",
+  "start": 9.52,
+  "end": 9.76
+ },
+ {
+  "word": "do",
+  "start": 9.76,
+  "end": 9.92
+ },
+ {
+  "word": "things.",
+  "start": 9.92,
+  "end": 10.24
+ },
+ {
+  "word": "He",
+  "start": 10.24,
+  "end": 10.48
+ },
+ {
+  "word": "built",
+  "start": 10.48,
+  "end": 10.64
+ },
+ {
+  "word": "a",
+  "start": 10.64,
+  "end": 10.799
+ },
+ {
+  "word": "repo",
+  "start": 10.799,
+  "end": 11.2
+ },
+ {
+  "word": "of",
+  "start": 11.2,
+  "end": 11.44
+ },
+ {
+  "word": "80,000",
+  "start": 11.44,
+  "end": 12.08
+ },
+ {
+  "word": "markdown",
+  "start": 12.08,
+  "end": 12.64
+ },
+ {
+  "word": "files,",
+  "start": 12.64,
+  "end": 13.52
+ },
+ {
+  "word": "a",
+  "start": 13.52,
+  "end": 13.76
+ },
+ {
+  "word": "brain",
+  "start": 13.76,
+  "end": 14.64
+ },
+ {
+  "word": "for",
+  "start": 14.64,
+  "end": 14.88
+ },
+ {
+  "word": "one",
+  "start": 14.88,
+  "end": 15.2
+ },
+ {
+  "word": "small",
+  "start": 15.2,
+  "end": 15.52
+ },
+ {
+  "word": "boy,",
+  "start": 15.52,
+  "end": 16.64
+ },
+ {
+  "word": "and",
+  "start": 16.64,
+  "end": 16.88
+ },
+ {
+  "word": "pushed",
+  "start": 16.88,
+  "end": 17.2
+ },
+ {
+  "word": "himself",
+  "start": 17.2,
+  "end": 17.52
+ },
+ {
+  "word": "to",
+  "start": 17.52,
+  "end": 17.76
+ },
+ {
+  "word": "the",
+  "start": 17.76,
+  "end": 17.92
+ },
+ {
+  "word": "absolute",
+  "start": 17.92,
+  "end": 18.319
+ },
+ {
+  "word": "edge",
+  "start": 18.319,
+  "end": 18.799
+ },
+ {
+  "word": "of",
+  "start": 18.799,
+  "end": 19.039
+ },
+ {
+  "word": "what",
+  "start": 19.039,
+  "end": 19.36
+ },
+ {
+  "word": "humanity",
+  "start": 19.36,
+  "end": 20.0
+ },
+ {
+  "word": "knows",
+  "start": 20.0,
+  "end": 20.559
+ },
+ {
+  "word": "about",
+  "start": 20.559,
+  "end": 20.96
+ },
+ {
+  "word": "his",
+  "start": 20.96,
+  "end": 21.279
+ },
+ {
+  "word": "son's",
+  "start": 21.279,
+  "end": 21.76
+ },
+ {
+  "word": "exact",
+  "start": 21.76,
+  "end": 22.319
+ },
+ {
+  "word": "condition.",
+  "start": 22.319,
+  "end": 23.6
+ },
+ {
+  "word": "Every",
+  "start": 23.6,
+  "end": 23.92
+ },
+ {
+  "word": "specialist",
+  "start": 23.92,
+  "end": 24.559
+ },
+ {
+  "word": "visit,",
+  "start": 24.559,
+  "end": 25.2
+ },
+ {
+  "word": "every",
+  "start": 25.2,
+  "end": 25.52
+ },
+ {
+  "word": "paper,",
+  "start": 25.52,
+  "end": 26.319
+ },
+ {
+  "word": "every",
+  "start": 26.319,
+  "end": 26.64
+ },
+ {
+  "word": "seizure",
+  "start": 26.64,
+  "end": 27.12
+ },
+ {
+  "word": "log,",
+  "start": 27.12,
+  "end": 27.76
+ },
+ {
+  "word": "every",
+  "start": 27.76,
+  "end": 28.0
+ },
+ {
+  "word": "drug",
+  "start": 28.0,
+  "end": 28.319
+ },
+ {
+  "word": "interaction",
+  "start": 28.319,
+  "end": 29.44
+ },
+ {
+  "word": "indexed",
+  "start": 29.44,
+  "end": 30.16
+ },
+ {
+  "word": "and",
+  "start": 30.16,
+  "end": 30.48
+ },
+ {
+  "word": "cross-linked",
+  "start": 30.48,
+  "end": 31.2
+ },
+ {
+  "word": "and",
+  "start": 31.2,
+  "end": 31.44
+ },
+ {
+  "word": "ready",
+  "start": 31.44,
+  "end": 32.24
+ },
+ {
+  "word": "so",
+  "start": 32.24,
+  "end": 32.4
+ },
+ {
+  "word": "that",
+  "start": 32.4,
+  "end": 32.64
+ },
+ {
+  "word": "when",
+  "start": 32.64,
+  "end": 32.799
+ },
+ {
+  "word": "a",
+  "start": 32.799,
+  "end": 33.039
+ },
+ {
+  "word": "new",
+  "start": 33.039,
+  "end": 33.2
+ },
+ {
+  "word": "doctor",
+  "start": 33.2,
+  "end": 33.68
+ },
+ {
+  "word": "has",
+  "start": 33.68,
+  "end": 33.92
+ },
+ {
+  "word": "an",
+  "start": 33.92,
+  "end": 34.08
+ },
+ {
+  "word": "idea,",
+  "start": 34.08,
+  "end": 34.64
+ },
+ {
+  "word": "he",
+  "start": 34.64,
+  "end": 34.88
+ },
+ {
+  "word": "knows",
+  "start": 34.88,
+  "end": 35.039
+ },
+ {
+  "word": "in",
+  "start": 35.039,
+  "end": 35.36
+ },
+ {
+  "word": "minutes",
+  "start": 35.36,
+  "end": 35.68
+ },
+ {
+  "word": "whether",
+  "start": 35.68,
+  "end": 36.0
+ },
+ {
+  "word": "it's",
+  "start": 36.0,
+  "end": 36.319
+ },
+ {
+  "word": "already",
+  "start": 36.319,
+  "end": 36.64
+ },
+ {
+  "word": "been",
+  "start": 36.64,
+  "end": 36.88
+ },
+ {
+  "word": "tried.",
+  "start": 36.88,
+  "end": 37.68
+ },
+ {
+  "word": "a",
+  "start": 37.68,
+  "end": 38.0
+ },
+ {
+  "word": "father,",
+  "start": 38.0,
+  "end": 38.72
+ },
+ {
+  "word": "a",
+  "start": 38.72,
+  "end": 38.96
+ },
+ {
+  "word": "laptop,",
+  "start": 38.96,
+  "end": 39.6
+ },
+ {
+  "word": "and",
+  "start": 39.6,
+  "end": 39.84
+ },
+ {
+  "word": "a",
+  "start": 39.84,
+  "end": 40.08
+ },
+ {
+  "word": "library.",
+  "start": 40.08,
+  "end": 41.12
+ },
+ {
+  "word": "That",
+  "start": 41.12,
+  "end": 42.08
+ },
+ {
+  "word": "is",
+  "start": 42.08,
+  "end": 42.319
+ },
+ {
+  "word": "personal",
+  "start": 42.319,
+  "end": 42.72
+ },
+ {
+  "word": "AGI.",
+  "start": 42.72,
+  "end": 43.22
+ }
+]

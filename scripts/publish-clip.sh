@@ -30,7 +30,7 @@ STATIC_PORT="${STATIC_SERVER_PORT:-8787}"
 IG_USER_ID="${IG_USER_ID:?IG_USER_ID not set - check .env}"
 N8N_BASE_URL="${N8N_BASE_URL:-http://localhost:5678}"
 N8N_WEBHOOK="$N8N_BASE_URL/webhook/clip-publish"
-TUNNEL_LOG="/Users/openclaw/n8n-data/cloudflared.log"
+TUNNEL_LOG="/Users/openclaw/n8n-data/cloudflared-$$.log"
 TUNNEL_URL_FILE="/Users/openclaw/n8n-data/tunnel_url.txt"
 
 if [ ! -f "$VIDEO_PATH" ]; then
@@ -66,8 +66,18 @@ fi
 
 if [ -z "$TUNNEL_URL" ]; then
   echo "No live tunnel found - starting a fresh one..."
-  pkill -f "cloudflared tunnel --url http://localhost:$STATIC_PORT" 2>/dev/null || true
-  sleep 1
+  # Deliberately NOT pkill-ing the old cloudflared process here (was here
+  # until 2026-07-29). Real incident: publishing 7 clips back-to-back, each
+  # call's liveness check on the cached URL raced with n8n/Instagram still
+  # asynchronously downloading the PREVIOUS clip's video through that same
+  # tunnel - killing "the old, presumed-dead tunnel" killed an in-flight
+  # download and produced 5 silent-looking "Workflow was started" responses
+  # that actually failed with Instagram's HTTP 530 video-download error.
+  # Multiple cloudflared quick-tunnel processes can coexist against the same
+  # local static-file port with no conflict (each just gets its own random
+  # hostname), so there's no need to kill the old one - just leave it
+  # running and let it expire on its own. Leftover processes are a minor,
+  # harmless resource cost; a killed in-flight publish is not.
   nohup cloudflared tunnel --url "http://localhost:$STATIC_PORT" > "$TUNNEL_LOG" 2>&1 &
   for i in $(seq 1 30); do
     TUNNEL_URL=$(grep -o "https://[a-zA-Z0-9.-]*\.trycloudflare\.com" "$TUNNEL_LOG" | head -1 || true)

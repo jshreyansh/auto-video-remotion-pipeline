@@ -11,7 +11,14 @@
 import React from "react";
 import { AbsoluteFill, Img, useCurrentFrame, interpolate } from "remotion";
 import type { Theme, Point } from "./modcontv2";
+import { ensureFontsLoaded } from "./fonts";
 
+ensureFontsLoaded();
+
+// Figtree pipeline-wide default (2026-08-06) — was Libre Franklin (body) +
+// JetBrains Mono (t.mono role). This theme also had no font-loading call at
+// all before now, silently depending on Libre Franklin/JetBrains Mono
+// being present as system fonts on whichever machine rendered a clip.
 export const CINEMATIC_THEME: Theme = {
   primary: "#ff4000",
   secondary: "#ff4000",
@@ -23,8 +30,8 @@ export const CINEMATIC_THEME: Theme = {
   bg: "#000000",
   text: "#ffffff",
   muted: "rgba(255,255,255,0.55)",
-  font: "'Libre Franklin', -apple-system, BlinkMacSystemFont, sans-serif",
-  mono: "'JetBrains Mono', 'SF Mono', monospace",
+  font: "'Figtree', -apple-system, BlinkMacSystemFont, sans-serif",
+  mono: "'Figtree', -apple-system, BlinkMacSystemFont, sans-serif",
 };
 
 const linear = (frame: number, delay: number, durationFrames: number) =>

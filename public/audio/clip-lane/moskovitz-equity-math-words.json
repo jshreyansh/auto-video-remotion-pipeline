@@ -1,0 +1,2292 @@
+[
+ {
+  "word": "well",
+  "start": 0,
+  "end": 0.499
+ },
+ {
+  "word": "so",
+  "start": 0.499,
+  "end": 0.7
+ },
+ {
+  "word": "let's",
+  "start": 0.7,
+  "end": 0.9
+ },
+ {
+  "word": "examine",
+  "start": 0.9,
+  "end": 1.539
+ },
+ {
+  "word": "when",
+  "start": 1.539,
+  "end": 1.74
+ },
+ {
+  "word": "this",
+  "start": 1.74,
+  "end": 1.9
+ },
+ {
+  "word": "might",
+  "start": 1.9,
+  "end": 2.06
+ },
+ {
+  "word": "be",
+  "start": 2.06,
+  "end": 3.34
+ },
+ {
+  "word": "true",
+  "start": 3.34,
+  "end": 4.34
+ },
+ {
+  "word": "um",
+  "start": 4.34,
+  "end": 4.94
+ },
+ {
+  "word": "so",
+  "start": 4.94,
+  "end": 5.22
+ },
+ {
+  "word": "I'll",
+  "start": 5.22,
+  "end": 5.38
+ },
+ {
+  "word": "explain",
+  "start": 5.38,
+  "end": 5.74
+ },
+ {
+  "word": "these",
+  "start": 5.74,
+  "end": 5.94
+ },
+ {
+  "word": "tables",
+  "start": 5.94,
+  "end": 6.58
+ },
+ {
+  "word": "uh",
+  "start": 6.58,
+  "end": 6.7
+ },
+ {
+  "word": "they're",
+  "start": 6.7,
+  "end": 6.82
+ },
+ {
+  "word": "a",
+  "start": 6.82,
+  "end": 6.9
+ },
+ {
+  "word": "little",
+  "start": 6.9,
+  "end": 7.1
+ },
+ {
+  "word": "complex",
+  "start": 7.1,
+  "end": 7.499
+ },
+ {
+  "word": "but",
+  "start": 7.499,
+  "end": 7.62
+ },
+ {
+  "word": "let's",
+  "start": 7.62,
+  "end": 7.94
+ },
+ {
+  "word": "focus",
+  "start": 7.94,
+  "end": 8.22
+ },
+ {
+  "word": "on",
+  "start": 8.22,
+  "end": 8.38
+ },
+ {
+  "word": "the",
+  "start": 8.38,
+  "end": 8.539
+ },
+ {
+  "word": "left",
+  "start": 8.539,
+  "end": 8.9
+ },
+ {
+  "word": "first",
+  "start": 8.9,
+  "end": 9.82
+ },
+ {
+  "word": "um",
+  "start": 9.82,
+  "end": 10.06
+ },
+ {
+  "word": "so",
+  "start": 10.06,
+  "end": 10.299
+ },
+ {
+  "word": "these",
+  "start": 10.299,
+  "end": 10.74
+ },
+ {
+  "word": "this",
+  "start": 10.74,
+  "end": 10.86
+ },
+ {
+  "word": "is",
+  "start": 10.86,
+  "end": 11.019
+ },
+ {
+  "word": "just",
+  "start": 11.019,
+  "end": 11.22
+ },
+ {
+  "word": "explaining",
+  "start": 11.22,
+  "end": 12.06
+ },
+ {
+  "word": "Dropbox",
+  "start": 12.06,
+  "end": 12.62
+ },
+ {
+  "word": "and",
+  "start": 12.62,
+  "end": 12.82
+ },
+ {
+  "word": "Facebook",
+  "start": 12.82,
+  "end": 13.299
+ },
+ {
+  "word": "these",
+  "start": 13.299,
+  "end": 13.42
+ },
+ {
+  "word": "are",
+  "start": 13.42,
+  "end": 13.58
+ },
+ {
+  "word": "their",
+  "start": 13.58,
+  "end": 13.7
+ },
+ {
+  "word": "current",
+  "start": 13.7,
+  "end": 14.499
+ },
+ {
+  "word": "valuations",
+  "start": 14.499,
+  "end": 15.499
+ },
+ {
+  "word": "um",
+  "start": 15.499,
+  "end": 15.74
+ },
+ {
+  "word": "and",
+  "start": 15.74,
+  "end": 15.9
+ },
+ {
+  "word": "this",
+  "start": 15.9,
+  "end": 16.019
+ },
+ {
+  "word": "is",
+  "start": 16.019,
+  "end": 16.14
+ },
+ {
+  "word": "how",
+  "start": 16.14,
+  "end": 16.259
+ },
+ {
+  "word": "much",
+  "start": 16.259,
+  "end": 16.42
+ },
+ {
+  "word": "money",
+  "start": 16.42,
+  "end": 16.66
+ },
+ {
+  "word": "you",
+  "start": 16.66,
+  "end": 16.82
+ },
+ {
+  "word": "might",
+  "start": 16.82,
+  "end": 17.019
+ },
+ {
+  "word": "make",
+  "start": 17.019,
+  "end": 17.539
+ },
+ {
+  "word": "as",
+  "start": 17.539,
+  "end": 18.1
+ },
+ {
+  "word": "uh",
+  "start": 18.1,
+  "end": 18.22
+ },
+ {
+  "word": "employee",
+  "start": 18.22,
+  "end": 18.66
+ },
+ {
+  "word": "number",
+  "start": 18.66,
+  "end": 19.1
+ },
+ {
+  "word": "100",
+  "start": 19.1,
+  "end": 19.38
+ },
+ {
+  "word": "coming",
+  "start": 19.38,
+  "end": 19.58
+ },
+ {
+  "word": "into",
+  "start": 19.58,
+  "end": 20.06
+ },
+ {
+  "word": "these",
+  "start": 20.06,
+  "end": 20.42
+ },
+ {
+  "word": "companies",
+  "start": 20.42,
+  "end": 21.42
+ },
+ {
+  "word": "um",
+  "start": 21.42,
+  "end": 21.7
+ },
+ {
+  "word": "especially",
+  "start": 21.7,
+  "end": 22.06
+ },
+ {
+  "word": "if",
+  "start": 22.06,
+  "end": 22.18
+ },
+ {
+  "word": "you're",
+  "start": 22.18,
+  "end": 22.82
+ },
+ {
+  "word": "uh",
+  "start": 22.82,
+  "end": 22.94
+ },
+ {
+  "word": "like",
+  "start": 22.94,
+  "end": 23.06
+ },
+ {
+  "word": "an",
+  "start": 23.06,
+  "end": 23.259
+ },
+ {
+  "word": "exper",
+  "start": 23.259,
+  "end": 23.62
+ },
+ {
+  "word": "a",
+  "start": 23.62,
+  "end": 23.779
+ },
+ {
+  "word": "relatively",
+  "start": 23.779,
+  "end": 24.18
+ },
+ {
+  "word": "experienced",
+  "start": 24.18,
+  "end": 24.58
+ },
+ {
+  "word": "engineer",
+  "start": 24.58,
+  "end": 25.06
+ },
+ {
+  "word": "like",
+  "start": 25.06,
+  "end": 25.14
+ },
+ {
+  "word": "you",
+  "start": 25.14,
+  "end": 25.259
+ },
+ {
+  "word": "have",
+  "start": 25.259,
+  "end": 25.42
+ },
+ {
+  "word": "like",
+  "start": 25.42,
+  "end": 25.58
+ },
+ {
+  "word": "5",
+  "start": 25.58,
+  "end": 25.779
+ },
+ {
+  "word": "years",
+  "start": 25.779,
+  "end": 26.019
+ },
+ {
+  "word": "of",
+  "start": 26.019,
+  "end": 26.259
+ },
+ {
+  "word": "of",
+  "start": 26.259,
+  "end": 26.38
+ },
+ {
+  "word": "Industry",
+  "start": 26.38,
+  "end": 26.86
+ },
+ {
+  "word": "experience",
+  "start": 26.86,
+  "end": 27.66
+ },
+ {
+  "word": "you're",
+  "start": 27.66,
+  "end": 27.86
+ },
+ {
+  "word": "pretty",
+  "start": 27.86,
+  "end": 28.1
+ },
+ {
+  "word": "likely",
+  "start": 28.1,
+  "end": 28.34
+ },
+ {
+  "word": "to",
+  "start": 28.34,
+  "end": 28.499
+ },
+ {
+  "word": "have",
+  "start": 28.499,
+  "end": 28.62
+ },
+ {
+  "word": "an",
+  "start": 28.62,
+  "end": 28.779
+ },
+ {
+  "word": "offer",
+  "start": 28.779,
+  "end": 29.019
+ },
+ {
+  "word": "that's",
+  "start": 29.019,
+  "end": 29.18
+ },
+ {
+  "word": "around",
+  "start": 29.18,
+  "end": 29.38
+ },
+ {
+  "word": "10",
+  "start": 29.38,
+  "end": 29.779
+ },
+ {
+  "word": "basis",
+  "start": 29.779,
+  "end": 30.019
+ },
+ {
+  "word": "points",
+  "start": 30.019,
+  "end": 30.98
+ },
+ {
+  "word": "um",
+  "start": 30.98,
+  "end": 31.1
+ },
+ {
+  "word": "so",
+  "start": 31.1,
+  "end": 31.22
+ },
+ {
+  "word": "if",
+  "start": 31.22,
+  "end": 31.299
+ },
+ {
+  "word": "you",
+  "start": 31.299,
+  "end": 31.42
+ },
+ {
+  "word": "joined",
+  "start": 31.42,
+  "end": 31.66
+ },
+ {
+  "word": "Dropbox",
+  "start": 31.66,
+  "end": 32.14
+ },
+ {
+  "word": "a",
+  "start": 32.14,
+  "end": 32.22
+ },
+ {
+  "word": "couple",
+  "start": 32.22,
+  "end": 32.499
+ },
+ {
+  "word": "years",
+  "start": 32.499,
+  "end": 32.7
+ },
+ {
+  "word": "ago",
+  "start": 32.7,
+  "end": 33.18
+ },
+ {
+  "word": "the",
+  "start": 33.18,
+  "end": 33.299
+ },
+ {
+  "word": "upside",
+  "start": 33.299,
+  "end": 33.62
+ },
+ {
+  "word": "you'd",
+  "start": 33.62,
+  "end": 33.779
+ },
+ {
+  "word": "have",
+  "start": 33.779,
+  "end": 33.94
+ },
+ {
+  "word": "already",
+  "start": 33.94,
+  "end": 34.1
+ },
+ {
+  "word": "locked",
+  "start": 34.1,
+  "end": 34.38
+ },
+ {
+  "word": "in",
+  "start": 34.38,
+  "end": 34.539
+ },
+ {
+  "word": "is",
+  "start": 34.539,
+  "end": 34.66
+ },
+ {
+  "word": "about",
+  "start": 34.66,
+  "end": 34.86
+ },
+ {
+  "word": "10",
+  "start": 34.86,
+  "end": 35.1
+ },
+ {
+  "word": "million",
+  "start": 35.1,
+  "end": 35.58
+ },
+ {
+  "word": "there's",
+  "start": 35.58,
+  "end": 35.82
+ },
+ {
+  "word": "plenty",
+  "start": 35.82,
+  "end": 36.06
+ },
+ {
+  "word": "more",
+  "start": 36.06,
+  "end": 36.22
+ },
+ {
+  "word": "growth",
+  "start": 36.22,
+  "end": 36.499
+ },
+ {
+  "word": "from",
+  "start": 36.499,
+  "end": 36.7
+ },
+ {
+  "word": "there",
+  "start": 36.7,
+  "end": 37.18
+ },
+ {
+  "word": "if",
+  "start": 37.18,
+  "end": 37.22
+ },
+ {
+  "word": "you",
+  "start": 37.22,
+  "end": 37.34
+ },
+ {
+  "word": "leave",
+  "start": 37.34,
+  "end": 37.499
+ },
+ {
+  "word": "in",
+  "start": 37.499,
+  "end": 37.58
+ },
+ {
+  "word": "the",
+  "start": 37.58,
+  "end": 37.74
+ },
+ {
+  "word": "company",
+  "start": 37.74,
+  "end": 38.7
+ },
+ {
+  "word": "um",
+  "start": 38.7,
+  "end": 38.9
+ },
+ {
+  "word": "if",
+  "start": 38.9,
+  "end": 39.019
+ },
+ {
+  "word": "you",
+  "start": 39.019,
+  "end": 39.1
+ },
+ {
+  "word": "joined",
+  "start": 39.1,
+  "end": 39.499
+ },
+ {
+  "word": "Facebook",
+  "start": 39.499,
+  "end": 40.06
+ },
+ {
+  "word": "a",
+  "start": 40.06,
+  "end": 40.14
+ },
+ {
+  "word": "couple",
+  "start": 40.14,
+  "end": 40.38
+ },
+ {
+  "word": "years",
+  "start": 40.38,
+  "end": 40.58
+ },
+ {
+  "word": "into",
+  "start": 40.58,
+  "end": 41.1
+ },
+ {
+  "word": "its",
+  "start": 41.1,
+  "end": 41.299
+ },
+ {
+  "word": "existence",
+  "start": 41.299,
+  "end": 41.7
+ },
+ {
+  "word": "you",
+  "start": 41.7,
+  "end": 41.82
+ },
+ {
+  "word": "made",
+  "start": 41.82,
+  "end": 41.98
+ },
+ {
+  "word": "$200",
+  "start": 41.98,
+  "end": 42.46
+ },
+ {
+  "word": "million",
+  "start": 42.46,
+  "end": 43.22
+ },
+ {
+  "word": "this",
+  "start": 43.22,
+  "end": 43.34
+ },
+ {
+  "word": "is",
+  "start": 43.34,
+  "end": 43.42
+ },
+ {
+  "word": "a",
+  "start": 43.42,
+  "end": 43.58
+ },
+ {
+  "word": "huge",
+  "start": 43.58,
+  "end": 43.82
+ },
+ {
+  "word": "number",
+  "start": 43.82,
+  "end": 44.779
+ },
+ {
+  "word": "uh",
+  "start": 44.779,
+  "end": 45.06
+ },
+ {
+  "word": "and",
+  "start": 45.06,
+  "end": 45.499
+ },
+ {
+  "word": "if",
+  "start": 45.499,
+  "end": 46.18
+ },
+ {
+  "word": "you",
+  "start": 46.18,
+  "end": 47.18
+ },
+ {
+  "word": "um",
+  "start": 47.18,
+  "end": 47.499
+ },
+ {
+  "word": "even",
+  "start": 47.499,
+  "end": 47.7
+ },
+ {
+  "word": "if",
+  "start": 47.7,
+  "end": 47.82
+ },
+ {
+  "word": "you",
+  "start": 47.82,
+  "end": 47.94
+ },
+ {
+  "word": "joined",
+  "start": 47.94,
+  "end": 48.38
+ },
+ {
+  "word": "Facebook",
+  "start": 48.38,
+  "end": 48.74
+ },
+ {
+  "word": "as",
+  "start": 48.74,
+  "end": 48.86
+ },
+ {
+  "word": "employee",
+  "start": 48.86,
+  "end": 49.22
+ },
+ {
+  "word": "number",
+  "start": 49.22,
+  "end": 49.46
+ },
+ {
+  "word": "1,000",
+  "start": 49.46,
+  "end": 50.019
+ },
+ {
+  "word": "so",
+  "start": 50.019,
+  "end": 50.18
+ },
+ {
+  "word": "you",
+  "start": 50.18,
+  "end": 50.259
+ },
+ {
+  "word": "joined",
+  "start": 50.259,
+  "end": 50.499
+ },
+ {
+  "word": "it",
+  "start": 50.499,
+  "end": 50.62
+ },
+ {
+  "word": "in",
+  "start": 50.62,
+  "end": 50.74
+ },
+ {
+  "word": "like",
+  "start": 50.74,
+  "end": 51.22
+ },
+ {
+  "word": "2009",
+  "start": 51.22,
+  "end": 52.22
+ },
+ {
+  "word": "uh",
+  "start": 52.22,
+  "end": 52.34
+ },
+ {
+  "word": "you",
+  "start": 52.34,
+  "end": 52.42
+ },
+ {
+  "word": "still",
+  "start": 52.42,
+  "end": 52.62
+ },
+ {
+  "word": "made",
+  "start": 52.62,
+  "end": 52.779
+ },
+ {
+  "word": "$20",
+  "start": 52.779,
+  "end": 53.14
+ },
+ {
+  "word": "million",
+  "start": 53.14,
+  "end": 53.98
+ },
+ {
+  "word": "that's",
+  "start": 53.98,
+  "end": 54.1
+ },
+ {
+  "word": "a",
+  "start": 54.1,
+  "end": 54.259
+ },
+ {
+  "word": "giant",
+  "start": 54.259,
+  "end": 54.58
+ },
+ {
+  "word": "number",
+  "start": 54.58,
+  "end": 55.259
+ },
+ {
+  "word": "uh",
+  "start": 55.259,
+  "end": 55.42
+ },
+ {
+  "word": "and",
+  "start": 55.42,
+  "end": 55.58
+ },
+ {
+  "word": "that's",
+  "start": 55.58,
+  "end": 55.74
+ },
+ {
+  "word": "how",
+  "start": 55.74,
+  "end": 55.86
+ },
+ {
+  "word": "you",
+  "start": 55.86,
+  "end": 55.94
+ },
+ {
+  "word": "should",
+  "start": 55.94,
+  "end": 56.14
+ },
+ {
+  "word": "be",
+  "start": 56.14,
+  "end": 56.38
+ },
+ {
+  "word": "benchmarking",
+  "start": 56.38,
+  "end": 57.1
+ },
+ {
+  "word": "when",
+  "start": 57.1,
+  "end": 57.22
+ },
+ {
+  "word": "you're",
+  "start": 57.22,
+  "end": 57.38
+ },
+ {
+  "word": "thinking",
+  "start": 57.38,
+  "end": 57.7
+ },
+ {
+  "word": "about",
+  "start": 57.7,
+  "end": 58.299
+ },
+ {
+  "word": "what",
+  "start": 58.299,
+  "end": 58.46
+ },
+ {
+  "word": "might",
+  "start": 58.46,
+  "end": 58.58
+ },
+ {
+  "word": "I",
+  "start": 58.58,
+  "end": 58.7
+ },
+ {
+  "word": "make",
+  "start": 58.7,
+  "end": 58.86
+ },
+ {
+  "word": "as",
+  "start": 58.86,
+  "end": 58.98
+ },
+ {
+  "word": "an",
+  "start": 58.98,
+  "end": 59.06
+ },
+ {
+  "word": "entrepreneur",
+  "start": 59.06,
+  "end": 59.9
+ },
+ {
+  "word": "so",
+  "start": 59.9,
+  "end": 60.62
+ },
+ {
+  "word": "moving",
+  "start": 60.62,
+  "end": 60.94
+ },
+ {
+  "word": "over",
+  "start": 60.94,
+  "end": 61.14
+ },
+ {
+  "word": "to",
+  "start": 61.14,
+  "end": 61.299
+ },
+ {
+  "word": "the",
+  "start": 61.299,
+  "end": 61.42
+ },
+ {
+  "word": "table",
+  "start": 61.42,
+  "end": 61.66
+ },
+ {
+  "word": "on",
+  "start": 61.66,
+  "end": 61.779
+ },
+ {
+  "word": "the",
+  "start": 61.779,
+  "end": 61.98
+ },
+ {
+  "word": "right",
+  "start": 61.98,
+  "end": 62.58
+ },
+ {
+  "word": "uh",
+  "start": 62.58,
+  "end": 62.779
+ },
+ {
+  "word": "these",
+  "start": 62.779,
+  "end": 62.9
+ },
+ {
+  "word": "are",
+  "start": 62.9,
+  "end": 63.1
+ },
+ {
+  "word": "two",
+  "start": 63.1,
+  "end": 63.58
+ },
+ {
+  "word": "theoretical",
+  "start": 63.58,
+  "end": 64.14
+ },
+ {
+  "word": "companies",
+  "start": 64.14,
+  "end": 64.539
+ },
+ {
+  "word": "you",
+  "start": 64.539,
+  "end": 64.7
+ },
+ {
+  "word": "might",
+  "start": 64.7,
+  "end": 65.019
+ },
+ {
+  "word": "start",
+  "start": 65.019,
+  "end": 66.019
+ },
+ {
+  "word": "um",
+  "start": 66.019,
+  "end": 66.299
+ },
+ {
+  "word": "so",
+  "start": 66.299,
+  "end": 66.66
+ },
+ {
+  "word": "Uber",
+  "start": 66.66,
+  "end": 66.94
+ },
+ {
+  "word": "for",
+  "start": 66.94,
+  "end": 67.14
+ },
+ {
+  "word": "pet",
+  "start": 67.14,
+  "end": 67.38
+ },
+ {
+  "word": "sitting",
+  "start": 67.38,
+  "end": 67.86
+ },
+ {
+  "word": "pretty",
+  "start": 67.86,
+  "end": 68.06
+ },
+ {
+  "word": "good",
+  "start": 68.06,
+  "end": 68.34
+ },
+ {
+  "word": "idea",
+  "start": 68.34,
+  "end": 69.539
+ },
+ {
+  "word": "um",
+  "start": 69.539,
+  "end": 70.539
+ },
+ {
+  "word": "if",
+  "start": 70.539,
+  "end": 70.7
+ },
+ {
+  "word": "you're",
+  "start": 70.7,
+  "end": 71.1
+ },
+ {
+  "word": "if",
+  "start": 71.1,
+  "end": 71.22
+ },
+ {
+  "word": "you're",
+  "start": 71.22,
+  "end": 71.42
+ },
+ {
+  "word": "really",
+  "start": 71.42,
+  "end": 71.62
+ },
+ {
+  "word": "well",
+  "start": 71.62,
+  "end": 71.82
+ },
+ {
+  "word": "suited",
+  "start": 71.82,
+  "end": 72.18
+ },
+ {
+  "word": "to",
+  "start": 72.18,
+  "end": 72.38
+ },
+ {
+  "word": "this",
+  "start": 72.38,
+  "end": 72.62
+ },
+ {
+  "word": "you",
+  "start": 72.62,
+  "end": 72.74
+ },
+ {
+  "word": "might",
+  "start": 72.74,
+  "end": 72.94
+ },
+ {
+  "word": "have",
+  "start": 72.94,
+  "end": 73.299
+ },
+ {
+  "word": "a",
+  "start": 73.299,
+  "end": 73.42
+ },
+ {
+  "word": "really",
+  "start": 73.42,
+  "end": 73.62
+ },
+ {
+  "word": "good",
+  "start": 73.62,
+  "end": 73.779
+ },
+ {
+  "word": "shot",
+  "start": 73.779,
+  "end": 74.019
+ },
+ {
+  "word": "at",
+  "start": 74.019,
+  "end": 74.1
+ },
+ {
+  "word": "building",
+  "start": 74.1,
+  "end": 74.34
+ },
+ {
+  "word": "a",
+  "start": 74.34,
+  "end": 74.38
+ },
+ {
+  "word": "$100",
+  "start": 74.38,
+  "end": 74.66
+ },
+ {
+  "word": "million",
+  "start": 74.66,
+  "end": 75.18
+ },
+ {
+  "word": "company",
+  "start": 75.18,
+  "end": 76.14
+ },
+ {
+  "word": "uh",
+  "start": 76.14,
+  "end": 76.259
+ },
+ {
+  "word": "and",
+  "start": 76.259,
+  "end": 76.34
+ },
+ {
+  "word": "then",
+  "start": 76.34,
+  "end": 76.46
+ },
+ {
+  "word": "your",
+  "start": 76.46,
+  "end": 76.58
+ },
+ {
+  "word": "share",
+  "start": 76.58,
+  "end": 76.779
+ },
+ {
+  "word": "of",
+  "start": 76.779,
+  "end": 76.9
+ },
+ {
+  "word": "that",
+  "start": 76.9,
+  "end": 77.06
+ },
+ {
+  "word": "company",
+  "start": 77.06,
+  "end": 77.299
+ },
+ {
+  "word": "is",
+  "start": 77.299,
+  "end": 77.46
+ },
+ {
+  "word": "pretty",
+  "start": 77.46,
+  "end": 77.66
+ },
+ {
+  "word": "likely",
+  "start": 77.66,
+  "end": 77.9
+ },
+ {
+  "word": "to",
+  "start": 77.9,
+  "end": 78.019
+ },
+ {
+  "word": "be",
+  "start": 78.019,
+  "end": 78.18
+ },
+ {
+  "word": "about",
+  "start": 78.18,
+  "end": 78.46
+ },
+ {
+  "word": "10%",
+  "start": 78.46,
+  "end": 79.46
+ },
+ {
+  "word": "um",
+  "start": 79.46,
+  "end": 79.62
+ },
+ {
+  "word": "this",
+  "start": 79.62,
+  "end": 79.74
+ },
+ {
+  "word": "certainly",
+  "start": 79.74,
+  "end": 80.1
+ },
+ {
+  "word": "fluctuates",
+  "start": 80.1,
+  "end": 80.66
+ },
+ {
+  "word": "some",
+  "start": 80.66,
+  "end": 80.82
+ },
+ {
+  "word": "Founders",
+  "start": 80.82,
+  "end": 81.22
+ },
+ {
+  "word": "have",
+  "start": 81.22,
+  "end": 81.34
+ },
+ {
+  "word": "a",
+  "start": 81.34,
+  "end": 81.42
+ },
+ {
+  "word": "lot",
+  "start": 81.42,
+  "end": 81.58
+ },
+ {
+  "word": "more",
+  "start": 81.58,
+  "end": 81.74
+ },
+ {
+  "word": "than",
+  "start": 81.74,
+  "end": 81.94
+ },
+ {
+  "word": "this",
+  "start": 81.94,
+  "end": 82.18
+ },
+ {
+  "word": "some",
+  "start": 82.18,
+  "end": 82.34
+ },
+ {
+  "word": "have",
+  "start": 82.34,
+  "end": 82.499
+ },
+ {
+  "word": "a",
+  "start": 82.499,
+  "end": 82.58
+ },
+ {
+  "word": "lot",
+  "start": 82.58,
+  "end": 82.82
+ },
+ {
+  "word": "less",
+  "start": 82.82,
+  "end": 83.259
+ },
+ {
+  "word": "but",
+  "start": 83.259,
+  "end": 83.42
+ },
+ {
+  "word": "after",
+  "start": 83.42,
+  "end": 83.74
+ },
+ {
+  "word": "multiple",
+  "start": 83.74,
+  "end": 84.019
+ },
+ {
+  "word": "rounds",
+  "start": 84.019,
+  "end": 84.22
+ },
+ {
+  "word": "of",
+  "start": 84.22,
+  "end": 84.46
+ },
+ {
+  "word": "dilution",
+  "start": 84.46,
+  "end": 85.46
+ },
+ {
+  "word": "uh",
+  "start": 85.46,
+  "end": 85.58
+ },
+ {
+  "word": "multiple",
+  "start": 85.58,
+  "end": 85.9
+ },
+ {
+  "word": "rounds",
+  "start": 85.9,
+  "end": 86.1
+ },
+ {
+  "word": "of",
+  "start": 86.1,
+  "end": 86.259
+ },
+ {
+  "word": "option",
+  "start": 86.259,
+  "end": 86.539
+ },
+ {
+  "word": "table",
+  "start": 86.539,
+  "end": 87.1
+ },
+ {
+  "word": "uh",
+  "start": 87.1,
+  "end": 87.62
+ },
+ {
+  "word": "uh",
+  "start": 87.62,
+  "end": 87.94
+ },
+ {
+  "word": "option",
+  "start": 87.94,
+  "end": 88.18
+ },
+ {
+  "word": "pool",
+  "start": 88.18,
+  "end": 88.499
+ },
+ {
+  "word": "creation",
+  "start": 88.499,
+  "end": 89.22
+ },
+ {
+  "word": "you're",
+  "start": 89.22,
+  "end": 89.38
+ },
+ {
+  "word": "pretty",
+  "start": 89.38,
+  "end": 89.779
+ },
+ {
+  "word": "likely",
+  "start": 89.779,
+  "end": 89.98
+ },
+ {
+  "word": "to",
+  "start": 89.98,
+  "end": 90.1
+ },
+ {
+  "word": "end",
+  "start": 90.1,
+  "end": 90.259
+ },
+ {
+  "word": "up",
+  "start": 90.259,
+  "end": 90.42
+ },
+ {
+  "word": "about",
+  "start": 90.42,
+  "end": 90.74
+ },
+ {
+  "word": "here",
+  "start": 90.74,
+  "end": 91.58
+ },
+ {
+  "word": "um",
+  "start": 91.58,
+  "end": 91.779
+ },
+ {
+  "word": "if",
+  "start": 91.779,
+  "end": 91.86
+ },
+ {
+  "word": "you",
+  "start": 91.86,
+  "end": 91.98
+ },
+ {
+  "word": "have",
+  "start": 91.98,
+  "end": 92.14
+ },
+ {
+  "word": "more",
+  "start": 92.14,
+  "end": 92.34
+ },
+ {
+  "word": "than",
+  "start": 92.34,
+  "end": 92.58
+ },
+ {
+  "word": "this",
+  "start": 92.58,
+  "end": 92.98
+ },
+ {
+  "word": "I'd",
+  "start": 92.98,
+  "end": 93.22
+ },
+ {
+  "word": "recommend",
+  "start": 93.22,
+  "end": 93.7
+ },
+ {
+  "word": "Sam's",
+  "start": 93.7,
+  "end": 94.1
+ },
+ {
+  "word": "post",
+  "start": 94.1,
+  "end": 94.42
+ },
+ {
+  "word": "on",
+  "start": 94.42,
+  "end": 94.7
+ },
+ {
+  "word": "like",
+  "start": 94.7,
+  "end": 94.86
+ },
+ {
+  "word": "the",
+  "start": 94.86,
+  "end": 95.06
+ },
+ {
+  "word": "equity",
+  "start": 95.06,
+  "end": 95.74
+ },
+ {
+  "word": "uh",
+  "start": 95.74,
+  "end": 95.86
+ },
+ {
+  "word": "split",
+  "start": 95.86,
+  "end": 96.22
+ },
+ {
+  "word": "between",
+  "start": 96.22,
+  "end": 96.58
+ },
+ {
+  "word": "Founders",
+  "start": 96.58,
+  "end": 96.94
+ },
+ {
+  "word": "and",
+  "start": 96.94,
+  "end": 97.06
+ },
+ {
+  "word": "employees",
+  "start": 97.06,
+  "end": 97.46
+ },
+ {
+  "word": "you",
+  "start": 97.46,
+  "end": 97.66
+ },
+ {
+  "word": "probably",
+  "start": 97.66,
+  "end": 97.94
+ },
+ {
+  "word": "should",
+  "start": 97.94,
+  "end": 98.1
+ },
+ {
+  "word": "be",
+  "start": 98.1,
+  "end": 98.42
+ },
+ {
+  "word": "giving",
+  "start": 98.42,
+  "end": 98.66
+ },
+ {
+  "word": "out",
+  "start": 98.66,
+  "end": 98.86
+ },
+ {
+  "word": "more",
+  "start": 98.86,
+  "end": 99.499
+ },
+ {
+  "word": "um",
+  "start": 99.499,
+  "end": 100.259
+ },
+ {
+  "word": "and",
+  "start": 100.259,
+  "end": 100.46
+ },
+ {
+  "word": "then",
+  "start": 100.46,
+  "end": 100.86
+ },
+ {
+  "word": "uh",
+  "start": 100.86,
+  "end": 101.38
+ },
+ {
+  "word": "but",
+  "start": 101.38,
+  "end": 102.019
+ },
+ {
+  "word": "uh",
+  "start": 102.019,
+  "end": 102.18
+ },
+ {
+  "word": "so",
+  "start": 102.18,
+  "end": 102.46
+ },
+ {
+  "word": "basically",
+  "start": 102.46,
+  "end": 103.46
+ },
+ {
+  "word": "if",
+  "start": 103.46,
+  "end": 103.58
+ },
+ {
+  "word": "you're",
+  "start": 103.58,
+  "end": 104.34
+ },
+ {
+  "word": "extremely",
+  "start": 104.34,
+  "end": 104.779
+ },
+ {
+  "word": "confident",
+  "start": 104.779,
+  "end": 105.259
+ },
+ {
+  "word": "about",
+  "start": 105.259,
+  "end": 105.42
+ },
+ {
+  "word": "building",
+  "start": 105.42,
+  "end": 105.74
+ },
+ {
+  "word": "this",
+  "start": 105.74,
+  "end": 105.779
+ },
+ {
+  "word": "$100",
+  "start": 105.779,
+  "end": 106.019
+ },
+ {
+  "word": "million",
+  "start": 106.019,
+  "end": 106.499
+ },
+ {
+  "word": "business",
+  "start": 106.499,
+  "end": 106.86
+ },
+ {
+  "word": "which",
+  "start": 106.86,
+  "end": 106.98
+ },
+ {
+  "word": "is",
+  "start": 106.98,
+  "end": 107.18
+ },
+ {
+  "word": "a",
+  "start": 107.18,
+  "end": 107.299
+ },
+ {
+  "word": "big",
+  "start": 107.299,
+  "end": 107.539
+ },
+ {
+  "word": "ask",
+  "start": 107.539,
+  "end": 108.22
+ },
+ {
+  "word": "um",
+  "start": 108.22,
+  "end": 108.42
+ },
+ {
+  "word": "it",
+  "start": 108.42,
+  "end": 108.539
+ },
+ {
+  "word": "should",
+  "start": 108.539,
+  "end": 108.82
+ },
+ {
+  "word": "go",
+  "start": 108.82,
+  "end": 108.98
+ },
+ {
+  "word": "without",
+  "start": 108.98,
+  "end": 109.259
+ },
+ {
+  "word": "saying",
+  "start": 109.259,
+  "end": 109.62
+ },
+ {
+  "word": "that",
+  "start": 109.62,
+  "end": 109.74
+ },
+ {
+  "word": "you",
+  "start": 109.74,
+  "end": 109.86
+ },
+ {
+  "word": "should",
+  "start": 109.86,
+  "end": 110.019
+ },
+ {
+  "word": "have",
+  "start": 110.019,
+  "end": 110.1
+ },
+ {
+  "word": "a",
+  "start": 110.1,
+  "end": 110.22
+ },
+ {
+  "word": "lot",
+  "start": 110.22,
+  "end": 110.34
+ },
+ {
+  "word": "more",
+  "start": 110.34,
+  "end": 110.58
+ },
+ {
+  "word": "confidence",
+  "start": 110.58,
+  "end": 111.019
+ },
+ {
+  "word": "in",
+  "start": 111.019,
+  "end": 111.34
+ },
+ {
+  "word": "Facebook",
+  "start": 111.34,
+  "end": 111.7
+ },
+ {
+  "word": "in",
+  "start": 111.7,
+  "end": 112.06
+ },
+ {
+  "word": "2009",
+  "start": 112.06,
+  "end": 112.62
+ },
+ {
+  "word": "or",
+  "start": 112.62,
+  "end": 113.1
+ },
+ {
+  "word": "Dropbox",
+  "start": 113.1,
+  "end": 113.62
+ },
+ {
+  "word": "in",
+  "start": 113.62,
+  "end": 113.74
+ },
+ {
+  "word": "2014",
+  "start": 113.74,
+  "end": 114.62
+ },
+ {
+  "word": "then",
+  "start": 114.62,
+  "end": 114.779
+ },
+ {
+  "word": "you",
+  "start": 114.779,
+  "end": 114.94
+ },
+ {
+  "word": "might",
+  "start": 114.94,
+  "end": 115.86
+ },
+ {
+  "word": "um",
+  "start": 115.86,
+  "end": 116.06
+ },
+ {
+  "word": "for",
+  "start": 116.06,
+  "end": 116.42
+ },
+ {
+  "word": "a",
+  "start": 116.42,
+  "end": 116.539
+ },
+ {
+  "word": "startup",
+  "start": 116.539,
+  "end": 116.94
+ },
+ {
+  "word": "that",
+  "start": 116.94,
+  "end": 117.019
+ },
+ {
+  "word": "doesn't",
+  "start": 117.019,
+  "end": 117.259
+ },
+ {
+  "word": "even",
+  "start": 117.259,
+  "end": 117.46
+ },
+ {
+  "word": "exist",
+  "start": 117.46,
+  "end": 117.82
+ },
+ {
+  "word": "yet",
+  "start": 117.82,
+  "end": 118.74
+ },
+ {
+  "word": "um",
+  "start": 118.74,
+  "end": 119.18
+ },
+ {
+  "word": "then",
+  "start": 119.18,
+  "end": 119.7
+ },
+ {
+  "word": "this",
+  "start": 119.7,
+  "end": 119.779
+ },
+ {
+  "word": "is",
+  "start": 119.779,
+  "end": 119.86
+ },
+ {
+  "word": "worth",
+  "start": 119.86,
+  "end": 120.06
+ },
+ {
+  "word": "doing",
+  "start": 120.06,
+  "end": 120.46
+ },
+ {
+  "word": "so",
+  "start": 120.46,
+  "end": 120.58
+ },
+ {
+  "word": "if",
+  "start": 120.58,
+  "end": 120.66
+ },
+ {
+  "word": "you",
+  "start": 120.66,
+  "end": 120.779
+ },
+ {
+  "word": "have",
+  "start": 120.779,
+  "end": 120.86
+ },
+ {
+  "word": "a",
+  "start": 120.86,
+  "end": 120.9
+ },
+ {
+  "word": "$100",
+  "start": 120.9,
+  "end": 121.18
+ },
+ {
+  "word": "million",
+  "start": 121.18,
+  "end": 121.74
+ },
+ {
+  "word": "idea",
+  "start": 121.74,
+  "end": 122.46
+ },
+ {
+  "word": "and",
+  "start": 122.46,
+  "end": 122.58
+ },
+ {
+  "word": "you're",
+  "start": 122.58,
+  "end": 122.74
+ },
+ {
+  "word": "pretty",
+  "start": 122.74,
+  "end": 122.94
+ },
+ {
+  "word": "confident",
+  "start": 122.94,
+  "end": 123.259
+ },
+ {
+  "word": "you",
+  "start": 123.259,
+  "end": 123.34
+ },
+ {
+  "word": "can",
+  "start": 123.34,
+  "end": 123.499
+ },
+ {
+  "word": "execute",
+  "start": 123.499,
+  "end": 123.86
+ },
+ {
+  "word": "it",
+  "start": 123.86,
+  "end": 124.14
+ },
+ {
+  "word": "I",
+  "start": 124.14,
+  "end": 124.22
+ },
+ {
+  "word": "would",
+  "start": 124.22,
+  "end": 124.42
+ },
+ {
+  "word": "consider",
+  "start": 124.42,
+  "end": 124.82
+ },
+ {
+  "word": "that",
+  "start": 124.82,
+  "end": 125.82
+ },
+ {
+  "word": "uh",
+  "start": 125.82,
+  "end": 126.06
+ },
+ {
+  "word": "if",
+  "start": 126.06,
+  "end": 126.18
+ },
+ {
+  "word": "you",
+  "start": 126.18,
+  "end": 126.499
+ },
+ {
+  "word": "think",
+  "start": 126.499,
+  "end": 126.66
+ },
+ {
+  "word": "you're",
+  "start": 126.66,
+  "end": 126.86
+ },
+ {
+  "word": "the",
+  "start": 126.86,
+  "end": 126.94
+ },
+ {
+  "word": "right",
+  "start": 126.94,
+  "end": 127.06
+ },
+ {
+  "word": "entrepreneur",
+  "start": 127.06,
+  "end": 127.499
+ },
+ {
+  "word": "to",
+  "start": 127.499,
+  "end": 127.62
+ },
+ {
+  "word": "build",
+  "start": 127.62,
+  "end": 127.86
+ },
+ {
+  "word": "Uber",
+  "start": 127.86,
+  "end": 128.22
+ },
+ {
+  "word": "Uber",
+  "start": 128.22,
+  "end": 128.499
+ },
+ {
+  "word": "for",
+  "start": 128.499,
+  "end": 128.66
+ },
+ {
+  "word": "space",
+  "start": 128.66,
+  "end": 128.98
+ },
+ {
+  "word": "travel",
+  "start": 128.98,
+  "end": 129.42
+ },
+ {
+  "word": "that's",
+  "start": 129.42,
+  "end": 129.539
+ },
+ {
+  "word": "a",
+  "start": 129.539,
+  "end": 129.66
+ },
+ {
+  "word": "really",
+  "start": 129.66,
+  "end": 129.86
+ },
+ {
+  "word": "huge",
+  "start": 129.86,
+  "end": 130.14
+ },
+ {
+  "word": "idea2",
+  "start": 130.14,
+  "end": 130.94
+ },
+ {
+  "word": "billion",
+  "start": 130.94,
+  "end": 131.539
+ },
+ {
+  "word": "idea",
+  "start": 131.539,
+  "end": 132.259
+ },
+ {
+  "word": "uh",
+  "start": 132.259,
+  "end": 132.38
+ },
+ {
+  "word": "you're",
+  "start": 132.38,
+  "end": 132.539
+ },
+ {
+  "word": "actually",
+  "start": 132.539,
+  "end": 132.74
+ },
+ {
+  "word": "going",
+  "start": 132.74,
+  "end": 132.82
+ },
+ {
+  "word": "to",
+  "start": 132.82,
+  "end": 132.9
+ },
+ {
+  "word": "have",
+  "start": 132.9,
+  "end": 132.98
+ },
+ {
+  "word": "a",
+  "start": 132.98,
+  "end": 133.06
+ },
+ {
+  "word": "pretty",
+  "start": 133.06,
+  "end": 133.22
+ },
+ {
+  "word": "good",
+  "start": 133.22,
+  "end": 133.46
+ },
+ {
+  "word": "return",
+  "start": 133.46,
+  "end": 133.62
+ },
+ {
+  "word": "for",
+  "start": 133.62,
+  "end": 133.779
+ },
+ {
+  "word": "that",
+  "start": 133.779,
+  "end": 133.94
+ },
+ {
+  "word": "you",
+  "start": 133.94,
+  "end": 134.019
+ },
+ {
+  "word": "should",
+  "start": 134.019,
+  "end": 134.18
+ },
+ {
+  "word": "definitely",
+  "start": 134.18,
+  "end": 134.46
+ },
+ {
+  "word": "do",
+  "start": 134.46,
+  "end": 134.7
+ },
+ {
+  "word": "that",
+  "start": 134.7,
+  "end": 135.34
+ },
+ {
+  "word": "um",
+  "start": 135.34,
+  "end": 135.499
+ },
+ {
+  "word": "this",
+  "start": 135.499,
+  "end": 135.66
+ },
+ {
+  "word": "is",
+  "start": 135.66,
+  "end": 135.78
+ }
+]

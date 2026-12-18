@@ -1,0 +1,6 @@
+Robots today are stuck picking between two broken options: massive models that need mountains of data, or classical code that's reliable but brittle the moment anything changes.
+Waddle's fix: let an AI agent write the robot's code itself. Give it a camera feed and a goal, and it plans, writes, and checks its own program to get the job done.
+No new training data. No new arm-specific model. The same agent just adapts to whatever robot it's plugged into.
+Up against teams like Figure and Physical Intelligence, Waddle matched their results in twenty minutes, not months.
+It's built by two college roommates, Yiding Song and Hanming Ye, who spent their nights breaking robots instead of sleeping.
+And the bigger the model gets, the better the robot performs. As AI keeps improving, these robots improve for free.

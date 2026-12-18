@@ -1,0 +1,332 @@
+[
+ {
+  "word": "I",
+  "start": 0.0,
+  "end": 0.578
+ },
+ {
+  "word": "recreated",
+  "start": 0.578,
+  "end": 1.156
+ },
+ {
+  "word": "the",
+  "start": 1.156,
+  "end": 1.383
+ },
+ {
+  "word": "macOS",
+  "start": 1.383,
+  "end": 1.771
+ },
+ {
+  "word": "10.4",
+  "start": 1.771,
+  "end": 2.159
+ },
+ {
+  "word": "Aqua",
+  "start": 2.159,
+  "end": 2.547
+ },
+ {
+  "word": "buttons",
+  "start": 2.547,
+  "end": 2.935
+ },
+ {
+  "word": "in",
+  "start": 2.935,
+  "end": 3.323
+ },
+ {
+  "word": "great",
+  "start": 3.323,
+  "end": 3.55
+ },
+ {
+  "word": "detail",
+  "start": 3.55,
+  "end": 3.778
+ },
+ {
+  "word": "using",
+  "start": 3.778,
+  "end": 4.006
+ },
+ {
+  "word": "CSS,",
+  "start": 4.006,
+  "end": 4.234
+ },
+ {
+  "word": "and",
+  "start": 4.234,
+  "end": 4.462
+ },
+ {
+  "word": "it",
+  "start": 4.462,
+  "end": 4.69
+ },
+ {
+  "word": "took",
+  "start": 4.69,
+  "end": 4.918
+ },
+ {
+  "word": "me",
+  "start": 4.918,
+  "end": 5.146
+ },
+ {
+  "word": "all",
+  "start": 5.146,
+  "end": 5.374
+ },
+ {
+  "word": "day",
+  "start": 5.374,
+  "end": 5.602
+ },
+ {
+  "word": "to",
+  "start": 5.602,
+  "end": 9.773
+ },
+ {
+  "word": "stack",
+  "start": 9.773,
+  "end": 9.928
+ },
+ {
+  "word": "radial",
+  "start": 9.928,
+  "end": 10.083
+ },
+ {
+  "word": "gradient",
+  "start": 10.083,
+  "end": 10.238
+ },
+ {
+  "word": "layers",
+  "start": 10.238,
+  "end": 10.393
+ },
+ {
+  "word": "one",
+  "start": 10.393,
+  "end": 10.548
+ },
+ {
+  "word": "by",
+  "start": 10.548,
+  "end": 10.703
+ },
+ {
+  "word": "one",
+  "start": 10.703,
+  "end": 10.858
+ },
+ {
+  "word": "for",
+  "start": 10.858,
+  "end": 11.013
+ },
+ {
+  "word": "a",
+  "start": 11.013,
+  "end": 11.168
+ },
+ {
+  "word": "perfect",
+  "start": 11.168,
+  "end": 11.323
+ },
+ {
+  "word": "recreation.",
+  "start": 11.323,
+  "end": 12.232
+ },
+ {
+  "word": "That",
+  "start": 12.232,
+  "end": 12.746
+ },
+ {
+  "word": "is",
+  "start": 12.746,
+  "end": 13.26
+ },
+ {
+  "word": "exactly",
+  "start": 13.26,
+  "end": 13.774
+ },
+ {
+  "word": "the",
+  "start": 13.774,
+  "end": 14.091
+ },
+ {
+  "word": "approach",
+  "start": 14.091,
+  "end": 14.931
+ },
+ {
+  "word": "I",
+  "start": 14.931,
+  "end": 15.771
+ },
+ {
+  "word": "pursue.",
+  "start": 15.771,
+  "end": 15.813
+ },
+ {
+  "word": "Claude",
+  "start": 15.813,
+  "end": 15.977
+ },
+ {
+  "word": "will",
+  "start": 15.977,
+  "end": 16.141
+ },
+ {
+  "word": "be",
+  "start": 16.141,
+  "end": 16.305
+ },
+ {
+  "word": "able",
+  "start": 16.305,
+  "end": 16.469
+ },
+ {
+  "word": "to",
+  "start": 16.469,
+  "end": 16.633
+ },
+ {
+  "word": "do",
+  "start": 16.633,
+  "end": 16.797
+ },
+ {
+  "word": "all",
+  "start": 16.797,
+  "end": 16.961
+ },
+ {
+  "word": "of",
+  "start": 16.961,
+  "end": 17.125
+ },
+ {
+  "word": "that",
+  "start": 17.125,
+  "end": 17.289
+ },
+ {
+  "word": "now.",
+  "start": 17.289,
+  "end": 18.88
+ },
+ {
+  "word": "I",
+  "start": 18.88,
+  "end": 18.954
+ },
+ {
+  "word": "have",
+  "start": 18.954,
+  "end": 19.028
+ },
+ {
+  "word": "this",
+  "start": 19.028,
+  "end": 19.102
+ },
+ {
+  "word": "thought.",
+  "start": 19.102,
+  "end": 19.176
+ },
+ {
+  "word": "I",
+  "start": 19.176,
+  "end": 19.25
+ },
+ {
+  "word": "will",
+  "start": 19.25,
+  "end": 19.324
+ },
+ {
+  "word": "never",
+  "start": 19.324,
+  "end": 19.398
+ },
+ {
+  "word": "have",
+  "start": 19.398,
+  "end": 19.472
+ },
+ {
+  "word": "to",
+  "start": 19.472,
+  "end": 19.546
+ },
+ {
+  "word": "do",
+  "start": 19.546,
+  "end": 19.62
+ },
+ {
+  "word": "that",
+  "start": 19.62,
+  "end": 19.694
+ },
+ {
+  "word": "kind",
+  "start": 19.694,
+  "end": 19.768
+ },
+ {
+  "word": "of",
+  "start": 19.768,
+  "end": 19.842
+ },
+ {
+  "word": "work",
+  "start": 19.842,
+  "end": 19.916
+ },
+ {
+  "word": "with",
+  "start": 19.916,
+  "end": 19.99
+ },
+ {
+  "word": "my",
+  "start": 19.99,
+  "end": 20.064
+ },
+ {
+  "word": "own",
+  "start": 20.064,
+  "end": 20.138
+ },
+ {
+  "word": "hands",
+  "start": 20.138,
+  "end": 20.212
+ },
+ {
+  "word": "again.",
+  "start": 20.212,
+  "end": 20.562
+ }
+]

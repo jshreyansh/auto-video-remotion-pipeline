@@ -1,0 +1,105 @@
+{
+  "slides": [
+    {
+      "archetype": "VisualHeadlineSlide",
+      "props": {
+        "kicker": "4 giants tried.",
+        "headline": "Glean Tripled Anyway",
+        "body": "$100M to $300M ARR. Microsoft, Google, OpenAI, and Anthropic all shipped competing products.",
+        "eyebrow": "ENTERPRISE AI",
+        "slideIndex": 1,
+        "totalSlides": 7,
+        "accent": "primary",
+        "visual": {
+          "kind": "logos",
+          "items": [
+            { "src": "logos/microsoft.svg", "width": 24, "height": 24 },
+            { "src": "logos/google.svg", "width": 24, "height": 24 },
+            { "src": "logos/openai.svg", "width": 1180, "height": 320 },
+            { "src": "logos/anthropic.svg", "width": 24, "height": 24 }
+          ]
+        },
+        "circleVisual": true,
+        "highlightHeadline": true
+      }
+    },
+    {
+      "archetype": "BigStatSlide",
+      "props": {
+        "value": 300,
+        "prefix": "$",
+        "suffix": "M",
+        "label": "ARR IN 15 MONTHS",
+        "caption": "Tripled. While four of the most well-funded companies in tech were actively trying to replace it.",
+        "eyebrow": "GROWTH",
+        "slideIndex": 2,
+        "totalSlides": 7,
+        "accent": "secondary"
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "kicker": "No new logos needed.",
+        "headline": "$60K to $5M",
+        "body": "One team. One proof of value. Then the whole company. Not upsell. The product working as designed.",
+        "eyebrow": "PLAYBOOK",
+        "slideIndex": 3,
+        "totalSlides": 7,
+        "accent": "primary",
+        "highlightHeadline": true
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "kicker": "Not 'better features.'",
+        "headline": "Cut Your AI Bill",
+        "body": "Glean positioned against AI sprawl. Enterprises were paying for overlapping tools they weren't using. Glean offered to rationalize the stack.",
+        "eyebrow": "PITCH",
+        "slideIndex": 4,
+        "totalSlides": 7,
+        "accent": "secondary"
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "kicker": "What they can't copy",
+        "headline": "100+ Connectors",
+        "body": "The moat isn't the model. It's the integration layer across 100+ internal data sources. Months to configure. Impossible to bundle away overnight.",
+        "eyebrow": "MOAT",
+        "slideIndex": 5,
+        "totalSlides": 7,
+        "accent": "primary"
+      }
+    },
+    {
+      "archetype": "ListSlide",
+      "props": {
+        "headline": "Two Rules From Glean's Run",
+        "items": [
+          { "text": "Land-and-expand only compounds if the first deal survives IT procurement. Glean's five-month Fortune 500 cycle proves it does." },
+          { "text": "Price against total AI spend on the balance sheet. Not 'Microsoft included this in our license.'" }
+        ],
+        "style": "bullets",
+        "eyebrow": "LESSONS",
+        "slideIndex": 6,
+        "totalSlides": 7,
+        "accent": "secondary"
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "headline": "Stop Fighting Features",
+        "body": "You don't beat the giants by out-featuring them. You become the thing they can't rip out once it's in.",
+        "eyebrow": "TAKEAWAY",
+        "slideIndex": 7,
+        "totalSlides": 7,
+        "accent": "primary",
+        "stamp": "FOLLOW FOR MORE"
+      }
+    }
+  ]
+}

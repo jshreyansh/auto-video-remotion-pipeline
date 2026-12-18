@@ -1,0 +1,96 @@
+{
+  "slides": [
+    {
+      "archetype": "VisualHeadlineSlide",
+      "props": {
+        "slideIndex": 1,
+        "totalSlides": 7,
+        "eyebrow": "SECURITY 2026",
+        "kicker": "In security",
+        "headline": "AI Just Built A Bug Factory.",
+        "body": "Critical flaws at the biggest software vendors are now found by the hundreds. In a single spring.",
+        "highlightHeadline": true,
+        "visual": {
+          "kind": "logos",
+          "items": [
+            { "src": "logos/apple.svg", "width": 122, "height": 150 },
+            { "src": "logos/aws.svg", "width": 24, "height": 24 },
+            { "src": "logos/microsoft.svg", "width": 24, "height": 24 },
+            { "src": "logos/google.svg", "width": 24, "height": 24 }
+          ]
+        }
+      }
+    },
+    {
+      "archetype": "BigStatSlide",
+      "props": {
+        "slideIndex": 2,
+        "totalSlides": 7,
+        "eyebrow": "THE NUMBERS",
+        "value": 600,
+        "suffix": "+",
+        "label": "CRITICAL FLAWS A MONTH",
+        "caption": "At Apple, AWS, Microsoft, and Google. Up from under 100. A 6x surge in one spring."
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "slideIndex": 3,
+        "totalSlides": 7,
+        "eyebrow": "THE CAUSE",
+        "kicker": "What changed",
+        "headline": "Not A Data Glitch.",
+        "body": "AI made finding flaws cheap. The same tools that serve researchers now serve everyone."
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "slideIndex": 4,
+        "totalSlides": 7,
+        "eyebrow": "THE SHIFT",
+        "headline": "The Attack Surface Is Industrializing.",
+        "body": "It stopped growing. It started scaling. Discovery now runs at machine speed."
+      }
+    },
+    {
+      "archetype": "ListSlide",
+      "props": {
+        "slideIndex": 5,
+        "totalSlides": 7,
+        "eyebrow": "THE MISMATCH",
+        "headline": "Defense Still Runs At Human Speed.",
+        "style": "bullets",
+        "items": [
+          { "text": "Attackers find flaws at machine speed" },
+          { "text": "SOCs still triage by hand" },
+          { "text": "Patching waits on release cycles" }
+        ],
+        "body": "That gap is where the next breaches live."
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "slideIndex": 6,
+        "totalSlides": 7,
+        "eyebrow": "THE BOTTLENECK",
+        "headline": "Finding The Bug Is The Easy Part Now.",
+        "body": "The hard part is fixing it before someone weaponizes it. That is the new race."
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "slideIndex": 7,
+        "totalSlides": 7,
+        "eyebrow": "YOUR MOVE",
+        "headline": "Offense Got A Factory. Defense Needs One.",
+        "body": "Offense scaled. Defense has to scale too. Follow for the security side of the AI race.",
+        "stamp": "FOLLOW",
+        "stampStyle": "rect"
+      }
+    }
+  ]
+}

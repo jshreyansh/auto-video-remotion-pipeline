@@ -1,0 +1,632 @@
+[
+ {
+  "word": "there",
+  "start": 0,
+  "end": 0.16
+ },
+ {
+  "word": "was",
+  "start": 0.16,
+  "end": 0.239
+ },
+ {
+  "word": "a",
+  "start": 0.239,
+  "end": 0.32
+ },
+ {
+  "word": "10",
+  "start": 0.32,
+  "end": 0.48
+ },
+ {
+  "word": "to",
+  "start": 0.48,
+  "end": 0.72
+ },
+ {
+  "word": "20%",
+  "start": 0.72,
+  "end": 1.119
+ },
+ {
+  "word": "chance",
+  "start": 1.119,
+  "end": 1.36
+ },
+ {
+  "word": "of",
+  "start": 1.36,
+  "end": 1.76
+ },
+ {
+  "word": "killer",
+  "start": 1.76,
+  "end": 2.079
+ },
+ {
+  "word": "robots",
+  "start": 2.079,
+  "end": 2.48
+ },
+ {
+  "word": "wiping",
+  "start": 2.48,
+  "end": 2.799
+ },
+ {
+  "word": "out",
+  "start": 2.799,
+  "end": 3.04
+ },
+ {
+  "word": "humanity.",
+  "start": 3.04,
+  "end": 3.76
+ },
+ {
+  "word": "Yeah.",
+  "start": 3.76,
+  "end": 4.079
+ },
+ {
+  "word": "So",
+  "start": 4.079,
+  "end": 4.399
+ },
+ {
+  "word": "you",
+  "start": 4.399,
+  "end": 4.64
+ },
+ {
+  "word": "sounded",
+  "start": 4.64,
+  "end": 5.119
+ },
+ {
+  "word": "worried",
+  "start": 5.119,
+  "end": 5.519
+ },
+ {
+  "word": "then.",
+  "start": 5.519,
+  "end": 6.239
+ },
+ {
+  "word": "Now",
+  "start": 6.239,
+  "end": 6.48
+ },
+ {
+  "word": "you",
+  "start": 6.48,
+  "end": 6.64
+ },
+ {
+  "word": "seem",
+  "start": 6.64,
+  "end": 6.959
+ },
+ {
+  "word": "very",
+  "start": 6.959,
+  "end": 7.44
+ },
+ {
+  "word": "relaxed",
+  "start": 7.44,
+  "end": 7.839
+ },
+ {
+  "word": "about",
+  "start": 7.839,
+  "end": 8.0
+ },
+ {
+  "word": "it.",
+  "start": 8.0,
+  "end": 8.239
+ },
+ {
+  "word": "Have",
+  "start": 8.239,
+  "end": 8.48
+ },
+ {
+  "word": "you",
+  "start": 8.48,
+  "end": 8.56
+ },
+ {
+  "word": "changed",
+  "start": 8.56,
+  "end": 8.88
+ },
+ {
+  "word": "your",
+  "start": 8.88,
+  "end": 9.04
+ },
+ {
+  "word": "view?",
+  "start": 9.04,
+  "end": 10.72
+ },
+ {
+  "word": "I",
+  "start": 10.72,
+  "end": 10.959
+ },
+ {
+  "word": "still",
+  "start": 10.959,
+  "end": 11.119
+ },
+ {
+  "word": "think",
+  "start": 11.119,
+  "end": 11.28
+ },
+ {
+  "word": "there's",
+  "start": 11.28,
+  "end": 12.48
+ },
+ {
+  "word": "I",
+  "start": 12.48,
+  "end": 12.799
+ },
+ {
+  "word": "still",
+  "start": 12.799,
+  "end": 12.959
+ },
+ {
+  "word": "think",
+  "start": 12.959,
+  "end": 13.119
+ },
+ {
+  "word": "there's",
+  "start": 13.119,
+  "end": 13.36
+ },
+ {
+  "word": "risk",
+  "start": 13.36,
+  "end": 14.399
+ },
+ {
+  "word": "associated",
+  "start": 14.399,
+  "end": 14.959
+ },
+ {
+  "word": "with",
+  "start": 14.959,
+  "end": 15.119
+ },
+ {
+  "word": "AI",
+  "start": 15.119,
+  "end": 15.44
+ },
+ {
+  "word": "and",
+  "start": 15.44,
+  "end": 15.6
+ },
+ {
+  "word": "robots.",
+  "start": 15.6,
+  "end": 16.0
+ },
+ {
+  "word": "It's",
+  "start": 16.0,
+  "end": 16.16
+ },
+ {
+  "word": "not",
+  "start": 16.16,
+  "end": 16.32
+ },
+ {
+  "word": "zero.",
+  "start": 16.32,
+  "end": 17.44
+ },
+ {
+  "word": "Um",
+  "start": 17.44,
+  "end": 18.079
+ },
+ {
+  "word": "I",
+  "start": 18.079,
+  "end": 18.239
+ },
+ {
+  "word": "I",
+  "start": 18.239,
+  "end": 18.56
+ },
+ {
+  "word": "guess",
+  "start": 18.56,
+  "end": 18.64
+ },
+ {
+  "word": "I've",
+  "start": 18.64,
+  "end": 18.959
+ },
+ {
+  "word": "come",
+  "start": 18.959,
+  "end": 19.119
+ },
+ {
+  "word": "to",
+  "start": 19.119,
+  "end": 21.679
+ },
+ {
+  "word": "my",
+  "start": 21.679,
+  "end": 21.839
+ },
+ {
+  "word": "my",
+  "start": 21.839,
+  "end": 22.399
+ },
+ {
+  "word": "sort",
+  "start": 22.399,
+  "end": 22.56
+ },
+ {
+  "word": "of",
+  "start": 22.56,
+  "end": 23.119
+ },
+ {
+  "word": "philosophical",
+  "start": 23.119,
+  "end": 23.84
+ },
+ {
+  "word": "conclusion",
+  "start": 23.84,
+  "end": 24.32
+ },
+ {
+  "word": "is",
+  "start": 24.32,
+  "end": 24.56
+ },
+ {
+  "word": "to",
+  "start": 24.56,
+  "end": 25.039
+ },
+ {
+  "word": "look",
+  "start": 25.039,
+  "end": 25.28
+ },
+ {
+  "word": "on",
+  "start": 25.28,
+  "end": 25.44
+ },
+ {
+  "word": "the",
+  "start": 25.44,
+  "end": 25.599
+ },
+ {
+  "word": "bright",
+  "start": 25.599,
+  "end": 25.84
+ },
+ {
+  "word": "side.",
+  "start": 25.84,
+  "end": 27.039
+ },
+ {
+  "word": "Um",
+  "start": 27.039,
+  "end": 28.32
+ },
+ {
+  "word": "I",
+  "start": 28.32,
+  "end": 28.56
+ },
+ {
+  "word": "like",
+  "start": 28.56,
+  "end": 28.719
+ },
+ {
+  "word": "I",
+  "start": 28.719,
+  "end": 28.88
+ },
+ {
+  "word": "I",
+  "start": 28.88,
+  "end": 29.119
+ },
+ {
+  "word": "can't",
+  "start": 29.119,
+  "end": 29.28
+ },
+ {
+  "word": "see",
+  "start": 29.28,
+  "end": 29.44
+ },
+ {
+  "word": "any",
+  "start": 29.44,
+  "end": 29.679
+ },
+ {
+  "word": "way",
+  "start": 29.679,
+  "end": 29.84
+ },
+ {
+  "word": "to",
+  "start": 29.84,
+  "end": 30.239
+ },
+ {
+  "word": "really",
+  "start": 30.239,
+  "end": 30.64
+ },
+ {
+  "word": "stop",
+  "start": 30.64,
+  "end": 31.039
+ },
+ {
+  "word": "this",
+  "start": 31.039,
+  "end": 32.32
+ },
+ {
+  "word": "incredible",
+  "start": 32.32,
+  "end": 32.96
+ },
+ {
+  "word": "momentum",
+  "start": 32.96,
+  "end": 33.76
+ },
+ {
+  "word": "of",
+  "start": 33.76,
+  "end": 34.0
+ },
+ {
+  "word": "AI",
+  "start": 34.0,
+  "end": 34.32
+ },
+ {
+  "word": "and",
+  "start": 34.32,
+  "end": 34.56
+ },
+ {
+  "word": "robots.",
+  "start": 34.56,
+  "end": 35.52
+ },
+ {
+  "word": "Um",
+  "start": 35.52,
+  "end": 35.92
+ },
+ {
+  "word": "and",
+  "start": 35.92,
+  "end": 36.719
+ },
+ {
+  "word": "and",
+  "start": 36.719,
+  "end": 37.039
+ },
+ {
+  "word": "at",
+  "start": 37.039,
+  "end": 37.28
+ },
+ {
+  "word": "times",
+  "start": 37.28,
+  "end": 37.44
+ },
+ {
+  "word": "I",
+  "start": 37.44,
+  "end": 37.68
+ },
+ {
+  "word": "sort",
+  "start": 37.68,
+  "end": 37.84
+ },
+ {
+  "word": "of",
+  "start": 37.84,
+  "end": 37.92
+ },
+ {
+  "word": "think",
+  "start": 37.92,
+  "end": 38.24
+ },
+ {
+  "word": "well",
+  "start": 38.24,
+  "end": 38.8
+ },
+ {
+  "word": "perhaps",
+  "start": 38.8,
+  "end": 39.28
+ },
+ {
+  "word": "you",
+  "start": 39.28,
+  "end": 39.44
+ },
+ {
+  "word": "know",
+  "start": 39.44,
+  "end": 39.84
+ },
+ {
+  "word": "even",
+  "start": 39.84,
+  "end": 40.0
+ },
+ {
+  "word": "if",
+  "start": 40.0,
+  "end": 40.32
+ },
+ {
+  "word": "there",
+  "start": 40.32,
+  "end": 40.479
+ },
+ {
+  "word": "was",
+  "start": 40.479,
+  "end": 40.64
+ },
+ {
+  "word": "a",
+  "start": 40.64,
+  "end": 40.8
+ },
+ {
+  "word": "stop",
+  "start": 40.8,
+  "end": 41.039
+ },
+ {
+  "word": "button",
+  "start": 41.039,
+  "end": 41.84
+ },
+ {
+  "word": "we",
+  "start": 41.84,
+  "end": 42.159
+ },
+ {
+  "word": "probably",
+  "start": 42.159,
+  "end": 42.56
+ },
+ {
+  "word": "shouldn't",
+  "start": 42.56,
+  "end": 42.88
+ },
+ {
+  "word": "press",
+  "start": 42.88,
+  "end": 43.12
+ },
+ {
+  "word": "it",
+  "start": 43.12,
+  "end": 44.159
+ },
+ {
+  "word": "uh",
+  "start": 44.159,
+  "end": 44.32
+ },
+ {
+  "word": "because",
+  "start": 44.32,
+  "end": 46.96
+ },
+ {
+  "word": "it",
+  "start": 46.96,
+  "end": 47.12
+ },
+ {
+  "word": "was",
+  "start": 47.12,
+  "end": 47.28
+ },
+ {
+  "word": "the",
+  "start": 47.28,
+  "end": 47.52
+ },
+ {
+  "word": "most",
+  "start": 47.52,
+  "end": 47.68
+ },
+ {
+  "word": "likely",
+  "start": 47.68,
+  "end": 48.08
+ },
+ {
+  "word": "outcome",
+  "start": 48.08,
+  "end": 49.2
+ },
+ {
+  "word": "is",
+  "start": 49.2,
+  "end": 50.64
+ },
+ {
+  "word": "incredible",
+  "start": 50.64,
+  "end": 52.0
+ },
+ {
+  "word": "abundance",
+  "start": 52.0,
+  "end": 52.56
+ },
+ {
+  "word": "for",
+  "start": 52.56,
+  "end": 53.44
+ },
+ {
+  "word": "for",
+  "start": 53.44,
+  "end": 53.76
+ },
+ {
+  "word": "all.",
+  "start": 53.76,
+  "end": 54.11
+ }
+]

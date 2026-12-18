@@ -12,6 +12,9 @@ import {
   Check, X, Circle, Globe, HardDrive, Layers, Gauge as GaugeIcon,
   BarChart3, Box, Hash, Clock, Loader2, Wifi, Shield,
 } from "lucide-react";
+import { ensureFontsLoaded } from "./fonts";
+
+ensureFontsLoaded();
 
 // ─── Types ───────────────────────────────────────────────────────
 
@@ -43,8 +46,8 @@ export const GLASS_THEME: Theme = {
   bg: "#0a0a12",
   text: "#ffffff",
   muted: "rgba(255,255,255,0.45)",
-  font: "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
-  mono: "'SF Mono', 'JetBrains Mono', 'Fira Code', monospace",
+  font: "'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+  mono: "'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
 };
 
 // Soft variant (for variety)

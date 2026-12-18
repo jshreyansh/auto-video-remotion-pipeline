@@ -1,0 +1,817 @@
+[
+ {
+  "word": "In",
+  "start": 0.4,
+  "end": 0.641
+ },
+ {
+  "word": "2013,",
+  "start": 0.641,
+  "end": 1.201
+ },
+ {
+  "word": "I",
+  "start": 1.201,
+  "end": 1.361
+ },
+ {
+  "word": "was",
+  "start": 1.361,
+  "end": 1.44
+ },
+ {
+  "word": "a",
+  "start": 1.44,
+  "end": 1.601
+ },
+ {
+  "word": "YC",
+  "start": 1.601,
+  "end": 2.0
+ },
+ {
+  "word": "partner",
+  "start": 2.0,
+  "end": 2.321
+ },
+ {
+  "word": "building",
+  "start": 2.321,
+  "end": 2.72
+ },
+ {
+  "word": "Bookface,",
+  "start": 2.72,
+  "end": 3.28
+ },
+ {
+  "word": "our",
+  "start": 3.28,
+  "end": 3.521
+ },
+ {
+  "word": "internal",
+  "start": 3.521,
+  "end": 3.921
+ },
+ {
+  "word": "social",
+  "start": 3.921,
+  "end": 4.321
+ },
+ {
+  "word": "network",
+  "start": 4.321,
+  "end": 4.72
+ },
+ {
+  "word": "at",
+  "start": 4.72,
+  "end": 4.881
+ },
+ {
+  "word": "night.",
+  "start": 4.881,
+  "end": 5.521
+ },
+ {
+  "word": "I",
+  "start": 5.521,
+  "end": 5.761
+ },
+ {
+  "word": "shipped",
+  "start": 5.761,
+  "end": 6.081
+ },
+ {
+  "word": "maybe",
+  "start": 6.081,
+  "end": 6.4
+ },
+ {
+  "word": "14",
+  "start": 6.4,
+  "end": 6.72
+ },
+ {
+  "word": "useful",
+  "start": 6.72,
+  "end": 7.12
+ },
+ {
+  "word": "lines",
+  "start": 7.12,
+  "end": 7.361
+ },
+ {
+  "word": "of",
+  "start": 7.361,
+  "end": 7.44
+ },
+ {
+  "word": "code",
+  "start": 7.44,
+  "end": 7.601
+ },
+ {
+  "word": "a",
+  "start": 7.601,
+  "end": 7.84
+ },
+ {
+  "word": "day,",
+  "start": 7.84,
+  "end": 8.0
+ },
+ {
+  "word": "which",
+  "start": 8.0,
+  "end": 8.161
+ },
+ {
+  "word": "if",
+  "start": 8.161,
+  "end": 8.321
+ },
+ {
+  "word": "you",
+  "start": 8.321,
+  "end": 8.481
+ },
+ {
+  "word": "know",
+  "start": 8.481,
+  "end": 8.56
+ },
+ {
+  "word": "the",
+  "start": 8.56,
+  "end": 8.801
+ },
+ {
+  "word": "literature",
+  "start": 8.801,
+  "end": 9.201
+ },
+ {
+  "word": "on",
+  "start": 9.201,
+  "end": 9.521
+ },
+ {
+  "word": "programmer",
+  "start": 9.521,
+  "end": 10.081
+ },
+ {
+  "word": "productivity",
+  "start": 10.081,
+  "end": 10.641
+ },
+ {
+  "word": "is",
+  "start": 10.641,
+  "end": 11.361
+ },
+ {
+  "word": "dead",
+  "start": 11.361,
+  "end": 11.601
+ },
+ {
+  "word": "on",
+  "start": 11.601,
+  "end": 11.84
+ },
+ {
+  "word": "median.",
+  "start": 11.84,
+  "end": 12.4
+ },
+ {
+  "word": "That",
+  "start": 12.4,
+  "end": 12.56
+ },
+ {
+  "word": "was",
+  "start": 12.56,
+  "end": 12.72
+ },
+ {
+  "word": "me",
+  "start": 12.72,
+  "end": 12.881
+ },
+ {
+  "word": "at",
+  "start": 12.881,
+  "end": 13.041
+ },
+ {
+  "word": "full",
+  "start": 13.041,
+  "end": 13.28
+ },
+ {
+  "word": "effort.",
+  "start": 13.28,
+  "end": 13.761
+ },
+ {
+  "word": "This",
+  "start": 13.761,
+  "end": 14.0
+ },
+ {
+  "word": "year,",
+  "start": 14.0,
+  "end": 14.241
+ },
+ {
+  "word": "I",
+  "start": 14.241,
+  "end": 14.56
+ },
+ {
+  "word": "run",
+  "start": 14.56,
+  "end": 14.881
+ },
+ {
+  "word": "YC",
+  "start": 14.881,
+  "end": 15.361
+ },
+ {
+  "word": "full-time.",
+  "start": 15.361,
+  "end": 16.081
+ },
+ {
+  "word": "Same",
+  "start": 16.081,
+  "end": 16.321
+ },
+ {
+  "word": "brain,",
+  "start": 16.321,
+  "end": 17.041
+ },
+ {
+  "word": "same",
+  "start": 17.041,
+  "end": 17.44
+ },
+ {
+  "word": "hours,",
+  "start": 17.44,
+  "end": 17.84
+ },
+ {
+  "word": "plus",
+  "start": 17.84,
+  "end": 18.081
+ },
+ {
+  "word": "a",
+  "start": 18.081,
+  "end": 18.321
+ },
+ {
+  "word": "5:00",
+  "start": 18.321,
+  "end": 18.881
+ },
+ {
+  "word": "kid",
+  "start": 18.881,
+  "end": 19.201
+ },
+ {
+  "word": "pickup.",
+  "start": 19.201,
+  "end": 20.081
+ },
+ {
+  "word": "I",
+  "start": 20.081,
+  "end": 20.4
+ },
+ {
+  "word": "did",
+  "start": 20.4,
+  "end": 20.641
+ },
+ {
+  "word": "the",
+  "start": 20.641,
+  "end": 20.881
+ },
+ {
+  "word": "math",
+  "start": 20.881,
+  "end": 21.201
+ },
+ {
+  "word": "on",
+  "start": 21.201,
+  "end": 21.521
+ },
+ {
+  "word": "my",
+  "start": 21.521,
+  "end": 21.761
+ },
+ {
+  "word": "output,",
+  "start": 21.761,
+  "end": 22.4
+ },
+ {
+  "word": "and",
+  "start": 22.4,
+  "end": 22.881
+ },
+ {
+  "word": "I'm",
+  "start": 22.881,
+  "end": 23.12
+ },
+ {
+  "word": "at",
+  "start": 23.12,
+  "end": 23.361
+ },
+ {
+  "word": "about",
+  "start": 23.361,
+  "end": 23.84
+ },
+ {
+  "word": "400x",
+  "start": 23.84,
+  "end": 24.641
+ },
+ {
+  "word": "what",
+  "start": 24.641,
+  "end": 24.881
+ },
+ {
+  "word": "I",
+  "start": 24.881,
+  "end": 25.121
+ },
+ {
+  "word": "did",
+  "start": 25.121,
+  "end": 25.361
+ },
+ {
+  "word": "in",
+  "start": 25.361,
+  "end": 25.681
+ },
+ {
+  "word": "2013.",
+  "start": 25.681,
+  "end": 27.121
+ },
+ {
+  "word": "Now,",
+  "start": 27.121,
+  "end": 27.52
+ },
+ {
+  "word": "before",
+  "start": 27.52,
+  "end": 27.921
+ },
+ {
+  "word": "the",
+  "start": 27.921,
+  "end": 28.241
+ },
+ {
+  "word": "skeptic",
+  "start": 28.241,
+  "end": 28.881
+ },
+ {
+  "word": "in",
+  "start": 28.881,
+  "end": 29.361
+ },
+ {
+  "word": "row",
+  "start": 29.361,
+  "end": 29.601
+ },
+ {
+  "word": "three",
+  "start": 29.601,
+  "end": 30.561
+ },
+ {
+  "word": "uh",
+  "start": 30.561,
+  "end": 30.72
+ },
+ {
+  "word": "deflates",
+  "start": 30.72,
+  "end": 31.2
+ },
+ {
+  "word": "that",
+  "start": 31.2,
+  "end": 31.361
+ },
+ {
+  "word": "number",
+  "start": 31.361,
+  "end": 31.601
+ },
+ {
+  "word": "for",
+  "start": 31.601,
+  "end": 31.76
+ },
+ {
+  "word": "me,",
+  "start": 31.76,
+  "end": 32.08
+ },
+ {
+  "word": "let",
+  "start": 32.08,
+  "end": 32.161
+ },
+ {
+  "word": "me",
+  "start": 32.161,
+  "end": 32.32
+ },
+ {
+  "word": "deflate",
+  "start": 32.32,
+  "end": 32.72
+ },
+ {
+  "word": "that",
+  "start": 32.72,
+  "end": 32.881
+ },
+ {
+  "word": "for",
+  "start": 32.881,
+  "end": 33.041
+ },
+ {
+  "word": "myself.",
+  "start": 33.041,
+  "end": 33.84
+ },
+ {
+  "word": "You",
+  "start": 33.84,
+  "end": 34.08
+ },
+ {
+  "word": "don't",
+  "start": 34.08,
+  "end": 34.241
+ },
+ {
+  "word": "trust",
+  "start": 34.241,
+  "end": 34.4
+ },
+ {
+  "word": "the",
+  "start": 34.4,
+  "end": 34.561
+ },
+ {
+  "word": "raw",
+  "start": 34.561,
+  "end": 34.801
+ },
+ {
+  "word": "lines",
+  "start": 34.801,
+  "end": 35.041
+ },
+ {
+  "word": "of",
+  "start": 35.041,
+  "end": 35.2
+ },
+ {
+  "word": "code.",
+  "start": 35.2,
+  "end": 35.52
+ },
+ {
+  "word": "Fine.",
+  "start": 35.52,
+  "end": 36.001
+ },
+ {
+  "word": "Apply",
+  "start": 36.001,
+  "end": 36.241
+ },
+ {
+  "word": "the",
+  "start": 36.241,
+  "end": 36.481
+ },
+ {
+  "word": "most",
+  "start": 36.481,
+  "end": 36.561
+ },
+ {
+  "word": "pathological",
+  "start": 36.561,
+  "end": 37.281
+ },
+ {
+  "word": "verbosity",
+  "start": 37.281,
+  "end": 37.841
+ },
+ {
+  "word": "penalty",
+  "start": 37.841,
+  "end": 38.32
+ },
+ {
+  "word": "you",
+  "start": 38.32,
+  "end": 38.561
+ },
+ {
+  "word": "can",
+  "start": 38.561,
+  "end": 39.041
+ },
+ {
+  "word": "stomach",
+  "start": 39.041,
+  "end": 39.521
+ },
+ {
+  "word": "and",
+  "start": 39.521,
+  "end": 39.921
+ },
+ {
+  "word": "assume",
+  "start": 39.921,
+  "end": 40.241
+ },
+ {
+  "word": "the",
+  "start": 40.241,
+  "end": 40.561
+ },
+ {
+  "word": "agent",
+  "start": 40.561,
+  "end": 41.121
+ },
+ {
+  "word": "writes",
+  "start": 41.121,
+  "end": 41.521
+ },
+ {
+  "word": "bloated",
+  "start": 41.521,
+  "end": 42.001
+ },
+ {
+  "word": "code.",
+  "start": 42.001,
+  "end": 42.561
+ },
+ {
+  "word": "Assume",
+  "start": 42.561,
+  "end": 43.041
+ },
+ {
+  "word": "half",
+  "start": 43.041,
+  "end": 43.281
+ },
+ {
+  "word": "of",
+  "start": 43.281,
+  "end": 43.441
+ },
+ {
+  "word": "it",
+  "start": 43.441,
+  "end": 43.681
+ },
+ {
+  "word": "is",
+  "start": 43.681,
+  "end": 43.921
+ },
+ {
+  "word": "scaffolding.",
+  "start": 43.921,
+  "end": 45.441
+ },
+ {
+  "word": "Assume",
+  "start": 45.441,
+  "end": 45.921
+ },
+ {
+  "word": "I'm",
+  "start": 45.921,
+  "end": 46.161
+ },
+ {
+  "word": "flattering",
+  "start": 46.161,
+  "end": 46.64
+ },
+ {
+  "word": "myself,",
+  "start": 46.64,
+  "end": 46.961
+ },
+ {
+  "word": "which",
+  "start": 46.961,
+  "end": 47.2
+ },
+ {
+  "word": "is",
+  "start": 47.2,
+  "end": 47.441
+ },
+ {
+  "word": "always",
+  "start": 47.441,
+  "end": 47.681
+ },
+ {
+  "word": "a",
+  "start": 47.681,
+  "end": 47.841
+ },
+ {
+  "word": "live",
+  "start": 47.841,
+  "end": 48.241
+ },
+ {
+  "word": "possibility.",
+  "start": 48.241,
+  "end": 49.601
+ },
+ {
+  "word": "It's",
+  "start": 49.601,
+  "end": 49.841
+ },
+ {
+  "word": "still",
+  "start": 49.841,
+  "end": 50.08
+ },
+ {
+  "word": "8x",
+  "start": 50.08,
+  "end": 50.561
+ },
+ {
+  "word": "at",
+  "start": 50.561,
+  "end": 50.721
+ },
+ {
+  "word": "the",
+  "start": 50.721,
+  "end": 50.801
+ },
+ {
+  "word": "absolute",
+  "start": 50.801,
+  "end": 51.281
+ },
+ {
+  "word": "floor",
+  "start": 51.281,
+  "end": 51.601
+ },
+ {
+  "word": "and",
+  "start": 51.601,
+  "end": 51.921
+ },
+ {
+  "word": "10",
+  "start": 51.921,
+  "end": 52.32
+ },
+ {
+  "word": "times",
+  "start": 52.32,
+  "end": 52.801
+ },
+ {
+  "word": "that",
+  "start": 52.801,
+  "end": 53.281
+ },
+ {
+  "word": "in",
+  "start": 53.281,
+  "end": 53.521
+ },
+ {
+  "word": "the",
+  "start": 53.521,
+  "end": 53.681
+ },
+ {
+  "word": "middle",
+  "start": 53.681,
+  "end": 53.921
+ },
+ {
+  "word": "of",
+  "start": 53.921,
+  "end": 54.001
+ },
+ {
+  "word": "the",
+  "start": 54.001,
+  "end": 54.241
+ },
+ {
+  "word": "range.",
+  "start": 54.241,
+  "end": 54.801
+ },
+ {
+  "word": "The",
+  "start": 54.801,
+  "end": 55.041
+ },
+ {
+  "word": "number",
+  "start": 55.041,
+  "end": 55.2
+ },
+ {
+  "word": "is",
+  "start": 55.2,
+  "end": 55.441
+ },
+ {
+  "word": "large",
+  "start": 55.441,
+  "end": 55.841
+ },
+ {
+  "word": "no",
+  "start": 55.841,
+  "end": 55.921
+ },
+ {
+  "word": "matter",
+  "start": 55.921,
+  "end": 56.32
+ },
+ {
+  "word": "how",
+  "start": 56.32,
+  "end": 56.561
+ },
+ {
+  "word": "you",
+  "start": 56.561,
+  "end": 56.721
+ },
+ {
+  "word": "torture",
+  "start": 56.721,
+  "end": 57.2
+ },
+ {
+  "word": "it.",
+  "start": 57.2,
+  "end": 57.7
+ }
+]

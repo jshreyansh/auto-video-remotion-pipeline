@@ -1,0 +1,113 @@
+{
+  "slides": [
+    {
+      "archetype": "VisualHeadlineSlide",
+      "props": {
+        "kicker": "Google lost",
+        "headline": "Jeff Dean",
+        "body": "Alphabet still bought a seat at his next loop.",
+        "eyebrow": "EXIT",
+        "slideIndex": 1,
+        "totalSlides": 7,
+        "accent": "primary",
+        "visual": {
+          "kind": "logos",
+          "items": [
+            { "src": "logos/google.svg", "width": 24, "height": 24 }
+          ]
+        },
+        "circleVisual": true,
+        "highlightHeadline": true
+      }
+    },
+    {
+      "archetype": "ListSlide",
+      "props": {
+        "headline": "The new loop",
+        "items": [
+          { "number": 1, "text": "Propose the hypothesis" },
+          { "number": 2, "text": "Run the experiment" },
+          { "number": 3, "text": "Evaluate against a bar" },
+          { "number": 4, "text": "Iterate or stop" }
+        ],
+        "eyebrow": "PAYOFF",
+        "slideIndex": 2,
+        "totalSlides": 7,
+        "accent": "secondary"
+      }
+    },
+    {
+      "archetype": "BigStatSlide",
+      "props": {
+        "value": 27,
+        "suffix": "",
+        "label": "YEARS AT GOOGLE",
+        "caption": "That is not a normal resignation. It is institutional memory walking out.",
+        "eyebrow": "SIGNAL",
+        "slideIndex": 3,
+        "totalSlides": 7,
+        "accent": "primary"
+      }
+    },
+    {
+      "archetype": "ListSlide",
+      "props": {
+        "headline": "Alphabet's trade",
+        "style": "facts",
+        "items": [
+          { "label": "LOSES", "value": "A legendary builder" },
+          { "label": "BUYS", "value": "A stake in the exit" },
+          { "label": "GETS", "value": "Compute and proximity" }
+        ],
+        "eyebrow": "PLAYBOOK",
+        "slideIndex": 4,
+        "totalSlides": 7,
+        "accent": "secondary"
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "kicker": "The old weapon",
+        "headline": "Stopped working",
+        "body": "If talent can walk, the smart move is not control. It is participation.",
+        "eyebrow": "TURN",
+        "slideIndex": 5,
+        "totalSlides": 7,
+        "accent": "primary",
+        "highlightHeadline": true
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "kicker": "Discovery Loop is",
+        "headline": "Not an AI app",
+        "body": "It is a machine for automated science: propose, run, evaluate, repeat.",
+        "eyebrow": "MOAT",
+        "slideIndex": 6,
+        "totalSlides": 7,
+        "accent": "secondary"
+      }
+    },
+    {
+      "archetype": "VisualHeadlineSlide",
+      "props": {
+        "kicker": "Watch",
+        "headline": "The exits",
+        "body": "The next platform shift will look like resignations before it looks like revenue.",
+        "eyebrow": "WATCH",
+        "slideIndex": 7,
+        "totalSlides": 7,
+        "accent": "primary",
+        "visual": {
+          "kind": "logos",
+          "items": [
+            { "src": "logos/google.svg", "width": 24, "height": 24 }
+          ]
+        },
+        "circleVisual": true
+      }
+    }
+  ]
+}

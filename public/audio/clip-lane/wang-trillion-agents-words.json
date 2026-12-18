@@ -1,0 +1,407 @@
+[
+ {
+  "word": "when",
+  "start": 0.0,
+  "end": 2.2
+ },
+ {
+  "word": "I",
+  "start": 0.2,
+  "end": 0.32
+ },
+ {
+  "word": "started",
+  "start": 0.32,
+  "end": 0.6
+ },
+ {
+  "word": "a",
+  "start": 0.6,
+  "end": 0.64
+ },
+ {
+  "word": "company",
+  "start": 0.64,
+  "end": 1.12
+ },
+ {
+  "word": "back",
+  "start": 1.12,
+  "end": 1.36
+ },
+ {
+  "word": "in",
+  "start": 1.36,
+  "end": 1.44
+ },
+ {
+  "word": "my",
+  "start": 1.44,
+  "end": 1.6
+ },
+ {
+  "word": "day,",
+  "start": 1.6,
+  "end": 2.08
+ },
+ {
+  "word": "we",
+  "start": 2.08,
+  "end": 4.287
+ },
+ {
+  "word": "wrote",
+  "start": 2.2,
+  "end": 2.44
+ },
+ {
+  "word": "code.",
+  "start": 2.44,
+  "end": 3.32
+ },
+ {
+  "word": "Um",
+  "start": 3.32,
+  "end": 5.04
+ },
+ {
+  "word": "And",
+  "start": 5.04,
+  "end": 5.16
+ },
+ {
+  "word": "now,",
+  "start": 5.16,
+  "end": 5.64
+ },
+ {
+  "word": "you",
+  "start": 5.64,
+  "end": 5.8
+ },
+ {
+  "word": "know,",
+  "start": 5.8,
+  "end": 6.12
+ },
+ {
+  "word": "I'm",
+  "start": 6.12,
+  "end": 6.28
+ },
+ {
+  "word": "sure",
+  "start": 6.28,
+  "end": 6.48
+ },
+ {
+  "word": "nobody",
+  "start": 6.48,
+  "end": 6.76
+ },
+ {
+  "word": "here",
+  "start": 6.76,
+  "end": 8.48
+ },
+ {
+  "word": "writes",
+  "start": 6.88,
+  "end": 7.12
+ },
+ {
+  "word": "code",
+  "start": 7.12,
+  "end": 7.44
+ },
+ {
+  "word": "anymore.",
+  "start": 7.44,
+  "end": 7.76
+ },
+ {
+  "word": "That's",
+  "start": 7.76,
+  "end": 7.92
+ },
+ {
+  "word": "ridiculous.",
+  "start": 7.92,
+  "end": 10.6
+ },
+ {
+  "word": "But",
+  "start": 8.48,
+  "end": 8.88
+ },
+ {
+  "word": "um",
+  "start": 8.88,
+  "end": 9.36
+ },
+ {
+  "word": "but",
+  "start": 9.36,
+  "end": 9.48
+ },
+ {
+  "word": "now",
+  "start": 9.48,
+  "end": 9.64
+ },
+ {
+  "word": "it's",
+  "start": 9.64,
+  "end": 9.76
+ },
+ {
+  "word": "about",
+  "start": 9.76,
+  "end": 10.24
+ },
+ {
+  "word": "how",
+  "start": 10.24,
+  "end": 10.4
+ },
+ {
+  "word": "do",
+  "start": 10.4,
+  "end": 10.48
+ },
+ {
+  "word": "you",
+  "start": 10.48,
+  "end": 12.24
+ },
+ {
+  "word": "orchestrate",
+  "start": 10.6,
+  "end": 11.2
+ },
+ {
+  "word": "the",
+  "start": 11.2,
+  "end": 11.36
+ },
+ {
+  "word": "agents",
+  "start": 11.36,
+  "end": 11.68
+ },
+ {
+  "word": "together?",
+  "start": 11.68,
+  "end": 12.12
+ },
+ {
+  "word": "And",
+  "start": 12.12,
+  "end": 14.36
+ },
+ {
+  "word": "then",
+  "start": 12.24,
+  "end": 12.36
+ },
+ {
+  "word": "it's",
+  "start": 12.36,
+  "end": 12.48
+ },
+ {
+  "word": "like,",
+  "start": 12.48,
+  "end": 12.84
+ },
+ {
+  "word": "how",
+  "start": 12.84,
+  "end": 13.0
+ },
+ {
+  "word": "do",
+  "start": 13.0,
+  "end": 13.12
+ },
+ {
+  "word": "you",
+  "start": 13.12,
+  "end": 13.32
+ },
+ {
+  "word": "develop",
+  "start": 13.32,
+  "end": 13.84
+ },
+ {
+  "word": "these",
+  "start": 13.84,
+  "end": 15.68
+ },
+ {
+  "word": "organizations",
+  "start": 14.36,
+  "end": 15.08
+ },
+ {
+  "word": "of",
+  "start": 15.08,
+  "end": 15.16
+ },
+ {
+  "word": "agents?",
+  "start": 15.16,
+  "end": 15.4
+ },
+ {
+  "word": "Like,",
+  "start": 15.4,
+  "end": 15.52
+ },
+ {
+  "word": "how",
+  "start": 15.52,
+  "end": 15.6
+ },
+ {
+  "word": "do",
+  "start": 15.6,
+  "end": 17.08
+ },
+ {
+  "word": "you",
+  "start": 15.68,
+  "end": 15.76
+ },
+ {
+  "word": "get",
+  "start": 15.76,
+  "end": 15.88
+ },
+ {
+  "word": "like",
+  "start": 15.88,
+  "end": 16.0
+ },
+ {
+  "word": "a",
+  "start": 16.0,
+  "end": 16.04
+ },
+ {
+  "word": "million",
+  "start": 16.04,
+  "end": 16.52
+ },
+ {
+  "word": "agents",
+  "start": 16.52,
+  "end": 16.84
+ },
+ {
+  "word": "to",
+  "start": 16.84,
+  "end": 16.92
+ },
+ {
+  "word": "work",
+  "start": 16.92,
+  "end": 18.64
+ },
+ {
+  "word": "together",
+  "start": 17.08,
+  "end": 17.36
+ },
+ {
+  "word": "well?",
+  "start": 17.36,
+  "end": 17.68
+ },
+ {
+  "word": "And",
+  "start": 17.68,
+  "end": 17.8
+ },
+ {
+  "word": "then",
+  "start": 17.8,
+  "end": 17.92
+ },
+ {
+  "word": "it'll",
+  "start": 17.92,
+  "end": 18.08
+ },
+ {
+  "word": "be,",
+  "start": 18.08,
+  "end": 18.48
+ },
+ {
+  "word": "how",
+  "start": 18.48,
+  "end": 18.56
+ },
+ {
+  "word": "do",
+  "start": 18.56,
+  "end": 20.2
+ },
+ {
+  "word": "you",
+  "start": 18.64,
+  "end": 18.72
+ },
+ {
+  "word": "get",
+  "start": 18.72,
+  "end": 18.96
+ },
+ {
+  "word": "like",
+  "start": 18.96,
+  "end": 19.2
+ },
+ {
+  "word": "a",
+  "start": 19.2,
+  "end": 19.24
+ },
+ {
+  "word": "trillion",
+  "start": 19.24,
+  "end": 19.72
+ },
+ {
+  "word": "agents",
+  "start": 19.72,
+  "end": 20.0
+ },
+ {
+  "word": "to",
+  "start": 20.0,
+  "end": 20.08
+ },
+ {
+  "word": "work",
+  "start": 20.08,
+  "end": 20.92
+ },
+ {
+  "word": "together",
+  "start": 20.2,
+  "end": 20.4
+ },
+ {
+  "word": "well?",
+  "start": 20.4,
+  "end": 20.52
+ },
+ {
+  "word": "Like,",
+  "start": 20.52,
+  "end": 20.92
+ }
+]

@@ -1,0 +1,327 @@
+[
+  {
+    "word": "You",
+    "start": 0,
+    "end": 0.56
+  },
+  {
+    "word": "know,",
+    "start": 0.56,
+    "end": 1.12
+  },
+  {
+    "word": "ultimately,",
+    "start": 2,
+    "end": 4.38
+  },
+  {
+    "word": "it",
+    "start": 4.72,
+    "end": 4.74
+  },
+  {
+    "word": "comes",
+    "start": 4.74,
+    "end": 4.96
+  },
+  {
+    "word": "down",
+    "start": 4.96,
+    "end": 5.24
+  },
+  {
+    "word": "to",
+    "start": 5.24,
+    "end": 5.46
+  },
+  {
+    "word": "taste.",
+    "start": 5.46,
+    "end": 6.18
+  },
+  {
+    "word": "It",
+    "start": 6.86,
+    "end": 7.42
+  },
+  {
+    "word": "comes",
+    "start": 7.42,
+    "end": 7.62
+  },
+  {
+    "word": "down",
+    "start": 7.62,
+    "end": 7.9
+  },
+  {
+    "word": "to",
+    "start": 7.9,
+    "end": 8.1
+  },
+  {
+    "word": "taste.",
+    "start": 8.1,
+    "end": 8.38
+  },
+  {
+    "word": "It",
+    "start": 10.7,
+    "end": 11.26
+  },
+  {
+    "word": "comes",
+    "start": 11.26,
+    "end": 11.56
+  },
+  {
+    "word": "down",
+    "start": 11.56,
+    "end": 11.88
+  },
+  {
+    "word": "to",
+    "start": 11.88,
+    "end": 12.08
+  },
+  {
+    "word": "trying",
+    "start": 12.08,
+    "end": 12.34
+  },
+  {
+    "word": "to",
+    "start": 12.34,
+    "end": 12.62
+  },
+  {
+    "word": "expose",
+    "start": 12.62,
+    "end": 13
+  },
+  {
+    "word": "yourself",
+    "start": 13,
+    "end": 13.94
+  },
+  {
+    "word": "to",
+    "start": 13.94,
+    "end": 14.34
+  },
+  {
+    "word": "the",
+    "start": 14.34,
+    "end": 14.56
+  },
+  {
+    "word": "best",
+    "start": 14.56,
+    "end": 14.88
+  },
+  {
+    "word": "things",
+    "start": 14.88,
+    "end": 15.28
+  },
+  {
+    "word": "that",
+    "start": 15.28,
+    "end": 15.56
+  },
+  {
+    "word": "humans",
+    "start": 15.56,
+    "end": 15.74
+  },
+  {
+    "word": "have",
+    "start": 15.74,
+    "end": 16.02
+  },
+  {
+    "word": "done.",
+    "start": 16.02,
+    "end": 16.66
+  },
+  {
+    "word": "And",
+    "start": 17.4,
+    "end": 17.54
+  },
+  {
+    "word": "then",
+    "start": 17.54,
+    "end": 17.74
+  },
+  {
+    "word": "try",
+    "start": 17.74,
+    "end": 17.92
+  },
+  {
+    "word": "to",
+    "start": 17.92,
+    "end": 18.42
+  },
+  {
+    "word": "bring",
+    "start": 18.42,
+    "end": 18.82
+  },
+  {
+    "word": "those",
+    "start": 18.82,
+    "end": 19.12
+  },
+  {
+    "word": "things",
+    "start": 19.12,
+    "end": 19.5
+  },
+  {
+    "word": "in",
+    "start": 19.5,
+    "end": 20.04
+  },
+  {
+    "word": "to",
+    "start": 20.04,
+    "end": 20.26
+  },
+  {
+    "word": "what",
+    "start": 20.26,
+    "end": 20.46
+  },
+  {
+    "word": "you're",
+    "start": 20.46,
+    "end": 20.6
+  },
+  {
+    "word": "doing.",
+    "start": 20.6,
+    "end": 21.18
+  },
+  {
+    "word": "I",
+    "start": 21.6,
+    "end": 21.78
+  },
+  {
+    "word": "mean,",
+    "start": 21.78,
+    "end": 21.78
+  },
+  {
+    "word": "Picasso",
+    "start": 21.82,
+    "end": 22.12
+  },
+  {
+    "word": "had",
+    "start": 22.12,
+    "end": 22.3
+  },
+  {
+    "word": "a",
+    "start": 22.3,
+    "end": 22.54
+  },
+  {
+    "word": "saying,",
+    "start": 22.54,
+    "end": 22.78
+  },
+  {
+    "word": "he",
+    "start": 22.8,
+    "end": 22.84
+  },
+  {
+    "word": "said,",
+    "start": 22.84,
+    "end": 23.4
+  },
+  {
+    "word": "good",
+    "start": 23.4,
+    "end": 23.68
+  },
+  {
+    "word": "artists",
+    "start": 23.68,
+    "end": 24.04
+  },
+  {
+    "word": "copy,",
+    "start": 24.04,
+    "end": 24.56
+  },
+  {
+    "word": "great",
+    "start": 24.94,
+    "end": 25.18
+  },
+  {
+    "word": "artists",
+    "start": 25.18,
+    "end": 25.54
+  },
+  {
+    "word": "steal.",
+    "start": 25.54,
+    "end": 25.96
+  },
+  {
+    "word": "And",
+    "start": 27.56,
+    "end": 27.92
+  },
+  {
+    "word": "we",
+    "start": 27.92,
+    "end": 28.04
+  },
+  {
+    "word": "have",
+    "start": 28.04,
+    "end": 28.82
+  },
+  {
+    "word": "always",
+    "start": 28.82,
+    "end": 29.18
+  },
+  {
+    "word": "been",
+    "start": 29.18,
+    "end": 30.14
+  },
+  {
+    "word": "shameless",
+    "start": 30.14,
+    "end": 30.52
+  },
+  {
+    "word": "about",
+    "start": 30.52,
+    "end": 31
+  },
+  {
+    "word": "stealing",
+    "start": 31,
+    "end": 31.32
+  },
+  {
+    "word": "great",
+    "start": 31.32,
+    "end": 31.64
+  },
+  {
+    "word": "ideas.",
+    "start": 31.64,
+    "end": 32.039999999999964
+  }
+]

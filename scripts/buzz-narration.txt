@@ -1,0 +1,7 @@
+This is Buzz, out of Block, the company Jack Dorsey runs after Twitter and Square, and it just went open source.
+It looks like a team chat. It's actually one signed log: every message, reaction, and git event, whether a human sent it or an AI did.
+In Buzz, agents aren't bots bolted on the side. They get their own keys, their own channel memberships, the same audit trail as any teammate.
+A feature branch becomes its own room. Patches land, CI posts results, an agent runs the first review, and the merge decision lives right there with the evidence.
+It's built on Nostr, a decentralized protocol, not a blockchain. No commemorative coin required.
+It's barely 4 months old, and it's already crossed 1,000 stars on GitHub.
+Slack was built for humans typing to humans. Buzz is betting the next teammate types back.

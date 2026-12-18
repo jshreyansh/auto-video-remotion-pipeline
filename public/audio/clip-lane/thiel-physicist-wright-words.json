@@ -1,0 +1,437 @@
+[
+ {
+  "word": "there",
+  "start": 0.0,
+  "end": 0.12
+ },
+ {
+  "word": "are",
+  "start": 0.12,
+  "end": 0.36
+ },
+ {
+  "word": "entire",
+  "start": 0.36,
+  "end": 0.84
+ },
+ {
+  "word": "sectors",
+  "start": 0.84,
+  "end": 1.36
+ },
+ {
+  "word": "where",
+  "start": 1.36,
+  "end": 1.88
+ },
+ {
+  "word": "people",
+  "start": 1.88,
+  "end": 2.48
+ },
+ {
+  "word": "didn't",
+  "start": 2.48,
+  "end": 2.919
+ },
+ {
+  "word": "capture",
+  "start": 2.919,
+  "end": 3.279
+ },
+ {
+  "word": "anything",
+  "start": 3.279,
+  "end": 3.64
+ },
+ {
+  "word": "so",
+  "start": 3.64,
+  "end": 3.84
+ },
+ {
+  "word": "you",
+  "start": 3.84,
+  "end": 4.12
+ },
+ {
+  "word": "you're",
+  "start": 4.12,
+  "end": 4.399
+ },
+ {
+  "word": "the",
+  "start": 4.399,
+  "end": 4.519
+ },
+ {
+  "word": "smartest",
+  "start": 4.519,
+  "end": 5.12
+ },
+ {
+  "word": "physicist",
+  "start": 5.12,
+  "end": 5.6
+ },
+ {
+  "word": "of",
+  "start": 5.6,
+  "end": 5.76
+ },
+ {
+  "word": "the",
+  "start": 5.76,
+  "end": 6.039
+ },
+ {
+  "word": "20th",
+  "start": 6.039,
+  "end": 6.48
+ },
+ {
+  "word": "century",
+  "start": 6.48,
+  "end": 6.84
+ },
+ {
+  "word": "you",
+  "start": 6.84,
+  "end": 7.0
+ },
+ {
+  "word": "come",
+  "start": 7.0,
+  "end": 7.159
+ },
+ {
+  "word": "up",
+  "start": 7.159,
+  "end": 7.36
+ },
+ {
+  "word": "with",
+  "start": 7.36,
+  "end": 7.799
+ },
+ {
+  "word": "special",
+  "start": 7.799,
+  "end": 8.2
+ },
+ {
+  "word": "relativity",
+  "start": 8.2,
+  "end": 8.72
+ },
+ {
+  "word": "you",
+  "start": 8.72,
+  "end": 8.84
+ },
+ {
+  "word": "come",
+  "start": 8.84,
+  "end": 9.0
+ },
+ {
+  "word": "up",
+  "start": 9.0,
+  "end": 9.12
+ },
+ {
+  "word": "with",
+  "start": 9.12,
+  "end": 9.24
+ },
+ {
+  "word": "general",
+  "start": 9.24,
+  "end": 9.6
+ },
+ {
+  "word": "relativity",
+  "start": 9.6,
+  "end": 10.48
+ },
+ {
+  "word": "you",
+  "start": 10.48,
+  "end": 10.6
+ },
+ {
+  "word": "don't",
+  "start": 10.6,
+  "end": 10.76
+ },
+ {
+  "word": "get",
+  "start": 10.76,
+  "end": 11.039
+ },
+ {
+  "word": "to",
+  "start": 11.039,
+  "end": 11.159
+ },
+ {
+  "word": "be",
+  "start": 11.159,
+  "end": 11.24
+ },
+ {
+  "word": "a",
+  "start": 11.24,
+  "end": 11.32
+ },
+ {
+  "word": "billionaire",
+  "start": 11.32,
+  "end": 11.88
+ },
+ {
+  "word": "you",
+  "start": 11.88,
+  "end": 12.0
+ },
+ {
+  "word": "don't",
+  "start": 12.0,
+  "end": 12.159
+ },
+ {
+  "word": "even",
+  "start": 12.159,
+  "end": 12.36
+ },
+ {
+  "word": "get",
+  "start": 12.36,
+  "end": 12.48
+ },
+ {
+  "word": "to",
+  "start": 12.48,
+  "end": 12.6
+ },
+ {
+  "word": "be",
+  "start": 12.6,
+  "end": 12.72
+ },
+ {
+  "word": "a",
+  "start": 12.72,
+  "end": 12.88
+ },
+ {
+  "word": "millionaire",
+  "start": 12.88,
+  "end": 13.88
+ },
+ {
+  "word": "um",
+  "start": 13.88,
+  "end": 14.24
+ },
+ {
+  "word": "it",
+  "start": 14.24,
+  "end": 14.44
+ },
+ {
+  "word": "just",
+  "start": 14.44,
+  "end": 14.76
+ },
+ {
+  "word": "it",
+  "start": 14.76,
+  "end": 14.919
+ },
+ {
+  "word": "just",
+  "start": 14.919,
+  "end": 15.08
+ },
+ {
+  "word": "somehow",
+  "start": 15.08,
+  "end": 15.44
+ },
+ {
+  "word": "doesn't",
+  "start": 15.44,
+  "end": 15.76
+ },
+ {
+  "word": "work",
+  "start": 15.76,
+  "end": 16.159
+ },
+ {
+  "word": "that",
+  "start": 16.159,
+  "end": 16.32
+ },
+ {
+  "word": "way",
+  "start": 16.32,
+  "end": 17.12
+ },
+ {
+  "word": "um",
+  "start": 17.12,
+  "end": 17.399
+ },
+ {
+  "word": "the",
+  "start": 17.399,
+  "end": 17.519
+ },
+ {
+  "word": "railroads",
+  "start": 17.519,
+  "end": 18.24
+ },
+ {
+  "word": "incredibly",
+  "start": 18.24,
+  "end": 18.72
+ },
+ {
+  "word": "valuable",
+  "start": 18.72,
+  "end": 19.44
+ },
+ {
+  "word": "most",
+  "start": 19.44,
+  "end": 19.6
+ },
+ {
+  "word": "of",
+  "start": 19.6,
+  "end": 19.72
+ },
+ {
+  "word": "them",
+  "start": 19.72,
+  "end": 20.159
+ },
+ {
+  "word": "just",
+  "start": 20.159,
+  "end": 20.32
+ },
+ {
+  "word": "went",
+  "start": 20.32,
+  "end": 20.559
+ },
+ {
+  "word": "bankrupt",
+  "start": 20.559,
+  "end": 21.039
+ },
+ {
+  "word": "because",
+  "start": 21.039,
+  "end": 21.2
+ },
+ {
+  "word": "it",
+  "start": 21.2,
+  "end": 21.279
+ },
+ {
+  "word": "was",
+  "start": 21.279,
+  "end": 21.44
+ },
+ {
+  "word": "too",
+  "start": 21.44,
+  "end": 21.559
+ },
+ {
+  "word": "much",
+  "start": 21.559,
+  "end": 22.039
+ },
+ {
+  "word": "competition",
+  "start": 22.039,
+  "end": 23.039
+ },
+ {
+  "word": "um",
+  "start": 23.039,
+  "end": 23.36
+ },
+ {
+  "word": "right",
+  "start": 23.36,
+  "end": 23.679
+ },
+ {
+  "word": "Brothers",
+  "start": 23.679,
+  "end": 24.679
+ },
+ {
+  "word": "um",
+  "start": 24.679,
+  "end": 24.799
+ },
+ {
+  "word": "you",
+  "start": 24.799,
+  "end": 24.919
+ },
+ {
+  "word": "fly",
+  "start": 24.919,
+  "end": 25.2
+ },
+ {
+  "word": "the",
+  "start": 25.2,
+  "end": 25.32
+ },
+ {
+  "word": "first",
+  "start": 25.32,
+  "end": 25.559
+ },
+ {
+  "word": "plane",
+  "start": 25.559,
+  "end": 26.0
+ },
+ {
+  "word": "you",
+  "start": 26.0,
+  "end": 26.12
+ },
+ {
+  "word": "don't",
+  "start": 26.12,
+  "end": 26.32
+ },
+ {
+  "word": "make",
+  "start": 26.32,
+  "end": 26.519
+ },
+ {
+  "word": "any",
+  "start": 26.519,
+  "end": 26.679
+ },
+ {
+  "word": "money",
+  "start": 26.679,
+  "end": 27.24
+ }
+]

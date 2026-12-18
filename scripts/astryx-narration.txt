@@ -1,0 +1,6 @@
+This is Astryx: 8 years built inside Meta, and it's fully agent ready, open source, right now.
+Every great app is 2 things: the features, and the design system underneath. That part alone can take a team months to build from scratch.
+Astryx already runs inside 13,000 of Meta's own apps, and in its first stretch public, it's crossed 9,900 stars on GitHub.
+It even ships 7 real themes, from a chocolate palette to a bubbly 2000s throwback.
+Here's how they made sure agents could actually use it: a built-in test called vibe-test, that scores how well an AI writes real code with it.
+Great apps were never about the features. Now your agent can build the rest too.

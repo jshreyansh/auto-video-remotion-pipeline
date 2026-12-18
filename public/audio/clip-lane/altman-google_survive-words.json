@@ -1,0 +1,772 @@
+[
+ {
+  "word": "But",
+  "start": 0.4,
+  "end": 0.561
+ },
+ {
+  "word": "with",
+  "start": 0.561,
+  "end": 0.721
+ },
+ {
+  "word": "the",
+  "start": 0.721,
+  "end": 0.961
+ },
+ {
+  "word": "benefit",
+  "start": 0.961,
+  "end": 1.201
+ },
+ {
+  "word": "of",
+  "start": 1.201,
+  "end": 1.36
+ },
+ {
+  "word": "hindsight,",
+  "start": 1.36,
+  "end": 2.4
+ },
+ {
+  "word": "we",
+  "start": 2.4,
+  "end": 2.64
+ },
+ {
+  "word": "were",
+  "start": 2.64,
+  "end": 2.801
+ },
+ {
+  "word": "clearly",
+  "start": 2.801,
+  "end": 3.12
+ },
+ {
+  "word": "right.",
+  "start": 3.12,
+  "end": 3.6
+ },
+ {
+  "word": "And",
+  "start": 3.6,
+  "end": 3.761
+ },
+ {
+  "word": "I",
+  "start": 3.761,
+  "end": 4.001
+ },
+ {
+  "word": "don't",
+  "start": 4.001,
+  "end": 4.241
+ },
+ {
+  "word": "understand",
+  "start": 4.241,
+  "end": 5.441
+ },
+ {
+  "word": "the",
+  "start": 5.441,
+  "end": 5.761
+ },
+ {
+  "word": "like",
+  "start": 5.761,
+  "end": 6.16
+ },
+ {
+  "word": "deep",
+  "start": 6.16,
+  "end": 6.801
+ },
+ {
+  "word": "mental",
+  "start": 6.801,
+  "end": 7.12
+ },
+ {
+  "word": "block",
+  "start": 7.12,
+  "end": 7.441
+ },
+ {
+  "word": "and",
+  "start": 7.441,
+  "end": 7.681
+ },
+ {
+  "word": "lack",
+  "start": 7.681,
+  "end": 7.84
+ },
+ {
+  "word": "of",
+  "start": 7.84,
+  "end": 8.08
+ },
+ {
+  "word": "conviction",
+  "start": 8.08,
+  "end": 8.481
+ },
+ {
+  "word": "from",
+  "start": 8.481,
+  "end": 8.801
+ },
+ {
+  "word": "everybody",
+  "start": 8.801,
+  "end": 9.201
+ },
+ {
+  "word": "else.",
+  "start": 9.201,
+  "end": 9.84
+ },
+ {
+  "word": "It's",
+  "start": 9.84,
+  "end": 10.16
+ },
+ {
+  "word": "very",
+  "start": 10.16,
+  "end": 10.4
+ },
+ {
+  "word": "strange.",
+  "start": 10.4,
+  "end": 10.64
+ },
+ {
+  "word": "I",
+  "start": 10.64,
+  "end": 10.88
+ },
+ {
+  "word": "I",
+  "start": 10.88,
+  "end": 11.201
+ },
+ {
+  "word": "have",
+  "start": 11.201,
+  "end": 12.88
+ },
+ {
+  "word": "I",
+  "start": 12.88,
+  "end": 13.201
+ },
+ {
+  "word": "have",
+  "start": 13.201,
+  "end": 13.441
+ },
+ {
+  "word": "spent",
+  "start": 13.441,
+  "end": 13.84
+ },
+ {
+  "word": "a",
+  "start": 13.84,
+  "end": 14.16
+ },
+ {
+  "word": "lot",
+  "start": 14.16,
+  "end": 14.32
+ },
+ {
+  "word": "of",
+  "start": 14.32,
+  "end": 14.481
+ },
+ {
+  "word": "time",
+  "start": 14.481,
+  "end": 14.721
+ },
+ {
+  "word": "trying",
+  "start": 14.721,
+  "end": 15.041
+ },
+ {
+  "word": "to",
+  "start": 15.041,
+  "end": 15.201
+ },
+ {
+  "word": "understand",
+  "start": 15.201,
+  "end": 15.521
+ },
+ {
+  "word": "this.",
+  "start": 15.521,
+  "end": 16.32
+ },
+ {
+  "word": "Did",
+  "start": 16.32,
+  "end": 16.561
+ },
+ {
+  "word": "you",
+  "start": 16.561,
+  "end": 16.801
+ },
+ {
+  "word": "find",
+  "start": 16.801,
+  "end": 17.041
+ },
+ {
+  "word": "any",
+  "start": 17.041,
+  "end": 17.36
+ },
+ {
+  "word": "explanation",
+  "start": 17.36,
+  "end": 18.001
+ },
+ {
+  "word": "in",
+  "start": 18.001,
+  "end": 18.32
+ },
+ {
+  "word": "your",
+  "start": 18.32,
+  "end": 18.881
+ },
+ {
+  "word": "you",
+  "start": 18.881,
+  "end": 19.041
+ },
+ {
+  "word": "know",
+  "start": 19.041,
+  "end": 19.201
+ },
+ {
+  "word": "man's",
+  "start": 19.201,
+  "end": 19.521
+ },
+ {
+  "word": "search",
+  "start": 19.521,
+  "end": 19.84
+ },
+ {
+  "word": "for",
+  "start": 19.84,
+  "end": 20.241
+ },
+ {
+  "word": "why",
+  "start": 20.241,
+  "end": 21.121
+ },
+ {
+  "word": "or",
+  "start": 21.121,
+  "end": 21.36
+ },
+ {
+  "word": "no?",
+  "start": 21.36,
+  "end": 21.84
+ },
+ {
+  "word": "Um",
+  "start": 21.84,
+  "end": 23.681
+ },
+ {
+  "word": "I",
+  "start": 23.681,
+  "end": 23.921
+ },
+ {
+  "word": "mean",
+  "start": 23.921,
+  "end": 24.001
+ },
+ {
+  "word": "there's",
+  "start": 24.001,
+  "end": 24.241
+ },
+ {
+  "word": "all",
+  "start": 24.241,
+  "end": 24.401
+ },
+ {
+  "word": "the",
+  "start": 24.401,
+  "end": 24.561
+ },
+ {
+  "word": "obvious",
+  "start": 24.561,
+  "end": 24.961
+ },
+ {
+  "word": "stuff",
+  "start": 24.961,
+  "end": 25.201
+ },
+ {
+  "word": "about",
+  "start": 25.201,
+  "end": 25.521
+ },
+ {
+  "word": "like",
+  "start": 25.521,
+  "end": 26.241
+ },
+ {
+  "word": "group",
+  "start": 26.241,
+  "end": 26.561
+ },
+ {
+  "word": "think",
+  "start": 26.561,
+  "end": 28.001
+ },
+ {
+  "word": "and",
+  "start": 28.001,
+  "end": 30.481
+ },
+ {
+  "word": "like",
+  "start": 30.481,
+  "end": 30.721
+ },
+ {
+  "word": "the",
+  "start": 30.721,
+  "end": 30.961
+ },
+ {
+  "word": "big",
+  "start": 30.961,
+  "end": 31.121
+ },
+ {
+  "word": "transformations",
+  "start": 31.121,
+  "end": 31.84
+ },
+ {
+  "word": "just",
+  "start": 31.84,
+  "end": 32.08
+ },
+ {
+  "word": "come",
+  "start": 32.08,
+  "end": 32.32
+ },
+ {
+  "word": "don't",
+  "start": 32.32,
+  "end": 32.561
+ },
+ {
+  "word": "come",
+  "start": 32.561,
+  "end": 32.721
+ },
+ {
+  "word": "along",
+  "start": 32.721,
+  "end": 33.041
+ },
+ {
+  "word": "that",
+  "start": 33.041,
+  "end": 33.201
+ },
+ {
+  "word": "often",
+  "start": 33.201,
+  "end": 33.441
+ },
+ {
+  "word": "and",
+  "start": 33.441,
+  "end": 33.681
+ },
+ {
+  "word": "exponential",
+  "start": 33.681,
+  "end": 34.241
+ },
+ {
+  "word": "curves",
+  "start": 34.241,
+  "end": 34.641
+ },
+ {
+  "word": "don't",
+  "start": 34.641,
+  "end": 35.921
+ },
+ {
+  "word": "stay",
+  "start": 35.921,
+  "end": 36.241
+ },
+ {
+  "word": "powerful",
+  "start": 36.241,
+  "end": 36.561
+ },
+ {
+  "word": "for",
+  "start": 36.561,
+  "end": 36.801
+ },
+ {
+  "word": "so",
+  "start": 36.801,
+  "end": 37.041
+ },
+ {
+  "word": "long",
+  "start": 37.041,
+  "end": 37.36
+ },
+ {
+  "word": "for",
+  "start": 37.36,
+  "end": 37.6
+ },
+ {
+  "word": "so",
+  "start": 37.6,
+  "end": 37.761
+ },
+ {
+  "word": "often.",
+  "start": 37.761,
+  "end": 38.161
+ },
+ {
+  "word": "But",
+  "start": 38.161,
+  "end": 38.32
+ },
+ {
+  "word": "like",
+  "start": 38.32,
+  "end": 39.681
+ },
+ {
+  "word": "you",
+  "start": 39.681,
+  "end": 39.84
+ },
+ {
+  "word": "know",
+  "start": 39.84,
+  "end": 40.08
+ },
+ {
+  "word": "maybe",
+  "start": 40.08,
+  "end": 40.401
+ },
+ {
+  "word": "between",
+  "start": 40.401,
+  "end": 42.161
+ },
+ {
+  "word": "2016",
+  "start": 42.161,
+  "end": 43.681
+ },
+ {
+  "word": "and",
+  "start": 43.681,
+  "end": 44.001
+ },
+ {
+  "word": "2018",
+  "start": 44.001,
+  "end": 45.84
+ },
+ {
+  "word": "we",
+  "start": 45.84,
+  "end": 46.08
+ },
+ {
+  "word": "had",
+  "start": 46.08,
+  "end": 46.241
+ },
+ {
+  "word": "to",
+  "start": 46.241,
+  "end": 46.32
+ },
+ {
+  "word": "get",
+  "start": 46.32,
+  "end": 46.481
+ },
+ {
+  "word": "really",
+  "start": 46.481,
+  "end": 46.721
+ },
+ {
+  "word": "lucky",
+  "start": 46.721,
+  "end": 46.881
+ },
+ {
+  "word": "and",
+  "start": 46.881,
+  "end": 47.121
+ },
+ {
+  "word": "it",
+  "start": 47.121,
+  "end": 47.281
+ },
+ {
+  "word": "required",
+  "start": 47.281,
+  "end": 47.681
+ },
+ {
+  "word": "like",
+  "start": 47.681,
+  "end": 47.84
+ },
+ {
+  "word": "a",
+  "start": 47.84,
+  "end": 48.001
+ },
+ {
+  "word": "lot",
+  "start": 48.001,
+  "end": 48.08
+ },
+ {
+  "word": "of",
+  "start": 48.08,
+  "end": 48.721
+ },
+ {
+  "word": "great",
+  "start": 48.721,
+  "end": 49.521
+ },
+ {
+  "word": "belief",
+  "start": 49.521,
+  "end": 50.721
+ },
+ {
+  "word": "but",
+  "start": 50.721,
+  "end": 50.881
+ },
+ {
+  "word": "then",
+  "start": 50.881,
+  "end": 51.121
+ },
+ {
+  "word": "by",
+  "start": 51.121,
+  "end": 51.281
+ },
+ {
+  "word": "2019",
+  "start": 51.281,
+  "end": 52.001
+ },
+ {
+  "word": "certainly",
+  "start": 52.001,
+  "end": 52.241
+ },
+ {
+  "word": "by",
+  "start": 52.241,
+  "end": 52.481
+ },
+ {
+  "word": "2020",
+  "start": 52.481,
+  "end": 53.921
+ },
+ {
+  "word": "we",
+  "start": 53.921,
+  "end": 54.161
+ },
+ {
+  "word": "shouldn't",
+  "start": 54.161,
+  "end": 54.481
+ },
+ {
+  "word": "have",
+  "start": 54.481,
+  "end": 54.641
+ },
+ {
+  "word": "really",
+  "start": 54.641,
+  "end": 54.881
+ },
+ {
+  "word": "gotten",
+  "start": 54.881,
+  "end": 55.121
+ },
+ {
+  "word": "to",
+  "start": 55.121,
+  "end": 55.36
+ },
+ {
+  "word": "exist.",
+  "start": 55.36,
+  "end": 55.681
+ },
+ {
+  "word": "Google",
+  "start": 55.681,
+  "end": 55.921
+ },
+ {
+  "word": "should",
+  "start": 55.921,
+  "end": 56.161
+ },
+ {
+  "word": "have",
+  "start": 56.161,
+  "end": 56.241
+ },
+ {
+  "word": "just",
+  "start": 56.241,
+  "end": 56.401
+ },
+ {
+  "word": "run",
+  "start": 56.401,
+  "end": 56.561
+ },
+ {
+  "word": "away",
+  "start": 56.561,
+  "end": 56.801
+ },
+ {
+  "word": "with",
+  "start": 56.801,
+  "end": 56.881
+ },
+ {
+  "word": "it.",
+  "start": 56.881,
+  "end": 57.281
+ },
+ {
+  "word": "Yeah.",
+  "start": 57.281,
+  "end": 57.521
+ },
+ {
+  "word": "I",
+  "start": 57.521,
+  "end": 57.681
+ },
+ {
+  "word": "think",
+  "start": 57.681,
+  "end": 57.921
+ },
+ {
+  "word": "Jeff",
+  "start": 57.921,
+  "end": 58.401
+ },
+ {
+  "word": "Bezos",
+  "start": 58.401,
+  "end": 58.961
+ },
+ {
+  "word": "called",
+  "start": 58.961,
+  "end": 59.201
+ },
+ {
+  "word": "it",
+  "start": 59.201,
+  "end": 59.441
+ },
+ {
+  "word": "like",
+  "start": 59.441,
+  "end": 59.6
+ },
+ {
+  "word": "a",
+  "start": 59.6,
+  "end": 59.761
+ },
+ {
+  "word": "business",
+  "start": 59.761,
+  "end": 60.08
+ },
+ {
+  "word": "miracle",
+  "start": 60.08,
+  "end": 60.481
+ },
+ {
+  "word": "that",
+  "start": 60.481,
+  "end": 60.801
+ },
+ {
+  "word": "they",
+  "start": 60.801,
+  "end": 61.041
+ },
+ {
+  "word": "built",
+  "start": 61.041,
+  "end": 61.341
+ }
+]

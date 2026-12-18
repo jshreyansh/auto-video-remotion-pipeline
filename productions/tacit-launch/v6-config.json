@@ -1,0 +1,13 @@
+{
+  "identPlacement": "end",
+  "includeLinus": true,
+  "voReady": false,
+  "showNarratorCaptions": true,
+  "takesReady": {
+    "shot1_hero_canvas": true,
+    "shot2_think_in_space": true,
+    "shot3_multi_account": true,
+    "shot4_guided_walkthrough": true
+  },
+  "vo": {}
+}

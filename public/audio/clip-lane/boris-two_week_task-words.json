@@ -1,0 +1,1177 @@
+[
+ {
+  "word": "I",
+  "start": 0.4,
+  "end": 0.559
+ },
+ {
+  "word": "wanted",
+  "start": 0.559,
+  "end": 0.72
+ },
+ {
+  "word": "to",
+  "start": 0.72,
+  "end": 0.88
+ },
+ {
+  "word": "see",
+  "start": 0.88,
+  "end": 1.12
+ },
+ {
+  "word": "like",
+  "start": 1.12,
+  "end": 1.76
+ },
+ {
+  "word": "what",
+  "start": 1.76,
+  "end": 1.919
+ },
+ {
+  "word": "would",
+  "start": 1.919,
+  "end": 2.08
+ },
+ {
+  "word": "it",
+  "start": 2.08,
+  "end": 2.24
+ },
+ {
+  "word": "feel",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "word": "like",
+  "start": 2.4,
+  "end": 2.559
+ },
+ {
+  "word": "if",
+  "start": 2.559,
+  "end": 2.72
+ },
+ {
+  "word": "it",
+  "start": 2.72,
+  "end": 2.88
+ },
+ {
+  "word": "was",
+  "start": 2.88,
+  "end": 3.04
+ },
+ {
+  "word": "native.",
+  "start": 3.04,
+  "end": 4.64
+ },
+ {
+  "word": "And",
+  "start": 4.64,
+  "end": 4.88
+ },
+ {
+  "word": "so",
+  "start": 4.88,
+  "end": 5.04
+ },
+ {
+  "word": "what",
+  "start": 5.04,
+  "end": 5.2
+ },
+ {
+  "word": "I",
+  "start": 5.2,
+  "end": 5.36
+ },
+ {
+  "word": "did",
+  "start": 5.36,
+  "end": 5.439
+ },
+ {
+  "word": "is",
+  "start": 5.439,
+  "end": 5.679
+ },
+ {
+  "word": "I",
+  "start": 5.679,
+  "end": 5.84
+ },
+ {
+  "word": "I",
+  "start": 5.84,
+  "end": 6.24
+ },
+ {
+  "word": "started",
+  "start": 6.24,
+  "end": 6.48
+ },
+ {
+  "word": "a",
+  "start": 6.48,
+  "end": 6.64
+ },
+ {
+  "word": "cloud",
+  "start": 6.64,
+  "end": 6.96
+ },
+ {
+  "word": "tag",
+  "start": 6.96,
+  "end": 7.2
+ },
+ {
+  "word": "session.",
+  "start": 7.2,
+  "end": 7.76
+ },
+ {
+  "word": "And",
+  "start": 7.76,
+  "end": 8.08
+ },
+ {
+  "word": "cloud",
+  "start": 8.08,
+  "end": 8.4
+ },
+ {
+  "word": "tag",
+  "start": 8.4,
+  "end": 8.64
+ },
+ {
+  "word": "is",
+  "start": 8.64,
+  "end": 8.799
+ },
+ {
+  "word": "just",
+  "start": 8.799,
+  "end": 9.04
+ },
+ {
+  "word": "you",
+  "start": 9.04,
+  "end": 9.2
+ },
+ {
+  "word": "know",
+  "start": 9.2,
+  "end": 9.28
+ },
+ {
+  "word": "it's",
+  "start": 9.28,
+  "end": 9.439
+ },
+ {
+  "word": "a",
+  "start": 9.439,
+  "end": 9.6
+ },
+ {
+  "word": "it's",
+  "start": 9.6,
+  "end": 9.84
+ },
+ {
+  "word": "a",
+  "start": 9.84,
+  "end": 10.0
+ },
+ {
+  "word": "new",
+  "start": 10.0,
+  "end": 10.08
+ },
+ {
+  "word": "product",
+  "start": 10.08,
+  "end": 10.319
+ },
+ {
+  "word": "we",
+  "start": 10.319,
+  "end": 10.48
+ },
+ {
+  "word": "have.",
+  "start": 10.48,
+  "end": 10.64
+ },
+ {
+  "word": "It's",
+  "start": 10.64,
+  "end": 10.799
+ },
+ {
+  "word": "just",
+  "start": 10.799,
+  "end": 10.96
+ },
+ {
+  "word": "quad",
+  "start": 10.96,
+  "end": 11.2
+ },
+ {
+  "word": "running",
+  "start": 11.2,
+  "end": 11.439
+ },
+ {
+  "word": "in",
+  "start": 11.439,
+  "end": 11.6
+ },
+ {
+  "word": "Slack.",
+  "start": 11.6,
+  "end": 12.48
+ },
+ {
+  "word": "My",
+  "start": 12.48,
+  "end": 12.72
+ },
+ {
+  "word": "first",
+  "start": 12.72,
+  "end": 12.88
+ },
+ {
+  "word": "question",
+  "start": 12.88,
+  "end": 13.04
+ },
+ {
+  "word": "was,",
+  "start": 13.04,
+  "end": 13.2
+ },
+ {
+  "word": "\"Hey,",
+  "start": 13.2,
+  "end": 13.439
+ },
+ {
+  "word": "Tag,",
+  "start": 13.439,
+  "end": 13.679
+ },
+ {
+  "word": "do",
+  "start": 13.679,
+  "end": 13.76
+ },
+ {
+  "word": "you",
+  "start": 13.76,
+  "end": 13.919
+ },
+ {
+  "word": "have",
+  "start": 13.919,
+  "end": 14.0
+ },
+ {
+  "word": "access",
+  "start": 14.0,
+  "end": 14.16
+ },
+ {
+  "word": "to",
+  "start": 14.16,
+  "end": 14.319
+ },
+ {
+  "word": "a",
+  "start": 14.319,
+  "end": 14.4
+ },
+ {
+  "word": "Mac",
+  "start": 14.4,
+  "end": 14.64
+ },
+ {
+  "word": "OS",
+  "start": 14.64,
+  "end": 14.96
+ },
+ {
+  "word": "runner",
+  "start": 14.96,
+  "end": 15.28
+ },
+ {
+  "word": "on",
+  "start": 15.28,
+  "end": 15.52
+ },
+ {
+  "word": "GitHub?\"",
+  "start": 15.52,
+  "end": 16.559
+ },
+ {
+  "word": "And",
+  "start": 16.559,
+  "end": 16.96
+ },
+ {
+  "word": "it",
+  "start": 16.96,
+  "end": 17.12
+ },
+ {
+  "word": "said",
+  "start": 17.12,
+  "end": 17.36
+ },
+ {
+  "word": "no.",
+  "start": 17.36,
+  "end": 17.679
+ },
+ {
+  "word": "And",
+  "start": 17.679,
+  "end": 17.84
+ },
+ {
+  "word": "then",
+  "start": 17.84,
+  "end": 17.919
+ },
+ {
+  "word": "I",
+  "start": 17.919,
+  "end": 18.08
+ },
+ {
+  "word": "I",
+  "start": 18.08,
+  "end": 18.319
+ },
+ {
+  "word": "hooked",
+  "start": 18.319,
+  "end": 18.48
+ },
+ {
+  "word": "up",
+  "start": 18.48,
+  "end": 18.559
+ },
+ {
+  "word": "a",
+  "start": 18.559,
+  "end": 18.799
+ },
+ {
+  "word": "runner.",
+  "start": 18.799,
+  "end": 19.12
+ },
+ {
+  "word": "So,",
+  "start": 19.12,
+  "end": 19.28
+ },
+ {
+  "word": "it",
+  "start": 19.28,
+  "end": 19.52
+ },
+ {
+  "word": "was",
+  "start": 19.52,
+  "end": 19.6
+ },
+ {
+  "word": "able",
+  "start": 19.6,
+  "end": 19.84
+ },
+ {
+  "word": "to",
+  "start": 19.84,
+  "end": 20.08
+ },
+ {
+  "word": "start",
+  "start": 20.08,
+  "end": 20.24
+ },
+ {
+  "word": "a",
+  "start": 20.24,
+  "end": 20.4
+ },
+ {
+  "word": "Mac",
+  "start": 20.4,
+  "end": 20.72
+ },
+ {
+  "word": "virtual",
+  "start": 20.72,
+  "end": 21.04
+ },
+ {
+  "word": "machine",
+  "start": 21.04,
+  "end": 21.6
+ },
+ {
+  "word": "uh",
+  "start": 21.6,
+  "end": 21.76
+ },
+ {
+  "word": "using",
+  "start": 21.76,
+  "end": 22.24
+ },
+ {
+  "word": "GitHub.",
+  "start": 22.24,
+  "end": 23.36
+ },
+ {
+  "word": "And",
+  "start": 23.36,
+  "end": 23.52
+ },
+ {
+  "word": "then",
+  "start": 23.52,
+  "end": 23.919
+ },
+ {
+  "word": "um",
+  "start": 23.919,
+  "end": 24.08
+ },
+ {
+  "word": "my",
+  "start": 24.08,
+  "end": 24.319
+ },
+ {
+  "word": "second",
+  "start": 24.319,
+  "end": 24.64
+ },
+ {
+  "word": "question",
+  "start": 24.64,
+  "end": 24.88
+ },
+ {
+  "word": "is",
+  "start": 24.88,
+  "end": 25.36
+ },
+ {
+  "word": "uh",
+  "start": 25.36,
+  "end": 25.52
+ },
+ {
+  "word": "I",
+  "start": 25.52,
+  "end": 25.679
+ },
+ {
+  "word": "created",
+  "start": 25.679,
+  "end": 25.919
+ },
+ {
+  "word": "this",
+  "start": 25.919,
+  "end": 26.16
+ },
+ {
+  "word": "like",
+  "start": 26.16,
+  "end": 26.319
+ },
+ {
+  "word": "empty",
+  "start": 26.319,
+  "end": 26.64
+ },
+ {
+  "word": "codebase",
+  "start": 26.64,
+  "end": 27.12
+ },
+ {
+  "word": "that",
+  "start": 27.12,
+  "end": 27.439
+ },
+ {
+  "word": "was",
+  "start": 27.439,
+  "end": 27.84
+ },
+ {
+  "word": "uh",
+  "start": 27.84,
+  "end": 28.4
+ },
+ {
+  "word": "quad",
+  "start": 28.4,
+  "end": 28.72
+ },
+ {
+  "word": "desktop",
+  "start": 28.72,
+  "end": 29.04
+ },
+ {
+  "word": "app",
+  "start": 29.04,
+  "end": 29.52
+ },
+ {
+  "word": "rewritten",
+  "start": 29.52,
+  "end": 30.0
+ },
+ {
+  "word": "in",
+  "start": 30.0,
+  "end": 30.16
+ },
+ {
+  "word": "Swift.",
+  "start": 30.16,
+  "end": 31.04
+ },
+ {
+  "word": "And",
+  "start": 31.04,
+  "end": 31.2
+ },
+ {
+  "word": "I",
+  "start": 31.2,
+  "end": 31.36
+ },
+ {
+  "word": "asked",
+  "start": 31.36,
+  "end": 31.6
+ },
+ {
+  "word": "can",
+  "start": 31.6,
+  "end": 31.679
+ },
+ {
+  "word": "you",
+  "start": 31.679,
+  "end": 31.84
+ },
+ {
+  "word": "access",
+  "start": 31.84,
+  "end": 32.08
+ },
+ {
+  "word": "this",
+  "start": 32.08,
+  "end": 32.24
+ },
+ {
+  "word": "codebase?",
+  "start": 32.24,
+  "end": 32.64
+ },
+ {
+  "word": "It",
+  "start": 32.64,
+  "end": 32.799
+ },
+ {
+  "word": "said",
+  "start": 32.799,
+  "end": 32.96
+ },
+ {
+  "word": "no.",
+  "start": 32.96,
+  "end": 33.36
+ },
+ {
+  "word": "And",
+  "start": 33.36,
+  "end": 33.52
+ },
+ {
+  "word": "then",
+  "start": 33.52,
+  "end": 33.76
+ },
+ {
+  "word": "uh",
+  "start": 33.76,
+  "end": 33.84
+ },
+ {
+  "word": "I",
+  "start": 33.84,
+  "end": 34.0
+ },
+ {
+  "word": "gave",
+  "start": 34.0,
+  "end": 34.08
+ },
+ {
+  "word": "it",
+  "start": 34.08,
+  "end": 34.319
+ },
+ {
+  "word": "access",
+  "start": 34.319,
+  "end": 34.48
+ },
+ {
+  "word": "and",
+  "start": 34.48,
+  "end": 34.64
+ },
+ {
+  "word": "it",
+  "start": 34.64,
+  "end": 34.799
+ },
+ {
+  "word": "was",
+  "start": 34.799,
+  "end": 34.88
+ },
+ {
+  "word": "like",
+  "start": 34.88,
+  "end": 35.04
+ },
+ {
+  "word": "okay",
+  "start": 35.04,
+  "end": 35.2
+ },
+ {
+  "word": "great",
+  "start": 35.2,
+  "end": 35.439
+ },
+ {
+  "word": "now",
+  "start": 35.439,
+  "end": 35.52
+ },
+ {
+  "word": "I",
+  "start": 35.52,
+  "end": 35.679
+ },
+ {
+  "word": "have",
+  "start": 35.679,
+  "end": 35.84
+ },
+ {
+  "word": "access.",
+  "start": 35.84,
+  "end": 37.12
+ },
+ {
+  "word": "And",
+  "start": 37.12,
+  "end": 37.28
+ },
+ {
+  "word": "then",
+  "start": 37.28,
+  "end": 37.52
+ },
+ {
+  "word": "I",
+  "start": 37.52,
+  "end": 37.76
+ },
+ {
+  "word": "was",
+  "start": 37.76,
+  "end": 37.84
+ },
+ {
+  "word": "like,",
+  "start": 37.84,
+  "end": 38.0
+ },
+ {
+  "word": "\"Okay,",
+  "start": 38.0,
+  "end": 38.48
+ },
+ {
+  "word": "now",
+  "start": 38.48,
+  "end": 38.64
+ },
+ {
+  "word": "I",
+  "start": 38.64,
+  "end": 38.88
+ },
+ {
+  "word": "want",
+  "start": 38.88,
+  "end": 39.04
+ },
+ {
+  "word": "what",
+  "start": 39.04,
+  "end": 39.28
+ },
+ {
+  "word": "I",
+  "start": 39.28,
+  "end": 39.439
+ },
+ {
+  "word": "want",
+  "start": 39.439,
+  "end": 39.52
+ },
+ {
+  "word": "you",
+  "start": 39.52,
+  "end": 39.679
+ },
+ {
+  "word": "to",
+  "start": 39.679,
+  "end": 39.84
+ },
+ {
+  "word": "do",
+  "start": 39.84,
+  "end": 40.559
+ },
+ {
+  "word": "is",
+  "start": 40.559,
+  "end": 41.12
+ },
+ {
+  "word": "I",
+  "start": 41.12,
+  "end": 41.439
+ },
+ {
+  "word": "want",
+  "start": 41.439,
+  "end": 41.52
+ },
+ {
+  "word": "you",
+  "start": 41.52,
+  "end": 41.679
+ },
+ {
+  "word": "to",
+  "start": 41.679,
+  "end": 41.919
+ },
+ {
+  "word": "rewrite",
+  "start": 41.919,
+  "end": 42.319
+ },
+ {
+  "word": "the",
+  "start": 42.319,
+  "end": 42.48
+ },
+ {
+  "word": "Electron",
+  "start": 42.48,
+  "end": 43.04
+ },
+ {
+  "word": "app",
+  "start": 43.04,
+  "end": 43.52
+ },
+ {
+  "word": "in",
+  "start": 43.52,
+  "end": 43.84
+ },
+ {
+  "word": "Swift.",
+  "start": 43.84,
+  "end": 45.919
+ },
+ {
+  "word": "I",
+  "start": 45.919,
+  "end": 46.16
+ },
+ {
+  "word": "want",
+  "start": 46.16,
+  "end": 46.4
+ },
+ {
+  "word": "you",
+  "start": 46.4,
+  "end": 46.799
+ },
+ {
+  "word": "to",
+  "start": 46.799,
+  "end": 47.12
+ },
+ {
+  "word": "run",
+  "start": 47.12,
+  "end": 47.36
+ },
+ {
+  "word": "the",
+  "start": 47.36,
+  "end": 47.6
+ },
+ {
+  "word": "Electron",
+  "start": 47.6,
+  "end": 48.0
+ },
+ {
+  "word": "app",
+  "start": 48.0,
+  "end": 48.24
+ },
+ {
+  "word": "in",
+  "start": 48.24,
+  "end": 48.4
+ },
+ {
+  "word": "the",
+  "start": 48.4,
+  "end": 48.64
+ },
+ {
+  "word": "Mac",
+  "start": 48.64,
+  "end": 48.96
+ },
+ {
+  "word": "virtual",
+  "start": 48.96,
+  "end": 49.28
+ },
+ {
+  "word": "machine,",
+  "start": 49.28,
+  "end": 50.4
+ },
+ {
+  "word": "screenshot",
+  "start": 50.4,
+  "end": 50.96
+ },
+ {
+  "word": "it,",
+  "start": 50.96,
+  "end": 51.6
+ },
+ {
+  "word": "and",
+  "start": 51.6,
+  "end": 51.76
+ },
+ {
+  "word": "then",
+  "start": 51.76,
+  "end": 51.919
+ },
+ {
+  "word": "look",
+  "start": 51.919,
+  "end": 52.16
+ },
+ {
+  "word": "pixel",
+  "start": 52.16,
+  "end": 52.559
+ },
+ {
+  "word": "by",
+  "start": 52.559,
+  "end": 52.799
+ },
+ {
+  "word": "pixel,",
+  "start": 52.799,
+  "end": 54.24
+ },
+ {
+  "word": "compare",
+  "start": 54.24,
+  "end": 54.559
+ },
+ {
+  "word": "it",
+  "start": 54.559,
+  "end": 54.72
+ },
+ {
+  "word": "to",
+  "start": 54.72,
+  "end": 54.799
+ },
+ {
+  "word": "the",
+  "start": 54.799,
+  "end": 54.96
+ },
+ {
+  "word": "Swift",
+  "start": 54.96,
+  "end": 55.28
+ },
+ {
+  "word": "version,",
+  "start": 55.28,
+  "end": 56.72
+ },
+ {
+  "word": "don't",
+  "start": 56.72,
+  "end": 57.04
+ },
+ {
+  "word": "stop",
+  "start": 57.04,
+  "end": 57.2
+ },
+ {
+  "word": "until",
+  "start": 57.2,
+  "end": 57.52
+ },
+ {
+  "word": "you're",
+  "start": 57.52,
+  "end": 57.679
+ },
+ {
+  "word": "done.\"",
+  "start": 57.679,
+  "end": 58.4
+ },
+ {
+  "word": "And",
+  "start": 58.4,
+  "end": 58.559
+ },
+ {
+  "word": "that",
+  "start": 58.559,
+  "end": 58.799
+ },
+ {
+  "word": "was",
+  "start": 58.799,
+  "end": 58.88
+ },
+ {
+  "word": "your",
+  "start": 58.88,
+  "end": 59.2
+ },
+ {
+  "word": "prompt",
+  "start": 59.2,
+  "end": 59.6
+ },
+ {
+  "word": "basically.",
+  "start": 59.6,
+  "end": 60.16
+ },
+ {
+  "word": "That",
+  "start": 60.16,
+  "end": 60.319
+ },
+ {
+  "word": "was",
+  "start": 60.319,
+  "end": 60.48
+ },
+ {
+  "word": "my",
+  "start": 60.48,
+  "end": 60.64
+ },
+ {
+  "word": "prompt.",
+  "start": 60.64,
+  "end": 61.2
+ },
+ {
+  "word": "And",
+  "start": 61.2,
+  "end": 61.439
+ },
+ {
+  "word": "how",
+  "start": 61.439,
+  "end": 61.679
+ },
+ {
+  "word": "long",
+  "start": 61.679,
+  "end": 61.84
+ },
+ {
+  "word": "did",
+  "start": 61.84,
+  "end": 62.08
+ },
+ {
+  "word": "this",
+  "start": 62.08,
+  "end": 62.319
+ },
+ {
+  "word": "take",
+  "start": 62.319,
+  "end": 62.559
+ },
+ {
+  "word": "to",
+  "start": 62.559,
+  "end": 62.72
+ },
+ {
+  "word": "run?",
+  "start": 62.72,
+  "end": 63.52
+ },
+ {
+  "word": "It's",
+  "start": 63.52,
+  "end": 63.84
+ },
+ {
+  "word": "still",
+  "start": 63.84,
+  "end": 64.0
+ },
+ {
+  "word": "running.",
+  "start": 64.0,
+  "end": 66.319
+ },
+ {
+  "word": "When",
+  "start": 66.319,
+  "end": 66.559
+ },
+ {
+  "word": "did",
+  "start": 66.559,
+  "end": 66.72
+ },
+ {
+  "word": "you",
+  "start": 66.72,
+  "end": 66.799
+ },
+ {
+  "word": "start",
+  "start": 66.799,
+  "end": 66.96
+ },
+ {
+  "word": "it?",
+  "start": 66.96,
+  "end": 68.319
+ },
+ {
+  "word": "It's",
+  "start": 68.319,
+  "end": 68.64
+ },
+ {
+  "word": "been",
+  "start": 68.64,
+  "end": 69.04
+ },
+ {
+  "word": "uh",
+  "start": 69.04,
+  "end": 69.36
+ },
+ {
+  "word": "it's",
+  "start": 69.36,
+  "end": 69.6
+ },
+ {
+  "word": "been",
+  "start": 69.6,
+  "end": 69.76
+ },
+ {
+  "word": "a",
+  "start": 69.76,
+  "end": 69.919
+ },
+ {
+  "word": "little",
+  "start": 69.919,
+  "end": 70.0
+ },
+ {
+  "word": "over",
+  "start": 70.0,
+  "end": 70.16
+ },
+ {
+  "word": "two",
+  "start": 70.16,
+  "end": 70.319
+ },
+ {
+  "word": "weeks.",
+  "start": 70.319,
+  "end": 70.619
+ }
+]

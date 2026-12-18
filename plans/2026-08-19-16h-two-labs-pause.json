@@ -1,0 +1,93 @@
+{
+  "slides": [
+    {
+      "archetype": "VisualHeadlineSlide",
+      "props": {
+        "eyebrow": "AI THIS WEEK",
+        "kicker": "BREAKING",
+        "headline": "Two Labs. Same Decision.",
+        "body": "OpenAI stopped training. Anthropic stopped shipping. Neither announced the other.",
+        "visual": {
+          "kind": "logos",
+          "items": [
+            {"src": "logos/openai.svg", "width": 1180, "height": 320},
+            {"src": "logos/anthropic.svg", "width": 24, "height": 24}
+          ]
+        },
+        "highlightHeadline": true,
+        "accent": "red",
+        "slideIndex": 1,
+        "totalSlides": 6
+      }
+    },
+    {
+      "archetype": "VisualHeadlineSlide",
+      "props": {
+        "eyebrow": "OPENAI",
+        "headline": "Largest RL Run. On Hold.",
+        "body": "Sam Altman confirmed: model progress is now extremely rapid. The safety infrastructure could not keep pace. So they stopped.",
+        "visual": {
+          "kind": "logos",
+          "items": [
+            {"src": "logos/openai.svg", "width": 1180, "height": 320}
+          ]
+        },
+        "accent": "red",
+        "slideIndex": 2,
+        "totalSlides": 6
+      }
+    },
+    {
+      "archetype": "BigStatSlide",
+      "props": {
+        "eyebrow": "THE COST",
+        "value": 20,
+        "label": "% OF COMPUTE GOES TO SECURITY",
+        "caption": "Not a rounding error. One in five compute dollars now funds safety catch-up.",
+        "accent": "red",
+        "slideIndex": 3,
+        "totalSlides": 6
+      }
+    },
+    {
+      "archetype": "VisualHeadlineSlide",
+      "props": {
+        "eyebrow": "ANTHROPIC",
+        "headline": "Built It. Won't Ship It.",
+        "body": "A finished frontier model sits on the shelf. First time responsible AI actually cost Anthropic something real.",
+        "visual": {
+          "kind": "logos",
+          "items": [
+            {"src": "logos/anthropic.svg", "width": 24, "height": 24}
+          ]
+        },
+        "accent": "red",
+        "slideIndex": 4,
+        "totalSlides": 6
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "eyebrow": "THE SIGNAL",
+        "headline": "This Is Not Fear.",
+        "body": "Two separate labs. Two separate decisions. Both point at the same thing: capabilities moved past what containment was built for.",
+        "accent": "red",
+        "slideIndex": 5,
+        "totalSlides": 6
+      }
+    },
+    {
+      "archetype": "HeadlineSlide",
+      "props": {
+        "eyebrow": "THE QUESTION",
+        "kicker": "no announced process. no global body.",
+        "headline": "Who Decides Too Fast?",
+        "body": "Follow for more.",
+        "accent": "red",
+        "slideIndex": 6,
+        "totalSlides": 6
+      }
+    }
+  ]
+}

@@ -72,6 +72,14 @@
       "license": "NOT licensed for reuse - the underlying composition is still a commercial Tyler, The Creator release even without vocals; an instrumental/rip is not a cleared cover.",
       "contentid_status": "monitoring",
       "notes": "KNOWN CONTENT-ID RISK, same basis as the vocal version it replaced: used at explicit user direction after the risk was explained (possible mute/claim/strike on YouTube+Instagram). NEW DEFAULT for vox-style videos per user direction 2026-07-14 (\"save this one to be default for the vox video\") - replaces energetic/upbeat-trap.mp3 as the default, though upbeat-trap stays in the library as the cleared fallback. If this gets muted/claimed/struck after publish, fall back to upbeat-trap.mp3 (143.6 BPM, cleared) - do not keep re-trying this file after a real strike."
+    },
+    "storytelling/in-all-seriousness.mp3": {
+      "title": "In All Seriousness",
+      "artist": "Howard Harper-Barnes",
+      "source": "user-supplied Epidemic Sound download, 2026-09-25",
+      "license": "Epidemic Sound subscription/license held by user; publication remains subject to the user's active clearance",
+      "contentid_status": "monitoring",
+      "notes": "Tacit launch-film score. Keep proof of the Epidemic Sound license with the final production archive."
     }
   },
   "sfx": {

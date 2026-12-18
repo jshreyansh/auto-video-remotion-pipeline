@@ -1,0 +1,247 @@
+[
+ {
+  "word": "in",
+  "start": 0,
+  "end": 0.16
+ },
+ {
+  "word": "10",
+  "start": 0.16,
+  "end": 0.32
+ },
+ {
+  "word": "years",
+  "start": 0.32,
+  "end": 0.559
+ },
+ {
+  "word": "I",
+  "start": 0.559,
+  "end": 0.719
+ },
+ {
+  "word": "would",
+  "start": 0.719,
+  "end": 0.879
+ },
+ {
+  "word": "expect",
+  "start": 0.879,
+  "end": 1.12
+ },
+ {
+  "word": "artificial",
+  "start": 1.12,
+  "end": 1.68
+ },
+ {
+  "word": "intelligence",
+  "start": 1.68,
+  "end": 2.239
+ },
+ {
+  "word": "to",
+  "start": 2.239,
+  "end": 2.48
+ },
+ {
+  "word": "be",
+  "start": 2.48,
+  "end": 3.36
+ },
+ {
+  "word": "far",
+  "start": 3.36,
+  "end": 3.68
+ },
+ {
+  "word": "greater",
+  "start": 3.68,
+  "end": 4.0
+ },
+ {
+  "word": "than",
+  "start": 4.0,
+  "end": 4.08
+ },
+ {
+  "word": "the",
+  "start": 4.08,
+  "end": 4.32
+ },
+ {
+  "word": "sum",
+  "start": 4.32,
+  "end": 4.479
+ },
+ {
+  "word": "of",
+  "start": 4.479,
+  "end": 4.64
+ },
+ {
+  "word": "human",
+  "start": 4.64,
+  "end": 4.879
+ },
+ {
+  "word": "intelligence",
+  "start": 4.879,
+  "end": 6.159
+ },
+ {
+  "word": "like",
+  "start": 6.159,
+  "end": 6.4
+ },
+ {
+  "word": "far",
+  "start": 6.4,
+  "end": 6.64
+ },
+ {
+  "word": "greater",
+  "start": 6.64,
+  "end": 8.4
+ },
+ {
+  "word": "um",
+  "start": 8.4,
+  "end": 8.88
+ },
+ {
+  "word": "in",
+  "start": 8.88,
+  "end": 9.119
+ },
+ {
+  "word": "fact",
+  "start": 9.119,
+  "end": 9.28
+ },
+ {
+  "word": "I",
+  "start": 9.28,
+  "end": 9.52
+ },
+ {
+  "word": "think",
+  "start": 9.52,
+  "end": 10.4
+ },
+ {
+  "word": "AI",
+  "start": 10.4,
+  "end": 10.799
+ },
+ {
+  "word": "may",
+  "start": 10.799,
+  "end": 11.119
+ },
+ {
+  "word": "exceed",
+  "start": 11.119,
+  "end": 11.6
+ },
+ {
+  "word": "the",
+  "start": 11.6,
+  "end": 11.839
+ },
+ {
+  "word": "sum",
+  "start": 11.839,
+  "end": 12.0
+ },
+ {
+  "word": "of",
+  "start": 12.0,
+  "end": 12.159
+ },
+ {
+  "word": "human",
+  "start": 12.159,
+  "end": 12.56
+ },
+ {
+  "word": "intelligence",
+  "start": 12.56,
+  "end": 14.24
+ },
+ {
+  "word": "in",
+  "start": 14.24,
+  "end": 14.56
+ },
+ {
+  "word": "about",
+  "start": 14.56,
+  "end": 14.799
+ },
+ {
+  "word": "in",
+  "start": 14.799,
+  "end": 15.04
+ },
+ {
+  "word": "around",
+  "start": 15.04,
+  "end": 15.36
+ },
+ {
+  "word": "five",
+  "start": 15.36,
+  "end": 15.6
+ },
+ {
+  "word": "years",
+  "start": 15.6,
+  "end": 16.24
+ },
+ {
+  "word": "exactly",
+  "start": 16.24,
+  "end": 16.56
+ },
+ {
+  "word": "5",
+  "start": 16.56,
+  "end": 16.799
+ },
+ {
+  "word": "years.",
+  "start": 16.799,
+  "end": 17.2
+ },
+ {
+  "word": "Roughly",
+  "start": 17.2,
+  "end": 17.52
+ },
+ {
+  "word": "5",
+  "start": 17.52,
+  "end": 17.76
+ },
+ {
+  "word": "years",
+  "start": 17.76,
+  "end": 18.0
+ },
+ {
+  "word": "is",
+  "start": 18.0,
+  "end": 18.24
+ },
+ {
+  "word": "my",
+  "start": 18.24,
+  "end": 18.4
+ },
+ {
+  "word": "guess.",
+  "start": 18.4,
+  "end": 18.75
+ }
+]

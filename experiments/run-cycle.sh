@@ -6,6 +6,14 @@
 
 set -euo pipefail
 
+# launchd invokes this script with a minimal PATH (/usr/bin:/bin:/usr/sbin:/sbin)
+# that doesn't include Homebrew's bin dir, so node/npx are unresolvable and
+# every npx-based step (remotion render, n8n) silently fails. Confirmed via
+# direct reproduction 2026-08-01 - this was the actual root cause of the
+# loop being stuck since 07-25, not a permissions wall as one earlier run
+# misdiagnosed. Export the same PATH this repo's interactive sessions use.
+export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+
 REPO=/Users/openclaw/auto-video-remotion-pipeline
 LOG_DIR=/Users/openclaw/n8n-data/hook-experiment-logs
 mkdir -p "$LOG_DIR"

@@ -1,0 +1,32 @@
+meta {
+  name: Clip Publish
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/clip-publish
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "videoPath": "{{outDir}}/example.mp4",
+    "title": "",
+    "description": "",
+    "igCaption": "",
+    "videoUrl": "",
+    "igUserId": "{{igUserId}}"
+  }
+}
+
+docs {
+  Full YouTube + Instagram publish, same webhook scripts/publish-clip.sh calls.
+  videoUrl must be a currently-live Cloudflare tunnel URL (check
+  ~/n8n-data/tunnel_url.txt) — Instagram's API needs a public fetchable URL.
+}

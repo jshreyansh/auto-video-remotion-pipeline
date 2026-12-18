@@ -1,0 +1,437 @@
+[
+ {
+  "word": "A",
+  "start": 0.4,
+  "end": 0.561
+ },
+ {
+  "word": "brain",
+  "start": 0.561,
+  "end": 0.88
+ },
+ {
+  "word": "nobody",
+  "start": 0.88,
+  "end": 1.28
+ },
+ {
+  "word": "curates",
+  "start": 1.28,
+  "end": 1.76
+ },
+ {
+  "word": "is",
+  "start": 1.76,
+  "end": 1.921
+ },
+ {
+  "word": "a",
+  "start": 1.921,
+  "end": 2.081
+ },
+ {
+  "word": "garbage",
+  "start": 2.081,
+  "end": 2.321
+ },
+ {
+  "word": "dump",
+  "start": 2.321,
+  "end": 2.64
+ },
+ {
+  "word": "with",
+  "start": 2.64,
+  "end": 2.801
+ },
+ {
+  "word": "great",
+  "start": 2.801,
+  "end": 3.041
+ },
+ {
+  "word": "search.",
+  "start": 3.041,
+  "end": 3.681
+ },
+ {
+  "word": "Retrieval",
+  "start": 3.681,
+  "end": 4.4
+ },
+ {
+  "word": "will",
+  "start": 4.4,
+  "end": 4.64
+ },
+ {
+  "word": "surface",
+  "start": 4.64,
+  "end": 5.041
+ },
+ {
+  "word": "a",
+  "start": 5.041,
+  "end": 5.201
+ },
+ {
+  "word": "stale",
+  "start": 5.201,
+  "end": 5.52
+ },
+ {
+  "word": "fact",
+  "start": 5.52,
+  "end": 5.76
+ },
+ {
+  "word": "with",
+  "start": 5.76,
+  "end": 6.001
+ },
+ {
+  "word": "total",
+  "start": 6.001,
+  "end": 6.4
+ },
+ {
+  "word": "confidence.",
+  "start": 6.4,
+  "end": 7.361
+ },
+ {
+  "word": "A",
+  "start": 7.361,
+  "end": 7.601
+ },
+ {
+  "word": "bad",
+  "start": 7.601,
+  "end": 7.921
+ },
+ {
+  "word": "skill",
+  "start": 7.921,
+  "end": 8.241
+ },
+ {
+  "word": "file",
+  "start": 8.241,
+  "end": 8.561
+ },
+ {
+  "word": "encodes",
+  "start": 8.561,
+  "end": 9.041
+ },
+ {
+  "word": "a",
+  "start": 9.041,
+  "end": 9.28
+ },
+ {
+  "word": "bad",
+  "start": 9.28,
+  "end": 9.52
+ },
+ {
+  "word": "process",
+  "start": 9.52,
+  "end": 10.001
+ },
+ {
+  "word": "forever.",
+  "start": 10.001,
+  "end": 11.041
+ },
+ {
+  "word": "So",
+  "start": 11.041,
+  "end": 11.52
+ },
+ {
+  "word": "the",
+  "start": 11.52,
+  "end": 11.76
+ },
+ {
+  "word": "primitive",
+  "start": 11.76,
+  "end": 12.241
+ },
+ {
+  "word": "is",
+  "start": 12.241,
+  "end": 12.561
+ },
+ {
+  "word": "memory",
+  "start": 12.561,
+  "end": 13.041
+ },
+ {
+  "word": "plus",
+  "start": 13.041,
+  "end": 13.441
+ },
+ {
+  "word": "hygiene.",
+  "start": 13.441,
+  "end": 14.4
+ },
+ {
+  "word": "Provenance",
+  "start": 14.4,
+  "end": 14.961
+ },
+ {
+  "word": "on",
+  "start": 14.961,
+  "end": 15.201
+ },
+ {
+  "word": "every",
+  "start": 15.201,
+  "end": 15.441
+ },
+ {
+  "word": "fact.",
+  "start": 15.441,
+  "end": 16.241
+ },
+ {
+  "word": "Contradiction",
+  "start": 16.241,
+  "end": 17.121
+ },
+ {
+  "word": "contradiction",
+  "start": 17.121,
+  "end": 17.921
+ },
+ {
+  "word": "checks",
+  "start": 17.921,
+  "end": 18.481
+ },
+ {
+  "word": "when",
+  "start": 18.481,
+  "end": 18.801
+ },
+ {
+  "word": "new",
+  "start": 18.801,
+  "end": 19.121
+ },
+ {
+  "word": "information",
+  "start": 19.121,
+  "end": 19.681
+ },
+ {
+  "word": "collides",
+  "start": 19.681,
+  "end": 20.081
+ },
+ {
+  "word": "with",
+  "start": 20.081,
+  "end": 20.321
+ },
+ {
+  "word": "old.",
+  "start": 20.321,
+  "end": 21.28
+ },
+ {
+  "word": "and",
+  "start": 21.28,
+  "end": 21.681
+ },
+ {
+  "word": "a",
+  "start": 21.681,
+  "end": 21.921
+ },
+ {
+  "word": "librarian",
+  "start": 21.921,
+  "end": 22.721
+ },
+ {
+  "word": "whose",
+  "start": 22.721,
+  "end": 23.121
+ },
+ {
+  "word": "actual",
+  "start": 23.121,
+  "end": 23.52
+ },
+ {
+  "word": "job",
+  "start": 23.52,
+  "end": 23.841
+ },
+ {
+  "word": "is",
+  "start": 23.841,
+  "end": 24.081
+ },
+ {
+  "word": "pruning.",
+  "start": 24.081,
+  "end": 25.121
+ },
+ {
+  "word": "Treat",
+  "start": 25.121,
+  "end": 25.52
+ },
+ {
+  "word": "the",
+  "start": 25.52,
+  "end": 25.76
+ },
+ {
+  "word": "brain",
+  "start": 25.76,
+  "end": 26.481
+ },
+ {
+  "word": "like",
+  "start": 26.481,
+  "end": 26.801
+ },
+ {
+  "word": "production",
+  "start": 26.801,
+  "end": 27.361
+ },
+ {
+  "word": "infrastructure",
+  "start": 27.361,
+  "end": 28.241
+ },
+ {
+  "word": "and",
+  "start": 28.241,
+  "end": 28.64
+ },
+ {
+  "word": "it",
+  "start": 28.64,
+  "end": 28.961
+ },
+ {
+  "word": "compounds.",
+  "start": 28.961,
+  "end": 29.921
+ },
+ {
+  "word": "Treat",
+  "start": 29.921,
+  "end": 30.241
+ },
+ {
+  "word": "it",
+  "start": 30.241,
+  "end": 30.4
+ },
+ {
+  "word": "like",
+  "start": 30.4,
+  "end": 30.561
+ },
+ {
+  "word": "a",
+  "start": 30.561,
+  "end": 30.721
+ },
+ {
+  "word": "dumping",
+  "start": 30.721,
+  "end": 31.201
+ },
+ {
+  "word": "ground",
+  "start": 31.201,
+  "end": 32.081
+ },
+ {
+  "word": "and",
+  "start": 32.081,
+  "end": 32.321
+ },
+ {
+  "word": "you",
+  "start": 32.321,
+  "end": 32.481
+ },
+ {
+  "word": "get",
+  "start": 32.481,
+  "end": 32.64
+ },
+ {
+  "word": "a",
+  "start": 32.64,
+  "end": 32.801
+ },
+ {
+  "word": "very",
+  "start": 32.801,
+  "end": 33.201
+ },
+ {
+  "word": "confident",
+  "start": 33.201,
+  "end": 33.681
+ },
+ {
+  "word": "agent",
+  "start": 33.681,
+  "end": 34.081
+ },
+ {
+  "word": "that",
+  "start": 34.081,
+  "end": 34.321
+ },
+ {
+  "word": "is",
+  "start": 34.321,
+  "end": 34.561
+ },
+ {
+  "word": "wrong",
+  "start": 34.561,
+  "end": 34.961
+ },
+ {
+  "word": "in",
+  "start": 34.961,
+  "end": 35.28
+ },
+ {
+  "word": "ways",
+  "start": 35.28,
+  "end": 35.681
+ },
+ {
+  "word": "nobody",
+  "start": 35.681,
+  "end": 36.161
+ },
+ {
+  "word": "can",
+  "start": 36.161,
+  "end": 36.4
+ },
+ {
+  "word": "trace.",
+  "start": 36.4,
+  "end": 36.9
+ }
+]

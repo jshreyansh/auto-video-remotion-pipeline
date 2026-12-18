@@ -1,0 +1,617 @@
+[
+ {
+  "word": "You",
+  "start": 0.4,
+  "end": 0.639
+ },
+ {
+  "word": "and",
+  "start": 0.639,
+  "end": 0.879
+ },
+ {
+  "word": "I",
+  "start": 0.879,
+  "end": 1.199
+ },
+ {
+  "word": "as",
+  "start": 1.199,
+  "end": 1.519
+ },
+ {
+  "word": "human",
+  "start": 1.519,
+  "end": 1.84
+ },
+ {
+  "word": "beings",
+  "start": 1.84,
+  "end": 2.319
+ },
+ {
+  "word": "hold",
+  "start": 2.319,
+  "end": 2.56
+ },
+ {
+  "word": "about",
+  "start": 2.56,
+  "end": 2.879
+ },
+ {
+  "word": "seven",
+  "start": 2.879,
+  "end": 3.28
+ },
+ {
+  "word": "things",
+  "start": 3.28,
+  "end": 3.519
+ },
+ {
+  "word": "in",
+  "start": 3.519,
+  "end": 3.759
+ },
+ {
+  "word": "our",
+  "start": 3.759,
+  "end": 3.92
+ },
+ {
+  "word": "head",
+  "start": 3.92,
+  "end": 4.079
+ },
+ {
+  "word": "at",
+  "start": 4.079,
+  "end": 4.319
+ },
+ {
+  "word": "once.",
+  "start": 4.319,
+  "end": 4.879
+ },
+ {
+  "word": "Seven",
+  "start": 4.879,
+  "end": 5.28
+ },
+ {
+  "word": "plus",
+  "start": 5.28,
+  "end": 5.519
+ },
+ {
+  "word": "or",
+  "start": 5.519,
+  "end": 5.759
+ },
+ {
+  "word": "minus",
+  "start": 5.759,
+  "end": 6.16
+ },
+ {
+  "word": "two.",
+  "start": 6.16,
+  "end": 7.04
+ },
+ {
+  "word": "It's",
+  "start": 7.04,
+  "end": 7.28
+ },
+ {
+  "word": "the",
+  "start": 7.28,
+  "end": 7.519
+ },
+ {
+  "word": "most",
+  "start": 7.519,
+  "end": 7.68
+ },
+ {
+  "word": "famous",
+  "start": 7.68,
+  "end": 8.079
+ },
+ {
+  "word": "paper",
+  "start": 8.079,
+  "end": 8.319
+ },
+ {
+  "word": "in",
+  "start": 8.319,
+  "end": 8.639
+ },
+ {
+  "word": "cognitive",
+  "start": 8.639,
+  "end": 9.519
+ },
+ {
+  "word": "psychology.",
+  "start": 9.519,
+  "end": 10.879
+ },
+ {
+  "word": "It's",
+  "start": 10.879,
+  "end": 11.199
+ },
+ {
+  "word": "why",
+  "start": 11.199,
+  "end": 11.6
+ },
+ {
+  "word": "local",
+  "start": 11.6,
+  "end": 11.92
+ },
+ {
+  "word": "phone",
+  "start": 11.92,
+  "end": 12.16
+ },
+ {
+  "word": "numbers",
+  "start": 12.16,
+  "end": 12.72
+ },
+ {
+  "word": "are",
+  "start": 12.72,
+  "end": 13.199
+ },
+ {
+  "word": "seven",
+  "start": 13.199,
+  "end": 13.519
+ },
+ {
+  "word": "digits",
+  "start": 13.519,
+  "end": 14.0
+ },
+ {
+  "word": "and",
+  "start": 14.0,
+  "end": 14.319
+ },
+ {
+  "word": "why",
+  "start": 14.319,
+  "end": 14.48
+ },
+ {
+  "word": "you",
+  "start": 14.48,
+  "end": 14.72
+ },
+ {
+  "word": "forget",
+  "start": 14.72,
+  "end": 15.04
+ },
+ {
+  "word": "the",
+  "start": 15.04,
+  "end": 15.199
+ },
+ {
+  "word": "eighth",
+  "start": 15.199,
+  "end": 15.519
+ },
+ {
+  "word": "item",
+  "start": 15.519,
+  "end": 15.92
+ },
+ {
+  "word": "on",
+  "start": 15.92,
+  "end": 16.24
+ },
+ {
+  "word": "a",
+  "start": 16.24,
+  "end": 16.48
+ },
+ {
+  "word": "grocery",
+  "start": 16.48,
+  "end": 16.879
+ },
+ {
+  "word": "list.",
+  "start": 16.879,
+  "end": 18.0
+ },
+ {
+  "word": "That",
+  "start": 18.0,
+  "end": 18.319
+ },
+ {
+  "word": "is",
+  "start": 18.319,
+  "end": 18.48
+ },
+ {
+  "word": "the",
+  "start": 18.48,
+  "end": 18.72
+ },
+ {
+  "word": "entire",
+  "start": 18.72,
+  "end": 19.44
+ },
+ {
+  "word": "working",
+  "start": 19.44,
+  "end": 19.84
+ },
+ {
+  "word": "memory",
+  "start": 19.84,
+  "end": 20.24
+ },
+ {
+  "word": "of",
+  "start": 20.24,
+  "end": 20.4
+ },
+ {
+  "word": "a",
+  "start": 20.4,
+  "end": 20.72
+ },
+ {
+  "word": "human",
+  "start": 20.72,
+  "end": 20.96
+ },
+ {
+  "word": "being.",
+  "start": 20.96,
+  "end": 21.759
+ },
+ {
+  "word": "and",
+  "start": 21.759,
+  "end": 22.079
+ },
+ {
+  "word": "every",
+  "start": 22.079,
+  "end": 22.48
+ },
+ {
+  "word": "institution",
+  "start": 22.48,
+  "end": 23.36
+ },
+ {
+  "word": "humanity",
+  "start": 23.36,
+  "end": 24.0
+ },
+ {
+  "word": "has",
+  "start": 24.0,
+  "end": 24.319
+ },
+ {
+  "word": "ever",
+  "start": 24.319,
+  "end": 24.8
+ },
+ {
+  "word": "built,",
+  "start": 24.8,
+  "end": 25.759
+ },
+ {
+  "word": "every",
+  "start": 25.759,
+  "end": 26.079
+ },
+ {
+  "word": "checklist,",
+  "start": 26.079,
+  "end": 27.28
+ },
+ {
+  "word": "every",
+  "start": 27.28,
+  "end": 27.68
+ },
+ {
+  "word": "org",
+  "start": 27.68,
+  "end": 28.16
+ },
+ {
+  "word": "chart,",
+  "start": 28.16,
+  "end": 29.04
+ },
+ {
+  "word": "every",
+  "start": 29.04,
+  "end": 29.44
+ },
+ {
+  "word": "filing",
+  "start": 29.44,
+  "end": 30.0
+ },
+ {
+  "word": "cabinet,",
+  "start": 30.0,
+  "end": 31.04
+ },
+ {
+  "word": "every",
+  "start": 31.04,
+  "end": 31.44
+ },
+ {
+  "word": "standup",
+  "start": 31.44,
+  "end": 32.0
+ },
+ {
+  "word": "meeting",
+  "start": 32.0,
+  "end": 33.04
+ },
+ {
+  "word": "is",
+  "start": 33.04,
+  "end": 33.28
+ },
+ {
+  "word": "a",
+  "start": 33.28,
+  "end": 33.519
+ },
+ {
+  "word": "prosthetic",
+  "start": 33.519,
+  "end": 34.48
+ },
+ {
+  "word": "for",
+  "start": 34.48,
+  "end": 34.8
+ },
+ {
+  "word": "that",
+  "start": 34.8,
+  "end": 35.04
+ },
+ {
+  "word": "limit.",
+  "start": 35.04,
+  "end": 37.199
+ },
+ {
+  "word": "An",
+  "start": 37.199,
+  "end": 37.44
+ },
+ {
+  "word": "AI",
+  "start": 37.44,
+  "end": 37.84
+ },
+ {
+  "word": "agent",
+  "start": 37.84,
+  "end": 38.319
+ },
+ {
+  "word": "though",
+  "start": 38.319,
+  "end": 38.72
+ },
+ {
+  "word": "holds",
+  "start": 38.72,
+  "end": 39.199
+ },
+ {
+  "word": "a",
+  "start": 39.199,
+  "end": 39.44
+ },
+ {
+  "word": "million",
+  "start": 39.44,
+  "end": 39.92
+ },
+ {
+  "word": "tokens.",
+  "start": 39.92,
+  "end": 40.8
+ },
+ {
+  "word": "That's",
+  "start": 40.8,
+  "end": 41.04
+ },
+ {
+  "word": "about",
+  "start": 41.04,
+  "end": 41.92
+ },
+ {
+  "word": "a",
+  "start": 41.92,
+  "end": 42.24
+ },
+ {
+  "word": "thousand",
+  "start": 42.24,
+  "end": 42.96
+ },
+ {
+  "word": "pages.",
+  "start": 42.96,
+  "end": 43.68
+ },
+ {
+  "word": "Three",
+  "start": 43.68,
+  "end": 44.0
+ },
+ {
+  "word": "Harry",
+  "start": 44.0,
+  "end": 44.319
+ },
+ {
+  "word": "Potter",
+  "start": 44.319,
+  "end": 44.639
+ },
+ {
+  "word": "books",
+  "start": 44.639,
+  "end": 44.96
+ },
+ {
+  "word": "sitting",
+  "start": 44.96,
+  "end": 45.36
+ },
+ {
+  "word": "open",
+  "start": 45.36,
+  "end": 45.68
+ },
+ {
+  "word": "on",
+  "start": 45.68,
+  "end": 45.92
+ },
+ {
+  "word": "its",
+  "start": 45.92,
+  "end": 46.16
+ },
+ {
+  "word": "head",
+  "start": 46.16,
+  "end": 46.56
+ },
+ {
+  "word": "all",
+  "start": 46.56,
+  "end": 46.8
+ },
+ {
+  "word": "at",
+  "start": 46.8,
+  "end": 46.96
+ },
+ {
+  "word": "once.",
+  "start": 46.96,
+  "end": 48.0
+ },
+ {
+  "word": "And",
+  "start": 48.0,
+  "end": 48.16
+ },
+ {
+  "word": "it",
+  "start": 48.16,
+  "end": 48.4
+ },
+ {
+  "word": "can",
+  "start": 48.4,
+  "end": 48.56
+ },
+ {
+  "word": "find",
+  "start": 48.56,
+  "end": 48.8
+ },
+ {
+  "word": "a",
+  "start": 48.8,
+  "end": 49.04
+ },
+ {
+  "word": "needle",
+  "start": 49.04,
+  "end": 50.0
+ },
+ {
+  "word": "in",
+  "start": 50.0,
+  "end": 50.319
+ },
+ {
+  "word": "any",
+  "start": 50.319,
+  "end": 50.56
+ },
+ {
+  "word": "of",
+  "start": 50.56,
+  "end": 50.72
+ },
+ {
+  "word": "them.",
+  "start": 50.72,
+  "end": 51.199
+ },
+ {
+  "word": "and",
+  "start": 51.199,
+  "end": 51.519
+ },
+ {
+  "word": "synthesized",
+  "start": 51.519,
+  "end": 52.24
+ },
+ {
+  "word": "across",
+  "start": 52.24,
+  "end": 52.8
+ },
+ {
+  "word": "all",
+  "start": 52.8,
+  "end": 53.199
+ },
+ {
+  "word": "three",
+  "start": 53.199,
+  "end": 53.519
+ },
+ {
+  "word": "in",
+  "start": 53.519,
+  "end": 53.84
+ },
+ {
+  "word": "seconds.",
+  "start": 53.84,
+  "end": 54.34
+ }
+]

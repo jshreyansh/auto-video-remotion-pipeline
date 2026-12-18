@@ -1,0 +1,30 @@
+meta {
+  name: YT Retry Upload
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/yt-retry-upload
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "videoPath": "{{outDir}}/example.mp4",
+    "title": "",
+    "description": ""
+  }
+}
+
+docs {
+  YouTube-only upload/retry, same webhook scripts/yt-only-one.sh calls.
+  Runs Content-ID claim-check logic on the n8n side; verify the resulting
+  execution in execution_entity if you need the video id (see
+  scripts/yt-only-one.sh for the sqlite3 lookup pattern).
+}

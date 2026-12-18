@@ -23,9 +23,21 @@
  */
 
 import React from "react";
-import { AbsoluteFill, Img, random, useCurrentFrame, useVideoConfig, spring, interpolate, Sequence } from "remotion";
+import { AbsoluteFill, Img, random, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate, Sequence } from "remotion";
 import type { Theme, Point } from "./modcontv2";
+import { ensureFontsLoaded } from "./fonts";
 
+// Figtree pipeline-wide default (2026-08-06) — was Anton (condensed labels)
+// + Playfair Display (serif display/mono role) + Caveat (cursive hand
+// captions). Three separate families for one theme produced visibly
+// inconsistent type across sibling components sharing the same visual role
+// (e.g. StatSlide's CountUp read t.font/Anton while BigStatSlide and
+// ComparisonSlide's big numbers read t.mono/Playfair — same "big bold
+// number" role, two different typefaces). font/mono now both resolve to
+// Figtree; hierarchy comes from fontWeight/fontStyle at each callsite
+// instead of swapping families. `mono` name is legacy (Theme has no third
+// font slot) — every PAPER component that wants the "display/emphasis"
+// role still reads t.mono, so keep that meaning in mind when theming.
 export const PAPER_THEME: Theme = {
   primary: "#c2402a", // muted brick red — label chips, emphasis (Vox-chip family, not CINEMATIC's neon orange)
   secondary: "#3d6fb4", // archival blue — icon grids, secondary chips
@@ -36,32 +48,46 @@ export const PAPER_THEME: Theme = {
   glassBorder: "rgba(38,35,32,0.15)",
   bg: "#ece5d8", // warm cream paper ground
   text: "#262320", // soft ink, never pure black
-  muted: "rgba(38,35,32,0.55)",
-  font: "'Anton', 'Archivo Black', 'Arial Narrow', sans-serif", // condensed cutout-letter labels
-  mono: "'Playfair Display', 'Georgia', serif", // serif display role (NOT monospace — this theme has no code
-  // surface, and Theme has no third font slot; every PAPER component that
-  // wants serif reads t.mono, so keep that meaning in mind when theming)
+  muted: "rgba(38,35,32,0.72)",
+  font: "'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+  mono: "'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
 };
 
-// Self-contained font injection, same pattern as components/fonts.ts.
-let fontsInjected = false;
-function ensurePaperFonts(): void {
-  if (fontsInjected || typeof document === "undefined") return;
-  fontsInjected = true;
-  const link = document.createElement("link");
-  link.rel = "stylesheet";
-  link.href = "https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Caveat:wght@400;600;700&display=swap";
-  document.head.appendChild(link);
-}
-ensurePaperFonts();
+ensureFontsLoaded();
 
 // Scrapbook caption voice — added 2026-07-15 for the "girl's scrapbook"
-// aesthetic references: a genuine cursive/marker hand for short captions
-// ("wow!", "cutie"), distinct from the condensed t.font label voice and
-// the serif t.mono display voice. Not part of Theme (every other paper
-// component reads t.font/t.mono for a reason) — only SpeechBubble and
-// PolaroidPhoto's caption use this, so it lives as its own constant.
-const HAND_FONT = "'Caveat', cursive";
+// aesthetic references: a short handwritten-feeling aside ("wow!",
+// "cutie"), distinct from the label/display voice. Was literal cursive
+// (Caveat); unified to Figtree italic 2026-08-06 (see PAPER_THEME comment
+// above) — italic + weight is now the only signal distinguishing this
+// voice from t.font/t.mono, so callsites also set fontStyle: "italic".
+// Not part of Theme (every other paper component reads t.font/t.mono for a
+// reason) — only SpeechBubble and PolaroidPhoto's caption use this, so it
+// lives as its own constant.
+const HAND_FONT = "'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif";
+
+// True highlighter yellow (2026-07-24) — the real Vox reference material's
+// marker color (#FCE03B), not part of Theme for the same reason HAND_FONT
+// isn't: only marker-stroke components need it, and using PAPER_THEME.accent
+// (a muted gold, #c9973a — tuned for numerals/bursts, not a bright marker)
+// or an accent-colored (red/blue) swipe both read wrong here — caught on a
+// real post where HighlightSwipe defaulted to the slide's red/blue accent
+// and rendered as a washed-out pink/lilac wash instead of an actual
+// yellow-highlighter-over-print look.
+const HIGHLIGHTER_YELLOW = "#FCE03B";
+
+// Hard floor for any PROPORTIONAL font-size formula (e.g. `rowHeight * 0.18`)
+// as opposed to a fixed pixel constant — a proportional formula can shrink
+// below legibility if the caller passes an unusually small dimension
+// (caught 2026-07-24, user feedback after a real post: "we have this text
+// size issue a lot... take the minimum text size as 10px, no smaller than
+// that"). Wrap any size-relative font-size expression in
+// `Math.max(MIN_FONT_SIZE, ...)` — most font sizes in this file are
+// already fixed pixel constants comfortably above this floor and don't
+// need it; this only matters for the handful of genuinely parametric ones
+// (DualBarChart's row labels, ProgressTimeline's fill label, CountUp's
+// label).
+const MIN_FONT_SIZE = 10;
 
 const springIn = (frame: number, fps: number, delay: number) =>
   spring({ frame: frame - delay, fps, config: { damping: 14, stiffness: 160, mass: 0.8 } });
@@ -85,15 +111,39 @@ function tornPolygon(seed: string, steps = 14, ampX = 3.5, ampY = 9): string {
   return `polygon(${pts.join(", ")})`;
 }
 
+// ─── VignetteOverlay ────────────────────────────────────────────────────
+// Soft radial edge-darkening, extracted 2026-07-25 from PaperBackground's
+// own inline vignette (unchanged values/behavior there — this is a
+// refactor-and-reuse, not a visual change) so it can also be placed over
+// a specific region/photo elsewhere, not just full-canvas.
+
+export const VignetteOverlay: React.FC<{ strength?: number }> = ({ strength = 0.14 }) => (
+  <AbsoluteFill
+    style={{
+      background: `radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(38,35,32,${strength}) 100%)`,
+      pointerEvents: "none",
+    }}
+  />
+);
+
 // ─── PaperBackground ────────────────────────────────────────────────────
-// Cream ground + procedural grain (SVG turbulence) + soft edge vignette.
-// The grain layer is what sells "paper" — flat cream alone reads as a
-// default slide background.
+// Real crumpled grid-paper photo (public/textures/grid-paper.jpg, sourced
+// 2026-07-25 — replaces the earlier flat-cream-fill + synthetic SVG grid
+// pattern combo) as the base layer, with the existing procedural grain
+// (SVG turbulence) and vignette still layered on top — the photo already
+// has real crumple shading + a printed grid baked in, so a second
+// synthetic grid drawn over it was redundant and read flatter than the
+// real thing. Grain layer still does real work independent of the base
+// image (extra print-grain texture at a different frequency).
 
 export const PaperBackground: React.FC<{ theme?: Partial<Theme>; children?: React.ReactNode }> = ({ theme: tp, children }) => {
   const t = { ...PAPER_THEME, ...tp };
   return (
     <AbsoluteFill style={{ backgroundColor: t.bg }}>
+      <Img
+        src={staticFile("textures/grid-paper.jpg")}
+        style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "center" }}
+      />
       {/* two grain octaves: fine tooth + broad mottling — one octave alone
           reads as flat cream with faint static, not paper */}
       <svg width="100%" height="100%" style={{ position: "absolute", inset: 0, opacity: 0.9, mixBlendMode: "multiply" }}>
@@ -110,22 +160,7 @@ export const PaperBackground: React.FC<{ theme?: Partial<Theme>; children?: Reac
         </filter>
         <rect width="100%" height="100%" filter="url(#paper-mottle)" />
       </svg>
-      {/* subtle graph-paper grid — the Vox "corkboard/notebook" tell from
-          the reference stills. Kept faint (0.16 opacity, hairline stroke)
-          so it reads as a printed page under the collage, not a UI overlay. */}
-      <svg width="100%" height="100%" style={{ position: "absolute", inset: 0, opacity: 0.16, mixBlendMode: "multiply" }}>
-        <defs>
-          <pattern id="paper-grid" width="54" height="54" patternUnits="userSpaceOnUse">
-            <path d="M 54 0 L 0 0 0 54" fill="none" stroke={t.text} strokeWidth={1} />
-          </pattern>
-        </defs>
-        <rect width="100%" height="100%" fill="url(#paper-grid)" />
-      </svg>
-      <AbsoluteFill
-        style={{
-          background: "radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(38,35,32,0.14) 100%)",
-        }}
-      />
+      <VignetteOverlay />
       {children}
     </AbsoluteFill>
   );
@@ -593,6 +628,542 @@ export const TornDivider: React.FC<{
   );
 };
 
+// ─── Pin ────────────────────────────────────────────────────────────────
+// Small brass pushpin — purely decorative, same "no animation, just a
+// prop" precedent as TapeStrip (2026-07-25, component-library extension).
+
+export const Pin: React.FC<{ position: Point; size?: number; delay?: number; theme?: Partial<Theme> }> = ({
+  position,
+  size = 22,
+  delay = 0,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = springIn(frame, fps, delay);
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: position.x,
+        top: position.y,
+        width: size,
+        height: size,
+        borderRadius: "50%",
+        background: "radial-gradient(circle at 32% 30%, #f5d76e, #b8860b)",
+        boxShadow: `${size * 0.1}px ${size * 0.2}px ${size * 0.3}px rgba(38,35,32,0.4), inset -${size * 0.08}px -${size * 0.08}px ${size * 0.16}px rgba(0,0,0,0.25)`,
+        transform: `translate(-50%,-50%) scale(${interpolate(p, [0, 1], [0.4, 1])})`,
+        opacity: Math.min(p * 2, 1),
+      }}
+    />
+  );
+};
+
+// ─── PaperClip ──────────────────────────────────────────────────────────
+// Inline SVG paperclip, standalone or pinned onto a SourceCard corner.
+
+export const PaperClip: React.FC<{
+  position: Point;
+  size?: number;
+  rotate?: number;
+  delay?: number;
+  color?: string;
+  theme?: Partial<Theme>;
+}> = ({ position, size = 40, rotate = -12, delay = 0, color = "#a8a29e" }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = springIn(frame, fps, delay);
+  return (
+    <svg
+      width={size}
+      height={size * 1.6}
+      viewBox="0 0 24 38"
+      fill="none"
+      stroke={color}
+      strokeWidth={2.2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      style={{
+        position: "absolute",
+        left: position.x,
+        top: position.y,
+        transform: `translate(-50%,-50%) rotate(${rotate}deg) scale(${interpolate(p, [0, 1], [0.6, 1])})`,
+        opacity: Math.min(p * 2, 1),
+        filter: "drop-shadow(2px 3px 2px rgba(38,35,32,0.35))",
+      }}
+    >
+      <path d="M18.4 12.7 8.6 22.5a7 7 0 0 0 9.9 9.9L28 22.9a4.7 4.7 0 0 0-6.6-6.6L11.9 25.8a2.3 2.3 0 0 0 3.3 3.3L23.6 20.7" />
+    </svg>
+  );
+};
+
+// ─── ArticleCard ────────────────────────────────────────────────────────
+// A news-article-style card: eyebrow chip + dateline + headline + short
+// body prose, cream/white card with a torn edge — the "we found a real
+// article about this" container (2026-07-25, component-library extension
+// from a shared design reference, adapted into this theme's own paper
+// materials rather than the reference's flat Tailwind card look).
+
+export const ArticleCard: React.FC<{
+  position: Point;
+  width?: number;
+  eyebrow: string;
+  dateline?: string;
+  headline: string;
+  body?: string;
+  delay?: number;
+  rotate?: number;
+  accent?: string;
+  seed?: string;
+  theme?: Partial<Theme>;
+}> = ({ position, width = 640, eyebrow, dateline, headline, body, delay = 0, rotate = -1.5, accent, seed = "article-card", theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = springIn(frame, fps, delay);
+  const ink = accent ?? t.primary;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: position.x,
+        top: position.y,
+        width,
+        transform: `translate(-50%,-50%) rotate(${interpolate(p, [0, 1], [rotate + 4, rotate])}deg) scale(${interpolate(p, [0, 1], [0.85, 1])})`,
+        opacity: Math.min(p * 2, 1),
+        background: t.surface,
+        clipPath: tornPolygon(seed, 16, 2.5, 3.5),
+        boxShadow: "0 8px 22px rgba(38,35,32,0.28), 0 2px 6px rgba(38,35,32,0.16)",
+        padding: "26px 30px 32px",
+      }}
+    >
+      <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
+        <span
+          style={{
+            background: ink,
+            color: t.surface,
+            fontFamily: t.font,
+            fontSize: 15,
+            fontWeight: 800,
+            letterSpacing: "0.06em",
+            padding: "3px 8px",
+          }}
+        >
+          {eyebrow.toUpperCase()}
+        </span>
+        {dateline && <span style={{ fontFamily: t.mono, fontSize: 15, color: t.muted }}>{dateline}</span>}
+      </div>
+      <div style={{ fontFamily: t.mono, fontWeight: 800, fontSize: 30, lineHeight: 1.2, color: t.text }}>{headline}</div>
+      {body && (
+        <div style={{ fontFamily: t.mono, fontSize: 18, lineHeight: 1.4, color: t.muted, marginTop: 10 }}>{body}</div>
+      )}
+    </div>
+  );
+};
+
+// ─── SourceCard ─────────────────────────────────────────────────────────
+// A small citation/archive card with a PaperClip pinned at the top —
+// "here is the actual source document" container, distinct from
+// ArticleCard's full-width news-story shape (this is a small pinned note,
+// not a headline card).
+
+export const SourceCard: React.FC<{
+  position: Point;
+  width?: number;
+  title: string;
+  dateline?: string;
+  delay?: number;
+  rotate?: number;
+  seed?: string;
+  theme?: Partial<Theme>;
+}> = ({ position, width = 340, title, dateline, delay = 0, rotate = -2, seed = "source-card", theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = springIn(frame, fps, delay);
+  return (
+    <>
+      <div
+        style={{
+          position: "absolute",
+          left: position.x,
+          top: position.y,
+          width,
+          transform: `translate(-50%,-50%) rotate(${interpolate(p, [0, 1], [rotate - 3, rotate])}deg) scale(${interpolate(p, [0, 1], [0.85, 1])})`,
+          opacity: Math.min(p * 2, 1),
+          background: t.surfaceAlt,
+          boxShadow: "0 6px 16px rgba(38,35,32,0.25)",
+          padding: "20px 22px",
+        }}
+      >
+        <div
+          style={{
+            display: "inline-block",
+            background: t.text,
+            color: t.surface,
+            fontFamily: t.font,
+            fontSize: 13,
+            fontWeight: 800,
+            letterSpacing: "0.08em",
+            padding: "2px 8px",
+            marginBottom: 8,
+          }}
+        >
+          SOURCE
+        </div>
+        <div style={{ fontFamily: t.mono, fontWeight: 800, fontSize: 22, lineHeight: 1.2, color: t.text }}>{title}</div>
+        {dateline && (
+          <div style={{ borderTop: `1px solid ${t.muted}`, marginTop: 10, paddingTop: 8, fontFamily: t.font, fontSize: 14, color: t.muted }}>
+            {dateline}
+          </div>
+        )}
+      </div>
+      <PaperClip position={{ x: position.x + width * 0.36, y: position.y - 90 }} size={34} rotate={-16} delay={delay + 6} />
+    </>
+  );
+};
+
+// ─── StickyNote ─────────────────────────────────────────────────────────
+// A small colored square note with a TapeStrip at the top and a hand-
+// lettered caption (HAND_FONT) — a quick handwritten aside, distinct from
+// SpeechBubble's rounded reaction-caption shape (this is a flat sticky-
+// note rectangle, no tail).
+
+export const StickyNote: React.FC<{
+  position: Point;
+  width?: number;
+  text: string;
+  color?: string;
+  delay?: number;
+  rotate?: number;
+  theme?: Partial<Theme>;
+}> = ({ position, width = 300, text, color = "#fde047", delay = 0, rotate = 3, theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = springIn(frame, fps, delay);
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: position.x,
+        top: position.y,
+        width,
+        transform: `translate(-50%,-50%) rotate(${interpolate(p, [0, 1], [rotate + 6, rotate])}deg) scale(${interpolate(p, [0, 1], [0.7, 1])})`,
+        opacity: Math.min(p * 2, 1),
+        background: color,
+        boxShadow: "3px 8px 16px rgba(38,35,32,0.22)",
+        padding: "22px 20px 26px",
+      }}
+    >
+      <TapeStrip position={{ x: width / 2, y: -6 }} width={width * 0.4} rotate={-3} delay={0} />
+      <div style={{ fontFamily: HAND_FONT, fontStyle: "italic", fontWeight: 700, fontSize: 26, lineHeight: 1.15, color: t.text }}>{text}</div>
+    </div>
+  );
+};
+
+// ─── WikiFactCard ───────────────────────────────────────────────────────
+// A plain white "looked-up definition" card — header bar + bold title +
+// short factual blurb, deliberately flatter/cleaner than the paper-
+// collage cards above (reads as a reference lookup, not a hand-placed
+// scrap) for a quick "here's what that term means" beat.
+
+export const WikiFactCard: React.FC<{
+  position: Point;
+  width?: number;
+  title: string;
+  fact: string;
+  delay?: number;
+  theme?: Partial<Theme>;
+}> = ({ position, width = 420, title, fact, delay = 0, theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = springIn(frame, fps, delay);
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: position.x,
+        top: position.y,
+        width,
+        transform: `translate(-50%,-50%) scale(${interpolate(p, [0, 1], [0.9, 1])})`,
+        opacity: Math.min(p * 2, 1),
+        background: "#ffffff",
+        border: `1px solid ${t.surfaceAlt}`,
+        boxShadow: "0 6px 18px rgba(38,35,32,0.18)",
+      }}
+    >
+      <div style={{ background: t.surfaceAlt, padding: "8px 16px", fontFamily: t.mono, fontWeight: 700, fontSize: 15, color: t.text }}>
+        Reference
+      </div>
+      <div style={{ padding: "16px 18px 20px" }}>
+        <div
+          style={{
+            fontFamily: t.font,
+            fontWeight: 800,
+            fontSize: 24,
+            color: t.text,
+            borderBottom: `1px solid ${t.surfaceAlt}`,
+            paddingBottom: 8,
+            marginBottom: 8,
+          }}
+        >
+          {title}
+        </div>
+        <div style={{ fontFamily: t.mono, fontSize: 16, lineHeight: 1.45, color: t.muted }}>{fact}</div>
+      </div>
+    </div>
+  );
+};
+
+// ─── RedactedText ───────────────────────────────────────────────────────
+// Inline black-bar redaction over a span of text — a pure styling
+// primitive, no animation (the "still hidden" state is the point, not a
+// reveal). Pass the text that should read as blacked-out.
+
+export const RedactedText: React.FC<{ text: string; color?: string; theme?: Partial<Theme> }> = ({ text, color, theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const ink = color ?? t.text;
+  return (
+    <span
+      style={{
+        background: ink,
+        color: ink,
+        padding: "0 5px",
+        display: "inline-block",
+        transform: "skewX(-2deg)",
+      }}
+    >
+      {text}
+    </span>
+  );
+};
+
+// ─── HighlightBox ───────────────────────────────────────────────────────
+// Hollow rectangular marker outline that draws itself around a region,
+// sibling to HighlightSwipe (a filled swipe stroke) — use when the
+// emphasis reads better as "circled with a box" than "underlined with a
+// marker," e.g. calling out a whole numeral or short phrase.
+
+export const HighlightBox: React.FC<{
+  position: Point;
+  width: number;
+  height: number;
+  delay?: number;
+  color?: string;
+  strokeWidth?: number;
+  drawFrames?: number;
+  rotate?: number;
+  theme?: Partial<Theme>;
+}> = ({ position, width, height, delay = 0, color, strokeWidth = 6, drawFrames = 14, rotate = -1, theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const p = interpolate(frame - delay, [0, drawFrames], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  if (p <= 0) return null;
+  const perim = 2 * (width + height);
+  return (
+    <svg
+      width={width + strokeWidth * 2}
+      height={height + strokeWidth * 2}
+      viewBox={`0 0 ${width + strokeWidth * 2} ${height + strokeWidth * 2}`}
+      style={{
+        position: "absolute",
+        left: position.x,
+        top: position.y,
+        transform: `translate(-50%,-50%) rotate(${rotate}deg)`,
+        overflow: "visible",
+      }}
+    >
+      <rect
+        x={strokeWidth}
+        y={strokeWidth}
+        width={width}
+        height={height}
+        fill="none"
+        // Defaults to highlighter yellow, matching HighlightSwipe and the
+        // real Vox reference's own "hollow marker box" variant — not
+        // t.primary (2026-07-24, same fix as HighlightSwipe above).
+        stroke={color ?? HIGHLIGHTER_YELLOW}
+        strokeWidth={strokeWidth}
+        strokeLinejoin="round"
+        strokeDasharray={perim}
+        strokeDashoffset={perim * (1 - p)}
+        opacity={0.9}
+      />
+    </svg>
+  );
+};
+
+// ─── MarkerCross ────────────────────────────────────────────────────────
+// Small hand-drawn X mark that draws itself — "this is wrong/rejected"
+// emphasis lighter-weight than a full RectStamp/RubberStamp verdict seal,
+// same draw-on convention as ScribbleCircle.
+
+export const MarkerCross: React.FC<{
+  position: Point;
+  size?: number;
+  delay?: number;
+  color?: string;
+  strokeWidth?: number;
+  drawFrames?: number;
+  seed?: string;
+  theme?: Partial<Theme>;
+}> = ({ position, size = 40, delay = 0, color, strokeWidth = 6, drawFrames = 10, seed = "cross", theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const p = interpolate(frame - delay, [0, drawFrames], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  if (p <= 0) return null;
+  const jitter = (random(`${seed}-rot`) - 0.5) * 8;
+  const r = size / 2;
+  const len = Math.hypot(size, size);
+  const p1 = Math.min(p * 2, 1);
+  const p2 = Math.max(0, Math.min((p - 0.5) * 2, 1));
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox={`0 0 ${size} ${size}`}
+      style={{ position: "absolute", left: position.x, top: position.y, transform: `translate(-50%,-50%) rotate(${jitter}deg)`, overflow: "visible" }}
+    >
+      <line x1={0} y1={0} x2={size} y2={size} stroke={color ?? t.primary} strokeWidth={strokeWidth} strokeLinecap="round" strokeDasharray={len} strokeDashoffset={len * (1 - p1)} />
+      <line x1={size} y1={0} x2={0} y2={size} stroke={color ?? t.primary} strokeWidth={strokeWidth} strokeLinecap="round" strokeDasharray={len} strokeDashoffset={len * (1 - p2)} />
+    </svg>
+  );
+};
+
+// ─── DocLabel ───────────────────────────────────────────────────────────
+// Small bordered uppercase chip with a color variant — covers the
+// archive-label / evidence-tag / lower-third doc-label family (LOCATION,
+// EFFECT, MYTH, HOW) with one flexible component instead of near-
+// identical one-off chips.
+
+export const DocLabel: React.FC<{
+  text: string;
+  position: Point;
+  variant?: "outline" | "yellow" | "red" | "black";
+  delay?: number;
+  rotate?: number;
+  theme?: Partial<Theme>;
+}> = ({ text, position, variant = "outline", delay = 0, rotate = 0, theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = springIn(frame, fps, delay);
+  const styles: Record<string, { bg: string; ink: string; border: string }> = {
+    outline: { bg: t.surface, ink: t.text, border: t.text },
+    yellow: { bg: t.accent, ink: t.text, border: t.text },
+    red: { bg: t.primary, ink: t.surface, border: t.text },
+    black: { bg: t.text, ink: t.surface, border: t.text },
+  };
+  const s = styles[variant];
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: position.x,
+        top: position.y,
+        transform: `translate(-50%,-50%) rotate(${rotate}deg) scale(${interpolate(p, [0, 1], [0.6, 1])})`,
+        opacity: Math.min(p * 2, 1),
+        background: s.bg,
+        color: s.ink,
+        border: `2px solid ${s.border}`,
+        fontFamily: t.font,
+        fontWeight: 800,
+        fontSize: 16,
+        letterSpacing: "0.08em",
+        padding: "4px 10px",
+        boxShadow: "2px 2px 0px rgba(38,35,32,0.9)",
+        whiteSpace: "nowrap",
+      }}
+    >
+      {text.toUpperCase()}
+    </div>
+  );
+};
+
+// ─── LowerThird ─────────────────────────────────────────────────────────
+// Broadcast-style icon chip + bold name + italic role line — distinct in
+// shape and purpose from TornLabel's fact chip (this identifies a PERSON
+// on screen, not a stat/diagram part).
+
+export const LowerThird: React.FC<{
+  position: Point;
+  name: string;
+  role: string;
+  icon?: React.ReactNode;
+  delay?: number;
+  accent?: string;
+  theme?: Partial<Theme>;
+}> = ({ position, name, role, icon, delay = 0, accent, theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = springIn(frame, fps, delay);
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: position.x,
+        top: position.y,
+        transform: `translate(-50%,-50%) translateX(${interpolate(p, [0, 1], [-30, 0])}px)`,
+        opacity: Math.min(p * 2, 1),
+        display: "flex",
+        alignItems: "stretch",
+        background: t.surface,
+        boxShadow: "2px 4px 10px rgba(38,35,32,0.25)",
+      }}
+    >
+      {icon && (
+        <div style={{ background: accent ?? t.accent, padding: "14px 16px", display: "flex", alignItems: "center", color: t.text }}>{icon}</div>
+      )}
+      <div style={{ padding: "10px 18px" }}>
+        <div style={{ fontFamily: t.font, fontWeight: 800, fontSize: 24, color: t.text, lineHeight: 1.1 }}>{name}</div>
+        <div style={{ fontFamily: t.mono, fontStyle: "italic", fontSize: 15, color: t.muted }}>{role}</div>
+      </div>
+    </div>
+  );
+};
+
+// ─── SourceChip ─────────────────────────────────────────────────────────
+// Generic outlet/citation mark — name text + small color accent bar, one
+// flexible component instead of a hardcoded card per outlet (a reference
+// mockup this was adapted from had separate BBC/Nature/NASA cards; here
+// the caller supplies the outlet name/color per use).
+
+export const SourceChip: React.FC<{
+  name: string;
+  position: Point;
+  accent?: string;
+  delay?: number;
+  rotate?: number;
+  theme?: Partial<Theme>;
+}> = ({ name, position, accent, delay = 0, rotate = 1, theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = springIn(frame, fps, delay);
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: position.x,
+        top: position.y,
+        transform: `translate(-50%,-50%) rotate(${rotate}deg) scale(${interpolate(p, [0, 1], [0.7, 1])})`,
+        opacity: Math.min(p * 2, 1),
+        background: t.surface,
+        boxShadow: "0 4px 10px rgba(38,35,32,0.2)",
+        padding: "10px 18px",
+        display: "flex",
+        alignItems: "center",
+        gap: 10,
+      }}
+    >
+      <div style={{ width: 10, height: 10, background: accent ?? t.primary, borderRadius: 2 }} />
+      <span style={{ fontFamily: t.mono, fontWeight: 800, fontStyle: "italic", fontSize: 20, color: t.text }}>{name}</span>
+    </div>
+  );
+};
+
 // ─── IconGrid ───────────────────────────────────────────────────────────
 // Repeated-icon stat pattern (the "14M+ lifters" wall): a grid of the same
 // small icon popping in staggered, with an optional TornLabel-style count
@@ -755,16 +1326,25 @@ export const ScribbleCircle: React.FC<{
   strokeWidth?: number;
   /** frames the draw-on takes */
   drawFrames?: number;
+  /**
+   * how many times the pen circles around before lifting — 1.6 (default)
+   * reads as a natural "circling twice for emphasis" stroke WHILE it's
+   * still animating in video, but a still-frame capture freezes it at its
+   * finished, fully-overlapped shape, where the >1 loop reads as a messy
+   * pinched double-line rather than motion (caught 2026-07-25, a carousel
+   * hook slide's circleVisual). Pass 1 for a clean single-pass ellipse in
+   * still-image contexts.
+   */
+  loops?: number;
   seed?: string;
   theme?: Partial<Theme>;
-}> = ({ position, width, height, delay = 0, color, strokeWidth = 7, drawFrames = 16, seed = "scribble", theme: tp }) => {
+}> = ({ position, width, height, delay = 0, color, strokeWidth = 7, drawFrames = 16, loops = 1.6, seed = "scribble", theme: tp }) => {
   const t = { ...PAPER_THEME, ...tp };
   const frame = useCurrentFrame();
   const p = interpolate(frame - delay, [0, drawFrames], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   if (p <= 0) return null;
   const rx = width / 2;
   const ry = height / 2;
-  const loops = 1.6;
   const steps = 64;
   const pts: string[] = [];
   for (let i = 0; i <= steps; i++) {
@@ -878,8 +1458,15 @@ export const HighlightSwipe: React.FC<{
         width: width * p,
         height,
         transform: `rotate(${rotate}deg)`,
-        background: color ?? t.accent,
-        opacity: 0.4,
+        // Defaults to real highlighter yellow, not t.accent (muted gold)
+        // or a caller's slide accent (red/blue) — see HIGHLIGHTER_YELLOW's
+        // own comment for why (caught 2026-07-24: defaulted to accent
+        // color and rendered as a washed pink/lilac wash, not a marker).
+        // multiply (not flat opacity) is what makes it read as translucent
+        // ink over print rather than a flat color rectangle.
+        background: color ?? HIGHLIGHTER_YELLOW,
+        opacity: 0.85,
+        mixBlendMode: "multiply",
         clipPath: `polygon(0% ${8 + jag(1, 10)}%, 25% ${4 + jag(2, 8)}%, 50% ${7 + jag(3, 8)}%, 75% ${3 + jag(4, 8)}%, 100% ${9 + jag(5, 10)}%, 100% ${92 + jag(6, 10)}%, 75% ${96 + jag(7, 8)}%, 50% ${93 + jag(8, 8)}%, 25% ${97 + jag(9, 8)}%, 0% ${91 + jag(10, 10)}%)`,
       }}
     />
@@ -1054,7 +1641,7 @@ export const CountUp: React.FC<{
         {prefix}{raw.toFixed(decimals)}{suffix}
       </div>
       {label && (
-        <div style={{ fontFamily: t.font, fontSize: fontSize * 0.2, color: labelColor ?? t.text, marginTop: 8, letterSpacing: "0.02em" }}>
+        <div style={{ fontFamily: t.font, fontSize: Math.max(MIN_FONT_SIZE, fontSize * 0.2), color: labelColor ?? t.text, marginTop: 8, letterSpacing: "0.02em" }}>
           {label}
         </div>
       )}
@@ -1066,6 +1653,17 @@ export const CountUp: React.FC<{
 // Real comparison bars, not text stamps — for claims like "10x the
 // Industrial Revolution at 10x the speed": each row grows a short
 // baseline bar next to a genuinely longer one, both animating in.
+
+// A bare `${value}${unit}` suffix-only concat (the original DualBarChart
+// implementation) renders a currency unit like "$B" as "10$B" — the
+// symbol needs to lead the number, not trail it (caught 2026-07-25 on a
+// real post: "$10B" showed as "10$B"). Suffix-style units ("x", "%", "T")
+// are unaffected and still render as a trailing suffix, same as before.
+const CURRENCY_SYMBOLS = ["$", "€", "£", "¥"];
+const formatUnitValue = (value: number, unit = "x") => {
+  const symbol = CURRENCY_SYMBOLS.find((s) => unit.startsWith(s));
+  return symbol ? `${symbol}${value}${unit.slice(symbol.length)}` : `${value}${unit}`;
+};
 
 export const DualBarChart: React.FC<{
   rows: { label: string; baseline: number; ai: number; unit?: string }[];
@@ -1079,17 +1677,93 @@ export const DualBarChart: React.FC<{
   stagger?: number;
   baselineColor?: string;
   aiColor?: string;
+  /** draws one hand-drawn ArrowDoodle from the first row's baseline-bar end to its ai-bar end — the "look at the jump" cue (documentary-annotation pass, 2026-07-25). First row only, to avoid clutter on multi-row charts. */
+  showJumpArrow?: boolean;
   seed?: string;
   theme?: Partial<Theme>;
-}> = ({ rows, baselineLabel = "BEFORE", aiLabel = "NOW", position, width = 820, rowHeight = 130, gap = 46, delay = 0, stagger = 16, baselineColor, aiColor, seed = "dualbar", theme: tp }) => {
+}> = ({
+  rows,
+  baselineLabel = "BEFORE",
+  aiLabel = "NOW",
+  position,
+  width = 820,
+  rowHeight = 130,
+  gap = 46,
+  delay = 0,
+  stagger = 16,
+  baselineColor,
+  aiColor,
+  showJumpArrow,
+  seed = "dualbar",
+  theme: tp,
+}) => {
   const t = { ...PAPER_THEME, ...tp };
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const maxAi = Math.max(...rows.map((r) => r.ai));
   const totalH = rows.length * rowHeight + (rows.length - 1) * gap;
   const barTrack = width - 210;
+  const containerLeft = position.x - width / 2;
+  const containerTop = position.y - totalH / 2;
+  // Row-0 bar-end geometry, replicated from the flex layout below, so
+  // showJumpArrow can point at the actual rendered bar ends without a DOM
+  // measurement — same "canvas-absolute coordinates" convention every
+  // other paper.tsx primitive uses (see the repo's own known-gotchas doc).
+  const row0 = rows[0];
+  const row0P = row0 ? springIn(frame, fps, delay) : 0;
+  const row0BaseFrac = row0 ? row0.baseline / maxAi : 0;
+  const row0AiFrac = row0 ? row0.ai / maxAi : 0;
+  const labelBlockH = rowHeight * 0.19 + 6;
+  const baselineBarCenterY = labelBlockH + (rowHeight * 0.19) / 2;
+  const aiBarTop = labelBlockH + rowHeight * 0.19 + 8;
+  const aiBarCenterY = aiBarTop + (rowHeight * 0.32) / 2;
+  // Relative to the container div's own box (rendered as a child of it
+  // below), NOT canvas-absolute — ArrowDoodle's SVG fills its nearest
+  // positioned ancestor (this container), so its own (0,0) already IS the
+  // container's top-left corner, same local space the row divs above use.
+  //
+  // Tried and reverted (2026-07-25, in order): starting the arrow at the
+  // raw bar-edge (crosses baselineLabel's text, since the label sits at
+  // that exact height immediately to the right of the bar — no curve
+  // direction/size avoids this, it's a fixed endpoint problem, not a
+  // path-shape one); lifting the start point above the row (still crosses
+  // the label because the path must transition through the label's
+  // y-band somewhere in its x-range on the way to the lower/further-right
+  // ai-bar endpoint); estimating the label's rendered width and starting
+  // the arrow after it (works only when the bars differ enough in length
+  // to leave room — for two CLOSE values, like 41.3 vs 74.1, the
+  // estimated start point can land to the RIGHT of the ai bar's own end,
+  // producing a tiny backwards squiggle instead of a jump).
+  //
+  // Fix that actually holds regardless of label length or how close the
+  // two values are: don't route through the row's text-occupied space at
+  // all. Both endpoints sit at the SAME fixed y, just below row0's own
+  // bottom edge (below aiLabel, in the panel's genuinely empty margin) —
+  // the arc bows further down into that empty space, never re-entering
+  // any row's y-range, so it can't cross text no matter what either label
+  // says. x positions still track each bar's real end, so it still reads
+  // as "this value jumped to that value," just via an under-arc instead
+  // of a direct diagonal.
+  // +16 wasn't enough clearance in practice: row0's actual rendered
+  // content (r.label + baseline row + ai row + aiLabel, stacked via
+  // normal document flow with browser-default line-heights, not exactly
+  // proportional to the rowHeight layout parameter) runs to roughly
+  // rowHeight+13 on its own before any buffer — +16 left aiLabel's text
+  // and the arrow's stroke width visually touching (caught 2026-07-25).
+  // +40 gives real breathing room instead of a razor-thin margin.
+  const belowRowY = rowHeight + 40;
+  const jumpArrowFrom = { x: 4 + barTrack * row0BaseFrac, y: belowRowY };
+  const jumpArrowTo = { x: 4 + barTrack * row0AiFrac, y: belowRowY };
+  // ArrowDoodle's own <svg> sizes itself to 100% of this wrapping div —
+  // and an SVG root's default overflow is `hidden` per spec (unlike
+  // ordinary elements), so anything drawn below the div's own height gets
+  // silently clipped even with no explicit overflow CSS anywhere (caught
+  // 2026-07-25: the below-row arrow rendered completely invisible, not
+  // just misplaced, until this was extended). Grow the container to
+  // cover the arrow's own extent whenever it's in play.
+  const containerHeight = showJumpArrow ? Math.max(totalH, belowRowY + rowHeight * 0.3) : totalH;
   return (
-    <div style={{ position: "absolute", left: position.x - width / 2, top: position.y - totalH / 2, width, height: totalH }}>
+    <div style={{ position: "absolute", left: containerLeft, top: containerTop, width, height: containerHeight }}>
       {rows.map((r, i) => {
         const p = springIn(frame, fps, delay + i * stagger);
         const baseFrac = interpolate(p, [0, 1], [0, r.baseline / maxAi]);
@@ -1097,12 +1771,12 @@ export const DualBarChart: React.FC<{
         const y = i * (rowHeight + gap);
         return (
           <div key={i} style={{ position: "absolute", top: y, left: 0, width: "100%", height: rowHeight, opacity: Math.min(p * 2, 1) }}>
-            <div style={{ fontFamily: t.font, fontSize: rowHeight * 0.19, color: t.text, marginBottom: 6, letterSpacing: "0.02em" }}>
+            <div style={{ fontFamily: t.font, fontSize: Math.max(MIN_FONT_SIZE, rowHeight * 0.19), color: t.text, marginBottom: 6, letterSpacing: "0.02em" }}>
               {r.label}
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 8 }}>
               <div style={{ width: 4 + barTrack * baseFrac, height: rowHeight * 0.19, background: baselineColor ?? t.muted, borderRadius: 4 }} />
-              <div style={{ fontFamily: t.font, fontSize: rowHeight * 0.14, color: t.muted }}>{baselineLabel}</div>
+              <div style={{ fontFamily: t.font, fontSize: Math.max(MIN_FONT_SIZE, rowHeight * 0.18), color: t.muted }}>{baselineLabel}</div>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
               <div
@@ -1114,14 +1788,30 @@ export const DualBarChart: React.FC<{
                   boxShadow: "1px 3px 4px rgba(38,35,32,0.3)",
                 }}
               />
-              <div style={{ fontFamily: t.font, fontSize: rowHeight * 0.2, color: aiColor ?? t.primary, fontWeight: 900 }}>
-                {r.ai}{r.unit ?? "x"}
+              <div style={{ fontFamily: t.font, fontSize: Math.max(MIN_FONT_SIZE, rowHeight * 0.2), color: aiColor ?? t.primary, fontWeight: 900 }}>
+                {formatUnitValue(r.ai, r.unit)}
               </div>
             </div>
-            <div style={{ fontFamily: t.font, fontSize: rowHeight * 0.13, color: t.muted, marginTop: 4 }}>{aiLabel}</div>
+            <div style={{ fontFamily: t.font, fontSize: Math.max(MIN_FONT_SIZE, rowHeight * 0.17), color: t.muted, marginTop: 4 }}>{aiLabel}</div>
           </div>
         );
       })}
+      {showJumpArrow && row0 && row0P > 0.85 && (
+        <ArrowDoodle
+          from={jumpArrowFrom}
+          to={jumpArrowTo}
+          // POSITIVE curve bows this DOWN (away from the row, further
+          // into the empty margin below it) — from/to now share the same
+          // y just below the row, so a downward bow is what keeps the
+          // whole arc clear of row content; an upward bow would pull the
+          // peak back up toward aiLabel's text.
+          curve={rowHeight * 0.22}
+          color={aiColor ?? t.primary}
+          delay={delay + stagger + 4}
+          seed={`${seed}-jump-arrow`}
+          theme={tp}
+        />
+      )}
     </div>
   );
 };
@@ -1268,7 +1958,7 @@ export const ProgressTimeline: React.FC<{
           top: -height * 0.32,
           transform: "translateX(-50%)",
           fontFamily: t.font,
-          fontSize: height * 0.32,
+          fontSize: Math.max(MIN_FONT_SIZE, height * 0.32),
           color: fillColor ?? t.primary,
           fontWeight: 900,
           whiteSpace: "nowrap",
@@ -1276,6 +1966,245 @@ export const ProgressTimeline: React.FC<{
       >
         {Math.round(fillFrac * totalUnits)} / {totalUnits} {unitLabel}
       </div>
+    </div>
+  );
+};
+
+// ─── ArcChart ───────────────────────────────────────────────────────────
+// Parliament-style proportional arc/donut chart — genuinely distinct from
+// DualBarChart (two-bar comparison) and RaceTrack (competitive motion):
+// for "X% vs Y% vs Z% of a whole" claims where the shape of a share
+// matters more than a magnitude comparison (2026-07-25, component-
+// library extension).
+
+export const ArcChart: React.FC<{
+  segments: { value: number; color: string; label?: string }[];
+  position: Point;
+  radius?: number;
+  strokeWidth?: number;
+  delay?: number;
+  stagger?: number;
+  theme?: Partial<Theme>;
+}> = ({ segments, position, radius = 140, strokeWidth = 28, delay = 0, stagger = 10, theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const total = segments.reduce((s, seg) => s + seg.value, 0) || 1;
+  const circumference = Math.PI * radius; // half-circle (arc chart, not full donut)
+  let cursor = 0;
+  return (
+    <div style={{ position: "absolute", left: position.x - radius - strokeWidth, top: position.y - radius - strokeWidth }}>
+      <svg width={(radius + strokeWidth) * 2} height={radius + strokeWidth * 2} viewBox={`0 0 ${(radius + strokeWidth) * 2} ${radius + strokeWidth * 2}`}>
+        <path
+          d={`M ${strokeWidth} ${radius + strokeWidth} A ${radius} ${radius} 0 0 1 ${radius * 2 + strokeWidth} ${radius + strokeWidth}`}
+          fill="none"
+          stroke={t.surfaceAlt}
+          strokeWidth={strokeWidth}
+          strokeLinecap="round"
+        />
+        {segments.map((seg, i) => {
+          const p = springIn(frame, fps, delay + i * stagger);
+          const frac = seg.value / total;
+          const segLen = circumference * frac * Math.min(p, 1);
+          const offset = circumference * (cursor / total);
+          cursor += seg.value;
+          return (
+            <path
+              key={i}
+              d={`M ${strokeWidth} ${radius + strokeWidth} A ${radius} ${radius} 0 0 1 ${radius * 2 + strokeWidth} ${radius + strokeWidth}`}
+              fill="none"
+              stroke={seg.color}
+              strokeWidth={strokeWidth}
+              strokeLinecap="round"
+              strokeDasharray={`${segLen} ${circumference}`}
+              strokeDashoffset={-offset}
+            />
+          );
+        })}
+      </svg>
+      {segments.some((s) => s.label) && (
+        <div style={{ display: "flex", gap: 16, justifyContent: "center", marginTop: 4, flexWrap: "wrap", maxWidth: radius * 2 + strokeWidth * 2 }}>
+          {segments.map(
+            (seg, i) =>
+              seg.label && (
+                <div key={i} style={{ display: "flex", alignItems: "center", gap: 6, fontFamily: t.font, fontSize: 15, fontWeight: 800, color: t.text }}>
+                  <div style={{ width: 12, height: 12, background: seg.color, borderRadius: 2 }} />
+                  {seg.label} ({Math.round((seg.value / total) * 100)}%)
+                </div>
+              )
+          )}
+        </div>
+      )}
+    </div>
+  );
+};
+
+// ─── RankingList ────────────────────────────────────────────────────────
+// Static numbered leaderboard rows, rank number + label + proportional
+// bar — distinct from RaceTrack's animated racing-lanes metaphor: use
+// this for "top N by Y" claims that don't want to imply motion or a
+// competitive race, just an ordered comparison.
+
+export const RankingList: React.FC<{
+  rows: { label: string; value: number }[];
+  position: Point;
+  width?: number;
+  rowHeight?: number;
+  delay?: number;
+  stagger?: number;
+  barColor?: string;
+  theme?: Partial<Theme>;
+}> = ({ rows, position, width = 700, rowHeight = 68, delay = 0, stagger = 8, barColor, theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const maxVal = Math.max(...rows.map((r) => r.value)) || 1;
+  const totalH = rows.length * rowHeight;
+  const barTrack = width - 220;
+  return (
+    <div style={{ position: "absolute", left: position.x - width / 2, top: position.y - totalH / 2, width, height: totalH }}>
+      {rows.map((r, i) => {
+        const p = springIn(frame, fps, delay + i * stagger);
+        const frac = interpolate(p, [0, 1], [0, r.value / maxVal]);
+        return (
+          <div
+            key={i}
+            style={{
+              position: "absolute",
+              top: i * rowHeight,
+              left: 0,
+              width: "100%",
+              height: rowHeight - 12,
+              display: "flex",
+              alignItems: "center",
+              gap: 14,
+              opacity: Math.min(p * 2, 1),
+              transform: `translateX(${interpolate(p, [0, 1], [-20, 0])}px)`,
+            }}
+          >
+            <div style={{ fontFamily: t.font, fontWeight: 800, fontSize: 20, color: t.muted, width: 30 }}>{String(i + 1).padStart(2, "0")}</div>
+            <div style={{ fontFamily: t.mono, fontWeight: 700, fontSize: 18, color: t.text, width: 140, flexShrink: 0 }}>{r.label}</div>
+            <div style={{ height: 14, width: barTrack * frac, background: barColor ?? t.primary, borderRadius: 3, boxShadow: "1px 2px 3px rgba(38,35,32,0.25)" }} />
+          </div>
+        );
+      })}
+    </div>
+  );
+};
+
+// ─── CounterCard ────────────────────────────────────────────────────────
+// Boxed label + big mono number panel — a thin wrapper around the
+// existing CountUp (reuses its count-up animation, adds the card/label
+// chrome around it) rather than reimplementing counting logic.
+
+export const CounterCard: React.FC<{
+  to: number;
+  label: string;
+  prefix?: string;
+  suffix?: string;
+  position: Point;
+  width?: number;
+  delay?: number;
+  color?: string;
+  theme?: Partial<Theme>;
+}> = ({ to, label, prefix = "", suffix = "", position, width = 340, delay = 0, color, theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = springIn(frame, fps, delay);
+  // Fixed height with the label TOP-anchored (not vertically centered) —
+  // centering both the label and CountUp's own independently-positioned
+  // number around the same box center collided the two (caught 2026-07-25
+  // building this: "1245000" overlapped "TOTAL IMPACT"). Explicit offsets
+  // from the box top keep them clearly stacked regardless of digit count.
+  const height = 170;
+  const top = position.y - height / 2;
+  return (
+    <>
+      <div
+        style={{
+          position: "absolute",
+          left: position.x,
+          top: position.y,
+          width,
+          height,
+          transform: `translate(-50%,-50%) scale(${interpolate(p, [0, 1], [0.85, 1])})`,
+          opacity: Math.min(p * 2, 1),
+          background: t.surface,
+          border: `1px solid ${t.surfaceAlt}`,
+          boxShadow: "0 6px 16px rgba(38,35,32,0.18)",
+        }}
+      >
+        <div style={{ position: "absolute", left: 24, top: 22, fontFamily: t.font, fontSize: 14, fontWeight: 800, letterSpacing: "0.08em", color: t.muted }}>
+          {label.toUpperCase()}
+        </div>
+      </div>
+      <CountUp to={to} prefix={prefix} suffix={suffix} position={{ x: position.x, y: top + 108 }} fontSize={44} color={color ?? t.text} delay={delay} theme={tp} />
+    </>
+  );
+};
+
+// ─── EventTimeline ──────────────────────────────────────────────────────
+// Horizontal line with dated milestone nodes, alternating above/below —
+// distinct from ProgressTimeline (a single fill-bar duration tracker):
+// this is for a SEQUENCE of discrete dated events, not one quantity
+// filling toward a total.
+
+export const EventTimeline: React.FC<{
+  events: { date: string; label: string }[];
+  position: Point;
+  width?: number;
+  delay?: number;
+  stagger?: number;
+  accent?: string;
+  theme?: Partial<Theme>;
+}> = ({ events, position, width = 860, delay = 0, stagger = 10, accent, theme: tp }) => {
+  const t = { ...PAPER_THEME, ...tp };
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const lineP = springIn(frame, fps, delay);
+  const ink = accent ?? t.primary;
+  return (
+    <div style={{ position: "absolute", left: position.x - width / 2, top: position.y - 70, width, height: 140 }}>
+      <div
+        style={{
+          position: "absolute",
+          top: 70,
+          left: 0,
+          width: `${Math.min(lineP, 1) * 100}%`,
+          height: 3,
+          background: t.text,
+          borderRadius: 2,
+        }}
+      />
+      {events.map((ev, i) => {
+        const n = events.length;
+        const x = n > 1 ? (i / (n - 1)) * width : width / 2;
+        const above = i % 2 === 0;
+        const p = springIn(frame, fps, delay + 6 + i * stagger);
+        return (
+          <div
+            key={i}
+            style={{
+              position: "absolute",
+              left: x,
+              top: 70,
+              transform: `translate(-50%,-50%) scale(${interpolate(p, [0, 1], [0.5, 1])})`,
+              opacity: Math.min(p * 2, 1),
+              display: "flex",
+              flexDirection: above ? "column-reverse" : "column",
+              alignItems: "center",
+              gap: 8,
+            }}
+          >
+            <div style={{ width: 18, height: 18, borderRadius: "50%", border: `4px solid ${ink}`, background: t.surface, boxShadow: "0 2px 5px rgba(38,35,32,0.25)" }} />
+            <div style={{ display: "flex", flexDirection: above ? "column-reverse" : "column", alignItems: "center", gap: 4 }}>
+              <div style={{ fontFamily: t.font, fontWeight: 800, fontSize: 15, color: t.surface, background: ink, padding: "2px 8px" }}>{ev.date}</div>
+              <div style={{ fontFamily: t.mono, fontSize: 14, color: t.muted, width: 110, textAlign: "center" }}>{ev.label}</div>
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 };
@@ -1301,6 +2230,68 @@ export const ColorBlockBackground: React.FC<{ color: string; grainOpacity?: numb
     {children}
   </AbsoluteFill>
 );
+
+// ─── BlueprintBackground ────────────────────────────────────────────────
+// Sibling to ColorBlockBackground (2026-07-25) — dark navy ground + a
+// white hairline grid, for schematic/verification/technical-spec beats
+// (the "blueprint" register from the component-library reference). Same
+// grain recipe as ColorBlockBackground, white-tinted, at lower opacity
+// since it needs to stay legible over a much darker ground.
+
+export const BlueprintBackground: React.FC<{ children?: React.ReactNode }> = ({ children }) => {
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#16305c" }}>
+      <svg width="100%" height="100%" style={{ position: "absolute", inset: 0, opacity: 0.18 }}>
+        <defs>
+          <pattern id="blueprint-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" strokeWidth={1} />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#blueprint-grid)" />
+      </svg>
+      <svg width="100%" height="100%" style={{ position: "absolute", inset: 0, opacity: 0.2, mixBlendMode: "overlay" }}>
+        <filter id="blueprint-grain">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch" />
+          <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.4 0" />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#blueprint-grain)" />
+      </svg>
+      <VignetteOverlay strength={0.35} />
+      {children}
+    </AbsoluteFill>
+  );
+};
+
+// ─── DarkArchivalBackground ─────────────────────────────────────────────
+// Near-black ground + the same two-octave grain recipe as PaperBackground
+// (re-tinted for a dark ground) — for classified/archival/redacted-file
+// beats where the warm cream ground would fight the tone. Cream-ink text
+// (t.surface) reads on this, t.text (dark ink) does not — same caveat
+// ColorBlockBackground already documents for its own dark-ish tints.
+
+export const DarkArchivalBackground: React.FC<{ children?: React.ReactNode }> = ({ children }) => {
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#161412" }}>
+      <svg width="100%" height="100%" style={{ position: "absolute", inset: 0, opacity: 0.5, mixBlendMode: "overlay" }}>
+        <filter id="dark-archival-grain">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" stitchTiles="stitch" />
+          <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.25 0" />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#dark-archival-grain)" />
+      </svg>
+      {/* faint horizontal scan-line banding — reads as old archival film/
+          fax stock rather than a plain dark UI background */}
+      <AbsoluteFill
+        style={{
+          opacity: 0.12,
+          backgroundImage: "repeating-linear-gradient(0deg, transparent, transparent 2px, #fff 2px, #fff 4px)",
+        }}
+      />
+      <VignetteOverlay strength={0.4} />
+      {children}
+    </AbsoluteFill>
+  );
+};
 
 // ─── PageCurl ────────────────────────────────────────────────────────────
 // The torn-paper-corner-peels-back transition between sections in the
@@ -1441,6 +2432,38 @@ export const OldFilmStutter: React.FC<{
   );
 };
 
+// ─── PHOTO_FILTERS ──────────────────────────────────────────────────────
+// Named CSS filter strings for a plain STATIC color/print treatment on
+// any <Img>/CutoutPhoto — distinct from OldFilmStutter above (which is an
+// animated frame-stutter effect): use these when the beat wants a color
+// mood shift without the archival-footage motion (2026-07-25, component-
+// library extension). Apply via style={{ filter: PHOTO_FILTERS.sepia }}.
+
+export const PHOTO_FILTERS = {
+  duotoneYellow: "grayscale(1) sepia(1) hue-rotate(10deg) saturate(3) contrast(1.2)",
+  duotoneBlue: "grayscale(1) sepia(1) hue-rotate(180deg) saturate(4) contrast(1.2)",
+  sepia: "sepia(0.8) contrast(1.1) brightness(0.9)",
+  bw: "grayscale(1) contrast(1.2)",
+} as const;
+
+// ─── HalftoneOverlay ────────────────────────────────────────────────────
+// Dot-pattern radial-gradient overlay for a print-halftone look — lay
+// over a photo/child, does not itself render the photo.
+
+export const HalftoneOverlay: React.FC<{ dotSize?: number; opacity?: number; color?: string }> = ({ dotSize = 4, opacity = 0.5, color = "#000000" }) => (
+  <div
+    style={{
+      position: "absolute",
+      inset: 0,
+      opacity,
+      mixBlendMode: "overlay",
+      backgroundImage: `radial-gradient(circle, ${color} 1px, transparent 1px)`,
+      backgroundSize: `${dotSize}px ${dotSize}px`,
+      pointerEvents: "none",
+    }}
+  />
+);
+
 // ─── PolaroidPhoto ──────────────────────────────────────────────────────
 // Added 2026-07-15 for the "girl's scrapbook" reference moodboard: a thick
 // bottom border (not StickerCutout's even border) plus an optional
@@ -1489,6 +2512,7 @@ export const PolaroidPhoto: React.FC<{
             marginTop: bottomBorder * 0.22,
             textAlign: "center",
             fontFamily: HAND_FONT,
+            fontStyle: "italic",
             fontWeight: 700,
             fontSize: bottomBorder * 0.5,
             color: t.text,
@@ -1681,7 +2705,7 @@ export const SpeechBubble: React.FC<{
           border: `2px solid rgba(38,35,32,0.13)`,
         }}
       >
-        <span style={{ fontFamily: HAND_FONT, fontWeight: 700, fontSize, color: tx, whiteSpace: "nowrap" }}>{text}</span>
+        <span style={{ fontFamily: HAND_FONT, fontStyle: "italic", fontWeight: 700, fontSize, color: tx, whiteSpace: "nowrap" }}>{text}</span>
         <div
           style={{
             position: "absolute",

@@ -1,0 +1,1002 @@
+[
+ {
+  "word": "there's",
+  "start": 0.0,
+  "end": 0.161
+ },
+ {
+  "word": "always",
+  "start": 0.161,
+  "end": 0.401
+ },
+ {
+  "word": "sort",
+  "start": 0.401,
+  "end": 0.52
+ },
+ {
+  "word": "of",
+  "start": 0.52,
+  "end": 0.76
+ },
+ {
+  "word": "a",
+  "start": 0.76,
+  "end": 1.76
+ },
+ {
+  "word": "personal",
+  "start": 1.76,
+  "end": 2.401
+ },
+ {
+  "word": "uh",
+  "start": 2.401,
+  "end": 2.641
+ },
+ {
+  "word": "version",
+  "start": 2.641,
+  "end": 2.921
+ },
+ {
+  "word": "of",
+  "start": 2.921,
+  "end": 3.081
+ },
+ {
+  "word": "this",
+  "start": 3.081,
+  "end": 3.201
+ },
+ {
+  "word": "that",
+  "start": 3.201,
+  "end": 3.401
+ },
+ {
+  "word": "I",
+  "start": 3.401,
+  "end": 3.561
+ },
+ {
+  "word": "I",
+  "start": 3.561,
+  "end": 3.641
+ },
+ {
+  "word": "tell",
+  "start": 3.641,
+  "end": 4.04
+ },
+ {
+  "word": "where",
+  "start": 4.04,
+  "end": 4.401
+ },
+ {
+  "word": "um",
+  "start": 4.401,
+  "end": 4.641
+ },
+ {
+  "word": "you",
+  "start": 4.641,
+  "end": 4.721
+ },
+ {
+  "word": "know",
+  "start": 4.721,
+  "end": 4.841
+ },
+ {
+  "word": "I",
+  "start": 4.841,
+  "end": 4.961
+ },
+ {
+  "word": "was",
+  "start": 4.961,
+  "end": 5.121
+ },
+ {
+  "word": "sort",
+  "start": 5.121,
+  "end": 5.28
+ },
+ {
+  "word": "of",
+  "start": 5.28,
+  "end": 5.641
+ },
+ {
+  "word": "hyper",
+  "start": 5.641,
+  "end": 6.04
+ },
+ {
+  "word": "hypert",
+  "start": 6.04,
+  "end": 6.401
+ },
+ {
+  "word": "tracked",
+  "start": 6.401,
+  "end": 6.881
+ },
+ {
+  "word": "I",
+  "start": 6.881,
+  "end": 7.121
+ },
+ {
+  "word": "you",
+  "start": 7.121,
+  "end": 7.241
+ },
+ {
+  "word": "know",
+  "start": 7.241,
+  "end": 7.321
+ },
+ {
+  "word": "my",
+  "start": 7.321,
+  "end": 7.441
+ },
+ {
+  "word": "8th",
+  "start": 7.441,
+  "end": 7.721
+ },
+ {
+  "word": "grade",
+  "start": 7.721,
+  "end": 7.961
+ },
+ {
+  "word": "Junior",
+  "start": 7.961,
+  "end": 8.28
+ },
+ {
+  "word": "High",
+  "start": 8.28,
+  "end": 8.441
+ },
+ {
+  "word": "School",
+  "start": 8.441,
+  "end": 8.641
+ },
+ {
+  "word": "yearbook",
+  "start": 8.641,
+  "end": 9.04
+ },
+ {
+  "word": "one",
+  "start": 9.04,
+  "end": 9.121
+ },
+ {
+  "word": "of",
+  "start": 9.121,
+  "end": 9.241
+ },
+ {
+  "word": "my",
+  "start": 9.241,
+  "end": 9.321
+ },
+ {
+  "word": "friends",
+  "start": 9.321,
+  "end": 9.561
+ },
+ {
+  "word": "wrote",
+  "start": 9.561,
+  "end": 9.76
+ },
+ {
+  "word": "in",
+  "start": 9.76,
+  "end": 9.921
+ },
+ {
+  "word": "you",
+  "start": 9.921,
+  "end": 10.0
+ },
+ {
+  "word": "know",
+  "start": 10.0,
+  "end": 10.28
+ },
+ {
+  "word": "I",
+  "start": 10.28,
+  "end": 10.361
+ },
+ {
+  "word": "know",
+  "start": 10.361,
+  "end": 10.481
+ },
+ {
+  "word": "you'll",
+  "start": 10.481,
+  "end": 10.641
+ },
+ {
+  "word": "get",
+  "start": 10.641,
+  "end": 10.76
+ },
+ {
+  "word": "into",
+  "start": 10.76,
+  "end": 10.961
+ },
+ {
+  "word": "Stanford",
+  "start": 10.961,
+  "end": 11.441
+ },
+ {
+  "word": "in",
+  "start": 11.441,
+  "end": 11.561
+ },
+ {
+  "word": "four",
+  "start": 11.561,
+  "end": 11.921
+ },
+ {
+  "word": "years",
+  "start": 11.921,
+  "end": 12.921
+ },
+ {
+  "word": "as",
+  "start": 12.921,
+  "end": 13.0
+ },
+ {
+  "word": "a",
+  "start": 13.0,
+  "end": 13.161
+ },
+ {
+  "word": "sophomore",
+  "start": 13.161,
+  "end": 13.841
+ },
+ {
+  "word": "I",
+  "start": 13.841,
+  "end": 13.921
+ },
+ {
+  "word": "sort",
+  "start": 13.921,
+  "end": 14.081
+ },
+ {
+  "word": "of",
+  "start": 14.081,
+  "end": 14.201
+ },
+ {
+  "word": "went",
+  "start": 14.201,
+  "end": 14.361
+ },
+ {
+  "word": "into",
+  "start": 14.361,
+  "end": 14.8
+ },
+ {
+  "word": "went",
+  "start": 14.8,
+  "end": 14.961
+ },
+ {
+  "word": "to",
+  "start": 14.961,
+  "end": 15.081
+ },
+ {
+  "word": "Stanford",
+  "start": 15.081,
+  "end": 15.481
+ },
+ {
+  "word": "four",
+  "start": 15.481,
+  "end": 15.641
+ },
+ {
+  "word": "years",
+  "start": 15.641,
+  "end": 15.841
+ },
+ {
+  "word": "later",
+  "start": 15.841,
+  "end": 16.481
+ },
+ {
+  "word": "uh",
+  "start": 16.481,
+  "end": 16.601
+ },
+ {
+  "word": "at",
+  "start": 16.601,
+  "end": 16.681
+ },
+ {
+  "word": "the",
+  "start": 16.681,
+  "end": 16.8
+ },
+ {
+  "word": "end",
+  "start": 16.8,
+  "end": 16.921
+ },
+ {
+  "word": "of",
+  "start": 16.921,
+  "end": 17.04
+ },
+ {
+  "word": "High",
+  "start": 17.04,
+  "end": 17.201
+ },
+ {
+  "word": "School",
+  "start": 17.201,
+  "end": 18.04
+ },
+ {
+  "word": "uh",
+  "start": 18.04,
+  "end": 18.201
+ },
+ {
+  "word": "went",
+  "start": 18.201,
+  "end": 18.361
+ },
+ {
+  "word": "to",
+  "start": 18.361,
+  "end": 18.481
+ },
+ {
+  "word": "Stanford",
+  "start": 18.481,
+  "end": 18.921
+ },
+ {
+  "word": "Law",
+  "start": 18.921,
+  "end": 19.201
+ },
+ {
+  "word": "School",
+  "start": 19.201,
+  "end": 20.201
+ },
+ {
+  "word": "uh",
+  "start": 20.201,
+  "end": 20.28
+ },
+ {
+  "word": "you",
+  "start": 20.28,
+  "end": 20.401
+ },
+ {
+  "word": "know",
+  "start": 20.401,
+  "end": 20.52
+ },
+ {
+  "word": "ended",
+  "start": 20.52,
+  "end": 20.8
+ },
+ {
+  "word": "up",
+  "start": 20.8,
+  "end": 21.28
+ },
+ {
+  "word": "um",
+  "start": 21.28,
+  "end": 21.481
+ },
+ {
+  "word": "at",
+  "start": 21.481,
+  "end": 21.561
+ },
+ {
+  "word": "a",
+  "start": 21.561,
+  "end": 21.721
+ },
+ {
+  "word": "big",
+  "start": 21.721,
+  "end": 21.881
+ },
+ {
+  "word": "law",
+  "start": 21.881,
+  "end": 22.121
+ },
+ {
+  "word": "firm",
+  "start": 22.121,
+  "end": 22.401
+ },
+ {
+  "word": "in",
+  "start": 22.401,
+  "end": 22.76
+ },
+ {
+  "word": "uh",
+  "start": 22.76,
+  "end": 22.881
+ },
+ {
+  "word": "New",
+  "start": 22.881,
+  "end": 23.121
+ },
+ {
+  "word": "York",
+  "start": 23.121,
+  "end": 23.681
+ },
+ {
+  "word": "uh",
+  "start": 23.681,
+  "end": 23.8
+ },
+ {
+  "word": "where",
+  "start": 23.8,
+  "end": 24.641
+ },
+ {
+  "word": "from",
+  "start": 24.641,
+  "end": 24.841
+ },
+ {
+  "word": "the",
+  "start": 24.841,
+  "end": 25.0
+ },
+ {
+  "word": "outside",
+  "start": 25.0,
+  "end": 25.481
+ },
+ {
+  "word": "everybody",
+  "start": 25.481,
+  "end": 25.8
+ },
+ {
+  "word": "wanted",
+  "start": 25.8,
+  "end": 26.04
+ },
+ {
+  "word": "to",
+  "start": 26.04,
+  "end": 26.201
+ },
+ {
+  "word": "get",
+  "start": 26.201,
+  "end": 26.321
+ },
+ {
+  "word": "in",
+  "start": 26.321,
+  "end": 26.52
+ },
+ {
+  "word": "on",
+  "start": 26.52,
+  "end": 26.681
+ },
+ {
+  "word": "the",
+  "start": 26.681,
+  "end": 26.8
+ },
+ {
+  "word": "inside",
+  "start": 26.8,
+  "end": 27.161
+ },
+ {
+  "word": "everybody",
+  "start": 27.161,
+  "end": 27.441
+ },
+ {
+  "word": "wanted",
+  "start": 27.441,
+  "end": 27.721
+ },
+ {
+  "word": "to",
+  "start": 27.721,
+  "end": 27.881
+ },
+ {
+  "word": "leave",
+  "start": 27.881,
+  "end": 28.8
+ },
+ {
+  "word": "um",
+  "start": 28.8,
+  "end": 29.76
+ },
+ {
+  "word": "and",
+  "start": 29.76,
+  "end": 30.161
+ },
+ {
+  "word": "and",
+  "start": 30.161,
+  "end": 30.28
+ },
+ {
+  "word": "you",
+  "start": 30.28,
+  "end": 30.481
+ },
+ {
+  "word": "had",
+  "start": 30.481,
+  "end": 30.881
+ },
+ {
+  "word": "um",
+  "start": 30.881,
+  "end": 31.04
+ },
+ {
+  "word": "and",
+  "start": 31.04,
+  "end": 31.121
+ },
+ {
+  "word": "it",
+  "start": 31.121,
+  "end": 31.28
+ },
+ {
+  "word": "was",
+  "start": 31.28,
+  "end": 31.441
+ },
+ {
+  "word": "this",
+  "start": 31.441,
+  "end": 31.721
+ },
+ {
+  "word": "very",
+  "start": 31.721,
+  "end": 32.0
+ },
+ {
+  "word": "strange",
+  "start": 32.0,
+  "end": 32.401
+ },
+ {
+  "word": "Dynamic",
+  "start": 32.401,
+  "end": 32.881
+ },
+ {
+  "word": "where",
+  "start": 32.881,
+  "end": 33.201
+ },
+ {
+  "word": "after",
+  "start": 33.201,
+  "end": 33.481
+ },
+ {
+  "word": "I",
+  "start": 33.481,
+  "end": 33.881
+ },
+ {
+  "word": "uh",
+  "start": 33.881,
+  "end": 34.241
+ },
+ {
+  "word": "sort",
+  "start": 34.241,
+  "end": 34.441
+ },
+ {
+  "word": "of",
+  "start": 34.441,
+  "end": 34.52
+ },
+ {
+  "word": "realized",
+  "start": 34.52,
+  "end": 34.881
+ },
+ {
+  "word": "this",
+  "start": 34.881,
+  "end": 34.961
+ },
+ {
+  "word": "was",
+  "start": 34.961,
+  "end": 35.121
+ },
+ {
+  "word": "maybe",
+  "start": 35.121,
+  "end": 35.321
+ },
+ {
+  "word": "not",
+  "start": 35.321,
+  "end": 35.481
+ },
+ {
+  "word": "the",
+  "start": 35.481,
+  "end": 35.641
+ },
+ {
+  "word": "best",
+  "start": 35.641,
+  "end": 36.04
+ },
+ {
+  "word": "idea",
+  "start": 36.04,
+  "end": 37.04
+ },
+ {
+  "word": "um",
+  "start": 37.04,
+  "end": 37.52
+ },
+ {
+  "word": "and",
+  "start": 37.52,
+  "end": 38.081
+ },
+ {
+  "word": "left",
+  "start": 38.081,
+  "end": 38.401
+ },
+ {
+  "word": "after",
+  "start": 38.401,
+  "end": 38.641
+ },
+ {
+  "word": "seven",
+  "start": 38.641,
+  "end": 38.921
+ },
+ {
+  "word": "months",
+  "start": 38.921,
+  "end": 39.121
+ },
+ {
+  "word": "and",
+  "start": 39.121,
+  "end": 39.321
+ },
+ {
+  "word": "3",
+  "start": 39.321,
+  "end": 39.601
+ },
+ {
+  "word": "days",
+  "start": 39.601,
+  "end": 40.241
+ },
+ {
+  "word": "you",
+  "start": 40.241,
+  "end": 40.361
+ },
+ {
+  "word": "know",
+  "start": 40.361,
+  "end": 40.481
+ },
+ {
+  "word": "one",
+  "start": 40.481,
+  "end": 40.601
+ },
+ {
+  "word": "of",
+  "start": 40.601,
+  "end": 40.681
+ },
+ {
+  "word": "the",
+  "start": 40.681,
+  "end": 40.8
+ },
+ {
+  "word": "people",
+  "start": 40.8,
+  "end": 41.081
+ },
+ {
+  "word": "down",
+  "start": 41.081,
+  "end": 41.28
+ },
+ {
+  "word": "the",
+  "start": 41.28,
+  "end": 41.401
+ },
+ {
+  "word": "hall",
+  "start": 41.401,
+  "end": 41.681
+ },
+ {
+  "word": "from",
+  "start": 41.681,
+  "end": 41.881
+ },
+ {
+  "word": "me",
+  "start": 41.881,
+  "end": 42.28
+ },
+ {
+  "word": "uh",
+  "start": 42.28,
+  "end": 42.441
+ },
+ {
+  "word": "told",
+  "start": 42.441,
+  "end": 42.76
+ },
+ {
+  "word": "me",
+  "start": 42.76,
+  "end": 43.161
+ },
+ {
+  "word": "um",
+  "start": 43.161,
+  "end": 43.601
+ },
+ {
+  "word": "it's",
+  "start": 43.601,
+  "end": 43.8
+ },
+ {
+  "word": "really",
+  "start": 43.8,
+  "end": 44.04
+ },
+ {
+  "word": "reassuring",
+  "start": 44.04,
+  "end": 44.52
+ },
+ {
+  "word": "to",
+  "start": 44.52,
+  "end": 44.601
+ },
+ {
+  "word": "see",
+  "start": 44.601,
+  "end": 44.721
+ },
+ {
+  "word": "you",
+  "start": 44.721,
+  "end": 44.841
+ },
+ {
+  "word": "leave",
+  "start": 44.841,
+  "end": 45.081
+ },
+ {
+  "word": "Peter",
+  "start": 45.081,
+  "end": 45.401
+ },
+ {
+  "word": "I",
+  "start": 45.401,
+  "end": 45.481
+ },
+ {
+  "word": "had",
+  "start": 45.481,
+  "end": 45.601
+ },
+ {
+  "word": "no",
+  "start": 45.601,
+  "end": 45.76
+ },
+ {
+  "word": "idea",
+  "start": 45.76,
+  "end": 46.081
+ },
+ {
+  "word": "that",
+  "start": 46.081,
+  "end": 46.161
+ },
+ {
+  "word": "it",
+  "start": 46.161,
+  "end": 46.241
+ },
+ {
+  "word": "was",
+  "start": 46.241,
+  "end": 46.481
+ },
+ {
+  "word": "possible",
+  "start": 46.481,
+  "end": 46.76
+ },
+ {
+  "word": "to",
+  "start": 46.76,
+  "end": 46.961
+ },
+ {
+  "word": "escape",
+  "start": 46.961,
+  "end": 47.28
+ },
+ {
+  "word": "from",
+  "start": 47.28,
+  "end": 47.481
+ },
+ {
+  "word": "Alcatraz",
+  "start": 47.481,
+  "end": 48.481
+ },
+ {
+  "word": "which",
+  "start": 48.481,
+  "end": 48.641
+ },
+ {
+  "word": "of",
+  "start": 48.641,
+  "end": 48.8
+ },
+ {
+  "word": "course",
+  "start": 48.8,
+  "end": 49.28
+ },
+ {
+  "word": "all",
+  "start": 49.28,
+  "end": 49.401
+ },
+ {
+  "word": "you",
+  "start": 49.401,
+  "end": 49.561
+ },
+ {
+  "word": "had",
+  "start": 49.561,
+  "end": 49.681
+ },
+ {
+  "word": "to",
+  "start": 49.681,
+  "end": 49.8
+ },
+ {
+  "word": "do",
+  "start": 49.8,
+  "end": 49.921
+ },
+ {
+  "word": "was",
+  "start": 49.921,
+  "end": 50.121
+ },
+ {
+  "word": "go",
+  "start": 50.121,
+  "end": 50.321
+ },
+ {
+  "word": "out",
+  "start": 50.321,
+  "end": 50.52
+ },
+ {
+  "word": "the",
+  "start": 50.52,
+  "end": 50.641
+ },
+ {
+  "word": "front",
+  "start": 50.641,
+  "end": 50.921
+ },
+ {
+  "word": "door",
+  "start": 50.921,
+  "end": 51.121
+ },
+ {
+  "word": "and",
+  "start": 51.121,
+  "end": 51.241
+ },
+ {
+  "word": "not",
+  "start": 51.241,
+  "end": 51.481
+ },
+ {
+  "word": "come",
+  "start": 51.481,
+  "end": 51.8
+ },
+ {
+  "word": "back",
+  "start": 51.8,
+  "end": 52.481
+ }
+]

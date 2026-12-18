@@ -1,0 +1,837 @@
+[
+ {
+  "word": "And",
+  "start": 0.32,
+  "end": 0.72
+ },
+ {
+  "word": "you",
+  "start": 0.72,
+  "end": 0.88
+ },
+ {
+  "word": "know",
+  "start": 0.88,
+  "end": 1.04
+ },
+ {
+  "word": "since",
+  "start": 1.04,
+  "end": 1.279
+ },
+ {
+  "word": "the",
+  "start": 1.279,
+  "end": 1.519
+ },
+ {
+  "word": "beginning",
+  "start": 1.519,
+  "end": 1.68
+ },
+ {
+  "word": "of",
+  "start": 1.68,
+  "end": 1.839
+ },
+ {
+  "word": "this",
+  "start": 1.839,
+  "end": 2.0
+ },
+ {
+  "word": "year",
+  "start": 2.0,
+  "end": 2.079
+ },
+ {
+  "word": "at",
+  "start": 2.079,
+  "end": 2.32
+ },
+ {
+  "word": "Anthropic,",
+  "start": 2.32,
+  "end": 2.8
+ },
+ {
+  "word": "we've",
+  "start": 2.8,
+  "end": 3.04
+ },
+ {
+  "word": "seen",
+  "start": 3.04,
+  "end": 3.2
+ },
+ {
+  "word": "an",
+  "start": 3.2,
+  "end": 3.36
+ },
+ {
+  "word": "8x",
+  "start": 3.36,
+  "end": 4.72
+ },
+ {
+  "word": "increase",
+  "start": 4.72,
+  "end": 5.04
+ },
+ {
+  "word": "in",
+  "start": 5.04,
+  "end": 5.279
+ },
+ {
+  "word": "code",
+  "start": 5.279,
+  "end": 5.519
+ },
+ {
+  "word": "output",
+  "start": 5.519,
+  "end": 5.839
+ },
+ {
+  "word": "per",
+  "start": 5.839,
+  "end": 6.079
+ },
+ {
+  "word": "engineer.",
+  "start": 6.079,
+  "end": 6.72
+ },
+ {
+  "word": "Mhm.",
+  "start": 6.72,
+  "end": 7.279
+ },
+ {
+  "word": "And",
+  "start": 7.279,
+  "end": 7.319
+ },
+ {
+  "word": "this",
+  "start": 7.519,
+  "end": 7.68
+ },
+ {
+  "word": "is",
+  "start": 7.68,
+  "end": 7.839
+ },
+ {
+  "word": "just",
+  "start": 7.839,
+  "end": 8.0
+ },
+ {
+  "word": "unheard",
+  "start": 8.0,
+  "end": 8.399
+ },
+ {
+  "word": "of",
+  "start": 8.399,
+  "end": 8.72
+ },
+ {
+  "word": "in",
+  "start": 8.72,
+  "end": 8.959
+ },
+ {
+  "word": "the",
+  "start": 8.959,
+  "end": 9.12
+ },
+ {
+  "word": "industry",
+  "start": 9.12,
+  "end": 9.6
+ },
+ {
+  "word": "like",
+  "start": 9.6,
+  "end": 10.079
+ },
+ {
+  "word": "you",
+  "start": 10.079,
+  "end": 10.24
+ },
+ {
+  "word": "know",
+  "start": 10.24,
+  "end": 10.399
+ },
+ {
+  "word": "typically",
+  "start": 10.399,
+  "end": 10.8
+ },
+ {
+  "word": "companies",
+  "start": 10.8,
+  "end": 11.2
+ },
+ {
+  "word": "see",
+  "start": 11.2,
+  "end": 11.44
+ },
+ {
+  "word": "something",
+  "start": 11.44,
+  "end": 11.6
+ },
+ {
+  "word": "like",
+  "start": 11.6,
+  "end": 11.76
+ },
+ {
+  "word": "a",
+  "start": 11.76,
+  "end": 12.0
+ },
+ {
+  "word": "few%",
+  "start": 12.0,
+  "end": 12.399
+ },
+ {
+  "word": "a",
+  "start": 12.399,
+  "end": 12.639
+ },
+ {
+  "word": "year.",
+  "start": 12.639,
+  "end": 13.04
+ },
+ {
+  "word": "And",
+  "start": 13.04,
+  "end": 13.36
+ },
+ {
+  "word": "you",
+  "start": 13.36,
+  "end": 13.519
+ },
+ {
+  "word": "know",
+  "start": 13.519,
+  "end": 13.6
+ },
+ {
+  "word": "now",
+  "start": 13.6,
+  "end": 13.839
+ },
+ {
+  "word": "our",
+  "start": 13.839,
+  "end": 14.079
+ },
+ {
+  "word": "biggest",
+  "start": 14.079,
+  "end": 14.32
+ },
+ {
+  "word": "customers",
+  "start": 14.32,
+  "end": 14.72
+ },
+ {
+  "word": "that",
+  "start": 14.72,
+  "end": 14.88
+ },
+ {
+  "word": "are",
+  "start": 14.88,
+  "end": 15.04
+ },
+ {
+  "word": "using",
+  "start": 15.04,
+  "end": 15.2
+ },
+ {
+  "word": "cloud",
+  "start": 15.2,
+  "end": 15.519
+ },
+ {
+  "word": "code",
+  "start": 15.519,
+  "end": 15.839
+ },
+ {
+  "word": "now",
+  "start": 15.839,
+  "end": 16.079
+ },
+ {
+  "word": "they're",
+  "start": 16.079,
+  "end": 16.399
+ },
+ {
+  "word": "starting",
+  "start": 16.399,
+  "end": 16.56
+ },
+ {
+  "word": "to",
+  "start": 16.56,
+  "end": 16.72
+ },
+ {
+  "word": "see",
+  "start": 16.72,
+  "end": 16.88
+ },
+ {
+  "word": "something",
+  "start": 16.88,
+  "end": 17.12
+ },
+ {
+  "word": "like",
+  "start": 17.12,
+  "end": 17.279
+ },
+ {
+  "word": "this.",
+  "start": 17.279,
+  "end": 17.519
+ },
+ {
+  "word": "They're",
+  "start": 17.519,
+  "end": 17.68
+ },
+ {
+  "word": "seeing",
+  "start": 17.68,
+  "end": 17.839
+ },
+ {
+  "word": "like",
+  "start": 17.839,
+  "end": 18.079
+ },
+ {
+  "word": "you",
+  "start": 18.079,
+  "end": 18.16
+ },
+ {
+  "word": "know",
+  "start": 18.16,
+  "end": 18.32
+ },
+ {
+  "word": "50",
+  "start": 18.32,
+  "end": 18.72
+ },
+ {
+  "word": "100%",
+  "start": 18.72,
+  "end": 19.839
+ },
+ {
+  "word": "150%",
+  "start": 19.839,
+  "end": 20.399
+ },
+ {
+  "word": "improvement.",
+  "start": 20.399,
+  "end": 21.36
+ },
+ {
+  "word": "And",
+  "start": 21.36,
+  "end": 21.6
+ },
+ {
+  "word": "the",
+  "start": 21.6,
+  "end": 21.76
+ },
+ {
+  "word": "thing",
+  "start": 21.76,
+  "end": 21.839
+ },
+ {
+  "word": "that",
+  "start": 21.839,
+  "end": 22.079
+ },
+ {
+  "word": "we",
+  "start": 22.079,
+  "end": 22.24
+ },
+ {
+  "word": "did",
+  "start": 22.24,
+  "end": 22.32
+ },
+ {
+  "word": "to",
+  "start": 22.32,
+  "end": 22.56
+ },
+ {
+  "word": "get",
+  "start": 22.56,
+  "end": 22.639
+ },
+ {
+  "word": "to",
+  "start": 22.639,
+  "end": 22.8
+ },
+ {
+  "word": "the,",
+  "start": 22.8,
+  "end": 23.04
+ },
+ {
+  "word": "you",
+  "start": 23.04,
+  "end": 23.12
+ },
+ {
+  "word": "know,",
+  "start": 23.12,
+  "end": 23.279
+ },
+ {
+  "word": "the",
+  "start": 23.279,
+  "end": 23.519
+ },
+ {
+  "word": "8x",
+  "start": 23.519,
+  "end": 24.639
+ },
+ {
+  "word": "is",
+  "start": 24.639,
+  "end": 24.959
+ },
+ {
+  "word": "we",
+  "start": 24.959,
+  "end": 26.16
+ },
+ {
+  "word": "systematically",
+  "start": 26.16,
+  "end": 28.48
+ },
+ {
+  "word": "improve",
+  "start": 28.48,
+  "end": 28.8
+ },
+ {
+  "word": "a",
+  "start": 28.8,
+  "end": 29.04
+ },
+ {
+  "word": "bottleneck",
+  "start": 29.04,
+  "end": 29.44
+ },
+ {
+  "word": "at",
+  "start": 29.44,
+  "end": 29.6
+ },
+ {
+  "word": "a",
+  "start": 29.6,
+  "end": 29.76
+ },
+ {
+  "word": "time.",
+  "start": 29.76,
+  "end": 31.04
+ },
+ {
+  "word": "So,",
+  "start": 31.04,
+  "end": 31.36
+ },
+ {
+  "word": "you",
+  "start": 31.36,
+  "end": 31.519
+ },
+ {
+  "word": "know,",
+  "start": 31.519,
+  "end": 31.68
+ },
+ {
+  "word": "first",
+  "start": 31.68,
+  "end": 32.32
+ },
+ {
+  "word": "coding",
+  "start": 32.32,
+  "end": 32.639
+ },
+ {
+  "word": "is",
+  "start": 32.639,
+  "end": 32.8
+ },
+ {
+  "word": "the",
+  "start": 32.8,
+  "end": 32.88
+ },
+ {
+  "word": "bottleneck.",
+  "start": 32.88,
+  "end": 33.92
+ },
+ {
+  "word": "We",
+  "start": 33.92,
+  "end": 34.079
+ },
+ {
+  "word": "we",
+  "start": 34.079,
+  "end": 34.399
+ },
+ {
+  "word": "throw",
+  "start": 34.399,
+  "end": 34.639
+ },
+ {
+  "word": "quad",
+  "start": 34.639,
+  "end": 34.959
+ },
+ {
+  "word": "at",
+  "start": 34.959,
+  "end": 35.04
+ },
+ {
+  "word": "it",
+  "start": 35.04,
+  "end": 35.2
+ },
+ {
+  "word": "and",
+  "start": 35.2,
+  "end": 35.36
+ },
+ {
+  "word": "quad",
+  "start": 35.36,
+  "end": 35.68
+ },
+ {
+  "word": "does",
+  "start": 35.68,
+  "end": 35.839
+ },
+ {
+  "word": "the",
+  "start": 35.839,
+  "end": 36.0
+ },
+ {
+  "word": "coding.",
+  "start": 36.0,
+  "end": 36.8
+ },
+ {
+  "word": "The",
+  "start": 36.8,
+  "end": 37.04
+ },
+ {
+  "word": "next",
+  "start": 37.04,
+  "end": 37.2
+ },
+ {
+  "word": "bottleneck",
+  "start": 37.2,
+  "end": 37.6
+ },
+ {
+  "word": "is",
+  "start": 37.6,
+  "end": 37.68
+ },
+ {
+  "word": "the",
+  "start": 37.68,
+  "end": 37.839
+ },
+ {
+  "word": "code",
+  "start": 37.839,
+  "end": 38.16
+ },
+ {
+  "word": "review",
+  "start": 38.16,
+  "end": 38.48
+ },
+ {
+  "word": "and,",
+  "start": 38.48,
+  "end": 38.88
+ },
+ {
+  "word": "you",
+  "start": 38.88,
+  "end": 39.04
+ },
+ {
+  "word": "know,",
+  "start": 39.04,
+  "end": 39.2
+ },
+ {
+  "word": "then",
+  "start": 39.2,
+  "end": 39.44
+ },
+ {
+  "word": "we",
+  "start": 39.44,
+  "end": 39.6
+ },
+ {
+  "word": "have",
+  "start": 39.6,
+  "end": 39.68
+ },
+ {
+  "word": "quad",
+  "start": 39.68,
+  "end": 40.079
+ },
+ {
+  "word": "do",
+  "start": 40.079,
+  "end": 40.24
+ },
+ {
+  "word": "that.",
+  "start": 40.24,
+  "end": 40.8
+ },
+ {
+  "word": "Um,",
+  "start": 40.8,
+  "end": 41.12
+ },
+ {
+  "word": "the",
+  "start": 41.12,
+  "end": 41.36
+ },
+ {
+  "word": "next",
+  "start": 41.36,
+  "end": 41.519
+ },
+ {
+  "word": "bottleneck",
+  "start": 41.519,
+  "end": 42.0
+ },
+ {
+  "word": "is,",
+  "start": 42.0,
+  "end": 42.32
+ },
+ {
+  "word": "you",
+  "start": 42.32,
+  "end": 42.48
+ },
+ {
+  "word": "know,",
+  "start": 42.48,
+  "end": 42.56
+ },
+ {
+  "word": "like",
+  "start": 42.56,
+  "end": 42.8
+ },
+ {
+  "word": "generating",
+  "start": 42.8,
+  "end": 43.279
+ },
+ {
+  "word": "materials",
+  "start": 43.279,
+  "end": 43.76
+ },
+ {
+  "word": "for",
+  "start": 43.76,
+  "end": 44.0
+ },
+ {
+  "word": "GTM.",
+  "start": 44.0,
+  "end": 44.959
+ },
+ {
+  "word": "You",
+  "start": 44.959,
+  "end": 45.12
+ },
+ {
+  "word": "know,",
+  "start": 45.12,
+  "end": 45.279
+ },
+ {
+  "word": "maybe",
+  "start": 45.279,
+  "end": 45.44
+ },
+ {
+  "word": "we",
+  "start": 45.44,
+  "end": 45.6
+ },
+ {
+  "word": "throw",
+  "start": 45.6,
+  "end": 45.839
+ },
+ {
+  "word": "quad",
+  "start": 45.839,
+  "end": 46.16
+ },
+ {
+  "word": "at",
+  "start": 46.16,
+  "end": 46.24
+ },
+ {
+  "word": "that.",
+  "start": 46.24,
+  "end": 46.88
+ },
+ {
+  "word": "And",
+  "start": 46.88,
+  "end": 47.04
+ },
+ {
+  "word": "so,",
+  "start": 47.04,
+  "end": 47.2
+ },
+ {
+  "word": "just",
+  "start": 47.2,
+  "end": 47.44
+ },
+ {
+  "word": "like",
+  "start": 47.44,
+  "end": 47.6
+ },
+ {
+  "word": "one",
+  "start": 47.6,
+  "end": 47.839
+ },
+ {
+  "word": "step",
+  "start": 47.839,
+  "end": 48.0
+ },
+ {
+  "word": "at",
+  "start": 48.0,
+  "end": 48.16
+ },
+ {
+  "word": "a",
+  "start": 48.16,
+  "end": 48.32
+ },
+ {
+  "word": "time,",
+  "start": 48.32,
+  "end": 48.399
+ },
+ {
+  "word": "we",
+  "start": 48.399,
+  "end": 48.639
+ },
+ {
+  "word": "unbott",
+  "start": 48.639,
+  "end": 49.44
+ },
+ {
+  "word": "every",
+  "start": 49.44,
+  "end": 49.76
+ },
+ {
+  "word": "part",
+  "start": 49.76,
+  "end": 49.92
+ },
+ {
+  "word": "of",
+  "start": 49.92,
+  "end": 50.079
+ },
+ {
+  "word": "the",
+  "start": 50.079,
+  "end": 50.32
+ },
+ {
+  "word": "process.",
+  "start": 50.32,
+  "end": 51.2
+ },
+ {
+  "word": "Well,",
+  "start": 51.2,
+  "end": 51.5
+ }
+]

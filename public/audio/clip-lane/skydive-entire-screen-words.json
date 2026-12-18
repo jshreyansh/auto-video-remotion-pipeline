@@ -1,0 +1,337 @@
+[
+{
+"word": "Skydive",
+"start": 0,
+"end": 0.47
+},
+{
+"word": "gets",
+"start": 0.47,
+"end": 0.67
+},
+{
+"word": "a",
+"start": 0.67,
+"end": 0.79
+},
+{
+"word": "live",
+"start": 0.79,
+"end": 1.07
+},
+{
+"word": "video",
+"start": 1.07,
+"end": 1.39
+},
+{
+"word": "feed",
+"start": 1.39,
+"end": 1.59
+},
+{
+"word": "of",
+"start": 1.59,
+"end": 1.67
+},
+{
+"word": "everything",
+"start": 1.67,
+"end": 1.99
+},
+{
+"word": "that's",
+"start": 1.99,
+"end": 2.15
+},
+{
+"word": "on",
+"start": 2.15,
+"end": 2.23
+},
+{
+"word": "your",
+"start": 2.23,
+"end": 2.39
+},
+{
+"word": "computer",
+"start": 2.39,
+"end": 2.79
+},
+{
+"word": "screen",
+"start": 2.79,
+"end": 3.35
+},
+{
+"word": "and",
+"start": 3.35,
+"end": 3.47
+},
+{
+"word": "it",
+"start": 3.47,
+"end": 3.59
+},
+{
+"word": "can",
+"start": 3.59,
+"end": 3.71
+},
+{
+"word": "also",
+"start": 3.71,
+"end": 3.95
+},
+{
+"word": "hear",
+"start": 3.95,
+"end": 4.15
+},
+{
+"word": "the",
+"start": 4.15,
+"end": 4.35
+},
+{
+"word": "microphone",
+"start": 4.35,
+"end": 4.95
+},
+{
+"word": "if",
+"start": 4.95,
+"end": 5.15
+},
+{
+"word": "the",
+"start": 5.15,
+"end": 5.27
+},
+{
+"word": "microphone",
+"start": 5.27,
+"end": 5.67
+},
+{
+"word": "is",
+"start": 5.67,
+"end": 5.87
+},
+{
+"word": "on.",
+"start": 5.87,
+"end": 6.39
+},
+{
+"word": "And",
+"start": 6.39,
+"end": 6.55
+},
+{
+"word": "we",
+"start": 6.55,
+"end": 6.71
+},
+{
+"word": "wanted",
+"start": 6.71,
+"end": 6.91
+},
+{
+"word": "the",
+"start": 6.91,
+"end": 7.03
+},
+{
+"word": "product",
+"start": 7.03,
+"end": 7.31
+},
+{
+"word": "to",
+"start": 7.31,
+"end": 7.39
+},
+{
+"word": "feel",
+"start": 7.39,
+"end": 7.71
+},
+{
+"word": "private,",
+"start": 7.71,
+"end": 8.07
+},
+{
+"word": "so",
+"start": 8.07,
+"end": 8.51
+},
+{
+"word": "we",
+"start": 8.51,
+"end": 8.71
+},
+{
+"word": "don't",
+"start": 8.71,
+"end": 9.11
+},
+{
+"word": "retain",
+"start": 9.11,
+"end": 9.67
+},
+{
+"word": "the",
+"start": 9.67,
+"end": 9.87
+},
+{
+"word": "video",
+"start": 9.87,
+"end": 10.23
+},
+{
+"word": "feed",
+"start": 10.23,
+"end": 10.55
+},
+{
+"word": "or",
+"start": 10.55,
+"end": 10.71
+},
+{
+"word": "the",
+"start": 10.71,
+"end": 10.91
+},
+{
+"word": "audio",
+"start": 10.91,
+"end": 11.27
+},
+{
+"word": "and",
+"start": 11.27,
+"end": 11.43
+},
+{
+"word": "we",
+"start": 11.43,
+"end": 11.55
+},
+{
+"word": "also",
+"start": 11.55,
+"end": 11.79
+},
+{
+"word": "don't",
+"start": 11.79,
+"end": 12.03
+},
+{
+"word": "train",
+"start": 12.03,
+"end": 12.35
+},
+{
+"word": "on",
+"start": 12.35,
+"end": 12.47
+},
+{
+"word": "that",
+"start": 12.47,
+"end": 12.67
+},
+{
+"word": "information.",
+"start": 12.67,
+"end": 13.23
+},
+{
+"word": "So",
+"start": 13.23,
+"end": 13.59
+},
+{
+"word": "that's",
+"start": 13.59,
+"end": 13.83
+},
+{
+"word": "a",
+"start": 13.83,
+"end": 13.95
+},
+{
+"word": "great",
+"start": 13.95,
+"end": 14.19
+},
+{
+"word": "privacy",
+"start": 14.19,
+"end": 14.59
+},
+{
+"word": "benefit",
+"start": 14.59,
+"end": 14.99
+},
+{
+"word": "that",
+"start": 14.99,
+"end": 15.39
+},
+{
+"word": "should",
+"start": 15.39,
+"end": 15.59
+},
+{
+"word": "make",
+"start": 15.59,
+"end": 15.71
+},
+{
+"word": "us",
+"start": 15.71,
+"end": 15.87
+},
+{
+"word": "all",
+"start": 15.87,
+"end": 16.03
+},
+{
+"word": "feel",
+"start": 16.03,
+"end": 16.39
+},
+{
+"word": "comfortable",
+"start": 16.39,
+"end": 16.87
+},
+{
+"word": "using",
+"start": 16.87,
+"end": 17.19
+},
+{
+"word": "this",
+"start": 17.19,
+"end": 17.35
+},
+{
+"word": "product.",
+"start": 17.35,
+"end": 18.1
+}
+]

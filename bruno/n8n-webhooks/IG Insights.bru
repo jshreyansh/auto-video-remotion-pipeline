@@ -1,0 +1,21 @@
+meta {
+  name: IG Insights
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/ig-insights?mediaId=
+  body: none
+  auth: none
+}
+
+params:query {
+  mediaId:
+}
+
+docs {
+  Pulls reach, views, likes, comments, shares, saved, total_interactions,
+  ig_reels_avg_watch_time for one media id (get the id from IG List Media
+  first). Note: "plays" is not a valid metric name — use "views".
+}

@@ -1,5 +1,8 @@
 import React from "react";
 import { useCurrentFrame, useVideoConfig, spring, interpolate, Sequence, AbsoluteFill } from "remotion";
+import { ensureFontsLoaded } from "./fonts";
+
+ensureFontsLoaded();
 
 // ContentForge v4 — Import new component modules
 import {
@@ -34,12 +37,12 @@ import {
 } from "./animations";
 
 // ============================================
-// PREMIUM TYPOGRAPHY (Inter + JetBrains Mono)
+// PREMIUM TYPOGRAPHY (Figtree — pipeline-wide default, was Inter + JetBrains Mono)
 // ============================================
 
 export const TYPOGRAPHY = {
-  fontFamily: '"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
-  fontMono: '"JetBrains Mono", "SF Mono", "Fira Code", monospace',
+  fontFamily: '"Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+  fontMono: '"Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
   letterSpacing: {
     tight: "-0.03em",
     tighter: "-0.04em",

@@ -1,0 +1,2537 @@
+[
+ {
+  "word": "and",
+  "start": 0.099,
+  "end": 0.299
+ },
+ {
+  "word": "then",
+  "start": 0.299,
+  "end": 1.219
+ },
+ {
+  "word": "uh",
+  "start": 1.219,
+  "end": 1.339
+ },
+ {
+  "word": "I",
+  "start": 1.339,
+  "end": 1.42
+ },
+ {
+  "word": "think",
+  "start": 1.42,
+  "end": 1.54
+ },
+ {
+  "word": "it's",
+  "start": 1.54,
+  "end": 1.66
+ },
+ {
+  "word": "also",
+  "start": 1.66,
+  "end": 1.9
+ },
+ {
+  "word": "important",
+  "start": 1.9,
+  "end": 2.299
+ },
+ {
+  "word": "to",
+  "start": 2.299,
+  "end": 2.7
+ },
+ {
+  "word": "reason",
+  "start": 2.7,
+  "end": 3.18
+ },
+ {
+  "word": "from",
+  "start": 3.18,
+  "end": 3.46
+ },
+ {
+  "word": "first",
+  "start": 3.46,
+  "end": 3.779
+ },
+ {
+  "word": "principles",
+  "start": 3.779,
+  "end": 4.58
+ },
+ {
+  "word": "rather",
+  "start": 4.58,
+  "end": 4.86
+ },
+ {
+  "word": "than",
+  "start": 4.86,
+  "end": 5.219
+ },
+ {
+  "word": "by",
+  "start": 5.219,
+  "end": 5.42
+ },
+ {
+  "word": "analogy",
+  "start": 5.42,
+  "end": 6.259
+ },
+ {
+  "word": "so",
+  "start": 6.259,
+  "end": 6.42
+ },
+ {
+  "word": "the",
+  "start": 6.42,
+  "end": 6.5
+ },
+ {
+  "word": "normal",
+  "start": 6.5,
+  "end": 6.779
+ },
+ {
+  "word": "way",
+  "start": 6.779,
+  "end": 6.9
+ },
+ {
+  "word": "that",
+  "start": 6.9,
+  "end": 6.98
+ },
+ {
+  "word": "we",
+  "start": 6.98,
+  "end": 7.1
+ },
+ {
+  "word": "conduct",
+  "start": 7.1,
+  "end": 7.38
+ },
+ {
+  "word": "Our",
+  "start": 7.38,
+  "end": 7.5
+ },
+ {
+  "word": "Lives",
+  "start": 7.5,
+  "end": 7.699
+ },
+ {
+  "word": "is",
+  "start": 7.699,
+  "end": 7.94
+ },
+ {
+  "word": "we",
+  "start": 7.94,
+  "end": 8.26
+ },
+ {
+  "word": "we",
+  "start": 8.26,
+  "end": 8.74
+ },
+ {
+  "word": "we",
+  "start": 8.74,
+  "end": 8.86
+ },
+ {
+  "word": "we",
+  "start": 8.86,
+  "end": 8.98
+ },
+ {
+  "word": "Reason",
+  "start": 8.98,
+  "end": 9.3
+ },
+ {
+  "word": "by",
+  "start": 9.3,
+  "end": 9.459
+ },
+ {
+  "word": "analogy",
+  "start": 9.459,
+  "end": 10.419
+ },
+ {
+  "word": "um",
+  "start": 10.419,
+  "end": 10.579
+ },
+ {
+  "word": "it's",
+  "start": 10.579,
+  "end": 10.78
+ },
+ {
+  "word": "we're",
+  "start": 10.78,
+  "end": 10.94
+ },
+ {
+  "word": "doing",
+  "start": 10.94,
+  "end": 11.22
+ },
+ {
+  "word": "this",
+  "start": 11.22,
+  "end": 11.499
+ },
+ {
+  "word": "because",
+  "start": 11.499,
+  "end": 12.459
+ },
+ {
+  "word": "it's",
+  "start": 12.459,
+  "end": 12.699
+ },
+ {
+  "word": "like",
+  "start": 12.699,
+  "end": 12.94
+ },
+ {
+  "word": "something",
+  "start": 12.94,
+  "end": 13.26
+ },
+ {
+  "word": "else",
+  "start": 13.26,
+  "end": 13.579
+ },
+ {
+  "word": "that",
+  "start": 13.579,
+  "end": 13.699
+ },
+ {
+  "word": "was",
+  "start": 13.699,
+  "end": 13.9
+ },
+ {
+  "word": "done",
+  "start": 13.9,
+  "end": 14.699
+ },
+ {
+  "word": "or",
+  "start": 14.699,
+  "end": 15.1
+ },
+ {
+  "word": "it's",
+  "start": 15.1,
+  "end": 15.38
+ },
+ {
+  "word": "like",
+  "start": 15.38,
+  "end": 15.659
+ },
+ {
+  "word": "what",
+  "start": 15.659,
+  "end": 16.54
+ },
+ {
+  "word": "um",
+  "start": 16.54,
+  "end": 16.9
+ },
+ {
+  "word": "other",
+  "start": 16.9,
+  "end": 17.099
+ },
+ {
+  "word": "people",
+  "start": 17.099,
+  "end": 17.339
+ },
+ {
+  "word": "are",
+  "start": 17.339,
+  "end": 17.5
+ },
+ {
+  "word": "doing",
+  "start": 17.5,
+  "end": 18.099
+ },
+ {
+  "word": "me",
+  "start": 18.099,
+  "end": 18.38
+ },
+ {
+  "word": "too",
+  "start": 18.38,
+  "end": 18.66
+ },
+ {
+  "word": "type",
+  "start": 18.66,
+  "end": 18.98
+ },
+ {
+  "word": "ideas",
+  "start": 18.98,
+  "end": 19.98
+ },
+ {
+  "word": "yeah",
+  "start": 19.98,
+  "end": 20.38
+ },
+ {
+  "word": "SL",
+  "start": 20.38,
+  "end": 21.259
+ },
+ {
+  "word": "yeah",
+  "start": 21.259,
+  "end": 21.38
+ },
+ {
+  "word": "slight",
+  "start": 21.38,
+  "end": 21.66
+ },
+ {
+  "word": "iterations",
+  "start": 21.66,
+  "end": 22.62
+ },
+ {
+  "word": "on",
+  "start": 22.62,
+  "end": 22.82
+ },
+ {
+  "word": "on",
+  "start": 22.82,
+  "end": 22.98
+ },
+ {
+  "word": "on",
+  "start": 22.98,
+  "end": 23.06
+ },
+ {
+  "word": "a",
+  "start": 23.06,
+  "end": 23.259
+ },
+ {
+  "word": "theme",
+  "start": 23.259,
+  "end": 24.38
+ },
+ {
+  "word": "um",
+  "start": 24.38,
+  "end": 25.38
+ },
+ {
+  "word": "and",
+  "start": 25.38,
+  "end": 25.7
+ },
+ {
+  "word": "and",
+  "start": 25.7,
+  "end": 26.98
+ },
+ {
+  "word": "uh",
+  "start": 26.98,
+  "end": 27.98
+ },
+ {
+  "word": "and",
+  "start": 27.98,
+  "end": 28.46
+ },
+ {
+  "word": "it's",
+  "start": 28.46,
+  "end": 29.46
+ },
+ {
+  "word": "because",
+  "start": 29.46,
+  "end": 29.659
+ },
+ {
+  "word": "it's",
+  "start": 29.659,
+  "end": 30.099
+ },
+ {
+  "word": "it's",
+  "start": 30.099,
+  "end": 30.259
+ },
+ {
+  "word": "kind",
+  "start": 30.259,
+  "end": 30.38
+ },
+ {
+  "word": "of",
+  "start": 30.38,
+  "end": 30.499
+ },
+ {
+  "word": "mentally",
+  "start": 30.499,
+  "end": 30.98
+ },
+ {
+  "word": "easier",
+  "start": 30.98,
+  "end": 31.339
+ },
+ {
+  "word": "to",
+  "start": 31.339,
+  "end": 31.54
+ },
+ {
+  "word": "Reason",
+  "start": 31.54,
+  "end": 32.299
+ },
+ {
+  "word": "by",
+  "start": 32.299,
+  "end": 32.499
+ },
+ {
+  "word": "analogy",
+  "start": 32.499,
+  "end": 33.139
+ },
+ {
+  "word": "rather",
+  "start": 33.139,
+  "end": 33.38
+ },
+ {
+  "word": "than",
+  "start": 33.38,
+  "end": 33.619
+ },
+ {
+  "word": "from",
+  "start": 33.619,
+  "end": 33.86
+ },
+ {
+  "word": "first",
+  "start": 33.86,
+  "end": 34.139
+ },
+ {
+  "word": "principles",
+  "start": 34.139,
+  "end": 34.66
+ },
+ {
+  "word": "but",
+  "start": 34.66,
+  "end": 35.18
+ },
+ {
+  "word": "by",
+  "start": 35.18,
+  "end": 35.38
+ },
+ {
+  "word": "first",
+  "start": 35.38,
+  "end": 35.58
+ },
+ {
+  "word": "principles",
+  "start": 35.58,
+  "end": 35.979
+ },
+ {
+  "word": "is",
+  "start": 35.979,
+  "end": 36.1
+ },
+ {
+  "word": "kind",
+  "start": 36.1,
+  "end": 36.18
+ },
+ {
+  "word": "of",
+  "start": 36.18,
+  "end": 36.299
+ },
+ {
+  "word": "a",
+  "start": 36.299,
+  "end": 36.42
+ },
+ {
+  "word": "physics",
+  "start": 36.42,
+  "end": 36.779
+ },
+ {
+  "word": "way",
+  "start": 36.779,
+  "end": 36.94
+ },
+ {
+  "word": "of",
+  "start": 36.94,
+  "end": 37.38
+ },
+ {
+  "word": "looking",
+  "start": 37.38,
+  "end": 37.619
+ },
+ {
+  "word": "at",
+  "start": 37.619,
+  "end": 37.74
+ },
+ {
+  "word": "the",
+  "start": 37.74,
+  "end": 37.86
+ },
+ {
+  "word": "world",
+  "start": 37.86,
+  "end": 38.74
+ },
+ {
+  "word": "and",
+  "start": 38.74,
+  "end": 38.86
+ },
+ {
+  "word": "what",
+  "start": 38.86,
+  "end": 38.979
+ },
+ {
+  "word": "that",
+  "start": 38.979,
+  "end": 39.139
+ },
+ {
+  "word": "really",
+  "start": 39.139,
+  "end": 39.299
+ },
+ {
+  "word": "means",
+  "start": 39.299,
+  "end": 39.939
+ },
+ {
+  "word": "is",
+  "start": 39.939,
+  "end": 40.939
+ },
+ {
+  "word": "you",
+  "start": 40.939,
+  "end": 41.1
+ },
+ {
+  "word": "kind",
+  "start": 41.1,
+  "end": 41.22
+ },
+ {
+  "word": "of",
+  "start": 41.22,
+  "end": 41.34
+ },
+ {
+  "word": "boil",
+  "start": 41.34,
+  "end": 41.66
+ },
+ {
+  "word": "things",
+  "start": 41.66,
+  "end": 41.9
+ },
+ {
+  "word": "down",
+  "start": 41.9,
+  "end": 42.139
+ },
+ {
+  "word": "to",
+  "start": 42.139,
+  "end": 42.66
+ },
+ {
+  "word": "the",
+  "start": 42.66,
+  "end": 42.779
+ },
+ {
+  "word": "most",
+  "start": 42.779,
+  "end": 43.02
+ },
+ {
+  "word": "fundamental",
+  "start": 43.02,
+  "end": 43.54
+ },
+ {
+  "word": "truths",
+  "start": 43.54,
+  "end": 44.54
+ },
+ {
+  "word": "and",
+  "start": 44.54,
+  "end": 44.7
+ },
+ {
+  "word": "and",
+  "start": 44.7,
+  "end": 44.82
+ },
+ {
+  "word": "say",
+  "start": 44.82,
+  "end": 45.06
+ },
+ {
+  "word": "okay",
+  "start": 45.06,
+  "end": 45.34
+ },
+ {
+  "word": "what",
+  "start": 45.34,
+  "end": 45.42
+ },
+ {
+  "word": "do",
+  "start": 45.42,
+  "end": 45.54
+ },
+ {
+  "word": "we",
+  "start": 45.54,
+  "end": 45.939
+ },
+ {
+  "word": "sure",
+  "start": 45.939,
+  "end": 46.34
+ },
+ {
+  "word": "as",
+  "start": 46.34,
+  "end": 46.58
+ },
+ {
+  "word": "true",
+  "start": 46.58,
+  "end": 47.139
+ },
+ {
+  "word": "or",
+  "start": 47.139,
+  "end": 47.26
+ },
+ {
+  "word": "or",
+  "start": 47.26,
+  "end": 47.42
+ },
+ {
+  "word": "as",
+  "start": 47.42,
+  "end": 47.5
+ },
+ {
+  "word": "sure",
+  "start": 47.5,
+  "end": 47.7
+ },
+ {
+  "word": "as",
+  "start": 47.7,
+  "end": 47.86
+ },
+ {
+  "word": "possible",
+  "start": 47.86,
+  "end": 48.139
+ },
+ {
+  "word": "is",
+  "start": 48.139,
+  "end": 48.9
+ },
+ {
+  "word": "true",
+  "start": 48.9,
+  "end": 49.9
+ },
+ {
+  "word": "and",
+  "start": 49.9,
+  "end": 50.06
+ },
+ {
+  "word": "then",
+  "start": 50.06,
+  "end": 50.38
+ },
+ {
+  "word": "reason",
+  "start": 50.38,
+  "end": 50.86
+ },
+ {
+  "word": "up",
+  "start": 50.86,
+  "end": 51.139
+ },
+ {
+  "word": "from",
+  "start": 51.139,
+  "end": 51.38
+ },
+ {
+  "word": "there",
+  "start": 51.38,
+  "end": 52.299
+ },
+ {
+  "word": "uh",
+  "start": 52.299,
+  "end": 52.42
+ },
+ {
+  "word": "that",
+  "start": 52.42,
+  "end": 52.54
+ },
+ {
+  "word": "takes",
+  "start": 52.54,
+  "end": 52.74
+ },
+ {
+  "word": "a",
+  "start": 52.74,
+  "end": 52.86
+ },
+ {
+  "word": "lot",
+  "start": 52.86,
+  "end": 52.979
+ },
+ {
+  "word": "more",
+  "start": 52.979,
+  "end": 53.099
+ },
+ {
+  "word": "mental",
+  "start": 53.099,
+  "end": 53.42
+ },
+ {
+  "word": "energy",
+  "start": 53.42,
+  "end": 54.38
+ },
+ {
+  "word": "um",
+  "start": 54.38,
+  "end": 55.06
+ },
+ {
+  "word": "give",
+  "start": 55.06,
+  "end": 55.18
+ },
+ {
+  "word": "me",
+  "start": 55.18,
+  "end": 55.299
+ },
+ {
+  "word": "an",
+  "start": 55.299,
+  "end": 55.42
+ },
+ {
+  "word": "example",
+  "start": 55.42,
+  "end": 55.66
+ },
+ {
+  "word": "of",
+  "start": 55.66,
+  "end": 55.779
+ },
+ {
+  "word": "that",
+  "start": 55.779,
+  "end": 55.939
+ },
+ {
+  "word": "like",
+  "start": 55.939,
+  "end": 56.06
+ },
+ {
+  "word": "what's",
+  "start": 56.06,
+  "end": 56.22
+ },
+ {
+  "word": "one",
+  "start": 56.22,
+  "end": 56.459
+ },
+ {
+  "word": "thing",
+  "start": 56.459,
+  "end": 56.619
+ },
+ {
+  "word": "that",
+  "start": 56.619,
+  "end": 56.779
+ },
+ {
+  "word": "you've",
+  "start": 56.779,
+  "end": 56.979
+ },
+ {
+  "word": "you've",
+  "start": 56.979,
+  "end": 57.139
+ },
+ {
+  "word": "done",
+  "start": 57.139,
+  "end": 57.299
+ },
+ {
+  "word": "that",
+  "start": 57.299,
+  "end": 57.42
+ },
+ {
+  "word": "on",
+  "start": 57.42,
+  "end": 57.619
+ },
+ {
+  "word": "that",
+  "start": 57.619,
+  "end": 57.74
+ },
+ {
+  "word": "you",
+  "start": 57.74,
+  "end": 57.82
+ },
+ {
+  "word": "feels",
+  "start": 57.82,
+  "end": 58.139
+ },
+ {
+  "word": "work",
+  "start": 58.139,
+  "end": 58.419
+ },
+ {
+  "word": "for",
+  "start": 58.419,
+  "end": 58.619
+ },
+ {
+  "word": "you",
+  "start": 58.619,
+  "end": 59.22
+ },
+ {
+  "word": "sure",
+  "start": 59.22,
+  "end": 59.58
+ },
+ {
+  "word": "so",
+  "start": 59.58,
+  "end": 60.66
+ },
+ {
+  "word": "um",
+  "start": 60.66,
+  "end": 60.86
+ },
+ {
+  "word": "somebody",
+  "start": 60.86,
+  "end": 61.18
+ },
+ {
+  "word": "could",
+  "start": 61.18,
+  "end": 61.419
+ },
+ {
+  "word": "say",
+  "start": 61.419,
+  "end": 62.099
+ },
+ {
+  "word": "um",
+  "start": 62.099,
+  "end": 62.619
+ },
+ {
+  "word": "in",
+  "start": 62.619,
+  "end": 62.82
+ },
+ {
+  "word": "fact",
+  "start": 62.82,
+  "end": 63.02
+ },
+ {
+  "word": "people",
+  "start": 63.02,
+  "end": 63.22
+ },
+ {
+  "word": "do",
+  "start": 63.22,
+  "end": 64.059
+ },
+ {
+  "word": "uh",
+  "start": 64.059,
+  "end": 64.22
+ },
+ {
+  "word": "that",
+  "start": 64.22,
+  "end": 64.419
+ },
+ {
+  "word": "battery",
+  "start": 64.419,
+  "end": 64.739
+ },
+ {
+  "word": "packs",
+  "start": 64.739,
+  "end": 65.059
+ },
+ {
+  "word": "are",
+  "start": 65.059,
+  "end": 65.3
+ },
+ {
+  "word": "really",
+  "start": 65.3,
+  "end": 65.699
+ },
+ {
+  "word": "expensive",
+  "start": 65.699,
+  "end": 66.3
+ },
+ {
+  "word": "and",
+  "start": 66.3,
+  "end": 66.46
+ },
+ {
+  "word": "that's",
+  "start": 66.46,
+  "end": 66.62
+ },
+ {
+  "word": "just",
+  "start": 66.62,
+  "end": 66.78
+ },
+ {
+  "word": "the",
+  "start": 66.78,
+  "end": 66.86
+ },
+ {
+  "word": "way",
+  "start": 66.86,
+  "end": 67.019
+ },
+ {
+  "word": "they",
+  "start": 67.019,
+  "end": 67.1
+ },
+ {
+  "word": "will",
+  "start": 67.1,
+  "end": 67.26
+ },
+ {
+  "word": "always",
+  "start": 67.26,
+  "end": 67.5
+ },
+ {
+  "word": "be",
+  "start": 67.5,
+  "end": 67.94
+ },
+ {
+  "word": "cuz",
+  "start": 67.94,
+  "end": 68.14
+ },
+ {
+  "word": "that's",
+  "start": 68.14,
+  "end": 68.3
+ },
+ {
+  "word": "the",
+  "start": 68.3,
+  "end": 68.379
+ },
+ {
+  "word": "way",
+  "start": 68.379,
+  "end": 68.54
+ },
+ {
+  "word": "they've",
+  "start": 68.54,
+  "end": 68.699
+ },
+ {
+  "word": "been",
+  "start": 68.699,
+  "end": 68.82
+ },
+ {
+  "word": "in",
+  "start": 68.82,
+  "end": 68.9
+ },
+ {
+  "word": "the",
+  "start": 68.9,
+  "end": 69.1
+ },
+ {
+  "word": "past",
+  "start": 69.1,
+  "end": 69.82
+ },
+ {
+  "word": "um",
+  "start": 69.82,
+  "end": 69.98
+ },
+ {
+  "word": "you're",
+  "start": 69.98,
+  "end": 70.14
+ },
+ {
+  "word": "like",
+  "start": 70.14,
+  "end": 70.699
+ },
+ {
+  "word": "well",
+  "start": 70.699,
+  "end": 71.699
+ },
+ {
+  "word": "no",
+  "start": 71.699,
+  "end": 71.98
+ },
+ {
+  "word": "that's",
+  "start": 71.98,
+  "end": 72.26
+ },
+ {
+  "word": "that's",
+  "start": 72.26,
+  "end": 72.46
+ },
+ {
+  "word": "pretty",
+  "start": 72.46,
+  "end": 72.74
+ },
+ {
+  "word": "dumb",
+  "start": 72.74,
+  "end": 73.379
+ },
+ {
+  "word": "you",
+  "start": 73.379,
+  "end": 73.5
+ },
+ {
+  "word": "know",
+  "start": 73.5,
+  "end": 73.86
+ },
+ {
+  "word": "because",
+  "start": 73.86,
+  "end": 74.26
+ },
+ {
+  "word": "if",
+  "start": 74.26,
+  "end": 74.54
+ },
+ {
+  "word": "if",
+  "start": 74.54,
+  "end": 74.94
+ },
+ {
+  "word": "uh",
+  "start": 74.94,
+  "end": 75.54
+ },
+ {
+  "word": "if",
+  "start": 75.54,
+  "end": 75.62
+ },
+ {
+  "word": "you",
+  "start": 75.62,
+  "end": 75.86
+ },
+ {
+  "word": "applied",
+  "start": 75.86,
+  "end": 76.18
+ },
+ {
+  "word": "that",
+  "start": 76.18,
+  "end": 76.339
+ },
+ {
+  "word": "reasoning",
+  "start": 76.339,
+  "end": 77.1
+ },
+ {
+  "word": "to",
+  "start": 77.1,
+  "end": 78.1
+ },
+ {
+  "word": "anything",
+  "start": 78.1,
+  "end": 78.58
+ },
+ {
+  "word": "new",
+  "start": 78.58,
+  "end": 79.42
+ },
+ {
+  "word": "that",
+  "start": 79.42,
+  "end": 80.26
+ },
+ {
+  "word": "then",
+  "start": 80.26,
+  "end": 81.26
+ },
+ {
+  "word": "you",
+  "start": 81.26,
+  "end": 81.379
+ },
+ {
+  "word": "wouldn't",
+  "start": 81.379,
+  "end": 81.58
+ },
+ {
+  "word": "be",
+  "start": 81.58,
+  "end": 81.699
+ },
+ {
+  "word": "able",
+  "start": 81.699,
+  "end": 81.9
+ },
+ {
+  "word": "to",
+  "start": 81.9,
+  "end": 82.22
+ },
+ {
+  "word": "to",
+  "start": 82.22,
+  "end": 82.379
+ },
+ {
+  "word": "ever",
+  "start": 82.379,
+  "end": 83.1
+ },
+ {
+  "word": "get",
+  "start": 83.1,
+  "end": 83.26
+ },
+ {
+  "word": "to",
+  "start": 83.26,
+  "end": 83.46
+ },
+ {
+  "word": "that",
+  "start": 83.46,
+  "end": 83.58
+ },
+ {
+  "word": "new",
+  "start": 83.58,
+  "end": 83.86
+ },
+ {
+  "word": "thing",
+  "start": 83.86,
+  "end": 84.339
+ },
+ {
+  "word": "right",
+  "start": 84.339,
+  "end": 84.9
+ },
+ {
+  "word": "um",
+  "start": 84.9,
+  "end": 85.9
+ },
+ {
+  "word": "so",
+  "start": 85.9,
+  "end": 87.059
+ },
+ {
+  "word": "um",
+  "start": 87.059,
+  "end": 88.059
+ },
+ {
+  "word": "you",
+  "start": 88.059,
+  "end": 88.18
+ },
+ {
+  "word": "know",
+  "start": 88.18,
+  "end": 88.62
+ },
+ {
+  "word": "it's",
+  "start": 88.62,
+  "end": 89.379
+ },
+ {
+  "word": "like",
+  "start": 89.379,
+  "end": 89.5
+ },
+ {
+  "word": "you",
+  "start": 89.5,
+  "end": 89.62
+ },
+ {
+  "word": "can't",
+  "start": 89.62,
+  "end": 90.059
+ },
+ {
+  "word": "say",
+  "start": 90.059,
+  "end": 90.62
+ },
+ {
+  "word": "oh",
+  "start": 90.62,
+  "end": 91.379
+ },
+ {
+  "word": "you",
+  "start": 91.379,
+  "end": 91.5
+ },
+ {
+  "word": "know",
+  "start": 91.5,
+  "end": 92.299
+ },
+ {
+  "word": "horses",
+  "start": 92.299,
+  "end": 93.299
+ },
+ {
+  "word": "nobody",
+  "start": 93.299,
+  "end": 93.54
+ },
+ {
+  "word": "wants",
+  "start": 93.54,
+  "end": 93.74
+ },
+ {
+  "word": "a",
+  "start": 93.74,
+  "end": 93.9
+ },
+ {
+  "word": "car",
+  "start": 93.9,
+  "end": 94.339
+ },
+ {
+  "word": "because",
+  "start": 94.339,
+  "end": 94.62
+ },
+ {
+  "word": "horses",
+  "start": 94.62,
+  "end": 94.979
+ },
+ {
+  "word": "are",
+  "start": 94.979,
+  "end": 95.22
+ },
+ {
+  "word": "great",
+  "start": 95.22,
+  "end": 95.58
+ },
+ {
+  "word": "and",
+  "start": 95.58,
+  "end": 95.699
+ },
+ {
+  "word": "we're",
+  "start": 95.699,
+  "end": 95.82
+ },
+ {
+  "word": "used",
+  "start": 95.82,
+  "end": 96.019
+ },
+ {
+  "word": "to",
+  "start": 96.019,
+  "end": 96.18
+ },
+ {
+  "word": "them",
+  "start": 96.18,
+  "end": 96.379
+ },
+ {
+  "word": "and",
+  "start": 96.379,
+  "end": 96.5
+ },
+ {
+  "word": "they",
+  "start": 96.5,
+  "end": 96.58
+ },
+ {
+  "word": "can",
+  "start": 96.58,
+  "end": 96.659
+ },
+ {
+  "word": "eat",
+  "start": 96.659,
+  "end": 96.9
+ },
+ {
+  "word": "grass",
+  "start": 96.9,
+  "end": 97.14
+ },
+ {
+  "word": "and",
+  "start": 97.14,
+  "end": 97.22
+ },
+ {
+  "word": "there's",
+  "start": 97.22,
+  "end": 97.339
+ },
+ {
+  "word": "lots",
+  "start": 97.339,
+  "end": 97.5
+ },
+ {
+  "word": "of",
+  "start": 97.5,
+  "end": 97.58
+ },
+ {
+  "word": "grass",
+  "start": 97.58,
+  "end": 97.82
+ },
+ {
+  "word": "all",
+  "start": 97.82,
+  "end": 97.94
+ },
+ {
+  "word": "over",
+  "start": 97.94,
+  "end": 98.1
+ },
+ {
+  "word": "the",
+  "start": 98.1,
+  "end": 98.26
+ },
+ {
+  "word": "place",
+  "start": 98.26,
+  "end": 98.54
+ },
+ {
+  "word": "and",
+  "start": 98.54,
+  "end": 99.1
+ },
+ {
+  "word": "you",
+  "start": 99.1,
+  "end": 99.22
+ },
+ {
+  "word": "know",
+  "start": 99.22,
+  "end": 99.339
+ },
+ {
+  "word": "there's",
+  "start": 99.339,
+  "end": 99.54
+ },
+ {
+  "word": "not",
+  "start": 99.54,
+  "end": 99.78
+ },
+ {
+  "word": "like",
+  "start": 99.78,
+  "end": 100.1
+ },
+ {
+  "word": "a",
+  "start": 100.1,
+  "end": 100.9
+ },
+ {
+  "word": "there's",
+  "start": 100.9,
+  "end": 101.1
+ },
+ {
+  "word": "no",
+  "start": 101.1,
+  "end": 101.299
+ },
+ {
+  "word": "gasoline",
+  "start": 101.299,
+  "end": 101.78
+ },
+ {
+  "word": "that",
+  "start": 101.78,
+  "end": 101.9
+ },
+ {
+  "word": "people",
+  "start": 101.9,
+  "end": 102.22
+ },
+ {
+  "word": "can",
+  "start": 102.22,
+  "end": 102.379
+ },
+ {
+  "word": "buy",
+  "start": 102.379,
+  "end": 102.699
+ },
+ {
+  "word": "so",
+  "start": 102.699,
+  "end": 103.22
+ },
+ {
+  "word": "people",
+  "start": 103.22,
+  "end": 103.42
+ },
+ {
+  "word": "are",
+  "start": 103.42,
+  "end": 103.54
+ },
+ {
+  "word": "never",
+  "start": 103.54,
+  "end": 103.699
+ },
+ {
+  "word": "going",
+  "start": 103.699,
+  "end": 103.78
+ },
+ {
+  "word": "to",
+  "start": 103.78,
+  "end": 103.979
+ },
+ {
+  "word": "never",
+  "start": 103.979,
+  "end": 104.18
+ },
+ {
+  "word": "get",
+  "start": 104.18,
+  "end": 104.299
+ },
+ {
+  "word": "never",
+  "start": 104.299,
+  "end": 104.46
+ },
+ {
+  "word": "going",
+  "start": 104.46,
+  "end": 104.54
+ },
+ {
+  "word": "to",
+  "start": 104.54,
+  "end": 104.659
+ },
+ {
+  "word": "get",
+  "start": 104.659,
+  "end": 104.82
+ },
+ {
+  "word": "cars",
+  "start": 104.82,
+  "end": 105.339
+ },
+ {
+  "word": "right",
+  "start": 105.339,
+  "end": 106.1
+ },
+ {
+  "word": "um",
+  "start": 106.1,
+  "end": 106.46
+ },
+ {
+  "word": "people",
+  "start": 106.46,
+  "end": 106.659
+ },
+ {
+  "word": "did",
+  "start": 106.659,
+  "end": 106.82
+ },
+ {
+  "word": "say",
+  "start": 106.82,
+  "end": 107.059
+ },
+ {
+  "word": "that",
+  "start": 107.059,
+  "end": 107.26
+ },
+ {
+  "word": "you",
+  "start": 107.26,
+  "end": 107.379
+ },
+ {
+  "word": "know",
+  "start": 107.379,
+  "end": 108.379
+ },
+ {
+  "word": "um",
+  "start": 108.379,
+  "end": 109.379
+ },
+ {
+  "word": "and",
+  "start": 109.379,
+  "end": 109.619
+ },
+ {
+  "word": "and",
+  "start": 109.619,
+  "end": 109.699
+ },
+ {
+  "word": "for",
+  "start": 109.699,
+  "end": 110.379
+ },
+ {
+  "word": "Batteries",
+  "start": 110.379,
+  "end": 111.379
+ },
+ {
+  "word": "they",
+  "start": 111.379,
+  "end": 111.46
+ },
+ {
+  "word": "would",
+  "start": 111.46,
+  "end": 111.58
+ },
+ {
+  "word": "say",
+  "start": 111.58,
+  "end": 111.78
+ },
+ {
+  "word": "oh",
+  "start": 111.78,
+  "end": 111.9
+ },
+ {
+  "word": "it's",
+  "start": 111.9,
+  "end": 112.019
+ },
+ {
+  "word": "going",
+  "start": 112.019,
+  "end": 112.1
+ },
+ {
+  "word": "to",
+  "start": 112.1,
+  "end": 112.5
+ },
+ {
+  "word": "cost",
+  "start": 112.5,
+  "end": 113.5
+ },
+ {
+  "word": "you",
+  "start": 113.5,
+  "end": 113.619
+ },
+ {
+  "word": "know",
+  "start": 113.619,
+  "end": 114.059
+ },
+ {
+  "word": "historically",
+  "start": 114.059,
+  "end": 114.5
+ },
+ {
+  "word": "it's",
+  "start": 114.5,
+  "end": 114.659
+ },
+ {
+  "word": "cost",
+  "start": 114.659,
+  "end": 114.94
+ },
+ {
+  "word": "six",
+  "start": 114.94,
+  "end": 115.699
+ },
+ {
+  "word": "$600",
+  "start": 115.699,
+  "end": 116.74
+ },
+ {
+  "word": "per",
+  "start": 116.74,
+  "end": 117.9
+ },
+ {
+  "word": "$600",
+  "start": 117.9,
+  "end": 118.9
+ },
+ {
+  "word": "um",
+  "start": 118.9,
+  "end": 120.46
+ },
+ {
+  "word": "uh",
+  "start": 120.46,
+  "end": 120.58
+ },
+ {
+  "word": "per",
+  "start": 120.58,
+  "end": 120.78
+ },
+ {
+  "word": "kilowatt",
+  "start": 120.78,
+  "end": 121.1
+ },
+ {
+  "word": "hour",
+  "start": 121.1,
+  "end": 121.9
+ },
+ {
+  "word": "and",
+  "start": 121.9,
+  "end": 122.979
+ },
+ {
+  "word": "so",
+  "start": 122.979,
+  "end": 123.979
+ },
+ {
+  "word": "it's",
+  "start": 123.979,
+  "end": 124.14
+ },
+ {
+  "word": "not",
+  "start": 124.14,
+  "end": 124.299
+ },
+ {
+  "word": "going",
+  "start": 124.299,
+  "end": 124.379
+ },
+ {
+  "word": "to",
+  "start": 124.379,
+  "end": 124.5
+ },
+ {
+  "word": "be",
+  "start": 124.5,
+  "end": 124.619
+ },
+ {
+  "word": "much",
+  "start": 124.619,
+  "end": 124.78
+ },
+ {
+  "word": "better",
+  "start": 124.78,
+  "end": 125.019
+ },
+ {
+  "word": "than",
+  "start": 125.019,
+  "end": 125.14
+ },
+ {
+  "word": "that",
+  "start": 125.14,
+  "end": 125.22
+ },
+ {
+  "word": "in",
+  "start": 125.22,
+  "end": 125.299
+ },
+ {
+  "word": "the",
+  "start": 125.299,
+  "end": 125.42
+ },
+ {
+  "word": "future",
+  "start": 125.42,
+  "end": 125.979
+ },
+ {
+  "word": "and",
+  "start": 125.979,
+  "end": 126.059
+ },
+ {
+  "word": "you",
+  "start": 126.059,
+  "end": 126.22
+ },
+ {
+  "word": "say",
+  "start": 126.22,
+  "end": 126.379
+ },
+ {
+  "word": "no",
+  "start": 126.379,
+  "end": 126.619
+ },
+ {
+  "word": "okay",
+  "start": 126.619,
+  "end": 127.059
+ },
+ {
+  "word": "what",
+  "start": 127.059,
+  "end": 127.26
+ },
+ {
+  "word": "what",
+  "start": 127.26,
+  "end": 127.54
+ },
+ {
+  "word": "what",
+  "start": 127.54,
+  "end": 127.659
+ },
+ {
+  "word": "are",
+  "start": 127.659,
+  "end": 127.82
+ },
+ {
+  "word": "the",
+  "start": 127.82,
+  "end": 128.1
+ },
+ {
+  "word": "batteries",
+  "start": 128.1,
+  "end": 128.499
+ },
+ {
+  "word": "made",
+  "start": 128.499,
+  "end": 128.659
+ },
+ {
+  "word": "of",
+  "start": 128.659,
+  "end": 129.06
+ },
+ {
+  "word": "so",
+  "start": 129.06,
+  "end": 129.299
+ },
+ {
+  "word": "so",
+  "start": 129.299,
+  "end": 129.46
+ },
+ {
+  "word": "first",
+  "start": 129.46,
+  "end": 129.659
+ },
+ {
+  "word": "principles",
+  "start": 129.659,
+  "end": 130.019
+ },
+ {
+  "word": "would",
+  "start": 130.019,
+  "end": 130.139
+ },
+ {
+  "word": "be",
+  "start": 130.139,
+  "end": 130.299
+ },
+ {
+  "word": "say",
+  "start": 130.299,
+  "end": 130.54
+ },
+ {
+  "word": "okay",
+  "start": 130.54,
+  "end": 130.9
+ },
+ {
+  "word": "what",
+  "start": 130.9,
+  "end": 130.98
+ },
+ {
+  "word": "are",
+  "start": 130.98,
+  "end": 131.1
+ },
+ {
+  "word": "the",
+  "start": 131.1,
+  "end": 131.18
+ },
+ {
+  "word": "material",
+  "start": 131.18,
+  "end": 131.499
+ },
+ {
+  "word": "constituents",
+  "start": 131.499,
+  "end": 131.94
+ },
+ {
+  "word": "of",
+  "start": 131.94,
+  "end": 132.06
+ },
+ {
+  "word": "the",
+  "start": 132.06,
+  "end": 132.18
+ },
+ {
+  "word": "batteries",
+  "start": 132.18,
+  "end": 132.98
+ },
+ {
+  "word": "what",
+  "start": 132.98,
+  "end": 133.1
+ },
+ {
+  "word": "is",
+  "start": 133.1,
+  "end": 133.18
+ },
+ {
+  "word": "the",
+  "start": 133.18,
+  "end": 133.3
+ },
+ {
+  "word": "spot",
+  "start": 133.3,
+  "end": 133.58
+ },
+ {
+  "word": "market",
+  "start": 133.58,
+  "end": 133.9
+ },
+ {
+  "word": "value",
+  "start": 133.9,
+  "end": 134.38
+ },
+ {
+  "word": "of",
+  "start": 134.38,
+  "end": 134.66
+ },
+ {
+  "word": "the",
+  "start": 134.66,
+  "end": 134.94
+ },
+ {
+  "word": "material",
+  "start": 134.94,
+  "end": 135.3
+ },
+ {
+  "word": "constituents",
+  "start": 135.3,
+  "end": 135.82
+ },
+ {
+  "word": "so",
+  "start": 135.82,
+  "end": 135.94
+ },
+ {
+  "word": "you",
+  "start": 135.94,
+  "end": 136.02
+ },
+ {
+  "word": "can",
+  "start": 136.02,
+  "end": 136.1
+ },
+ {
+  "word": "say",
+  "start": 136.1,
+  "end": 136.34
+ },
+ {
+  "word": "okay",
+  "start": 136.34,
+  "end": 136.46
+ },
+ {
+  "word": "it's",
+  "start": 136.46,
+  "end": 136.62
+ },
+ {
+  "word": "got",
+  "start": 136.62,
+  "end": 136.82
+ },
+ {
+  "word": "Cobalt",
+  "start": 136.82,
+  "end": 137.219
+ },
+ {
+  "word": "nickel",
+  "start": 137.219,
+  "end": 137.779
+ },
+ {
+  "word": "aluminum",
+  "start": 137.779,
+  "end": 139.02
+ },
+ {
+  "word": "carbon",
+  "start": 139.02,
+  "end": 140.02
+ },
+ {
+  "word": "um",
+  "start": 140.02,
+  "end": 140.62
+ },
+ {
+  "word": "and",
+  "start": 140.62,
+  "end": 140.779
+ },
+ {
+  "word": "some",
+  "start": 140.779,
+  "end": 141.02
+ },
+ {
+  "word": "polymers",
+  "start": 141.02,
+  "end": 141.419
+ },
+ {
+  "word": "for",
+  "start": 141.419,
+  "end": 141.62
+ },
+ {
+  "word": "separation",
+  "start": 141.62,
+  "end": 142.219
+ },
+ {
+  "word": "and",
+  "start": 142.219,
+  "end": 142.34
+ },
+ {
+  "word": "a",
+  "start": 142.34,
+  "end": 142.419
+ },
+ {
+  "word": "steel",
+  "start": 142.419,
+  "end": 142.74
+ },
+ {
+  "word": "can",
+  "start": 142.74,
+  "end": 143.18
+ },
+ {
+  "word": "so",
+  "start": 143.18,
+  "end": 143.38
+ },
+ {
+  "word": "break",
+  "start": 143.38,
+  "end": 143.62
+ },
+ {
+  "word": "that",
+  "start": 143.62,
+  "end": 143.82
+ },
+ {
+  "word": "down",
+  "start": 143.82,
+  "end": 144.1
+ },
+ {
+  "word": "in",
+  "start": 144.1,
+  "end": 144.46
+ },
+ {
+  "word": "on",
+  "start": 144.46,
+  "end": 144.54
+ },
+ {
+  "word": "a",
+  "start": 144.54,
+  "end": 144.62
+ },
+ {
+  "word": "material",
+  "start": 144.62,
+  "end": 145.02
+ },
+ {
+  "word": "basis",
+  "start": 145.02,
+  "end": 145.3
+ },
+ {
+  "word": "and",
+  "start": 145.3,
+  "end": 145.499
+ },
+ {
+  "word": "say",
+  "start": 145.499,
+  "end": 145.859
+ },
+ {
+  "word": "okay",
+  "start": 145.859,
+  "end": 146.1
+ },
+ {
+  "word": "what",
+  "start": 146.1,
+  "end": 146.499
+ },
+ {
+  "word": "if",
+  "start": 146.499,
+  "end": 146.62
+ },
+ {
+  "word": "we",
+  "start": 146.62,
+  "end": 146.779
+ },
+ {
+  "word": "bought",
+  "start": 146.779,
+  "end": 146.98
+ },
+ {
+  "word": "that",
+  "start": 146.98,
+  "end": 147.1
+ },
+ {
+  "word": "in",
+  "start": 147.1,
+  "end": 147.26
+ },
+ {
+  "word": "London",
+  "start": 147.26,
+  "end": 147.499
+ },
+ {
+  "word": "Metal",
+  "start": 147.499,
+  "end": 147.74
+ },
+ {
+  "word": "Exchange",
+  "start": 147.74,
+  "end": 148.26
+ },
+ {
+  "word": "what",
+  "start": 148.26,
+  "end": 148.419
+ },
+ {
+  "word": "would",
+  "start": 148.419,
+  "end": 148.82
+ },
+ {
+  "word": "each",
+  "start": 148.82,
+  "end": 148.94
+ },
+ {
+  "word": "of",
+  "start": 148.94,
+  "end": 149.139
+ },
+ {
+  "word": "those",
+  "start": 149.139,
+  "end": 149.499
+ },
+ {
+  "word": "things",
+  "start": 149.499,
+  "end": 149.94
+ },
+ {
+  "word": "cost",
+  "start": 149.94,
+  "end": 150.26
+ },
+ {
+  "word": "like",
+  "start": 150.26,
+  "end": 150.499
+ },
+ {
+  "word": "oh",
+  "start": 150.499,
+  "end": 150.9
+ },
+ {
+  "word": "jeez",
+  "start": 150.9,
+  "end": 151.58
+ },
+ {
+  "word": "uh",
+  "start": 151.58,
+  "end": 151.7
+ },
+ {
+  "word": "it's",
+  "start": 151.7,
+  "end": 151.9
+ },
+ {
+  "word": "like",
+  "start": 151.9,
+  "end": 152.06
+ },
+ {
+  "word": "$80",
+  "start": 152.06,
+  "end": 153.06
+ },
+ {
+  "word": "uh",
+  "start": 153.06,
+  "end": 154.06
+ },
+ {
+  "word": "per",
+  "start": 154.06,
+  "end": 154.26
+ },
+ {
+  "word": "kilow",
+  "start": 154.26,
+  "end": 154.62
+ },
+ {
+  "word": "hour",
+  "start": 154.62,
+  "end": 155.06
+ },
+ {
+  "word": "mhm",
+  "start": 155.06,
+  "end": 155.82
+ },
+ {
+  "word": "so",
+  "start": 155.82,
+  "end": 156.1
+ },
+ {
+  "word": "clearly",
+  "start": 156.1,
+  "end": 156.82
+ },
+ {
+  "word": "you",
+  "start": 156.82,
+  "end": 156.94
+ },
+ {
+  "word": "just",
+  "start": 156.94,
+  "end": 157.1
+ },
+ {
+  "word": "need",
+  "start": 157.1,
+  "end": 157.219
+ },
+ {
+  "word": "to",
+  "start": 157.219,
+  "end": 157.34
+ },
+ {
+  "word": "think",
+  "start": 157.34,
+  "end": 157.46
+ },
+ {
+  "word": "of",
+  "start": 157.46,
+  "end": 157.58
+ },
+ {
+  "word": "clever",
+  "start": 157.58,
+  "end": 157.98
+ },
+ {
+  "word": "ways",
+  "start": 157.98,
+  "end": 158.38
+ },
+ {
+  "word": "to",
+  "start": 158.38,
+  "end": 159.18
+ },
+ {
+  "word": "take",
+  "start": 159.18,
+  "end": 159.419
+ },
+ {
+  "word": "those",
+  "start": 159.419,
+  "end": 160.02
+ },
+ {
+  "word": "materials",
+  "start": 160.02,
+  "end": 160.62
+ },
+ {
+  "word": "and",
+  "start": 160.62,
+  "end": 160.74
+ },
+ {
+  "word": "combine",
+  "start": 160.74,
+  "end": 161.1
+ },
+ {
+  "word": "them",
+  "start": 161.1,
+  "end": 161.26
+ },
+ {
+  "word": "into",
+  "start": 161.26,
+  "end": 161.74
+ },
+ {
+  "word": "the",
+  "start": 161.74,
+  "end": 161.82
+ },
+ {
+  "word": "shape",
+  "start": 161.82,
+  "end": 162.1
+ },
+ {
+  "word": "of",
+  "start": 162.1,
+  "end": 162.26
+ },
+ {
+  "word": "a",
+  "start": 162.26,
+  "end": 162.419
+ },
+ {
+  "word": "battery",
+  "start": 162.419,
+  "end": 162.98
+ },
+ {
+  "word": "cell",
+  "start": 162.98,
+  "end": 163.98
+ },
+ {
+  "word": "and",
+  "start": 163.98,
+  "end": 164.219
+ },
+ {
+  "word": "you",
+  "start": 164.219,
+  "end": 164.34
+ },
+ {
+  "word": "can",
+  "start": 164.34,
+  "end": 165.1
+ },
+ {
+  "word": "have",
+  "start": 165.1,
+  "end": 165.38
+ },
+ {
+  "word": "batteries",
+  "start": 165.38,
+  "end": 165.82
+ },
+ {
+  "word": "that",
+  "start": 165.82,
+  "end": 165.94
+ },
+ {
+  "word": "are",
+  "start": 165.94,
+  "end": 166.1
+ },
+ {
+  "word": "much",
+  "start": 166.1,
+  "end": 166.38
+ },
+ {
+  "word": "much",
+  "start": 166.38,
+  "end": 166.54
+ },
+ {
+  "word": "cheaper",
+  "start": 166.54,
+  "end": 166.94
+ },
+ {
+  "word": "than",
+  "start": 166.94,
+  "end": 167.54
+ },
+ {
+  "word": "anyone",
+  "start": 167.54,
+  "end": 167.859
+ },
+ {
+  "word": "realizes",
+  "start": 167.859,
+  "end": 168.359
+ }
+]

@@ -1,0 +1,1437 @@
+[
+ {
+  "word": "you",
+  "start": 0.4,
+  "end": 0.48
+ },
+ {
+  "word": "know,",
+  "start": 0.48,
+  "end": 0.6
+ },
+ {
+  "word": "the",
+  "start": 0.6,
+  "end": 0.72
+ },
+ {
+  "word": "CEO",
+  "start": 0.72,
+  "end": 1.28
+ },
+ {
+  "word": "or",
+  "start": 1.28,
+  "end": 1.4
+ },
+ {
+  "word": "the",
+  "start": 1.4,
+  "end": 1.52
+ },
+ {
+  "word": "founders",
+  "start": 1.52,
+  "end": 3.04
+ },
+ {
+  "word": "you",
+  "start": 3.04,
+  "end": 3.24
+ },
+ {
+  "word": "are",
+  "start": 3.24,
+  "end": 3.36
+ },
+ {
+  "word": "the",
+  "start": 3.36,
+  "end": 4.08
+ },
+ {
+  "word": "you",
+  "start": 4.08,
+  "end": 4.64
+ },
+ {
+  "word": "you're",
+  "start": 4.64,
+  "end": 4.88
+ },
+ {
+  "word": "building",
+  "start": 4.88,
+  "end": 5.24
+ },
+ {
+  "word": "a",
+  "start": 5.24,
+  "end": 5.32
+ },
+ {
+  "word": "car",
+  "start": 5.32,
+  "end": 6.36
+ },
+ {
+  "word": "that",
+  "start": 6.36,
+  "end": 6.76
+ },
+ {
+  "word": "you",
+  "start": 6.76,
+  "end": 6.96
+ },
+ {
+  "word": "are",
+  "start": 6.96,
+  "end": 7.04
+ },
+ {
+  "word": "going",
+  "start": 7.04,
+  "end": 7.16
+ },
+ {
+  "word": "to",
+  "start": 7.16,
+  "end": 7.28
+ },
+ {
+  "word": "race.",
+  "start": 7.28,
+  "end": 8.44
+ },
+ {
+  "word": "You're",
+  "start": 8.44,
+  "end": 8.52
+ },
+ {
+  "word": "going",
+  "start": 8.52,
+  "end": 8.64
+ },
+ {
+  "word": "to",
+  "start": 8.64,
+  "end": 8.72
+ },
+ {
+  "word": "build",
+  "start": 8.72,
+  "end": 8.96
+ },
+ {
+  "word": "an",
+  "start": 8.96,
+  "end": 9.12
+ },
+ {
+  "word": "F1",
+  "start": 9.12,
+  "end": 9.48
+ },
+ {
+  "word": "racer,",
+  "start": 9.48,
+  "end": 9.88
+ },
+ {
+  "word": "but",
+  "start": 9.88,
+  "end": 10.04
+ },
+ {
+  "word": "you're",
+  "start": 10.04,
+  "end": 10.16
+ },
+ {
+  "word": "going",
+  "start": 10.16,
+  "end": 10.28
+ },
+ {
+  "word": "to",
+  "start": 10.28,
+  "end": 10.32
+ },
+ {
+  "word": "build",
+  "start": 10.32,
+  "end": 10.56
+ },
+ {
+  "word": "it",
+  "start": 10.56,
+  "end": 10.96
+ },
+ {
+  "word": "in",
+  "start": 10.96,
+  "end": 11.08
+ },
+ {
+  "word": "a",
+  "start": 11.08,
+  "end": 11.16
+ },
+ {
+  "word": "way",
+  "start": 11.16,
+  "end": 11.36
+ },
+ {
+  "word": "that",
+  "start": 11.36,
+  "end": 11.6
+ },
+ {
+  "word": "you",
+  "start": 11.6,
+  "end": 11.76
+ },
+ {
+  "word": "can",
+  "start": 11.76,
+  "end": 11.92
+ },
+ {
+  "word": "drive.",
+  "start": 11.92,
+  "end": 13.04
+ },
+ {
+  "word": "You",
+  "start": 13.04,
+  "end": 13.16
+ },
+ {
+  "word": "should",
+  "start": 13.16,
+  "end": 13.44
+ },
+ {
+  "word": "adapt",
+  "start": 13.44,
+  "end": 13.92
+ },
+ {
+  "word": "the",
+  "start": 13.92,
+  "end": 14.0
+ },
+ {
+  "word": "car",
+  "start": 14.0,
+  "end": 14.32
+ },
+ {
+  "word": "to",
+  "start": 14.32,
+  "end": 14.56
+ },
+ {
+  "word": "you.",
+  "start": 14.56,
+  "end": 16.2
+ },
+ {
+  "word": "You",
+  "start": 16.2,
+  "end": 16.28
+ },
+ {
+  "word": "know,",
+  "start": 16.28,
+  "end": 16.36
+ },
+ {
+  "word": "somebody",
+  "start": 16.36,
+  "end": 16.68
+ },
+ {
+  "word": "I",
+  "start": 16.68,
+  "end": 16.72
+ },
+ {
+  "word": "think",
+  "start": 16.72,
+  "end": 16.96
+ },
+ {
+  "word": "had",
+  "start": 16.96,
+  "end": 17.04
+ },
+ {
+  "word": "asked",
+  "start": 17.04,
+  "end": 17.28
+ },
+ {
+  "word": "me",
+  "start": 17.28,
+  "end": 18.2
+ },
+ {
+  "word": "uh",
+  "start": 18.2,
+  "end": 18.6
+ },
+ {
+  "word": "you",
+  "start": 18.6,
+  "end": 18.68
+ },
+ {
+  "word": "know,",
+  "start": 18.68,
+  "end": 18.8
+ },
+ {
+  "word": "Jenson,",
+  "start": 18.8,
+  "end": 19.72
+ },
+ {
+  "word": "if",
+  "start": 19.72,
+  "end": 19.92
+ },
+ {
+  "word": "you",
+  "start": 19.92,
+  "end": 20.92
+ },
+ {
+  "word": "if",
+  "start": 20.92,
+  "end": 21.04
+ },
+ {
+  "word": "you",
+  "start": 21.04,
+  "end": 21.12
+ },
+ {
+  "word": "don't",
+  "start": 21.12,
+  "end": 21.44
+ },
+ {
+  "word": "use",
+  "start": 21.44,
+  "end": 22.8
+ },
+ {
+  "word": "conventional",
+  "start": 22.8,
+  "end": 23.96
+ },
+ {
+  "word": "management",
+  "start": 23.96,
+  "end": 24.52
+ },
+ {
+  "word": "techniques",
+  "start": 24.52,
+  "end": 25.24
+ },
+ {
+  "word": "and",
+  "start": 25.24,
+  "end": 25.4
+ },
+ {
+  "word": "organizational",
+  "start": 25.4,
+  "end": 26.04
+ },
+ {
+  "word": "techniques",
+  "start": 26.04,
+  "end": 27.24
+ },
+ {
+  "word": "you",
+  "start": 27.24,
+  "end": 27.28
+ },
+ {
+  "word": "know,",
+  "start": 27.28,
+  "end": 27.4
+ },
+ {
+  "word": "what's",
+  "start": 27.4,
+  "end": 27.56
+ },
+ {
+  "word": "going",
+  "start": 27.56,
+  "end": 27.68
+ },
+ {
+  "word": "to",
+  "start": 27.68,
+  "end": 27.76
+ },
+ {
+  "word": "happen",
+  "start": 27.76,
+  "end": 28.12
+ },
+ {
+  "word": "when",
+  "start": 28.12,
+  "end": 28.24
+ },
+ {
+  "word": "you",
+  "start": 28.24,
+  "end": 28.36
+ },
+ {
+  "word": "leave",
+  "start": 28.36,
+  "end": 28.56
+ },
+ {
+  "word": "the",
+  "start": 28.56,
+  "end": 28.68
+ },
+ {
+  "word": "company?",
+  "start": 28.68,
+  "end": 30.0
+ },
+ {
+  "word": "Well,",
+  "start": 30.0,
+  "end": 30.36
+ },
+ {
+  "word": "you",
+  "start": 30.36,
+  "end": 30.44
+ },
+ {
+  "word": "know,",
+  "start": 30.44,
+  "end": 30.56
+ },
+ {
+  "word": "when",
+  "start": 30.56,
+  "end": 30.72
+ },
+ {
+  "word": "I",
+  "start": 30.72,
+  "end": 30.8
+ },
+ {
+  "word": "die",
+  "start": 30.8,
+  "end": 31.04
+ },
+ {
+  "word": "on",
+  "start": 31.04,
+  "end": 31.16
+ },
+ {
+  "word": "the",
+  "start": 31.16,
+  "end": 31.24
+ },
+ {
+  "word": "job",
+  "start": 31.24,
+  "end": 32.4
+ },
+ {
+  "word": "um",
+  "start": 32.4,
+  "end": 33.0
+ },
+ {
+  "word": "someday",
+  "start": 33.0,
+  "end": 34.28
+ },
+ {
+  "word": "uh",
+  "start": 34.28,
+  "end": 35.08
+ },
+ {
+  "word": "you",
+  "start": 35.08,
+  "end": 35.16
+ },
+ {
+  "word": "know,",
+  "start": 35.16,
+  "end": 35.32
+ },
+ {
+  "word": "I",
+  "start": 35.32,
+  "end": 35.4
+ },
+ {
+  "word": "told",
+  "start": 35.4,
+  "end": 35.64
+ },
+ {
+  "word": "them",
+  "start": 35.64,
+  "end": 35.96
+ },
+ {
+  "word": "they'll",
+  "start": 35.96,
+  "end": 36.08
+ },
+ {
+  "word": "just",
+  "start": 36.08,
+  "end": 36.28
+ },
+ {
+  "word": "have",
+  "start": 36.28,
+  "end": 36.4
+ },
+ {
+  "word": "to",
+  "start": 36.4,
+  "end": 36.52
+ },
+ {
+  "word": "reshape",
+  "start": 36.52,
+  "end": 36.96
+ },
+ {
+  "word": "the",
+  "start": 36.96,
+  "end": 37.08
+ },
+ {
+  "word": "company",
+  "start": 37.08,
+  "end": 37.52
+ },
+ {
+  "word": "for",
+  "start": 37.52,
+  "end": 37.68
+ },
+ {
+  "word": "the",
+  "start": 37.68,
+  "end": 37.8
+ },
+ {
+  "word": "next",
+  "start": 37.8,
+  "end": 38.04
+ },
+ {
+  "word": "CEO.",
+  "start": 38.04,
+  "end": 39.24
+ },
+ {
+  "word": "And",
+  "start": 39.24,
+  "end": 39.36
+ },
+ {
+  "word": "the",
+  "start": 39.36,
+  "end": 39.44
+ },
+ {
+  "word": "reason",
+  "start": 39.44,
+  "end": 39.92
+ },
+ {
+  "word": "that's",
+  "start": 39.92,
+  "end": 40.56
+ },
+ {
+  "word": "wisdom",
+  "start": 40.56,
+  "end": 41.44
+ },
+ {
+  "word": "is",
+  "start": 41.44,
+  "end": 41.56
+ },
+ {
+  "word": "because",
+  "start": 41.56,
+  "end": 41.92
+ },
+ {
+  "word": "we're",
+  "start": 41.92,
+  "end": 42.04
+ },
+ {
+  "word": "the",
+  "start": 42.04,
+  "end": 42.2
+ },
+ {
+  "word": "F1",
+  "start": 42.2,
+  "end": 42.64
+ },
+ {
+  "word": "drivers.",
+  "start": 42.64,
+  "end": 43.8
+ },
+ {
+  "word": "You",
+  "start": 43.8,
+  "end": 43.84
+ },
+ {
+  "word": "know,",
+  "start": 43.84,
+  "end": 43.96
+ },
+ {
+  "word": "we're",
+  "start": 43.96,
+  "end": 44.08
+ },
+ {
+  "word": "the",
+  "start": 44.08,
+  "end": 44.2
+ },
+ {
+  "word": "racers.",
+  "start": 44.2,
+  "end": 45.44
+ },
+ {
+  "word": "And",
+  "start": 45.44,
+  "end": 45.8
+ },
+ {
+  "word": "the",
+  "start": 45.8,
+  "end": 45.92
+ },
+ {
+  "word": "world",
+  "start": 45.92,
+  "end": 46.16
+ },
+ {
+  "word": "is",
+  "start": 46.16,
+  "end": 46.28
+ },
+ {
+  "word": "really",
+  "start": 46.28,
+  "end": 46.52
+ },
+ {
+  "word": "competitive",
+  "start": 46.52,
+  "end": 47.68
+ },
+ {
+  "word": "and",
+  "start": 47.68,
+  "end": 47.92
+ },
+ {
+  "word": "we've",
+  "start": 47.92,
+  "end": 48.08
+ },
+ {
+  "word": "got",
+  "start": 48.08,
+  "end": 48.24
+ },
+ {
+  "word": "to",
+  "start": 48.24,
+  "end": 48.28
+ },
+ {
+  "word": "stay",
+  "start": 48.28,
+  "end": 48.8
+ },
+ {
+  "word": "we've",
+  "start": 48.8,
+  "end": 48.96
+ },
+ {
+  "word": "got",
+  "start": 48.96,
+  "end": 49.12
+ },
+ {
+  "word": "to",
+  "start": 49.12,
+  "end": 49.56
+ },
+ {
+  "word": "you",
+  "start": 49.56,
+  "end": 49.64
+ },
+ {
+  "word": "know,",
+  "start": 49.64,
+  "end": 49.72
+ },
+ {
+  "word": "we've",
+  "start": 49.72,
+  "end": 49.84
+ },
+ {
+  "word": "got",
+  "start": 49.84,
+  "end": 49.96
+ },
+ {
+  "word": "to",
+  "start": 49.96,
+  "end": 50.0
+ },
+ {
+  "word": "win.",
+  "start": 50.0,
+  "end": 51.0
+ },
+ {
+  "word": "And",
+  "start": 51.0,
+  "end": 51.04
+ },
+ {
+  "word": "we've",
+  "start": 51.04,
+  "end": 51.16
+ },
+ {
+  "word": "got",
+  "start": 51.16,
+  "end": 51.24
+ },
+ {
+  "word": "to",
+  "start": 51.24,
+  "end": 51.32
+ },
+ {
+  "word": "achieve",
+  "start": 51.32,
+  "end": 51.72
+ },
+ {
+  "word": "our",
+  "start": 51.72,
+  "end": 51.8
+ },
+ {
+  "word": "mission.",
+  "start": 51.8,
+  "end": 52.4
+ },
+ {
+  "word": "And",
+  "start": 52.4,
+  "end": 52.52
+ },
+ {
+  "word": "so",
+  "start": 52.52,
+  "end": 52.76
+ },
+ {
+  "word": "whatever",
+  "start": 52.76,
+  "end": 53.08
+ },
+ {
+  "word": "it",
+  "start": 53.08,
+  "end": 53.16
+ },
+ {
+  "word": "takes",
+  "start": 53.16,
+  "end": 53.52
+ },
+ {
+  "word": "to",
+  "start": 53.52,
+  "end": 54.12
+ },
+ {
+  "word": "fit",
+  "start": 54.12,
+  "end": 54.36
+ },
+ {
+  "word": "the",
+  "start": 54.36,
+  "end": 54.48
+ },
+ {
+  "word": "car",
+  "start": 54.48,
+  "end": 54.8
+ },
+ {
+  "word": "to",
+  "start": 54.8,
+  "end": 54.96
+ },
+ {
+  "word": "you",
+  "start": 54.96,
+  "end": 55.92
+ },
+ {
+  "word": "whatever",
+  "start": 55.92,
+  "end": 56.16
+ },
+ {
+  "word": "it",
+  "start": 56.16,
+  "end": 56.24
+ },
+ {
+  "word": "takes",
+  "start": 56.24,
+  "end": 56.48
+ },
+ {
+  "word": "to",
+  "start": 56.48,
+  "end": 56.6
+ },
+ {
+  "word": "fit",
+  "start": 56.6,
+  "end": 56.8
+ },
+ {
+  "word": "the",
+  "start": 56.8,
+  "end": 56.92
+ },
+ {
+  "word": "organization",
+  "start": 56.92,
+  "end": 57.52
+ },
+ {
+  "word": "to",
+  "start": 57.52,
+  "end": 57.68
+ },
+ {
+  "word": "you,",
+  "start": 57.68,
+  "end": 58.16
+ },
+ {
+  "word": "that's",
+  "start": 58.16,
+  "end": 58.36
+ },
+ {
+  "word": "what",
+  "start": 58.36,
+  "end": 58.52
+ },
+ {
+  "word": "you",
+  "start": 58.52,
+  "end": 58.6
+ },
+ {
+  "word": "got",
+  "start": 58.6,
+  "end": 58.68
+ },
+ {
+  "word": "to",
+  "start": 58.68,
+  "end": 58.76
+ },
+ {
+  "word": "do.",
+  "start": 58.76,
+  "end": 59.32
+ },
+ {
+  "word": "And",
+  "start": 59.32,
+  "end": 59.44
+ },
+ {
+  "word": "the",
+  "start": 59.44,
+  "end": 59.52
+ },
+ {
+  "word": "next",
+  "start": 59.52,
+  "end": 59.76
+ },
+ {
+  "word": "CEO,",
+  "start": 59.76,
+  "end": 60.12
+ },
+ {
+  "word": "whatever",
+  "start": 60.12,
+  "end": 60.4
+ },
+ {
+  "word": "the",
+  "start": 60.4,
+  "end": 60.48
+ },
+ {
+  "word": "personality",
+  "start": 60.48,
+  "end": 61.16
+ },
+ {
+  "word": "is,",
+  "start": 61.16,
+  "end": 61.32
+ },
+ {
+  "word": "they",
+  "start": 61.32,
+  "end": 61.4
+ },
+ {
+  "word": "can",
+  "start": 61.4,
+  "end": 61.52
+ },
+ {
+  "word": "figure",
+  "start": 61.52,
+  "end": 61.76
+ },
+ {
+  "word": "it",
+  "start": 61.76,
+  "end": 61.88
+ },
+ {
+  "word": "out.",
+  "start": 61.88,
+  "end": 62.72
+ },
+ {
+  "word": "Amazing.",
+  "start": 62.72,
+  "end": 63.48
+ },
+ {
+  "word": "I",
+  "start": 63.48,
+  "end": 63.52
+ },
+ {
+  "word": "mean,",
+  "start": 63.52,
+  "end": 63.68
+ },
+ {
+  "word": "that",
+  "start": 63.68,
+  "end": 64.2
+ },
+ {
+  "word": "it",
+  "start": 64.2,
+  "end": 64.32
+ },
+ {
+  "word": "does",
+  "start": 64.32,
+  "end": 64.48
+ },
+ {
+  "word": "seem",
+  "start": 64.48,
+  "end": 64.68
+ },
+ {
+  "word": "like",
+  "start": 64.68,
+  "end": 65.12
+ },
+ {
+  "word": "um",
+  "start": 65.12,
+  "end": 65.88
+ },
+ {
+  "word": "any",
+  "start": 65.88,
+  "end": 66.12
+ },
+ {
+  "word": "change",
+  "start": 66.12,
+  "end": 66.6
+ },
+ {
+  "word": "you",
+  "start": 66.6,
+  "end": 66.72
+ },
+ {
+  "word": "make",
+  "start": 66.72,
+  "end": 66.88
+ },
+ {
+  "word": "to",
+  "start": 66.88,
+  "end": 67.0
+ },
+ {
+  "word": "the",
+  "start": 67.0,
+  "end": 67.12
+ },
+ {
+  "word": "car",
+  "start": 67.12,
+  "end": 67.68
+ },
+ {
+  "word": "will",
+  "start": 67.68,
+  "end": 67.8
+ },
+ {
+  "word": "just",
+  "start": 67.8,
+  "end": 68.04
+ },
+ {
+  "word": "slow",
+  "start": 68.04,
+  "end": 68.24
+ },
+ {
+  "word": "you",
+  "start": 68.24,
+  "end": 68.4
+ },
+ {
+  "word": "down",
+  "start": 68.4,
+  "end": 68.72
+ },
+ {
+  "word": "and",
+  "start": 68.72,
+  "end": 68.88
+ },
+ {
+  "word": "lose",
+  "start": 68.88,
+  "end": 69.08
+ },
+ {
+  "word": "you",
+  "start": 69.08,
+  "end": 69.2
+ },
+ {
+  "word": "races",
+  "start": 69.2,
+  "end": 70.32
+ },
+ {
+  "word": "that",
+  "start": 70.32,
+  "end": 70.72
+ },
+ {
+  "word": "you",
+  "start": 70.72,
+  "end": 70.8
+ },
+ {
+  "word": "know,",
+  "start": 70.8,
+  "end": 70.92
+ },
+ {
+  "word": "isn't",
+  "start": 70.92,
+  "end": 71.36
+ },
+ {
+  "word": "fit",
+  "start": 71.36,
+  "end": 71.6
+ },
+ {
+  "word": "to",
+  "start": 71.6,
+  "end": 71.72
+ },
+ {
+  "word": "you.",
+  "start": 71.72,
+  "end": 72.28
+ },
+ {
+  "word": "Yeah,",
+  "start": 72.28,
+  "end": 72.56
+ },
+ {
+  "word": "or",
+  "start": 72.56,
+  "end": 72.88
+ },
+ {
+  "word": "we're",
+  "start": 72.88,
+  "end": 73.04
+ },
+ {
+  "word": "constantly",
+  "start": 73.04,
+  "end": 73.96
+ },
+ {
+  "word": "tweaking",
+  "start": 73.96,
+  "end": 74.36
+ },
+ {
+  "word": "the",
+  "start": 74.36,
+  "end": 74.44
+ },
+ {
+  "word": "car",
+  "start": 74.44,
+  "end": 75.0
+ },
+ {
+  "word": "to",
+  "start": 75.0,
+  "end": 75.32
+ },
+ {
+  "word": "our",
+  "start": 75.32,
+  "end": 75.6
+ },
+ {
+  "word": "needs.",
+  "start": 75.6,
+  "end": 76.16
+ },
+ {
+  "word": "And",
+  "start": 76.16,
+  "end": 76.28
+ },
+ {
+  "word": "I'm",
+  "start": 76.28,
+  "end": 76.52
+ },
+ {
+  "word": "that's",
+  "start": 76.52,
+  "end": 77.08
+ },
+ {
+  "word": "really",
+  "start": 77.08,
+  "end": 77.36
+ },
+ {
+  "word": "what",
+  "start": 77.36,
+  "end": 77.48
+ },
+ {
+  "word": "I'm",
+  "start": 77.48,
+  "end": 77.6
+ },
+ {
+  "word": "doing",
+  "start": 77.6,
+  "end": 77.84
+ },
+ {
+  "word": "all",
+  "start": 77.84,
+  "end": 77.96
+ },
+ {
+  "word": "the",
+  "start": 77.96,
+  "end": 78.04
+ },
+ {
+  "word": "time.",
+  "start": 78.04,
+  "end": 78.64
+ },
+ {
+  "word": "I'm",
+  "start": 78.64,
+  "end": 78.8
+ },
+ {
+  "word": "constantly",
+  "start": 78.8,
+  "end": 79.4
+ },
+ {
+  "word": "tweaking",
+  "start": 79.4,
+  "end": 79.76
+ },
+ {
+  "word": "the",
+  "start": 79.76,
+  "end": 79.88
+ },
+ {
+  "word": "company,",
+  "start": 79.88,
+  "end": 80.6
+ },
+ {
+  "word": "constantly",
+  "start": 80.6,
+  "end": 81.2
+ },
+ {
+  "word": "reshaping",
+  "start": 81.2,
+  "end": 81.8
+ },
+ {
+  "word": "business",
+  "start": 81.8,
+  "end": 82.12
+ },
+ {
+  "word": "processes",
+  "start": 82.12,
+  "end": 82.8
+ },
+ {
+  "word": "and",
+  "start": 82.8,
+  "end": 82.88
+ },
+ {
+  "word": "the",
+  "start": 82.88,
+  "end": 82.96
+ },
+ {
+  "word": "way",
+  "start": 82.96,
+  "end": 83.12
+ },
+ {
+  "word": "things",
+  "start": 83.12,
+  "end": 83.4
+ },
+ {
+  "word": "work",
+  "start": 83.4,
+  "end": 84.08
+ },
+ {
+  "word": "so",
+  "start": 84.08,
+  "end": 84.32
+ },
+ {
+  "word": "that",
+  "start": 84.32,
+  "end": 84.56
+ },
+ {
+  "word": "I",
+  "start": 84.56,
+  "end": 84.64
+ },
+ {
+  "word": "can",
+  "start": 84.64,
+  "end": 85.16
+ },
+ {
+  "word": "you",
+  "start": 85.16,
+  "end": 85.24
+ },
+ {
+  "word": "know,",
+  "start": 85.24,
+  "end": 85.92
+ },
+ {
+  "word": "be",
+  "start": 85.92,
+  "end": 86.08
+ },
+ {
+  "word": "more",
+  "start": 86.08,
+  "end": 86.36
+ },
+ {
+  "word": "effective",
+  "start": 86.36,
+  "end": 86.8
+ },
+ {
+  "word": "for",
+  "start": 86.8,
+  "end": 86.92
+ },
+ {
+  "word": "the",
+  "start": 86.92,
+  "end": 87.0
+ },
+ {
+  "word": "company.",
+  "start": 87.0,
+  "end": 87.96
+ },
+ {
+  "word": "True",
+  "start": 87.96,
+  "end": 88.12
+ },
+ {
+  "word": "founder",
+  "start": 88.12,
+  "end": 88.4
+ },
+ {
+  "word": "mode.",
+  "start": 88.4,
+  "end": 89.0
+ },
+ {
+  "word": "Yeah,",
+  "start": 89.0,
+  "end": 89.32
+ },
+ {
+  "word": "founder",
+  "start": 89.32,
+  "end": 89.56
+ },
+ {
+  "word": "mode.",
+  "start": 89.56,
+  "end": 90.12
+ },
+ {
+  "word": "Founder",
+  "start": 90.12,
+  "end": 90.48
+ },
+ {
+  "word": "mode",
+  "start": 90.48,
+  "end": 90.76
+ },
+ {
+  "word": "could",
+  "start": 90.76,
+  "end": 90.96
+ },
+ {
+  "word": "scale",
+  "start": 90.96,
+  "end": 91.36
+ },
+ {
+  "word": "for",
+  "start": 91.36,
+  "end": 91.52
+ },
+ {
+  "word": "34",
+  "start": 91.52,
+  "end": 92.28
+ },
+ {
+  "word": "years.",
+  "start": 92.28,
+  "end": 92.8
+ },
+ {
+  "word": "That's",
+  "start": 92.8,
+  "end": 93.04
+ },
+ {
+  "word": "right.",
+  "start": 93.04,
+  "end": 93.4
+ },
+ {
+  "word": "From",
+  "start": 93.4,
+  "end": 93.7
+ }
+]

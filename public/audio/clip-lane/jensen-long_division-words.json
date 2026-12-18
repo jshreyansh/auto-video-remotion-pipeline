@@ -1,0 +1,627 @@
+[
+ {
+  "word": "in",
+  "start": 0.4,
+  "end": 0.52
+ },
+ {
+  "word": "my",
+  "start": 0.52,
+  "end": 0.72
+ },
+ {
+  "word": "generation,",
+  "start": 0.72,
+  "end": 1.4
+ },
+ {
+  "word": "when",
+  "start": 1.4,
+  "end": 1.52
+ },
+ {
+  "word": "I",
+  "start": 1.52,
+  "end": 1.6
+ },
+ {
+  "word": "was",
+  "start": 1.6,
+  "end": 2.24
+ },
+ {
+  "word": "when",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "word": "I",
+  "start": 2.4,
+  "end": 2.44
+ },
+ {
+  "word": "was",
+  "start": 2.44,
+  "end": 2.56
+ },
+ {
+  "word": "growing",
+  "start": 2.56,
+  "end": 2.8
+ },
+ {
+  "word": "up,",
+  "start": 2.8,
+  "end": 2.92
+ },
+ {
+  "word": "we",
+  "start": 2.92,
+  "end": 3.0
+ },
+ {
+  "word": "had",
+  "start": 3.0,
+  "end": 3.12
+ },
+ {
+  "word": "to",
+  "start": 3.12,
+  "end": 3.2
+ },
+ {
+  "word": "do",
+  "start": 3.2,
+  "end": 3.36
+ },
+ {
+  "word": "long",
+  "start": 3.36,
+  "end": 3.64
+ },
+ {
+  "word": "division.",
+  "start": 3.64,
+  "end": 4.6
+ },
+ {
+  "word": "I",
+  "start": 4.6,
+  "end": 4.64
+ },
+ {
+  "word": "mean,",
+  "start": 4.64,
+  "end": 5.08
+ },
+ {
+  "word": "for",
+  "start": 5.08,
+  "end": 5.24
+ },
+ {
+  "word": "God's",
+  "start": 5.24,
+  "end": 5.52
+ },
+ {
+  "word": "sakes,",
+  "start": 5.52,
+  "end": 6.04
+ },
+ {
+  "word": "who",
+  "start": 6.04,
+  "end": 6.2
+ },
+ {
+  "word": "has",
+  "start": 6.2,
+  "end": 6.36
+ },
+ {
+  "word": "to",
+  "start": 6.36,
+  "end": 6.48
+ },
+ {
+  "word": "learn",
+  "start": 6.48,
+  "end": 6.76
+ },
+ {
+  "word": "long",
+  "start": 6.76,
+  "end": 6.96
+ },
+ {
+  "word": "division,",
+  "start": 6.96,
+  "end": 7.64
+ },
+ {
+  "word": "you",
+  "start": 7.64,
+  "end": 7.72
+ },
+ {
+  "word": "know?",
+  "start": 7.72,
+  "end": 8.36
+ },
+ {
+  "word": "And",
+  "start": 8.36,
+  "end": 8.44
+ },
+ {
+  "word": "so,",
+  "start": 8.44,
+  "end": 8.56
+ },
+ {
+  "word": "that",
+  "start": 8.56,
+  "end": 8.72
+ },
+ {
+  "word": "got",
+  "start": 8.72,
+  "end": 8.88
+ },
+ {
+  "word": "coded",
+  "start": 8.88,
+  "end": 9.24
+ },
+ {
+  "word": "away,",
+  "start": 9.24,
+  "end": 9.52
+ },
+ {
+  "word": "that",
+  "start": 9.52,
+  "end": 9.68
+ },
+ {
+  "word": "got",
+  "start": 9.68,
+  "end": 9.96
+ },
+ {
+  "word": "automated",
+  "start": 9.96,
+  "end": 10.4
+ },
+ {
+  "word": "away.",
+  "start": 10.4,
+  "end": 11.28
+ },
+ {
+  "word": "And",
+  "start": 11.28,
+  "end": 11.4
+ },
+ {
+  "word": "so,",
+  "start": 11.4,
+  "end": 11.56
+ },
+ {
+  "word": "I",
+  "start": 11.56,
+  "end": 11.64
+ },
+ {
+  "word": "think",
+  "start": 11.64,
+  "end": 11.8
+ },
+ {
+  "word": "the",
+  "start": 11.8,
+  "end": 11.92
+ },
+ {
+  "word": "simple",
+  "start": 11.92,
+  "end": 12.36
+ },
+ {
+  "word": "stuff",
+  "start": 12.36,
+  "end": 12.88
+ },
+ {
+  "word": "is",
+  "start": 12.88,
+  "end": 13.04
+ },
+ {
+  "word": "going",
+  "start": 13.04,
+  "end": 13.16
+ },
+ {
+  "word": "to",
+  "start": 13.16,
+  "end": 13.24
+ },
+ {
+  "word": "get",
+  "start": 13.24,
+  "end": 13.4
+ },
+ {
+  "word": "automated",
+  "start": 13.4,
+  "end": 13.84
+ },
+ {
+  "word": "away,",
+  "start": 13.84,
+  "end": 14.08
+ },
+ {
+  "word": "but",
+  "start": 14.08,
+  "end": 14.24
+ },
+ {
+  "word": "the",
+  "start": 14.24,
+  "end": 14.36
+ },
+ {
+  "word": "hard",
+  "start": 14.36,
+  "end": 14.76
+ },
+ {
+  "word": "problems,",
+  "start": 14.76,
+  "end": 15.72
+ },
+ {
+  "word": "the",
+  "start": 15.72,
+  "end": 15.84
+ },
+ {
+  "word": "hard",
+  "start": 15.84,
+  "end": 16.2
+ },
+ {
+  "word": "sciences,",
+  "start": 16.2,
+  "end": 17.24
+ },
+ {
+  "word": "um",
+  "start": 17.24,
+  "end": 17.68
+ },
+ {
+  "word": "physics,",
+  "start": 17.68,
+  "end": 18.12
+ },
+ {
+  "word": "chemistry,",
+  "start": 18.12,
+  "end": 18.64
+ },
+ {
+  "word": "biology,",
+  "start": 18.64,
+  "end": 19.84
+ },
+ {
+  "word": "uh",
+  "start": 19.84,
+  "end": 20.16
+ },
+ {
+  "word": "you",
+  "start": 20.16,
+  "end": 20.28
+ },
+ {
+  "word": "know,",
+  "start": 20.28,
+  "end": 21.0
+ },
+ {
+  "word": "computer",
+  "start": 21.0,
+  "end": 21.36
+ },
+ {
+  "word": "science,",
+  "start": 21.36,
+  "end": 22.24
+ },
+ {
+  "word": "uh",
+  "start": 22.24,
+  "end": 22.4
+ },
+ {
+  "word": "computer",
+  "start": 22.4,
+  "end": 22.8
+ },
+ {
+  "word": "engineering,",
+  "start": 22.8,
+  "end": 23.4
+ },
+ {
+  "word": "systems",
+  "start": 23.4,
+  "end": 23.88
+ },
+ {
+  "word": "thinking,",
+  "start": 23.88,
+  "end": 25.0
+ },
+ {
+  "word": "uh",
+  "start": 25.0,
+  "end": 25.28
+ },
+ {
+  "word": "you",
+  "start": 25.28,
+  "end": 25.4
+ },
+ {
+  "word": "know,",
+  "start": 25.4,
+  "end": 25.52
+ },
+ {
+  "word": "all",
+  "start": 25.52,
+  "end": 26.04
+ },
+ {
+  "word": "and",
+  "start": 26.04,
+  "end": 26.32
+ },
+ {
+  "word": "and",
+  "start": 26.32,
+  "end": 26.56
+ },
+ {
+  "word": "particularly",
+  "start": 26.56,
+  "end": 27.2
+ },
+ {
+  "word": "the",
+  "start": 27.2,
+  "end": 27.36
+ },
+ {
+  "word": "domains",
+  "start": 27.36,
+  "end": 27.76
+ },
+ {
+  "word": "that",
+  "start": 27.76,
+  "end": 27.88
+ },
+ {
+  "word": "are",
+  "start": 27.88,
+  "end": 28.04
+ },
+ {
+  "word": "intersecting,",
+  "start": 28.04,
+  "end": 29.48
+ },
+ {
+  "word": "uh",
+  "start": 29.48,
+  "end": 29.76
+ },
+ {
+  "word": "those",
+  "start": 29.76,
+  "end": 30.04
+ },
+ {
+  "word": "hard",
+  "start": 30.04,
+  "end": 30.32
+ },
+ {
+  "word": "problems",
+  "start": 30.32,
+  "end": 30.76
+ },
+ {
+  "word": "will",
+  "start": 30.76,
+  "end": 30.88
+ },
+ {
+  "word": "never",
+  "start": 30.88,
+  "end": 31.16
+ },
+ {
+  "word": "go",
+  "start": 31.16,
+  "end": 31.28
+ },
+ {
+  "word": "away.",
+  "start": 31.28,
+  "end": 32.12
+ },
+ {
+  "word": "And",
+  "start": 32.12,
+  "end": 32.28
+ },
+ {
+  "word": "so,",
+  "start": 32.28,
+  "end": 32.84
+ },
+ {
+  "word": "AI",
+  "start": 32.84,
+  "end": 33.2
+ },
+ {
+  "word": "is",
+  "start": 33.2,
+  "end": 33.4
+ },
+ {
+  "word": "just",
+  "start": 33.4,
+  "end": 33.68
+ },
+ {
+  "word": "an",
+  "start": 33.68,
+  "end": 33.8
+ },
+ {
+  "word": "incredible",
+  "start": 33.8,
+  "end": 34.44
+ },
+ {
+  "word": "tool",
+  "start": 34.44,
+  "end": 34.76
+ },
+ {
+  "word": "that",
+  "start": 34.76,
+  "end": 35.0
+ },
+ {
+  "word": "helps",
+  "start": 35.0,
+  "end": 35.28
+ },
+ {
+  "word": "us",
+  "start": 35.28,
+  "end": 35.44
+ },
+ {
+  "word": "become",
+  "start": 35.44,
+  "end": 35.92
+ },
+ {
+  "word": "even",
+  "start": 35.92,
+  "end": 36.24
+ },
+ {
+  "word": "more",
+  "start": 36.24,
+  "end": 36.6
+ },
+ {
+  "word": "ambitious.",
+  "start": 36.6,
+  "end": 37.84
+ },
+ {
+  "word": "Even",
+  "start": 37.84,
+  "end": 38.2
+ },
+ {
+  "word": "more",
+  "start": 38.2,
+  "end": 39.2
+ },
+ {
+  "word": "um",
+  "start": 39.2,
+  "end": 39.6
+ },
+ {
+  "word": "impatient",
+  "start": 39.6,
+  "end": 40.8
+ },
+ {
+  "word": "about",
+  "start": 40.8,
+  "end": 41.08
+ },
+ {
+  "word": "solving",
+  "start": 41.08,
+  "end": 41.52
+ },
+ {
+  "word": "these",
+  "start": 41.52,
+  "end": 41.76
+ },
+ {
+  "word": "extraordinarily",
+  "start": 41.76,
+  "end": 42.52
+ },
+ {
+  "word": "large",
+  "start": 42.52,
+  "end": 43.12
+ },
+ {
+  "word": "and",
+  "start": 43.12,
+  "end": 43.6
+ },
+ {
+  "word": "incredibly",
+  "start": 43.6,
+  "end": 44.08
+ },
+ {
+  "word": "hard",
+  "start": 44.08,
+  "end": 44.32
+ },
+ {
+  "word": "problems",
+  "start": 44.32,
+  "end": 45.48
+ },
+ {
+  "word": "uh",
+  "start": 45.48,
+  "end": 45.64
+ },
+ {
+  "word": "than",
+  "start": 45.64,
+  "end": 45.8
+ },
+ {
+  "word": "before.",
+  "start": 45.8,
+  "end": 46.1
+ }
+]

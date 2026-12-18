@@ -1,0 +1,192 @@
+[
+ {
+  "word": "70",
+  "start": 0.0,
+  "end": 0.194
+ },
+ {
+  "word": "to",
+  "start": 0.194,
+  "end": 0.388
+ },
+ {
+  "word": "80%",
+  "start": 0.388,
+  "end": 0.582
+ },
+ {
+  "word": "of",
+  "start": 0.582,
+  "end": 0.776
+ },
+ {
+  "word": "my",
+  "start": 0.776,
+  "end": 0.97
+ },
+ {
+  "word": "work",
+  "start": 0.97,
+  "end": 1.164
+ },
+ {
+  "word": "is",
+  "start": 1.164,
+  "end": 1.375
+ },
+ {
+  "word": "done",
+  "start": 1.375,
+  "end": 1.828
+ },
+ {
+  "word": "on",
+  "start": 1.828,
+  "end": 2.281
+ },
+ {
+  "word": "Claude",
+  "start": 2.281,
+  "end": 2.734
+ },
+ {
+  "word": "Tag,",
+  "start": 2.734,
+  "end": 3.501
+ },
+ {
+  "word": "and",
+  "start": 3.501,
+  "end": 3.745
+ },
+ {
+  "word": "the",
+  "start": 3.745,
+  "end": 3.989
+ },
+ {
+  "word": "remaining",
+  "start": 3.989,
+  "end": 4.233
+ },
+ {
+  "word": "20%",
+  "start": 4.233,
+  "end": 4.477
+ },
+ {
+  "word": "is",
+  "start": 4.477,
+  "end": 4.721
+ },
+ {
+  "word": "done",
+  "start": 4.721,
+  "end": 5.087
+ },
+ {
+  "word": "by",
+  "start": 5.087,
+  "end": 5.263
+ },
+ {
+  "word": "opening",
+  "start": 5.263,
+  "end": 5.439
+ },
+ {
+  "word": "the",
+  "start": 5.439,
+  "end": 5.615
+ },
+ {
+  "word": "TUI",
+  "start": 5.615,
+  "end": 5.791
+ },
+ {
+  "word": "version",
+  "start": 5.791,
+  "end": 5.967
+ },
+ {
+  "word": "or",
+  "start": 5.967,
+  "end": 6.143
+ },
+ {
+  "word": "the",
+  "start": 6.143,
+  "end": 6.319
+ },
+ {
+  "word": "desktop",
+  "start": 6.319,
+  "end": 6.495
+ },
+ {
+  "word": "app",
+  "start": 6.495,
+  "end": 9.113
+ },
+ {
+  "word": "when",
+  "start": 9.113,
+  "end": 9.279
+ },
+ {
+  "word": "I",
+  "start": 9.279,
+  "end": 9.445
+ },
+ {
+  "word": "want",
+  "start": 9.445,
+  "end": 9.611
+ },
+ {
+  "word": "to",
+  "start": 9.611,
+  "end": 9.777
+ },
+ {
+  "word": "refine",
+  "start": 9.777,
+  "end": 9.943
+ },
+ {
+  "word": "something",
+  "start": 9.943,
+  "end": 10.109
+ },
+ {
+  "word": "or",
+  "start": 10.109,
+  "end": 10.275
+ },
+ {
+  "word": "manage",
+  "start": 10.275,
+  "end": 10.441
+ },
+ {
+  "word": "the",
+  "start": 10.441,
+  "end": 10.607
+ },
+ {
+  "word": "cloud",
+  "start": 10.607,
+  "end": 10.773
+ },
+ {
+  "word": "in",
+  "start": 10.773,
+  "end": 10.939
+ },
+ {
+  "word": "detail.",
+  "start": 10.939,
+  "end": 11.289
+ }
+]

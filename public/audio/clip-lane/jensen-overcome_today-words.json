@@ -1,0 +1,1237 @@
+[
+ {
+  "word": "You",
+  "start": 0.4,
+  "end": 0.52
+ },
+ {
+  "word": "want",
+  "start": 0.52,
+  "end": 0.76
+ },
+ {
+  "word": "your",
+  "start": 0.76,
+  "end": 0.88
+ },
+ {
+  "word": "mind",
+  "start": 0.88,
+  "end": 1.24
+ },
+ {
+  "word": "to",
+  "start": 1.24,
+  "end": 1.36
+ },
+ {
+  "word": "be,",
+  "start": 1.36,
+  "end": 1.84
+ },
+ {
+  "word": "how",
+  "start": 1.84,
+  "end": 2.0
+ },
+ {
+  "word": "hard",
+  "start": 2.0,
+  "end": 2.24
+ },
+ {
+  "word": "can",
+  "start": 2.24,
+  "end": 2.36
+ },
+ {
+  "word": "it",
+  "start": 2.36,
+  "end": 2.44
+ },
+ {
+  "word": "be?",
+  "start": 2.44,
+  "end": 3.32
+ },
+ {
+  "word": "And",
+  "start": 3.32,
+  "end": 3.44
+ },
+ {
+  "word": "let",
+  "start": 3.44,
+  "end": 3.64
+ },
+ {
+  "word": "the",
+  "start": 3.64,
+  "end": 3.76
+ },
+ {
+  "word": "suffering",
+  "start": 3.76,
+  "end": 4.36
+ },
+ {
+  "word": "come",
+  "start": 4.36,
+  "end": 4.6
+ },
+ {
+  "word": "to",
+  "start": 4.6,
+  "end": 4.84
+ },
+ {
+  "word": "you",
+  "start": 4.84,
+  "end": 6.68
+ },
+ {
+  "word": "a",
+  "start": 6.68,
+  "end": 6.76
+ },
+ {
+  "word": "little",
+  "start": 6.76,
+  "end": 7.08
+ },
+ {
+  "word": "bit",
+  "start": 7.08,
+  "end": 7.28
+ },
+ {
+  "word": "at",
+  "start": 7.28,
+  "end": 7.44
+ },
+ {
+  "word": "a",
+  "start": 7.44,
+  "end": 7.48
+ },
+ {
+  "word": "time.",
+  "start": 7.48,
+  "end": 8.8
+ },
+ {
+  "word": "You",
+  "start": 8.8,
+  "end": 8.88
+ },
+ {
+  "word": "know,",
+  "start": 8.88,
+  "end": 9.08
+ },
+ {
+  "word": "don't",
+  "start": 9.08,
+  "end": 10.28
+ },
+ {
+  "word": "don't",
+  "start": 10.28,
+  "end": 10.6
+ },
+ {
+  "word": "imagine",
+  "start": 10.6,
+  "end": 11.24
+ },
+ {
+  "word": "how",
+  "start": 11.24,
+  "end": 11.4
+ },
+ {
+  "word": "hard",
+  "start": 11.4,
+  "end": 11.64
+ },
+ {
+  "word": "it's",
+  "start": 11.64,
+  "end": 11.76
+ },
+ {
+  "word": "going",
+  "start": 11.76,
+  "end": 11.88
+ },
+ {
+  "word": "to",
+  "start": 11.88,
+  "end": 11.96
+ },
+ {
+  "word": "be",
+  "start": 11.96,
+  "end": 12.6
+ },
+ {
+  "word": "and",
+  "start": 12.6,
+  "end": 12.76
+ },
+ {
+  "word": "let",
+  "start": 12.76,
+  "end": 12.96
+ },
+ {
+  "word": "all",
+  "start": 12.96,
+  "end": 13.2
+ },
+ {
+  "word": "of",
+  "start": 13.2,
+  "end": 13.28
+ },
+ {
+  "word": "that",
+  "start": 13.28,
+  "end": 13.64
+ },
+ {
+  "word": "turn",
+  "start": 13.64,
+  "end": 13.92
+ },
+ {
+  "word": "into",
+  "start": 13.92,
+  "end": 14.24
+ },
+ {
+  "word": "anxiety",
+  "start": 14.24,
+  "end": 15.08
+ },
+ {
+  "word": "and",
+  "start": 15.08,
+  "end": 15.4
+ },
+ {
+  "word": "not",
+  "start": 15.4,
+  "end": 15.68
+ },
+ {
+  "word": "doing",
+  "start": 15.68,
+  "end": 15.96
+ },
+ {
+  "word": "something",
+  "start": 15.96,
+  "end": 16.32
+ },
+ {
+  "word": "about",
+  "start": 16.32,
+  "end": 16.6
+ },
+ {
+  "word": "it.",
+  "start": 16.6,
+  "end": 17.64
+ },
+ {
+  "word": "You",
+  "start": 17.64,
+  "end": 17.72
+ },
+ {
+  "word": "want",
+  "start": 17.72,
+  "end": 17.84
+ },
+ {
+  "word": "to",
+  "start": 17.84,
+  "end": 17.92
+ },
+ {
+  "word": "imagine",
+  "start": 17.92,
+  "end": 18.4
+ },
+ {
+  "word": "your",
+  "start": 18.4,
+  "end": 18.6
+ },
+ {
+  "word": "head,",
+  "start": 18.6,
+  "end": 19.16
+ },
+ {
+  "word": "how",
+  "start": 19.16,
+  "end": 19.32
+ },
+ {
+  "word": "hard",
+  "start": 19.32,
+  "end": 19.52
+ },
+ {
+  "word": "can",
+  "start": 19.52,
+  "end": 19.64
+ },
+ {
+  "word": "it",
+  "start": 19.64,
+  "end": 19.72
+ },
+ {
+  "word": "be?",
+  "start": 19.72,
+  "end": 20.16
+ },
+ {
+  "word": "You",
+  "start": 20.16,
+  "end": 20.28
+ },
+ {
+  "word": "know,",
+  "start": 20.28,
+  "end": 20.4
+ },
+ {
+  "word": "I've",
+  "start": 20.4,
+  "end": 20.48
+ },
+ {
+  "word": "got",
+  "start": 20.48,
+  "end": 20.6
+ },
+ {
+  "word": "a",
+  "start": 20.6,
+  "end": 20.64
+ },
+ {
+  "word": "whole",
+  "start": 20.64,
+  "end": 20.8
+ },
+ {
+  "word": "bunch",
+  "start": 20.8,
+  "end": 20.96
+ },
+ {
+  "word": "of",
+  "start": 20.96,
+  "end": 21.4
+ },
+ {
+  "word": "I've",
+  "start": 21.4,
+  "end": 21.52
+ },
+ {
+  "word": "got",
+  "start": 21.52,
+  "end": 21.68
+ },
+ {
+  "word": "a",
+  "start": 21.68,
+  "end": 21.72
+ },
+ {
+  "word": "bunch",
+  "start": 21.72,
+  "end": 21.92
+ },
+ {
+  "word": "of",
+  "start": 21.92,
+  "end": 22.04
+ },
+ {
+  "word": "AI",
+  "start": 22.04,
+  "end": 22.28
+ },
+ {
+  "word": "agents",
+  "start": 22.28,
+  "end": 22.72
+ },
+ {
+  "word": "helping",
+  "start": 22.72,
+  "end": 23.0
+ },
+ {
+  "word": "me",
+  "start": 23.0,
+  "end": 23.12
+ },
+ {
+  "word": "anyways.",
+  "start": 23.12,
+  "end": 24.16
+ },
+ {
+  "word": "And",
+  "start": 24.16,
+  "end": 24.28
+ },
+ {
+  "word": "so,",
+  "start": 24.28,
+  "end": 24.44
+ },
+ {
+  "word": "how",
+  "start": 24.44,
+  "end": 24.6
+ },
+ {
+  "word": "hard",
+  "start": 24.6,
+  "end": 24.8
+ },
+ {
+  "word": "can",
+  "start": 24.8,
+  "end": 24.96
+ },
+ {
+  "word": "it",
+  "start": 24.96,
+  "end": 25.04
+ },
+ {
+  "word": "be?",
+  "start": 25.04,
+  "end": 25.8
+ },
+ {
+  "word": "And",
+  "start": 25.8,
+  "end": 25.92
+ },
+ {
+  "word": "then",
+  "start": 25.92,
+  "end": 26.08
+ },
+ {
+  "word": "you",
+  "start": 26.08,
+  "end": 26.24
+ },
+ {
+  "word": "get",
+  "start": 26.24,
+  "end": 26.52
+ },
+ {
+  "word": "going",
+  "start": 26.52,
+  "end": 27.2
+ },
+ {
+  "word": "on",
+  "start": 27.2,
+  "end": 27.44
+ },
+ {
+  "word": "working",
+  "start": 27.44,
+  "end": 27.76
+ },
+ {
+  "word": "on",
+  "start": 27.76,
+  "end": 27.92
+ },
+ {
+  "word": "it.",
+  "start": 27.92,
+  "end": 28.32
+ },
+ {
+  "word": "And",
+  "start": 28.32,
+  "end": 28.44
+ },
+ {
+  "word": "so,",
+  "start": 28.44,
+  "end": 28.6
+ },
+ {
+  "word": "that's",
+  "start": 28.6,
+  "end": 28.92
+ },
+ {
+  "word": "probably",
+  "start": 28.92,
+  "end": 29.36
+ },
+ {
+  "word": "the",
+  "start": 29.36,
+  "end": 30.0
+ },
+ {
+  "word": "the",
+  "start": 30.0,
+  "end": 30.2
+ },
+ {
+  "word": "attitude",
+  "start": 30.2,
+  "end": 30.68
+ },
+ {
+  "word": "of",
+  "start": 30.68,
+  "end": 30.8
+ },
+ {
+  "word": "an",
+  "start": 30.8,
+  "end": 31.04
+ },
+ {
+  "word": "entrepreneur.",
+  "start": 31.04,
+  "end": 31.84
+ },
+ {
+  "word": "You",
+  "start": 31.84,
+  "end": 32.08
+ },
+ {
+  "word": "you",
+  "start": 32.08,
+  "end": 32.2
+ },
+ {
+  "word": "know",
+  "start": 32.2,
+  "end": 32.4
+ },
+ {
+  "word": "you",
+  "start": 32.4,
+  "end": 32.56
+ },
+ {
+  "word": "have",
+  "start": 32.56,
+  "end": 32.72
+ },
+ {
+  "word": "to",
+  "start": 32.72,
+  "end": 32.84
+ },
+ {
+  "word": "learn",
+  "start": 32.84,
+  "end": 33.04
+ },
+ {
+  "word": "a",
+  "start": 33.04,
+  "end": 33.08
+ },
+ {
+  "word": "bunch",
+  "start": 33.08,
+  "end": 33.32
+ },
+ {
+  "word": "of",
+  "start": 33.32,
+  "end": 33.36
+ },
+ {
+  "word": "stuff",
+  "start": 33.36,
+  "end": 33.6
+ },
+ {
+  "word": "along",
+  "start": 33.6,
+  "end": 33.84
+ },
+ {
+  "word": "the",
+  "start": 33.84,
+  "end": 33.96
+ },
+ {
+  "word": "way.",
+  "start": 33.96,
+  "end": 34.56
+ },
+ {
+  "word": "You",
+  "start": 34.56,
+  "end": 34.72
+ },
+ {
+  "word": "believe",
+  "start": 34.72,
+  "end": 35.12
+ },
+ {
+  "word": "in",
+  "start": 35.12,
+  "end": 35.24
+ },
+ {
+  "word": "your",
+  "start": 35.24,
+  "end": 35.4
+ },
+ {
+  "word": "ability",
+  "start": 35.4,
+  "end": 35.8
+ },
+ {
+  "word": "to",
+  "start": 35.8,
+  "end": 35.96
+ },
+ {
+  "word": "learn.",
+  "start": 35.96,
+  "end": 37.28
+ },
+ {
+  "word": "Which",
+  "start": 37.28,
+  "end": 37.4
+ },
+ {
+  "word": "is,",
+  "start": 37.4,
+  "end": 37.6
+ },
+ {
+  "word": "you",
+  "start": 37.6,
+  "end": 37.72
+ },
+ {
+  "word": "know,",
+  "start": 37.72,
+  "end": 38.08
+ },
+ {
+  "word": "learning",
+  "start": 38.08,
+  "end": 38.4
+ },
+ {
+  "word": "is",
+  "start": 38.4,
+  "end": 38.52
+ },
+ {
+  "word": "the",
+  "start": 38.52,
+  "end": 38.64
+ },
+ {
+  "word": "single",
+  "start": 38.64,
+  "end": 39.6
+ },
+ {
+  "word": "greatest",
+  "start": 39.6,
+  "end": 39.88
+ },
+ {
+  "word": "superpower.",
+  "start": 39.88,
+  "end": 41.0
+ },
+ {
+  "word": "And",
+  "start": 41.0,
+  "end": 41.08
+ },
+ {
+  "word": "if",
+  "start": 41.08,
+  "end": 41.2
+ },
+ {
+  "word": "you",
+  "start": 41.2,
+  "end": 41.48
+ },
+ {
+  "word": "go",
+  "start": 41.48,
+  "end": 41.76
+ },
+ {
+  "word": "into",
+  "start": 41.76,
+  "end": 42.04
+ },
+ {
+  "word": "it",
+  "start": 42.04,
+  "end": 42.12
+ },
+ {
+  "word": "with",
+  "start": 42.12,
+  "end": 42.24
+ },
+ {
+  "word": "the",
+  "start": 42.24,
+  "end": 42.36
+ },
+ {
+  "word": "attitude,",
+  "start": 42.36,
+  "end": 42.76
+ },
+ {
+  "word": "how",
+  "start": 42.76,
+  "end": 42.92
+ },
+ {
+  "word": "hard",
+  "start": 42.92,
+  "end": 43.48
+ },
+ {
+  "word": "can",
+  "start": 43.48,
+  "end": 43.64
+ },
+ {
+  "word": "it",
+  "start": 43.64,
+  "end": 43.72
+ },
+ {
+  "word": "be?",
+  "start": 43.72,
+  "end": 44.2
+ },
+ {
+  "word": "If",
+  "start": 44.2,
+  "end": 44.36
+ },
+ {
+  "word": "anybody",
+  "start": 44.36,
+  "end": 44.68
+ },
+ {
+  "word": "can",
+  "start": 44.68,
+  "end": 44.84
+ },
+ {
+  "word": "do",
+  "start": 44.84,
+  "end": 45.0
+ },
+ {
+  "word": "it,",
+  "start": 45.0,
+  "end": 45.16
+ },
+ {
+  "word": "I",
+  "start": 45.16,
+  "end": 45.28
+ },
+ {
+  "word": "can",
+  "start": 45.28,
+  "end": 45.44
+ },
+ {
+  "word": "do",
+  "start": 45.44,
+  "end": 45.64
+ },
+ {
+  "word": "it.",
+  "start": 45.64,
+  "end": 46.32
+ },
+ {
+  "word": "And",
+  "start": 46.32,
+  "end": 46.44
+ },
+ {
+  "word": "just",
+  "start": 46.44,
+  "end": 46.68
+ },
+ {
+  "word": "realize",
+  "start": 46.68,
+  "end": 47.64
+ },
+ {
+  "word": "that",
+  "start": 47.64,
+  "end": 47.88
+ },
+ {
+  "word": "it",
+  "start": 47.88,
+  "end": 48.04
+ },
+ {
+  "word": "will",
+  "start": 48.04,
+  "end": 48.36
+ },
+ {
+  "word": "be",
+  "start": 48.36,
+  "end": 48.52
+ },
+ {
+  "word": "hard",
+  "start": 48.52,
+  "end": 49.32
+ },
+ {
+  "word": "and",
+  "start": 49.32,
+  "end": 49.48
+ },
+ {
+  "word": "you",
+  "start": 49.48,
+  "end": 49.56
+ },
+ {
+  "word": "just",
+  "start": 49.56,
+  "end": 49.76
+ },
+ {
+  "word": "have",
+  "start": 49.76,
+  "end": 49.92
+ },
+ {
+  "word": "to",
+  "start": 49.92,
+  "end": 50.04
+ },
+ {
+  "word": "have",
+  "start": 50.04,
+  "end": 50.2
+ },
+ {
+  "word": "the",
+  "start": 50.2,
+  "end": 50.32
+ },
+ {
+  "word": "resilience",
+  "start": 50.32,
+  "end": 51.0
+ },
+ {
+  "word": "to",
+  "start": 51.0,
+  "end": 51.24
+ },
+ {
+  "word": "overcome",
+  "start": 51.24,
+  "end": 51.68
+ },
+ {
+  "word": "it",
+  "start": 51.68,
+  "end": 51.84
+ },
+ {
+  "word": "every",
+  "start": 51.84,
+  "end": 52.08
+ },
+ {
+  "word": "single",
+  "start": 52.08,
+  "end": 52.4
+ },
+ {
+  "word": "day.",
+  "start": 52.4,
+  "end": 53.24
+ },
+ {
+  "word": "You",
+  "start": 53.24,
+  "end": 53.28
+ },
+ {
+  "word": "don't",
+  "start": 53.28,
+  "end": 53.44
+ },
+ {
+  "word": "have",
+  "start": 53.44,
+  "end": 53.56
+ },
+ {
+  "word": "to",
+  "start": 53.56,
+  "end": 53.68
+ },
+ {
+  "word": "overcome",
+  "start": 53.68,
+  "end": 54.16
+ },
+ {
+  "word": "life",
+  "start": 54.16,
+  "end": 55.16
+ },
+ {
+  "word": "in",
+  "start": 55.16,
+  "end": 55.36
+ },
+ {
+  "word": "one",
+  "start": 55.36,
+  "end": 55.6
+ },
+ {
+  "word": "day.",
+  "start": 55.6,
+  "end": 56.28
+ },
+ {
+  "word": "You",
+  "start": 56.28,
+  "end": 56.32
+ },
+ {
+  "word": "just",
+  "start": 56.32,
+  "end": 56.48
+ },
+ {
+  "word": "have",
+  "start": 56.48,
+  "end": 56.6
+ },
+ {
+  "word": "to",
+  "start": 56.6,
+  "end": 56.72
+ },
+ {
+  "word": "overcome",
+  "start": 56.72,
+  "end": 57.16
+ },
+ {
+  "word": "that",
+  "start": 57.16,
+  "end": 57.36
+ },
+ {
+  "word": "morning.",
+  "start": 57.36,
+  "end": 58.16
+ },
+ {
+  "word": "That",
+  "start": 58.16,
+  "end": 58.48
+ },
+ {
+  "word": "morning,",
+  "start": 58.48,
+  "end": 58.88
+ },
+ {
+  "word": "you",
+  "start": 58.88,
+  "end": 58.96
+ },
+ {
+  "word": "know,",
+  "start": 58.96,
+  "end": 59.04
+ },
+ {
+  "word": "you",
+  "start": 59.04,
+  "end": 59.12
+ },
+ {
+  "word": "have",
+  "start": 59.12,
+  "end": 59.24
+ },
+ {
+  "word": "to",
+  "start": 59.24,
+  "end": 59.4
+ },
+ {
+  "word": "overcome",
+  "start": 59.4,
+  "end": 59.8
+ },
+ {
+  "word": "today",
+  "start": 59.8,
+  "end": 60.12
+ },
+ {
+  "word": "today.",
+  "start": 60.12,
+  "end": 61.04
+ },
+ {
+  "word": "And",
+  "start": 61.04,
+  "end": 61.16
+ },
+ {
+  "word": "so",
+  "start": 61.16,
+  "end": 61.28
+ },
+ {
+  "word": "it's",
+  "start": 61.28,
+  "end": 61.4
+ },
+ {
+  "word": "not",
+  "start": 61.4,
+  "end": 61.56
+ },
+ {
+  "word": "a",
+  "start": 61.56,
+  "end": 61.6
+ },
+ {
+  "word": "big",
+  "start": 61.6,
+  "end": 61.8
+ },
+ {
+  "word": "deal.",
+  "start": 61.8,
+  "end": 62.36
+ },
+ {
+  "word": "Just",
+  "start": 62.36,
+  "end": 62.56
+ },
+ {
+  "word": "get",
+  "start": 62.56,
+  "end": 62.76
+ },
+ {
+  "word": "through",
+  "start": 62.76,
+  "end": 62.92
+ },
+ {
+  "word": "today.",
+  "start": 62.92,
+  "end": 63.6
+ },
+ {
+  "word": "Wait",
+  "start": 63.6,
+  "end": 63.8
+ },
+ {
+  "word": "till",
+  "start": 63.8,
+  "end": 64.04
+ },
+ {
+  "word": "right?",
+  "start": 64.04,
+  "end": 64.56
+ },
+ {
+  "word": "Work",
+  "start": 64.56,
+  "end": 64.8
+ },
+ {
+  "word": "towards",
+  "start": 64.8,
+  "end": 65.04
+ },
+ {
+  "word": "tomorrow.",
+  "start": 65.04,
+  "end": 65.88
+ },
+ {
+  "word": "Keep",
+  "start": 65.88,
+  "end": 66.12
+ },
+ {
+  "word": "following",
+  "start": 66.12,
+  "end": 66.44
+ },
+ {
+  "word": "your",
+  "start": 66.44,
+  "end": 66.56
+ },
+ {
+  "word": "dreams.",
+  "start": 66.56,
+  "end": 68.04
+ },
+ {
+  "word": "And",
+  "start": 68.04,
+  "end": 68.16
+ },
+ {
+  "word": "the",
+  "start": 68.16,
+  "end": 68.24
+ },
+ {
+  "word": "rest",
+  "start": 68.24,
+  "end": 68.48
+ },
+ {
+  "word": "of",
+  "start": 68.48,
+  "end": 68.56
+ },
+ {
+  "word": "everything",
+  "start": 68.56,
+  "end": 68.88
+ },
+ {
+  "word": "if",
+  "start": 68.88,
+  "end": 69.0
+ },
+ {
+  "word": "you",
+  "start": 69.0,
+  "end": 69.08
+ },
+ {
+  "word": "stick",
+  "start": 69.08,
+  "end": 69.8
+ },
+ {
+  "word": "if",
+  "start": 69.8,
+  "end": 69.92
+ },
+ {
+  "word": "you",
+  "start": 69.92,
+  "end": 70.0
+ },
+ {
+  "word": "stick",
+  "start": 70.0,
+  "end": 70.24
+ },
+ {
+  "word": "with",
+  "start": 70.24,
+  "end": 70.4
+ },
+ {
+  "word": "it",
+  "start": 70.4,
+  "end": 70.52
+ },
+ {
+  "word": "long",
+  "start": 70.52,
+  "end": 70.72
+ },
+ {
+  "word": "enough,",
+  "start": 70.72,
+  "end": 72.52
+ },
+ {
+  "word": "uh",
+  "start": 72.52,
+  "end": 73.0
+ },
+ {
+  "word": "you",
+  "start": 73.0,
+  "end": 73.08
+ },
+ {
+  "word": "know,",
+  "start": 73.08,
+  "end": 73.36
+ },
+ {
+  "word": "Nvidia",
+  "start": 73.36,
+  "end": 73.68
+ },
+ {
+  "word": "happens.",
+  "start": 73.68,
+  "end": 73.98
+ }
+]

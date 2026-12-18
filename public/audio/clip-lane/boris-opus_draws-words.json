@@ -1,0 +1,437 @@
+[
+ {
+  "word": "someone",
+  "start": 0.4,
+  "end": 0.719
+ },
+ {
+  "word": "figured",
+  "start": 0.719,
+  "end": 0.96
+ },
+ {
+  "word": "out",
+  "start": 0.96,
+  "end": 1.04
+ },
+ {
+  "word": "that",
+  "start": 1.04,
+  "end": 1.2
+ },
+ {
+  "word": "you",
+  "start": 1.2,
+  "end": 1.359
+ },
+ {
+  "word": "can",
+  "start": 1.359,
+  "end": 1.44
+ },
+ {
+  "word": "give",
+  "start": 1.44,
+  "end": 1.599
+ },
+ {
+  "word": "Opus",
+  "start": 1.599,
+  "end": 2.08
+ },
+ {
+  "word": "5",
+  "start": 2.08,
+  "end": 2.32
+ },
+ {
+  "word": "Open",
+  "start": 2.32,
+  "end": 2.64
+ },
+ {
+  "word": "CV.",
+  "start": 2.64,
+  "end": 3.52
+ },
+ {
+  "word": "Oh",
+  "start": 3.52,
+  "end": 4.16
+ },
+ {
+  "word": "and",
+  "start": 4.16,
+  "end": 4.4
+ },
+ {
+  "word": "you",
+  "start": 4.4,
+  "end": 4.56
+ },
+ {
+  "word": "can",
+  "start": 4.56,
+  "end": 4.719
+ },
+ {
+  "word": "have",
+  "start": 4.719,
+  "end": 4.8
+ },
+ {
+  "word": "a",
+  "start": 4.8,
+  "end": 5.04
+ },
+ {
+  "word": "draw.",
+  "start": 5.04,
+  "end": 6.32
+ },
+ {
+  "word": "And",
+  "start": 6.32,
+  "end": 6.479
+ },
+ {
+  "word": "so",
+  "start": 6.479,
+  "end": 6.719
+ },
+ {
+  "word": "something",
+  "start": 6.719,
+  "end": 6.88
+ },
+ {
+  "word": "you",
+  "start": 6.88,
+  "end": 7.04
+ },
+ {
+  "word": "can",
+  "start": 7.04,
+  "end": 7.12
+ },
+ {
+  "word": "do",
+  "start": 7.12,
+  "end": 7.2
+ },
+ {
+  "word": "is",
+  "start": 7.2,
+  "end": 7.359
+ },
+ {
+  "word": "you",
+  "start": 7.359,
+  "end": 7.52
+ },
+ {
+  "word": "can",
+  "start": 7.52,
+  "end": 7.599
+ },
+ {
+  "word": "ask",
+  "start": 7.599,
+  "end": 7.76
+ },
+ {
+  "word": "Opus",
+  "start": 7.76,
+  "end": 8.08
+ },
+ {
+  "word": "like",
+  "start": 8.08,
+  "end": 8.239
+ },
+ {
+  "word": "hey",
+  "start": 8.239,
+  "end": 8.4
+ },
+ {
+  "word": "use",
+  "start": 8.4,
+  "end": 8.56
+ },
+ {
+  "word": "open",
+  "start": 8.56,
+  "end": 8.88
+ },
+ {
+  "word": "open",
+  "start": 8.88,
+  "end": 9.12
+ },
+ {
+  "word": "CV",
+  "start": 9.12,
+  "end": 9.359
+ },
+ {
+  "word": "to",
+  "start": 9.359,
+  "end": 9.52
+ },
+ {
+  "word": "like",
+  "start": 9.52,
+  "end": 9.68
+ },
+ {
+  "word": "draw",
+  "start": 9.68,
+  "end": 9.84
+ },
+ {
+  "word": "this",
+  "start": 9.84,
+  "end": 10.08
+ },
+ {
+  "word": "image",
+  "start": 10.08,
+  "end": 10.479
+ },
+ {
+  "word": "and",
+  "start": 10.479,
+  "end": 10.8
+ },
+ {
+  "word": "it's",
+  "start": 10.8,
+  "end": 11.12
+ },
+ {
+  "word": "actually",
+  "start": 11.12,
+  "end": 11.28
+ },
+ {
+  "word": "quite",
+  "start": 11.28,
+  "end": 11.52
+ },
+ {
+  "word": "good.",
+  "start": 11.52,
+  "end": 11.76
+ },
+ {
+  "word": "It",
+  "start": 11.76,
+  "end": 11.92
+ },
+ {
+  "word": "can",
+  "start": 11.92,
+  "end": 12.08
+ },
+ {
+  "word": "do",
+  "start": 12.08,
+  "end": 12.16
+ },
+ {
+  "word": "like",
+  "start": 12.16,
+  "end": 12.64
+ },
+ {
+  "word": "portraits.",
+  "start": 12.64,
+  "end": 13.2
+ },
+ {
+  "word": "It",
+  "start": 13.2,
+  "end": 13.28
+ },
+ {
+  "word": "can",
+  "start": 13.28,
+  "end": 13.44
+ },
+ {
+  "word": "draw",
+  "start": 13.44,
+  "end": 13.599
+ },
+ {
+  "word": "like",
+  "start": 13.599,
+  "end": 13.76
+ },
+ {
+  "word": "animals.",
+  "start": 13.76,
+  "end": 14.16
+ },
+ {
+  "word": "It",
+  "start": 14.16,
+  "end": 14.32
+ },
+ {
+  "word": "can",
+  "start": 14.32,
+  "end": 14.4
+ },
+ {
+  "word": "do",
+  "start": 14.4,
+  "end": 14.56
+ },
+ {
+  "word": "like",
+  "start": 14.56,
+  "end": 14.719
+ },
+ {
+  "word": "landscapes.",
+  "start": 14.719,
+  "end": 15.68
+ },
+ {
+  "word": "And",
+  "start": 15.68,
+  "end": 15.84
+ },
+ {
+  "word": "we",
+  "start": 15.84,
+  "end": 16.0
+ },
+ {
+  "word": "didn't",
+  "start": 16.0,
+  "end": 16.16
+ },
+ {
+  "word": "train",
+  "start": 16.16,
+  "end": 16.4
+ },
+ {
+  "word": "the",
+  "start": 16.4,
+  "end": 16.56
+ },
+ {
+  "word": "model",
+  "start": 16.56,
+  "end": 16.8
+ },
+ {
+  "word": "to",
+  "start": 16.8,
+  "end": 16.96
+ },
+ {
+  "word": "draw",
+  "start": 16.96,
+  "end": 17.28
+ },
+ {
+  "word": "like",
+  "start": 17.28,
+  "end": 17.84
+ },
+ {
+  "word": "it's",
+  "start": 17.84,
+  "end": 18.08
+ },
+ {
+  "word": "just",
+  "start": 18.08,
+  "end": 18.32
+ },
+ {
+  "word": "like",
+  "start": 18.32,
+  "end": 18.719
+ },
+ {
+  "word": "the",
+  "start": 18.719,
+  "end": 18.96
+ },
+ {
+  "word": "solicitation",
+  "start": 18.96,
+  "end": 19.599
+ },
+ {
+  "word": "gap.",
+  "start": 19.599,
+  "end": 19.92
+ },
+ {
+  "word": "Like",
+  "start": 19.92,
+  "end": 20.08
+ },
+ {
+  "word": "if",
+  "start": 20.08,
+  "end": 20.239
+ },
+ {
+  "word": "you",
+  "start": 20.239,
+  "end": 20.32
+ },
+ {
+  "word": "ask",
+  "start": 20.32,
+  "end": 20.479
+ },
+ {
+  "word": "it",
+  "start": 20.479,
+  "end": 20.64
+ },
+ {
+  "word": "to",
+  "start": 20.64,
+  "end": 20.8
+ },
+ {
+  "word": "do",
+  "start": 20.8,
+  "end": 20.88
+ },
+ {
+  "word": "it",
+  "start": 20.88,
+  "end": 21.04
+ },
+ {
+  "word": "the",
+  "start": 21.04,
+  "end": 21.2
+ },
+ {
+  "word": "right",
+  "start": 21.2,
+  "end": 21.359
+ },
+ {
+  "word": "way,",
+  "start": 21.359,
+  "end": 21.52
+ },
+ {
+  "word": "it",
+  "start": 21.52,
+  "end": 21.82
+ }
+]

@@ -1,0 +1,912 @@
+[
+ {
+  "word": "the",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "way",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "you",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "do",
+  "start": 0,
+  "end": 0.059
+ },
+ {
+  "word": "this",
+  "start": 0.059,
+  "end": 0.22
+ },
+ {
+  "word": "is",
+  "start": 0.22,
+  "end": 0.38
+ },
+ {
+  "word": "you",
+  "start": 0.38,
+  "end": 0.54
+ },
+ {
+  "word": "have",
+  "start": 0.54,
+  "end": 0.62
+ },
+ {
+  "word": "the",
+  "start": 0.62,
+  "end": 0.78
+ },
+ {
+  "word": "agent",
+  "start": 0.78,
+  "end": 1.1
+ },
+ {
+  "word": "run",
+  "start": 1.1,
+  "end": 1.5
+ },
+ {
+  "word": "another",
+  "start": 1.5,
+  "end": 1.98
+ },
+ {
+  "word": "agent",
+  "start": 1.98,
+  "end": 2.7
+ },
+ {
+  "word": "and",
+  "start": 2.7,
+  "end": 2.939
+ },
+ {
+  "word": "we",
+  "start": 2.939,
+  "end": 3.1
+ },
+ {
+  "word": "have",
+  "start": 3.1,
+  "end": 3.179
+ },
+ {
+  "word": "a",
+  "start": 3.179,
+  "end": 3.34
+ },
+ {
+  "word": "lot",
+  "start": 3.34,
+  "end": 3.419
+ },
+ {
+  "word": "of",
+  "start": 3.419,
+  "end": 3.5
+ },
+ {
+  "word": "tools",
+  "start": 3.5,
+  "end": 3.74
+ },
+ {
+  "word": "for",
+  "start": 3.74,
+  "end": 3.9
+ },
+ {
+  "word": "this.",
+  "start": 3.9,
+  "end": 4.38
+ },
+ {
+  "word": "Um",
+  "start": 4.38,
+  "end": 5.26
+ },
+ {
+  "word": "so",
+  "start": 5.26,
+  "end": 5.5
+ },
+ {
+  "word": "for",
+  "start": 5.5,
+  "end": 5.58
+ },
+ {
+  "word": "example",
+  "start": 5.58,
+  "end": 6.299
+ },
+ {
+  "word": "if",
+  "start": 6.299,
+  "end": 6.46
+ },
+ {
+  "word": "you're",
+  "start": 6.46,
+  "end": 6.939
+ },
+ {
+  "word": "sub",
+  "start": 6.939,
+  "end": 7.1
+ },
+ {
+  "word": "agents",
+  "start": 7.1,
+  "end": 7.34
+ },
+ {
+  "word": "so",
+  "start": 7.34,
+  "end": 7.5
+ },
+ {
+  "word": "you",
+  "start": 7.5,
+  "end": 7.58
+ },
+ {
+  "word": "have",
+  "start": 7.58,
+  "end": 7.74
+ },
+ {
+  "word": "agents",
+  "start": 7.74,
+  "end": 8.059
+ },
+ {
+  "word": "running",
+  "start": 8.059,
+  "end": 8.7
+ },
+ {
+  "word": "basically",
+  "start": 8.7,
+  "end": 9.1
+ },
+ {
+  "word": "sub",
+  "start": 9.1,
+  "end": 9.34
+ },
+ {
+  "word": "aents.",
+  "start": 9.34,
+  "end": 9.74
+ },
+ {
+  "word": "Is",
+  "start": 9.74,
+  "end": 9.9
+ },
+ {
+  "word": "that",
+  "start": 9.9,
+  "end": 10.059
+ },
+ {
+  "word": "how",
+  "start": 10.059,
+  "end": 10.14
+ },
+ {
+  "word": "you",
+  "start": 10.14,
+  "end": 10.299
+ },
+ {
+  "word": "think",
+  "start": 10.299,
+  "end": 10.46
+ },
+ {
+  "word": "about",
+  "start": 10.46,
+  "end": 10.62
+ },
+ {
+  "word": "it",
+  "start": 10.62,
+  "end": 10.78
+ },
+ {
+  "word": "or",
+  "start": 10.78,
+  "end": 11.419
+ },
+ {
+  "word": "we've",
+  "start": 11.419,
+  "end": 11.74
+ },
+ {
+  "word": "coined",
+  "start": 11.74,
+  "end": 11.98
+ },
+ {
+  "word": "that",
+  "start": 11.98,
+  "end": 12.14
+ },
+ {
+  "word": "phrase",
+  "start": 12.14,
+  "end": 12.46
+ },
+ {
+  "word": "if",
+  "start": 12.46,
+  "end": 12.86
+ },
+ {
+  "word": "if",
+  "start": 12.86,
+  "end": 13.1
+ },
+ {
+  "word": "I",
+  "start": 13.1,
+  "end": 13.34
+ },
+ {
+  "word": "don't",
+  "start": 13.34,
+  "end": 13.38
+ },
+ {
+  "word": "know",
+  "start": 13.38,
+  "end": 13.419
+ },
+ {
+  "word": "if",
+  "start": 13.419,
+  "end": 13.58
+ },
+ {
+  "word": "it's",
+  "start": 13.58,
+  "end": 13.74
+ },
+ {
+  "word": "industry",
+  "start": 13.74,
+  "end": 14.14
+ },
+ {
+  "word": "standard.",
+  "start": 14.14,
+  "end": 14.939
+ },
+ {
+  "word": "No",
+  "start": 14.939,
+  "end": 15.02
+ },
+ {
+  "word": "no",
+  "start": 15.02,
+  "end": 15.34
+ },
+ {
+  "word": "that's",
+  "start": 15.34,
+  "end": 15.58
+ },
+ {
+  "word": "exactly",
+  "start": 15.58,
+  "end": 15.82
+ },
+ {
+  "word": "it.",
+  "start": 15.82,
+  "end": 16.059
+ },
+ {
+  "word": "So",
+  "start": 16.059,
+  "end": 16.22
+ },
+ {
+  "word": "you",
+  "start": 16.22,
+  "end": 16.299
+ },
+ {
+  "word": "have",
+  "start": 16.299,
+  "end": 16.38
+ },
+ {
+  "word": "the",
+  "start": 16.38,
+  "end": 16.46
+ },
+ {
+  "word": "sub",
+  "start": 16.46,
+  "end": 16.62
+ },
+ {
+  "word": "aents",
+  "start": 16.62,
+  "end": 16.86
+ },
+ {
+  "word": "and",
+  "start": 16.86,
+  "end": 17.02
+ },
+ {
+  "word": "the",
+  "start": 17.02,
+  "end": 17.1
+ },
+ {
+  "word": "sub",
+  "start": 17.1,
+  "end": 17.26
+ },
+ {
+  "word": "aents",
+  "start": 17.26,
+  "end": 17.58
+ },
+ {
+  "word": "can",
+  "start": 17.58,
+  "end": 17.74
+ },
+ {
+  "word": "start",
+  "start": 17.74,
+  "end": 17.9
+ },
+ {
+  "word": "sub",
+  "start": 17.9,
+  "end": 18.059
+ },
+ {
+  "word": "agents.",
+  "start": 18.059,
+  "end": 18.78
+ },
+ {
+  "word": "So",
+  "start": 18.78,
+  "end": 18.939
+ },
+ {
+  "word": "it",
+  "start": 18.939,
+  "end": 19.1
+ },
+ {
+  "word": "can",
+  "start": 19.1,
+  "end": 19.26
+ },
+ {
+  "word": "it",
+  "start": 19.26,
+  "end": 19.419
+ },
+ {
+  "word": "can",
+  "start": 19.419,
+  "end": 19.58
+ },
+ {
+  "word": "actually",
+  "start": 19.58,
+  "end": 19.74
+ },
+ {
+  "word": "go",
+  "start": 19.74,
+  "end": 19.82
+ },
+ {
+  "word": "quite",
+  "start": 19.82,
+  "end": 20.059
+ },
+ {
+  "word": "deep",
+  "start": 20.059,
+  "end": 20.22
+ },
+ {
+  "word": "and",
+  "start": 20.22,
+  "end": 20.54
+ },
+ {
+  "word": "for",
+  "start": 20.54,
+  "end": 20.78
+ },
+ {
+  "word": "cloud",
+  "start": 20.78,
+  "end": 21.02
+ },
+ {
+  "word": "code",
+  "start": 21.02,
+  "end": 21.26
+ },
+ {
+  "word": "we",
+  "start": 21.26,
+  "end": 21.419
+ },
+ {
+  "word": "support",
+  "start": 21.419,
+  "end": 21.66
+ },
+ {
+  "word": "up",
+  "start": 21.66,
+  "end": 21.82
+ },
+ {
+  "word": "to",
+  "start": 21.82,
+  "end": 21.98
+ },
+ {
+  "word": "five",
+  "start": 21.98,
+  "end": 22.299
+ },
+ {
+  "word": "layers",
+  "start": 22.299,
+  "end": 22.62
+ },
+ {
+  "word": "now",
+  "start": 22.62,
+  "end": 23.26
+ },
+ {
+  "word": "of",
+  "start": 23.26,
+  "end": 23.419
+ },
+ {
+  "word": "this",
+  "start": 23.419,
+  "end": 23.58
+ },
+ {
+  "word": "kind",
+  "start": 23.58,
+  "end": 23.74
+ },
+ {
+  "word": "of",
+  "start": 23.74,
+  "end": 23.82
+ },
+ {
+  "word": "nesting",
+  "start": 23.82,
+  "end": 24.78
+ },
+ {
+  "word": "and",
+  "start": 24.78,
+  "end": 25.179
+ },
+ {
+  "word": "there's",
+  "start": 25.179,
+  "end": 25.5
+ },
+ {
+  "word": "different",
+  "start": 25.5,
+  "end": 25.74
+ },
+ {
+  "word": "ways",
+  "start": 25.74,
+  "end": 25.98
+ },
+ {
+  "word": "to",
+  "start": 25.98,
+  "end": 26.14
+ },
+ {
+  "word": "support",
+  "start": 26.14,
+  "end": 26.38
+ },
+ {
+  "word": "this",
+  "start": 26.38,
+  "end": 26.54
+ },
+ {
+  "word": "on",
+  "start": 26.54,
+  "end": 26.7
+ },
+ {
+  "word": "the",
+  "start": 26.7,
+  "end": 26.86
+ },
+ {
+  "word": "product",
+  "start": 26.86,
+  "end": 27.1
+ },
+ {
+  "word": "side.",
+  "start": 27.1,
+  "end": 27.419
+ },
+ {
+  "word": "So",
+  "start": 27.419,
+  "end": 27.58
+ },
+ {
+  "word": "you",
+  "start": 27.58,
+  "end": 27.74
+ },
+ {
+  "word": "know",
+  "start": 27.74,
+  "end": 27.82
+ },
+ {
+  "word": "we've",
+  "start": 27.82,
+  "end": 28.059
+ },
+ {
+  "word": "been",
+  "start": 28.059,
+  "end": 28.22
+ },
+ {
+  "word": "experimenting",
+  "start": 28.22,
+  "end": 28.62
+ },
+ {
+  "word": "with",
+  "start": 28.62,
+  "end": 28.86
+ },
+ {
+  "word": "for",
+  "start": 28.86,
+  "end": 29.02
+ },
+ {
+  "word": "example",
+  "start": 29.02,
+  "end": 29.34
+ },
+ {
+  "word": "cloud",
+  "start": 29.34,
+  "end": 29.66
+ },
+ {
+  "word": "execution.",
+  "start": 29.66,
+  "end": 30.7
+ },
+ {
+  "word": "So",
+  "start": 30.7,
+  "end": 30.86
+ },
+ {
+  "word": "instead",
+  "start": 30.86,
+  "end": 31.1
+ },
+ {
+  "word": "of",
+  "start": 31.1,
+  "end": 31.26
+ },
+ {
+  "word": "the",
+  "start": 31.26,
+  "end": 31.419
+ },
+ {
+  "word": "agent",
+  "start": 31.419,
+  "end": 31.66
+ },
+ {
+  "word": "running",
+  "start": 31.66,
+  "end": 31.9
+ },
+ {
+  "word": "locally",
+  "start": 31.9,
+  "end": 32.22
+ },
+ {
+  "word": "on",
+  "start": 32.22,
+  "end": 32.46
+ },
+ {
+  "word": "your",
+  "start": 32.46,
+  "end": 32.62
+ },
+ {
+  "word": "computer",
+  "start": 32.62,
+  "end": 33.5
+ },
+ {
+  "word": "it",
+  "start": 33.5,
+  "end": 33.82
+ },
+ {
+  "word": "runs",
+  "start": 33.82,
+  "end": 33.98
+ },
+ {
+  "word": "in",
+  "start": 33.98,
+  "end": 34.14
+ },
+ {
+  "word": "the",
+  "start": 34.14,
+  "end": 34.299
+ },
+ {
+  "word": "cloud",
+  "start": 34.299,
+  "end": 35.1
+ },
+ {
+  "word": "and",
+  "start": 35.1,
+  "end": 35.9
+ },
+ {
+  "word": "uh",
+  "start": 35.9,
+  "end": 36.14
+ },
+ {
+  "word": "you",
+  "start": 36.14,
+  "end": 36.38
+ },
+ {
+  "word": "can",
+  "start": 36.38,
+  "end": 36.54
+ },
+ {
+  "word": "start",
+  "start": 36.54,
+  "end": 36.7
+ },
+ {
+  "word": "an",
+  "start": 36.7,
+  "end": 36.86
+ },
+ {
+  "word": "agent",
+  "start": 36.86,
+  "end": 37.179
+ },
+ {
+  "word": "from",
+  "start": 37.179,
+  "end": 37.419
+ },
+ {
+  "word": "the",
+  "start": 37.419,
+  "end": 37.58
+ },
+ {
+  "word": "desktop",
+  "start": 37.58,
+  "end": 37.98
+ },
+ {
+  "word": "app",
+  "start": 37.98,
+  "end": 38.22
+ },
+ {
+  "word": "or",
+  "start": 38.22,
+  "end": 38.46
+ },
+ {
+  "word": "from",
+  "start": 38.46,
+  "end": 38.7
+ },
+ {
+  "word": "the",
+  "start": 38.7,
+  "end": 38.86
+ },
+ {
+  "word": "mobile",
+  "start": 38.86,
+  "end": 39.1
+ },
+ {
+  "word": "app",
+  "start": 39.1,
+  "end": 39.66
+ },
+ {
+  "word": "and",
+  "start": 39.66,
+  "end": 39.9
+ },
+ {
+  "word": "I",
+  "start": 39.9,
+  "end": 40.059
+ },
+ {
+  "word": "actually",
+  "start": 40.059,
+  "end": 40.22
+ },
+ {
+  "word": "do",
+  "start": 40.22,
+  "end": 40.299
+ },
+ {
+  "word": "a",
+  "start": 40.299,
+  "end": 40.46
+ },
+ {
+  "word": "lot",
+  "start": 40.46,
+  "end": 40.54
+ },
+ {
+  "word": "of",
+  "start": 40.54,
+  "end": 40.62
+ },
+ {
+  "word": "my",
+  "start": 40.62,
+  "end": 40.78
+ },
+ {
+  "word": "coding",
+  "start": 40.78,
+  "end": 41.02
+ },
+ {
+  "word": "from",
+  "start": 41.02,
+  "end": 41.26
+ },
+ {
+  "word": "my",
+  "start": 41.26,
+  "end": 41.419
+ },
+ {
+  "word": "phone",
+  "start": 41.419,
+  "end": 41.58
+ },
+ {
+  "word": "now.",
+  "start": 41.58,
+  "end": 42.059
+ },
+ {
+  "word": "I",
+  "start": 42.059,
+  "end": 42.22
+ },
+ {
+  "word": "love",
+  "start": 42.22,
+  "end": 42.38
+ },
+ {
+  "word": "that.",
+  "start": 42.38,
+  "end": 42.86
+ },
+ {
+  "word": "And",
+  "start": 42.86,
+  "end": 42.939
+ },
+ {
+  "word": "it",
+  "start": 42.939,
+  "end": 43.179
+ },
+ {
+  "word": "just",
+  "start": 43.179,
+  "end": 43.26
+ },
+ {
+  "word": "runs",
+  "start": 43.26,
+  "end": 43.419
+ },
+ {
+  "word": "in",
+  "start": 43.419,
+  "end": 43.58
+ },
+ {
+  "word": "the",
+  "start": 43.58,
+  "end": 43.66
+ },
+ {
+  "word": "cloud",
+  "start": 43.66,
+  "end": 43.9
+ },
+ {
+  "word": "and",
+  "start": 43.9,
+  "end": 44.14
+ },
+ {
+  "word": "this",
+  "start": 44.14,
+  "end": 44.299
+ },
+ {
+  "word": "is",
+  "start": 44.299,
+  "end": 44.38
+ }
+]

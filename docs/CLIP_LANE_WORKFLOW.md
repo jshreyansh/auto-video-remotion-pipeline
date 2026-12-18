@@ -50,6 +50,85 @@ add real value on top of the source, specifically:
 - Preferably something we can add a genuine angle to, not just "this
   happened" — a contradiction, a follow-up fact, a stakes callout.
 
+## Headline convention — lead with whatever is most recognizable (2026-07-29, permanent; refined 2026-07-29)
+
+Every clip's on-screen `headline` must open with whatever a scrolling
+viewer will actually recognize in the first two words, without needing to
+watch a frame of video first — not buried mid-sentence, not omitted. The
+original version of this rule (same day) said "always lead with the
+speaker's name," written against a batch where the speaker WAS the
+recognition hook (`SAM ALTMAN: THE AVERAGE PERSON WILL USE...`, `ELON
+MUSK: MONEY WON'T MATTER BY 2036`). That still holds whenever the name
+itself is the draw. It breaks down for a panel of genuinely expert but
+not-famous guests (e.g. an All-In Podcast robotics panel: ANYbotics',
+1X's, Boston Dynamics', and Agility Robotics' CEOs) — "PÉTER FANKHAUSER:
+..." means nothing to a scrolling viewer and wastes the hook. Pick in this
+priority order, per clip, based on what's actually recognizable:
+
+1. **Speaker's name**, if the speaker themselves is the draw (a celebrity
+   founder, a household name).
+2. **Company/brand name**, if that's more recognizable than the person
+   (`BOSTON DYNAMICS: NO CHINESE HUMANOID ROBOTS IN THE US` — nobody
+   needs to know "Amanda McMaster" to recognize Boston Dynamics; also
+   works as `[COMPANY]'S CEO: ...` when the exact company name doesn't
+   read as a clean headline opener on its own).
+3. **The raw claim/fact itself**, opening cold on the newsworthy
+   statement, when neither the person nor the company carries any
+   recognition on their own (`CHINA IS ARMING ROBOT DOGS WITH GUNS — A
+   ROBOTICS CEO REACTS`) — attribution still happens, just via the
+   speaker tag (name + role + company) rather than the headline's first
+   words.
+
+Whichever tier is used, the requirement from the original rule still
+applies unchanged: the hook must be in the first few words, and it
+doesn't have to be a fixed punctuation pattern (`NAME: claim`, `NAME'S
+biggest fear...`, `COMPANY: claim`, or a bare claim followed by an
+em-dash attribution all satisfy it).
+
+## Cold-open discipline (mandatory, not a suggestion)
+
+Confirmed 2026-07-21 via real `reels_skip_rate` data (% of viewers who
+abandon in the first 3 seconds — see below): this is the single highest-
+leverage fix available in this lane, and it was being violated
+regularly. A 12-clip sample split cleanly on one variable — what the
+excerpt's very first words are:
+
+| Clip | Opens on | Skip rate |
+|---|---|---|
+| "Is it cool for rich kids to pretend..." | The actual provocative question | 36-37% |
+| "All of it is like drugs" | The claim itself | 61%* |
+| "From bankruptcy to rebuilding..." | Interviewer's slow scene-setting ("What phase is this? If this were a chapter in the book of KB's life...") before KB says anything | **67%** |
+| "Tesla's batteries were once made at a barbecue factory" | Interviewer preamble ("business decisions... were terrible...") before the actual barbecue-factory claim, which lands mid-clip | 51% |
+
+*(the drugs-analogy clip's high skip rate despite a strong final line is
+the same failure in reverse — the clip opens on Nikhil's rambling setup
+question, not Musk-style "so are you chasing capital, are you chasing
+fame" hook; the payoff line arrives ~90 seconds in on a 55s clip, i.e.
+never, for anyone who skips.)
+
+**The rule, mechanically**: when picking `--download-sections` bounds,
+the cut point is the first word of the actual claim/quote/reaction —
+never the interviewer's framing question, a "so basically..." runway, or
+throat-clearing before the point. If the best line is buried mid-exchange,
+move the start point forward to it; don't keep the setup for context, the
+on-screen headline already supplies context. Read the transcript's first
+line back after cutting and ask "would this alone stop a scroll" — if the
+answer is no, the cut point is wrong, not the content.
+
+**Verify this automatically, don't rely on eyeballing it**:
+`scripts/fetch-insights.py` now fetches `reels_skip_rate` for every post
+and flags anything over 45% inline (`<<< WEAK COLD OPEN`) — run it the
+day after any batch ships and treat a flag as a finding for the *next*
+batch's cut-point discipline, the same way a caption word-count mismatch
+is treated as a bug to fix, not noise to ignore.
+
+**Separately**: low reach on IG posts from this account is very likely an
+audience-size ceiling (92 followers as of 2026-07-21, confirmed via the
+`ig-account-info` webhook — see `scripts/fetch-insights.py`'s printed
+account line), not a cut-point problem. Don't conflate the two diagnoses:
+skip rate is a content/edit problem this lane controls directly; reach
+ceiling is an audience-growth problem outside this doc's scope.
+
 ## Production steps
 
 1. **Source the clip.** `yt-dlp --download-sections "*START-END"` pulls
@@ -64,6 +143,8 @@ add real value on top of the source, specifically:
    with headline above / captions below; it deliberately does NOT crop to
    fill (earlier drafts of this doc said crop-to-fill — that's stale,
    the shipped component letterboxes, don't re-crop the source yourself).
+   **The start point of this cut is the highest-leverage decision in the
+   whole lane — see "Cold-open discipline" above before picking it.**
 3. **Get real per-word timing — from YouTube's `json3` captions, NOT
    whisper.** `yt-dlp --write-auto-sub --sub-format json3` gives clean
    per-word timestamps (`events[].segs[].tOffsetMs`) for the whole source
@@ -96,10 +177,24 @@ add real value on top of the source, specifically:
    for "watch this part again." **Layout history:** `definitionCard`
    originally collided with SpeakerTag at the bottom of the video band,
    then sat at the top of the band; since 2026-07-14 (user direction) it
-   anchors ABOVE the headline in the top black zone (y=410, term 34px /
-   def 19px) and captions are fontSize 50. If any of these move again,
-   check a real rendered frame with headline + card + speakers all
-   present.
+   anchored ABOVE the headline in the top black zone at a HARDCODED
+   `top: 410`. That broke for real on 2026-07-29: once headlines started
+   consistently leading with the speaker's name (see the headline
+   convention below), they got longer on average and some wrapped to 4
+   lines instead of the assumed 3, pushing the headline's top edge up
+   into the card's fixed slot — the card visibly overlapped and blocked
+   the headline text on a real posted clip (`altman-token_growth`).
+   **Fixed properly, not by re-tuning the constant**: `clip-lane-
+   template.tsx` now estimates the headline's real wrapped line count
+   from its actual text (extracted from the JSX via a small
+   `extractText` helper, same technique as the carousel pipeline's
+   `estimateLines`) and positions `definitionCard`'s BOTTOM edge with a
+   36px gap above the headline's real top edge, floored at y=240 so it
+   can never climb high enough to crowd the brand logo even for an
+   unusually long headline. No caller-side changes needed — this is
+   automatic for every clip. Still worth a real rendered-frame check on
+   a new clip's first render, just don't assume you need to hand-tune a
+   y-coordinate anymore.
 6. **Confirm the speaker, don't infer it from one frame.** A single
    frame's background/room isn't reliable on its own — this episode had
    two different speakers with near-identical home-office setups (same
@@ -121,7 +216,39 @@ add real value on top of the source, specifically:
    blocked. The publish scripts now also check availability ~3 min
    after every YouTube upload and stop the batch on a block.
 8. **Ship** — same rule as everything else in this pipeline: nothing
-   posts without an explicit go.
+   posts without an explicit go. Publish with
+   `python3 scripts/publish-clip-r2.py <file>.mp4 "<title>"
+   "<description>" "<igCaption>"`, **not** the older
+   `scripts/publish-clip.sh`. Same n8n webhook and payload; the only
+   difference is where the public `videoUrl` Instagram's Graph API needs
+   comes from. `publish-clip.sh` gets it from a Cloudflare **quick
+   tunnel**, which was the single most frequent cause of failed publishes
+   in this lane — it wedges or expires silently every day or two (5+
+   logged occurrences, 2026-07-17 → 07-29), and a wedged tunnel blocks
+   publishing even when the rendered video is sitting fine in `out/`.
+   The R2 route uploads to the same Cloudflare R2 public bucket the
+   carousel pipeline already uses (`docs/CAROUSEL_PIPELINE.md`), so there
+   is **no side process left that can wedge** — nothing to keep alive,
+   nothing to restart, and no `:8787` static server needed either. It
+   also waits for the post to actually appear on the account and prints
+   the real media id / permalink, rather than trusting n8n's immediate
+   "Workflow was started" response.
+
+## Sourcing: check the local pool before downloading anything
+
+`public/video/clip-lane/` already holds ~200 real, previously-sourced
+excerpts, each with matching per-word timing JSON in
+`public/audio/clip-lane/<name>-words.json` and, usually, an existing
+`src/clip-<name>.tsx` whose header comment records the real source URL and
+excerpt bounds. **Look there first.** A 2026-08-08 automated run declared
+a whole experiment cycle blocked ("cannot source a fresh clip without web
+search") while ~200 usable clips sat on disk — the pool makes step 1's
+`yt-dlp` download unnecessary for anything but a genuinely new moment.
+Cross-check what's already been posted with
+`curl "http://localhost:5678/webhook/ig-list-media?limit=60"` (note: its
+pagination `after` param is ignored, so you only get the most recent
+batch), and when you reuse a clip's cut, reuse the source attribution from
+its existing tsx header rather than re-deriving it.
 
 ## What this lane does NOT need
 

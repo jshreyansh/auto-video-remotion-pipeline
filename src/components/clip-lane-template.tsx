@@ -21,6 +21,22 @@ import { SpeakerTag, type SpeakerTagSpec } from "./speaker-tag";
 
 const T = CINEMATIC_THEME;
 
+// Flattens a headline ReactNode (always a plain string plus at most one
+// colored <span> for emphasis, per every clip file's own convention) down
+// to its raw text, so the definitionCard positioning below can estimate
+// how many lines the headline will actually wrap to - see that comment
+// for why this matters.
+const extractText = (node: React.ReactNode): string => {
+  if (typeof node === "string") return node;
+  if (typeof node === "number") return String(node);
+  if (Array.isArray(node)) return node.map(extractText).join("");
+  if (React.isValidElement(node)) {
+    const props = node.props as { children?: React.ReactNode };
+    return extractText(props.children);
+  }
+  return "";
+};
+
 export const VIDEO_H = 608; // 1080 * 9/16, letterboxed into the 1920-tall canvas
 export const VIDEO_TOP = (1920 - VIDEO_H) / 2;
 export const VIDEO_BOTTOM = VIDEO_TOP + VIDEO_H;
@@ -36,6 +52,8 @@ export interface DefinitionCardSpec {
   def: string;
   startSeconds: number;
   durationSeconds: number;
+  /** Size of the explanation line. Default 22. */
+  defFontSize?: number;
 }
 
 export const ClipLaneVideo: React.FC<{
@@ -76,10 +94,26 @@ export const ClipLaneVideo: React.FC<{
    * the free zone below the captions (~y 1530-1680; hug the captions, don't sink to the bottom) is the safe area —
    * the video band, SpeakerTag corner, and definitionCard top are taken. */
   overlays?: React.ReactNode;
+  /** Caption presentation, passed straight through to KineticCaption. Both
+   * default to the karaoke look every clip has rendered to date (per-word
+   * pop-in, spoken word tinted brand-orange); they exist so the cycle-3
+   * caption-style hook test can vary presentation while holding footage,
+   * cut, headline and captions text byte-identical. See
+   * experiments/hook-test-log.json. */
+  captionRevealMode?: "word" | "line";
+  captionHighlightActiveWord?: boolean;
+  /** Default 48. */
+  headlineFontSize?: number;
+  /** Real line count when the headline uses explicit <br/>s; replaces the
+   * estimate that positions definitionCard. */
+  headlineLineCount?: number;
 }> = ({
   videoSrc,
   musicSrc = "audio/music/storytelling/echo-sax-remake.mp3",
-  musicVolumeDb = -14,
+  // Lowered from -14 (2026-07-27, user direction) - speaker was getting
+  // drowned out by the music bed in some clips. -20 is a real, audible cut
+  // (~6dB, roughly half the perceived loudness), not a token nudge.
+  musicVolumeDb = -20,
   headline,
   lines,
   wordTimings,
@@ -91,6 +125,10 @@ export const ClipLaneVideo: React.FC<{
   fadeOutFrames = 0,
   includeMusic = true,
   overlays,
+  captionRevealMode = "word",
+  captionHighlightActiveWord = true,
+  headlineFontSize = 48,
+  headlineLineCount,
 }) => {
   const frame = useCurrentFrame();
   const fadeStart = durationInFrames - fadeOutFrames;
@@ -101,6 +139,36 @@ export const ClipLaneVideo: React.FC<{
   const contentOpacity = fadeOutFrames
     ? interpolate(frame, [fadeStart, durationInFrames], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })
     : 1;
+
+  // Real dynamic headline height, not a fixed 3-line guess — the
+  // guess-based definitionCard position (a hardcoded top:410) had only
+  // ~1px of margin against an ASSUMED 3-line headline, and broke for
+  // real the moment headlines got longer (2026-07-29: switching every
+  // clip's headline convention to always lead with "NAME: ..." made
+  // headlines longer on average, wrapping to 4 lines on some clips,
+  // pushing the headline's top edge up into the definitionCard's fixed
+  // slot - the card visibly overlapped/blocked the headline text on a
+  // real posted clip). HEADLINE_CHAR_WIDTH_EM is a rough estimate for
+  // this bold uppercase sans at 48px (same estimation technique as the
+  // carousel pipeline's estimateLines helper) - not pixel-exact, but
+  // paired with a real gap below it's enough to never collide again.
+  const HEADLINE_FONT_SIZE = headlineFontSize;
+  const HEADLINE_LINE_HEIGHT = HEADLINE_FONT_SIZE * 1.15;
+  const HEADLINE_WIDTH = 940;
+  const HEADLINE_CHAR_WIDTH_EM = 0.56;
+  const headlineText = extractText(headline);
+  const headlineLines = headlineLineCount ?? Math.max(
+    1,
+    Math.ceil((headlineText.length * HEADLINE_FONT_SIZE * HEADLINE_CHAR_WIDTH_EM) / HEADLINE_WIDTH)
+  );
+  const HEADLINE_BOTTOM = VIDEO_TOP - 24;
+  const headlineTopEdge = HEADLINE_BOTTOM - headlineLines * HEADLINE_LINE_HEIGHT;
+  // Real gap + a floor so the card can never climb high enough to crowd
+  // the brand logo (top:140, ~44px tall) even for an unusually long
+  // headline that wraps to 5+ lines.
+  const DEFINITION_CARD_GAP = 36;
+  const DEFINITION_CARD_BOTTOM_FLOOR = 240;
+  const definitionCardBottom = Math.max(DEFINITION_CARD_BOTTOM_FLOOR, headlineTopEdge - DEFINITION_CARD_GAP);
 
   return (
   <AbsoluteFill style={{ backgroundColor: "#000", opacity: contentOpacity }}>
@@ -114,8 +182,8 @@ export const ClipLaneVideo: React.FC<{
       <Img src={staticFile("brands/brand-asset-1/logo-mark.png")} style={{ height: 44, objectFit: "contain" }} />
     </div>
 
-    <div style={{ position: "absolute", left: 540, top: VIDEO_TOP - 24, transform: "translate(-50%, -100%)", textAlign: "center", width: 940 }}>
-      <div style={{ fontFamily: T.font, fontWeight: 900, fontSize: 48, lineHeight: 1.15, color: "#fff", textTransform: "uppercase" }}>{headline}</div>
+    <div style={{ position: "absolute", left: 540, top: HEADLINE_BOTTOM, transform: "translate(-50%, -100%)", textAlign: "center", width: HEADLINE_WIDTH }}>
+      <div style={{ fontFamily: T.font, fontWeight: 900, fontSize: HEADLINE_FONT_SIZE, lineHeight: 1.15, color: "#fff", textTransform: "uppercase" }}>{headline}</div>
     </div>
 
     {definitionCard && (
@@ -124,14 +192,18 @@ export const ClipLaneVideo: React.FC<{
           style={{
             position: "absolute",
             left: 540,
-            // Anchored ABOVE the headline in the top black zone (user
-            // direction 2026-07-14) - previously sat at the top of the
-            // video band; before that it collided with SpeakerTag at the
-            // bottom. Headline top edge is ~VIDEO_TOP-175 for 3 lines, so
-            // the card centers at 410 and stays clear of both headline
-            // and the brand logo (top:140).
-            top: 410,
-            transform: "translate(-50%, -50%)",
+            // Bottom-anchored (grows upward), computed from the ACTUAL
+            // headline's estimated height above, not a hardcoded guess -
+            // see the real-collision comment above this component's
+            // return statement for what broke and why.
+            top: definitionCardBottom,
+            transform: "translate(-50%, -100%)",
+            // maxWidth + wrapping (fixed 2026-07-27 - a long `def` sentence
+            // with the old nowrap+no-maxWidth combo rendered as one
+            // unbroken line that ran off both edges of the 1080-wide
+            // canvas instead of wrapping inside the card).
+            maxWidth: 900,
+            width: "max-content",
             padding: "20px 34px",
             borderRadius: 20,
             background: "rgba(10,10,10,0.85)",
@@ -139,11 +211,10 @@ export const ClipLaneVideo: React.FC<{
             border: `1.5px solid ${T.primary}88`,
             boxShadow: `0 0 20px ${T.primary}40, 0 10px 26px rgba(0,0,0,0.5)`,
             textAlign: "center",
-            whiteSpace: "nowrap",
           }}
         >
-          <div style={{ color: T.primary, fontFamily: T.font, fontWeight: 900, fontSize: 36, textTransform: "uppercase", letterSpacing: "0.03em" }}>{definitionCard.term}</div>
-          <div style={{ color: "rgba(255,255,255,0.8)", fontFamily: T.mono, fontSize: 22, marginTop: 6 }}>{definitionCard.def}</div>
+          <div style={{ color: T.primary, fontFamily: T.font, fontWeight: 900, fontSize: 36, textTransform: "uppercase", letterSpacing: "0.03em", whiteSpace: "nowrap" }}>{definitionCard.term}</div>
+          <div style={{ color: "rgba(255,255,255,0.8)", fontFamily: T.mono, fontSize: definitionCard.defFontSize ?? 22, marginTop: 6, lineHeight: 1.35 }}>{definitionCard.def}</div>
         </div>
       </Sequence>
     )}
@@ -174,6 +245,8 @@ export const ClipLaneVideo: React.FC<{
       fontSize={56}
       maxWidth={980}
       theme={T}
+      revealMode={captionRevealMode}
+      highlightActiveWord={captionHighlightActiveWord}
     />
 
     {overlays}

@@ -1,0 +1,417 @@
+[
+ {
+  "word": "Yeah.",
+  "start": 0.079,
+  "end": 0.319
+ },
+ {
+  "word": "And",
+  "start": 0.319,
+  "end": 0.48
+ },
+ {
+  "word": "people",
+  "start": 0.48,
+  "end": 0.72
+ },
+ {
+  "word": "tend",
+  "start": 0.72,
+  "end": 0.88
+ },
+ {
+  "word": "to",
+  "start": 0.88,
+  "end": 1.04
+ },
+ {
+  "word": "think",
+  "start": 1.04,
+  "end": 1.2
+ },
+ {
+  "word": "these",
+  "start": 1.2,
+  "end": 1.359
+ },
+ {
+  "word": "things",
+  "start": 1.359,
+  "end": 1.52
+ },
+ {
+  "word": "are",
+  "start": 1.52,
+  "end": 1.68
+ },
+ {
+  "word": "going",
+  "start": 1.68,
+  "end": 1.76
+ },
+ {
+  "word": "to",
+  "start": 1.76,
+  "end": 1.839
+ },
+ {
+  "word": "cost",
+  "start": 1.839,
+  "end": 2.64
+ },
+ {
+  "word": "20,",
+  "start": 2.64,
+  "end": 2.96
+ },
+ {
+  "word": "30,",
+  "start": 2.96,
+  "end": 3.359
+ },
+ {
+  "word": "$40,000.",
+  "start": 3.359,
+  "end": 4.48
+ },
+ {
+  "word": "They",
+  "start": 4.48,
+  "end": 4.64
+ },
+ {
+  "word": "will",
+  "start": 4.64,
+  "end": 4.799
+ },
+ {
+  "word": "at",
+  "start": 4.799,
+  "end": 4.96
+ },
+ {
+  "word": "some",
+  "start": 4.96,
+  "end": 5.119
+ },
+ {
+  "word": "point.",
+  "start": 5.119,
+  "end": 5.52
+ },
+ {
+  "word": "Yeah.",
+  "start": 5.52,
+  "end": 5.839
+ },
+ {
+  "word": "It's",
+  "start": 5.839,
+  "end": 6.079
+ },
+ {
+  "word": "going",
+  "start": 6.079,
+  "end": 6.16
+ },
+ {
+  "word": "to",
+  "start": 6.16,
+  "end": 6.24
+ },
+ {
+  "word": "need",
+  "start": 6.24,
+  "end": 6.4
+ },
+ {
+  "word": "to",
+  "start": 6.4,
+  "end": 6.559
+ },
+ {
+  "word": "go",
+  "start": 6.559,
+  "end": 6.72
+ },
+ {
+  "word": "through",
+  "start": 6.72,
+  "end": 6.88
+ },
+ {
+  "word": "the",
+  "start": 6.88,
+  "end": 7.119
+ },
+ {
+  "word": "scaling",
+  "start": 7.119,
+  "end": 7.52
+ },
+ {
+  "word": "and",
+  "start": 7.52,
+  "end": 7.76
+ },
+ {
+  "word": "have",
+  "start": 7.76,
+  "end": 8.0
+ },
+ {
+  "word": "100,000",
+  "start": 8.0,
+  "end": 8.48
+ },
+ {
+  "word": "robots",
+  "start": 8.48,
+  "end": 8.88
+ },
+ {
+  "word": "out",
+  "start": 8.88,
+  "end": 9.04
+ },
+ {
+  "word": "there",
+  "start": 9.04,
+  "end": 9.52
+ },
+ {
+  "word": "before",
+  "start": 9.52,
+  "end": 9.839
+ },
+ {
+  "word": "that",
+  "start": 9.839,
+  "end": 10.16
+ },
+ {
+  "word": "actually",
+  "start": 10.16,
+  "end": 10.799
+ },
+ {
+  "word": "is",
+  "start": 10.799,
+  "end": 11.04
+ },
+ {
+  "word": "real.",
+  "start": 11.04,
+  "end": 11.52
+ },
+ {
+  "word": "So",
+  "start": 11.52,
+  "end": 11.68
+ },
+ {
+  "word": "that's",
+  "start": 11.68,
+  "end": 11.839
+ },
+ {
+  "word": "a",
+  "start": 11.839,
+  "end": 12.079
+ },
+ {
+  "word": "dollar",
+  "start": 12.079,
+  "end": 12.24
+ },
+ {
+  "word": "an",
+  "start": 12.24,
+  "end": 12.48
+ },
+ {
+  "word": "hour.",
+  "start": 12.48,
+  "end": 12.88
+ },
+ {
+  "word": "These",
+  "start": 12.88,
+  "end": 13.119
+ },
+ {
+  "word": "people",
+  "start": 13.119,
+  "end": 13.359
+ },
+ {
+  "word": "are",
+  "start": 13.359,
+  "end": 13.52
+ },
+ {
+  "word": "being",
+  "start": 13.52,
+  "end": 13.76
+ },
+ {
+  "word": "paid",
+  "start": 13.76,
+  "end": 14.0
+ },
+ {
+  "word": "in",
+  "start": 14.0,
+  "end": 14.319
+ },
+ {
+  "word": "factories",
+  "start": 14.319,
+  "end": 14.799
+ },
+ {
+  "word": "currently",
+  "start": 14.799,
+  "end": 15.28
+ },
+ {
+  "word": "$40",
+  "start": 15.28,
+  "end": 15.76
+ },
+ {
+  "word": "an",
+  "start": 15.76,
+  "end": 16.0
+ },
+ {
+  "word": "hour.",
+  "start": 16.0,
+  "end": 16.559
+ },
+ {
+  "word": "Yeah.",
+  "start": 16.559,
+  "end": 16.96
+ },
+ {
+  "word": "Maybe",
+  "start": 16.96,
+  "end": 17.359
+ },
+ {
+  "word": "in",
+  "start": 17.359,
+  "end": 17.76
+ },
+ {
+  "word": "uh",
+  "start": 17.76,
+  "end": 18.0
+ },
+ {
+  "word": "some",
+  "start": 18.0,
+  "end": 18.319
+ },
+ {
+  "word": "other",
+  "start": 18.319,
+  "end": 18.64
+ },
+ {
+  "word": "countries",
+  "start": 18.64,
+  "end": 19.359
+ },
+ {
+  "word": "$10",
+  "start": 19.359,
+  "end": 19.76
+ },
+ {
+  "word": "an",
+  "start": 19.76,
+  "end": 20.079
+ },
+ {
+  "word": "hour,",
+  "start": 20.079,
+  "end": 20.64
+ },
+ {
+  "word": "but",
+  "start": 20.64,
+  "end": 20.799
+ },
+ {
+  "word": "let's",
+  "start": 20.799,
+  "end": 21.04
+ },
+ {
+  "word": "put",
+  "start": 21.04,
+  "end": 21.119
+ },
+ {
+  "word": "it",
+  "start": 21.119,
+  "end": 21.28
+ },
+ {
+  "word": "at",
+  "start": 21.28,
+  "end": 21.599
+ },
+ {
+  "word": "20",
+  "start": 21.599,
+  "end": 21.76
+ },
+ {
+  "word": "bucks",
+  "start": 21.76,
+  "end": 22.0
+ },
+ {
+  "word": "an",
+  "start": 22.0,
+  "end": 22.24
+ },
+ {
+  "word": "hour.",
+  "start": 22.24,
+  "end": 22.96
+ },
+ {
+  "word": "You've",
+  "start": 22.96,
+  "end": 23.28
+ },
+ {
+  "word": "got",
+  "start": 23.28,
+  "end": 23.599
+ },
+ {
+  "word": "90%",
+  "start": 23.599,
+  "end": 24.4
+ },
+ {
+  "word": "compression",
+  "start": 24.4,
+  "end": 24.88
+ },
+ {
+  "word": "in",
+  "start": 24.88,
+  "end": 25.2
+ },
+ {
+  "word": "cost",
+  "start": 25.2,
+  "end": 25.55
+ }
+]

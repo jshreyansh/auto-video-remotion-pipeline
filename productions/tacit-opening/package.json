@@ -1,0 +1,8 @@
+{
+  "name": "tacit-opening-production",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "render:tail": "remotion render tacit-opening.tsx TacitEditorialTail ../../out/tacit/tacit-editorial-tail-v1-hd.mp4 --codec h264 --crf 17 --audio-codec aac --concurrency 4"
+  }
+}

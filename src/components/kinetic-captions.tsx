@@ -43,6 +43,17 @@ export interface KineticCaptionProps {
   theme?: Partial<Theme>;
   /** Terminal-style: sharp corners, no blur/glow, left-aligned "> " prompt. */
   flat?: boolean;
+  /** How each line arrives in the standard (non-flat) style.
+   *  - "word" (default): words pop in one at a time, each on the frame it's
+   *    actually spoken — the karaoke look every existing clip renders today.
+   *  - "line": the whole phrase arrives as one block on the line's first
+   *    spoken word. Same typography and position; only the reveal differs.
+   * Added for the cycle-3 caption-style hook test (experiments/hook-test-log.json). */
+  revealMode?: "word" | "line";
+  /** Whether the word currently being spoken is tinted with the theme's
+   * primary color while the rest of the line sits in `theme.text`. True
+   * (default) matches every clip rendered before this prop existed. */
+  highlightActiveWord?: boolean;
 }
 
 const WORD_STAGGER = 4; // frames between each word's animation start (non-flat mode only)
@@ -129,6 +140,8 @@ export const KineticCaption: React.FC<KineticCaptionProps> = ({
   maxWidth = 880,
   theme: tp,
   flat = false,
+  revealMode = "word",
+  highlightActiveWord = true,
 }) => {
   const t = { ...GLASS_THEME, ...tp };
   const frame = useCurrentFrame();
@@ -231,6 +244,12 @@ export const KineticCaption: React.FC<KineticCaptionProps> = ({
     (acc, revealFrame, i) => (localFrame >= revealFrame ? i : acc),
     0,
   );
+  // "line" mode collapses the per-word stagger to a single shared reveal at
+  // the line's own start, so every word springs in together. Line switching
+  // still comes from the real word timings above - only the within-line
+  // stagger is removed, not the speech sync.
+  const revealFrames =
+    revealMode === "line" ? current.words.map(() => 0) : current.wordRevealFrames;
 
   return (
     <div
@@ -247,7 +266,7 @@ export const KineticCaption: React.FC<KineticCaptionProps> = ({
       }}
     >
       {current.words.map((word, i) => {
-        const wordFrame = localFrame - current.wordRevealFrames[i];
+        const wordFrame = localFrame - revealFrames[i];
         const progress = wordFrame < 0 ? 0 : spring({ frame: wordFrame, fps, config: SPRING_CONFIG });
         const opacity = interpolate(progress, [0, 1], [0, 1], {
           extrapolateLeft: "clamp",
@@ -267,7 +286,7 @@ export const KineticCaption: React.FC<KineticCaptionProps> = ({
               // t.text, not hardcoded white: every dark theme's text IS
               // white (identical output), but light themes (PAPER) need
               // ink here - white-on-cream was unreadable.
-              color: isActive ? t.primary : t.text,
+              color: isActive && highlightActiveWord ? t.primary : t.text,
               WebkitTextStroke: `${strokeWidth}px ${strokeColor}`,
               paintOrder: "stroke fill",
               opacity,

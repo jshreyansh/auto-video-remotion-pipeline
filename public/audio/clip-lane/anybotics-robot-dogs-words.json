@@ -1,0 +1,727 @@
+[
+ {
+  "word": "Clearly,",
+  "start": 0.3,
+  "end": 0.86
+ },
+ {
+  "word": "China",
+  "start": 0.86,
+  "end": 1.18
+ },
+ {
+  "word": "has",
+  "start": 1.18,
+  "end": 1.579
+ },
+ {
+  "word": "done",
+  "start": 1.579,
+  "end": 1.9
+ },
+ {
+  "word": "demonstrations",
+  "start": 1.9,
+  "end": 2.62
+ },
+ {
+  "word": "of",
+  "start": 2.62,
+  "end": 2.86
+ },
+ {
+  "word": "these",
+  "start": 2.86,
+  "end": 3.5
+ },
+ {
+  "word": "same",
+  "start": 3.5,
+  "end": 3.819
+ },
+ {
+  "word": "type",
+  "start": 3.819,
+  "end": 4.06
+ },
+ {
+  "word": "of,",
+  "start": 4.06,
+  "end": 4.86
+ },
+ {
+  "word": "you",
+  "start": 4.86,
+  "end": 5.02
+ },
+ {
+  "word": "know,",
+  "start": 5.02,
+  "end": 5.259
+ },
+ {
+  "word": "four-legged",
+  "start": 5.259,
+  "end": 5.98
+ },
+ {
+  "word": "robots",
+  "start": 5.98,
+  "end": 6.46
+ },
+ {
+  "word": "with",
+  "start": 6.46,
+  "end": 6.86
+ },
+ {
+  "word": "guns",
+  "start": 6.86,
+  "end": 7.18
+ },
+ {
+  "word": "on",
+  "start": 7.18,
+  "end": 7.42
+ },
+ {
+  "word": "them.",
+  "start": 7.42,
+  "end": 8.3
+ },
+ {
+  "word": "And",
+  "start": 8.3,
+  "end": 8.54
+ },
+ {
+  "word": "obviously",
+  "start": 8.54,
+  "end": 8.939
+ },
+ {
+  "word": "with",
+  "start": 8.939,
+  "end": 9.18
+ },
+ {
+  "word": "AI,",
+  "start": 9.18,
+  "end": 9.66
+ },
+ {
+  "word": "these",
+  "start": 9.66,
+  "end": 9.98
+ },
+ {
+  "word": "Terminator",
+  "start": 9.98,
+  "end": 10.62
+ },
+ {
+  "word": "scenarios",
+  "start": 10.62,
+  "end": 11.579
+ },
+ {
+  "word": "are",
+  "start": 11.579,
+  "end": 11.819
+ },
+ {
+  "word": "here.",
+  "start": 11.819,
+  "end": 12.46
+ },
+ {
+  "word": "Yeah,",
+  "start": 12.46,
+  "end": 12.78
+ },
+ {
+  "word": "they're",
+  "start": 12.78,
+  "end": 13.02
+ },
+ {
+  "word": "being",
+  "start": 13.02,
+  "end": 13.259
+ },
+ {
+  "word": "built",
+  "start": 13.259,
+  "end": 13.5
+ },
+ {
+  "word": "in",
+  "start": 13.5,
+  "end": 13.66
+ },
+ {
+  "word": "China",
+  "start": 13.66,
+  "end": 14.06
+ },
+ {
+  "word": "already.",
+  "start": 14.06,
+  "end": 14.62
+ },
+ {
+  "word": "Yeah,",
+  "start": 14.62,
+  "end": 14.939
+ },
+ {
+  "word": "we've",
+  "start": 14.939,
+  "end": 15.259
+ },
+ {
+  "word": "seen",
+  "start": 15.259,
+  "end": 15.5
+ },
+ {
+  "word": "drones",
+  "start": 15.5,
+  "end": 15.9
+ },
+ {
+  "word": "on",
+  "start": 15.9,
+  "end": 16.06
+ },
+ {
+  "word": "the",
+  "start": 16.06,
+  "end": 16.22
+ },
+ {
+  "word": "battlefield",
+  "start": 16.22,
+  "end": 16.62
+ },
+ {
+  "word": "in",
+  "start": 16.62,
+  "end": 16.86
+ },
+ {
+  "word": "Ukraine.",
+  "start": 16.86,
+  "end": 18.06
+ },
+ {
+  "word": "Norway",
+  "start": 18.06,
+  "end": 18.54
+ },
+ {
+  "word": "is",
+  "start": 18.54,
+  "end": 18.939
+ },
+ {
+  "word": "not",
+  "start": 18.939,
+  "end": 19.34
+ },
+ {
+  "word": "far",
+  "start": 19.34,
+  "end": 19.66
+ },
+ {
+  "word": "away",
+  "start": 19.66,
+  "end": 19.98
+ },
+ {
+  "word": "from",
+  "start": 19.98,
+  "end": 20.3
+ },
+ {
+  "word": "Russia.",
+  "start": 20.3,
+  "end": 20.86
+ },
+ {
+  "word": "It's",
+  "start": 20.86,
+  "end": 21.42
+ },
+ {
+  "word": "it's",
+  "start": 21.42,
+  "end": 21.74
+ },
+ {
+  "word": "not",
+  "start": 21.74,
+  "end": 22.06
+ },
+ {
+  "word": "that",
+  "start": 22.06,
+  "end": 22.3
+ },
+ {
+  "word": "close,",
+  "start": 22.3,
+  "end": 22.62
+ },
+ {
+  "word": "but",
+  "start": 22.62,
+  "end": 22.86
+ },
+ {
+  "word": "it's",
+  "start": 22.86,
+  "end": 23.02
+ },
+ {
+  "word": "not",
+  "start": 23.02,
+  "end": 23.18
+ },
+ {
+  "word": "that",
+  "start": 23.18,
+  "end": 23.42
+ },
+ {
+  "word": "far",
+  "start": 23.42,
+  "end": 23.66
+ },
+ {
+  "word": "away",
+  "start": 23.66,
+  "end": 23.9
+ },
+ {
+  "word": "either.",
+  "start": 23.9,
+  "end": 24.54
+ },
+ {
+  "word": "How",
+  "start": 24.54,
+  "end": 24.78
+ },
+ {
+  "word": "do",
+  "start": 24.78,
+  "end": 24.86
+ },
+ {
+  "word": "you",
+  "start": 24.86,
+  "end": 25.02
+ },
+ {
+  "word": "think",
+  "start": 25.02,
+  "end": 25.34
+ },
+ {
+  "word": "about",
+  "start": 25.34,
+  "end": 27.18
+ },
+ {
+  "word": "the",
+  "start": 27.18,
+  "end": 27.5
+ },
+ {
+  "word": "fact",
+  "start": 27.5,
+  "end": 27.579
+ },
+ {
+  "word": "that",
+  "start": 27.579,
+  "end": 27.9
+ },
+ {
+  "word": "communist",
+  "start": 27.9,
+  "end": 28.46
+ },
+ {
+  "word": "countries",
+  "start": 28.46,
+  "end": 28.78
+ },
+ {
+  "word": "are",
+  "start": 28.78,
+  "end": 29.1
+ },
+ {
+  "word": "building",
+  "start": 29.1,
+  "end": 29.34
+ },
+ {
+  "word": "these",
+  "start": 29.34,
+  "end": 29.66
+ },
+ {
+  "word": "robots",
+  "start": 29.66,
+  "end": 30.379
+ },
+ {
+  "word": "that",
+  "start": 30.379,
+  "end": 30.62
+ },
+ {
+  "word": "have",
+  "start": 30.62,
+  "end": 30.86
+ },
+ {
+  "word": "weapons",
+  "start": 30.86,
+  "end": 31.18
+ },
+ {
+  "word": "on",
+  "start": 31.18,
+  "end": 31.34
+ },
+ {
+  "word": "them?",
+  "start": 31.34,
+  "end": 31.66
+ },
+ {
+  "word": "Yeah,",
+  "start": 31.66,
+  "end": 33.1
+ },
+ {
+  "word": "I",
+  "start": 33.1,
+  "end": 33.42
+ },
+ {
+  "word": "personally",
+  "start": 33.42,
+  "end": 33.98
+ },
+ {
+  "word": "don't",
+  "start": 33.98,
+  "end": 34.22
+ },
+ {
+  "word": "like",
+  "start": 34.22,
+  "end": 34.379
+ },
+ {
+  "word": "it.",
+  "start": 34.379,
+  "end": 34.54
+ },
+ {
+  "word": "I",
+  "start": 34.54,
+  "end": 34.699
+ },
+ {
+  "word": "hate",
+  "start": 34.699,
+  "end": 34.86
+ },
+ {
+  "word": "it.",
+  "start": 34.86,
+  "end": 35.18
+ },
+ {
+  "word": "I",
+  "start": 35.18,
+  "end": 35.259
+ },
+ {
+  "word": "think",
+  "start": 35.259,
+  "end": 35.42
+ },
+ {
+  "word": "it's",
+  "start": 35.42,
+  "end": 35.819
+ },
+ {
+  "word": "concerned,",
+  "start": 35.819,
+  "end": 36.3
+ },
+ {
+  "word": "right?",
+  "start": 36.3,
+  "end": 36.54
+ },
+ {
+  "word": "I",
+  "start": 36.54,
+  "end": 36.699
+ },
+ {
+  "word": "mean,",
+  "start": 36.699,
+  "end": 36.78
+ },
+ {
+  "word": "as",
+  "start": 36.78,
+  "end": 36.939
+ },
+ {
+  "word": "an",
+  "start": 36.939,
+  "end": 37.18
+ },
+ {
+  "word": "engineer,",
+  "start": 37.18,
+  "end": 37.42
+ },
+ {
+  "word": "you",
+  "start": 37.42,
+  "end": 37.66
+ },
+ {
+  "word": "should",
+  "start": 37.66,
+  "end": 37.819
+ },
+ {
+  "word": "have",
+  "start": 37.819,
+  "end": 37.98
+ },
+ {
+  "word": "pride,",
+  "start": 37.98,
+  "end": 38.379
+ },
+ {
+  "word": "right,",
+  "start": 38.379,
+  "end": 38.78
+ },
+ {
+  "word": "to",
+  "start": 38.78,
+  "end": 39.1
+ },
+ {
+  "word": "build",
+  "start": 39.1,
+  "end": 39.42
+ },
+ {
+  "word": "technology",
+  "start": 39.42,
+  "end": 39.98
+ },
+ {
+  "word": "for",
+  "start": 39.98,
+  "end": 40.22
+ },
+ {
+  "word": "good.",
+  "start": 40.22,
+  "end": 40.699
+ },
+ {
+  "word": "Defense",
+  "start": 40.699,
+  "end": 41.1
+ },
+ {
+  "word": "is",
+  "start": 41.1,
+  "end": 41.259
+ },
+ {
+  "word": "one",
+  "start": 41.259,
+  "end": 41.499
+ },
+ {
+  "word": "part.",
+  "start": 41.499,
+  "end": 42.06
+ },
+ {
+  "word": "The",
+  "start": 42.06,
+  "end": 42.3
+ },
+ {
+  "word": "active",
+  "start": 42.3,
+  "end": 42.62
+ },
+ {
+  "word": "attack,",
+  "start": 42.62,
+  "end": 42.939
+ },
+ {
+  "word": "putting",
+  "start": 42.939,
+  "end": 43.1
+ },
+ {
+  "word": "a",
+  "start": 43.1,
+  "end": 43.18
+ },
+ {
+  "word": "gun",
+  "start": 43.18,
+  "end": 43.34
+ },
+ {
+  "word": "on",
+  "start": 43.34,
+  "end": 43.42
+ },
+ {
+  "word": "it,",
+  "start": 43.42,
+  "end": 43.579
+ },
+ {
+  "word": "it's",
+  "start": 43.579,
+  "end": 43.819
+ },
+ {
+  "word": "just",
+  "start": 43.819,
+  "end": 43.98
+ },
+ {
+  "word": "risky.",
+  "start": 43.98,
+  "end": 44.62
+ },
+ {
+  "word": "These",
+  "start": 44.62,
+  "end": 44.939
+ },
+ {
+  "word": "technologies",
+  "start": 44.939,
+  "end": 45.579
+ },
+ {
+  "word": "getting",
+  "start": 45.579,
+  "end": 45.9
+ },
+ {
+  "word": "mature,",
+  "start": 45.9,
+  "end": 46.46
+ },
+ {
+  "word": "but",
+  "start": 46.46,
+  "end": 46.78
+ },
+ {
+  "word": "they're",
+  "start": 46.78,
+  "end": 47.02
+ },
+ {
+  "word": "not",
+  "start": 47.02,
+  "end": 47.18
+ },
+ {
+  "word": "that",
+  "start": 47.18,
+  "end": 47.42
+ },
+ {
+  "word": "mature",
+  "start": 47.42,
+  "end": 47.74
+ },
+ {
+  "word": "that",
+  "start": 47.74,
+  "end": 47.9
+ },
+ {
+  "word": "you",
+  "start": 47.9,
+  "end": 48.06
+ },
+ {
+  "word": "would",
+  "start": 48.06,
+  "end": 48.22
+ },
+ {
+  "word": "put",
+  "start": 48.22,
+  "end": 48.46
+ },
+ {
+  "word": "somebody",
+  "start": 48.46,
+  "end": 48.939
+ },
+ {
+  "word": "else",
+  "start": 48.939,
+  "end": 49.18
+ },
+ {
+  "word": "in",
+  "start": 49.18,
+  "end": 49.34
+ },
+ {
+  "word": "in",
+  "start": 49.34,
+  "end": 49.579
+ },
+ {
+  "word": "harm's",
+  "start": 49.579,
+  "end": 49.98
+ },
+ {
+  "word": "way.",
+  "start": 49.98,
+  "end": 50.46
+ },
+ {
+  "word": "Yeah,",
+  "start": 50.46,
+  "end": 50.6
+ }
+]

@@ -1,0 +1,767 @@
+[
+ {
+  "word": "I",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "would",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "like",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "to",
+  "start": 0,
+  "end": 0.05
+ },
+ {
+  "word": "remind",
+  "start": 0,
+  "end": 0.2
+ },
+ {
+  "word": "everybody",
+  "start": 0.2,
+  "end": 0.68
+ },
+ {
+  "word": "that",
+  "start": 0.68,
+  "end": 0.88
+ },
+ {
+  "word": "currently",
+  "start": 0.88,
+  "end": 1.32
+ },
+ {
+  "word": "on",
+  "start": 1.32,
+  "end": 1.48
+ },
+ {
+  "word": "the",
+  "start": 1.48,
+  "end": 1.64
+ },
+ {
+  "word": "iPhone",
+  "start": 1.64,
+  "end": 2.079
+ },
+ {
+  "word": "there",
+  "start": 2.079,
+  "end": 2.24
+ },
+ {
+  "word": "is",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "word": "an",
+  "start": 2.4,
+  "end": 2.56
+ },
+ {
+  "word": "open",
+  "start": 2.56,
+  "end": 2.88
+ },
+ {
+  "word": "AI",
+  "start": 2.88,
+  "end": 3.36
+ },
+ {
+  "word": "ask",
+  "start": 3.36,
+  "end": 3.64
+ },
+ {
+  "word": "chat",
+  "start": 3.64,
+  "end": 3.88
+ },
+ {
+  "word": "GPT",
+  "start": 3.88,
+  "end": 4.44
+ },
+ {
+  "word": "integration.",
+  "start": 4.44,
+  "end": 5.635
+ },
+ {
+  "word": "[laughter]",
+  "start": 5.635,
+  "end": 6.84
+ },
+ {
+  "word": "They",
+  "start": 6.84,
+  "end": 6.92
+ },
+ {
+  "word": "were",
+  "start": 6.92,
+  "end": 7.04
+ },
+ {
+  "word": "supposed",
+  "start": 7.04,
+  "end": 7.32
+ },
+ {
+  "word": "to",
+  "start": 7.32,
+  "end": 7.36
+ },
+ {
+  "word": "be",
+  "start": 7.36,
+  "end": 7.44
+ },
+ {
+  "word": "friends.",
+  "start": 7.44,
+  "end": 8.16
+ },
+ {
+  "word": "Yeah.",
+  "start": 8.16,
+  "end": 8.68
+ },
+ {
+  "word": "Buddy",
+  "start": 8.68,
+  "end": 8.94
+ },
+ {
+  "word": "buddy.",
+  "start": 8.94,
+  "end": 9.2
+ },
+ {
+  "word": "Really",
+  "start": 9.2,
+  "end": 9.52
+ },
+ {
+  "word": "awkward.",
+  "start": 9.52,
+  "end": 10.44
+ },
+ {
+  "word": "Yeah.",
+  "start": 10.44,
+  "end": 10.76
+ },
+ {
+  "word": "Oh,",
+  "start": 10.76,
+  "end": 11.12
+ },
+ {
+  "word": "but",
+  "start": 11.12,
+  "end": 11.32
+ },
+ {
+  "word": "then",
+  "start": 11.32,
+  "end": 11.52
+ },
+ {
+  "word": "this",
+  "start": 11.52,
+  "end": 11.76
+ },
+ {
+  "word": "morning,",
+  "start": 11.76,
+  "end": 12.72
+ },
+ {
+  "word": "don't",
+  "start": 12.72,
+  "end": 12.92
+ },
+ {
+  "word": "worry",
+  "start": 12.92,
+  "end": 13.12
+ },
+ {
+  "word": "everyone,",
+  "start": 13.12,
+  "end": 13.88
+ },
+ {
+  "word": "we",
+  "start": 13.88,
+  "end": 14.04
+ },
+ {
+  "word": "have",
+  "start": 14.04,
+  "end": 14.24
+ },
+ {
+  "word": "a",
+  "start": 14.24,
+  "end": 14.4
+ },
+ {
+  "word": "resolution",
+  "start": 14.4,
+  "end": 14.96
+ },
+ {
+  "word": "to",
+  "start": 14.96,
+  "end": 15.04
+ },
+ {
+  "word": "this",
+  "start": 15.04,
+  "end": 15.24
+ },
+ {
+  "word": "already.",
+  "start": 15.24,
+  "end": 16.68
+ },
+ {
+  "word": "Really?",
+  "start": 16.68,
+  "end": 17.0
+ },
+ {
+  "word": "Uh",
+  "start": 17.0,
+  "end": 17.36
+ },
+ {
+  "word": "yes,",
+  "start": 17.36,
+  "end": 17.68
+ },
+ {
+  "word": "hold",
+  "start": 17.68,
+  "end": 17.92
+ },
+ {
+  "word": "on.",
+  "start": 17.92,
+  "end": 18.4
+ },
+ {
+  "word": "Where",
+  "start": 18.4,
+  "end": 18.52
+ },
+ {
+  "word": "did",
+  "start": 18.52,
+  "end": 18.68
+ },
+ {
+  "word": "I",
+  "start": 18.68,
+  "end": 18.76
+ },
+ {
+  "word": "post",
+  "start": 18.76,
+  "end": 19.079
+ },
+ {
+  "word": "this?",
+  "start": 19.079,
+  "end": 19.76
+ },
+ {
+  "word": "Um",
+  "start": 19.76,
+  "end": 20.0
+ },
+ {
+  "word": "open",
+  "start": 20.0,
+  "end": 20.24
+ },
+ {
+  "word": "AI",
+  "start": 20.24,
+  "end": 20.44
+ },
+ {
+  "word": "says",
+  "start": 20.44,
+  "end": 20.64
+ },
+ {
+  "word": "it",
+  "start": 20.64,
+  "end": 20.76
+ },
+ {
+  "word": "has",
+  "start": 20.76,
+  "end": 20.88
+ },
+ {
+  "word": "seen",
+  "start": 20.88,
+  "end": 21.16
+ },
+ {
+  "word": "no",
+  "start": 21.16,
+  "end": 21.36
+ },
+ {
+  "word": "evidence",
+  "start": 21.36,
+  "end": 21.68
+ },
+ {
+  "word": "supporting",
+  "start": 21.68,
+  "end": 22.079
+ },
+ {
+  "word": "Apple's",
+  "start": 22.079,
+  "end": 22.36
+ },
+ {
+  "word": "trade",
+  "start": 22.36,
+  "end": 22.68
+ },
+ {
+  "word": "secret",
+  "start": 22.68,
+  "end": 23.0
+ },
+ {
+  "word": "theft",
+  "start": 23.0,
+  "end": 23.24
+ },
+ {
+  "word": "claims.",
+  "start": 23.24,
+  "end": 23.72
+ },
+ {
+  "word": "Oh.",
+  "start": 23.72,
+  "end": 24.12
+ },
+ {
+  "word": "They've",
+  "start": 24.12,
+  "end": 24.52
+ },
+ {
+  "word": "they've",
+  "start": 24.52,
+  "end": 24.72
+ },
+ {
+  "word": "investigated",
+  "start": 24.72,
+  "end": 25.36
+ },
+ {
+  "word": "themselves.",
+  "start": 25.36,
+  "end": 26.48
+ },
+ {
+  "word": "I've",
+  "start": 26.48,
+  "end": 26.92
+ },
+ {
+  "word": "conducted",
+  "start": 26.92,
+  "end": 28.12
+ },
+ {
+  "word": "an",
+  "start": 28.12,
+  "end": 28.2
+ },
+ {
+  "word": "investigation",
+  "start": 28.2,
+  "end": 28.56
+ },
+ {
+  "word": "[laughter]",
+  "start": 28.56,
+  "end": 28.76
+ },
+ {
+  "word": "an",
+  "start": 28.76,
+  "end": 28.84
+ },
+ {
+  "word": "investigation",
+  "start": 28.84,
+  "end": 29.52
+ },
+ {
+  "word": "and",
+  "start": 29.52,
+  "end": 29.68
+ },
+ {
+  "word": "found",
+  "start": 29.68,
+  "end": 29.88
+ },
+ {
+  "word": "nothing",
+  "start": 29.88,
+  "end": 30.24
+ },
+ {
+  "word": "wrong.",
+  "start": 30.24,
+  "end": 30.56
+ },
+ {
+  "word": "Oh,",
+  "start": 30.56,
+  "end": 30.64
+ },
+ {
+  "word": "that's",
+  "start": 30.64,
+  "end": 30.8
+ },
+ {
+  "word": "crazy.",
+  "start": 30.8,
+  "end": 31.64
+ },
+ {
+  "word": "Okay,",
+  "start": 31.64,
+  "end": 31.92
+ },
+ {
+  "word": "well.",
+  "start": 31.92,
+  "end": 32.36
+ },
+ {
+  "word": "This",
+  "start": 32.36,
+  "end": 32.56
+ },
+ {
+  "word": "is",
+  "start": 32.56,
+  "end": 32.84
+ },
+ {
+  "word": "ridiculous.",
+  "start": 32.84,
+  "end": 33.24
+ },
+ {
+  "word": "I",
+  "start": 33.24,
+  "end": 33.34
+ },
+ {
+  "word": "guess",
+  "start": 33.34,
+  "end": 33.44
+ },
+ {
+  "word": "they",
+  "start": 33.44,
+  "end": 33.52
+ },
+ {
+  "word": "can",
+  "start": 33.52,
+  "end": 33.68
+ },
+ {
+  "word": "just",
+  "start": 33.68,
+  "end": 34.32
+ },
+ {
+  "word": "They",
+  "start": 34.32,
+  "end": 34.4
+ },
+ {
+  "word": "can",
+  "start": 34.4,
+  "end": 34.52
+ },
+ {
+  "word": "just",
+  "start": 34.52,
+  "end": 34.92
+ },
+ {
+  "word": "This",
+  "start": 34.92,
+  "end": 35.0
+ },
+ {
+  "word": "is",
+  "start": 35.0,
+  "end": 35.12
+ },
+ {
+  "word": "a",
+  "start": 35.12,
+  "end": 35.2
+ },
+ {
+  "word": "company",
+  "start": 35.2,
+  "end": 35.64
+ },
+ {
+  "word": "that",
+  "start": 35.64,
+  "end": 36.04
+ },
+ {
+  "word": "stole",
+  "start": 36.04,
+  "end": 36.52
+ },
+ {
+  "word": "everything",
+  "start": 36.52,
+  "end": 37.08
+ },
+ {
+  "word": "but",
+  "start": 37.08,
+  "end": 37.2
+ },
+ {
+  "word": "they're",
+  "start": 37.2,
+  "end": 37.32
+ },
+ {
+  "word": "like,",
+  "start": 37.32,
+  "end": 37.52
+ },
+ {
+  "word": "\"Wait,",
+  "start": 37.52,
+  "end": 37.6
+ },
+ {
+  "word": "we",
+  "start": 37.6,
+  "end": 37.73
+ },
+ {
+  "word": "[laughter]",
+  "start": 37.73,
+  "end": 38.36
+ },
+ {
+  "word": "We",
+  "start": 38.36,
+  "end": 38.6
+ },
+ {
+  "word": "didn't",
+  "start": 38.6,
+  "end": 38.72
+ },
+ {
+  "word": "take",
+  "start": 38.72,
+  "end": 38.92
+ },
+ {
+  "word": "that",
+  "start": 38.92,
+  "end": 39.16
+ },
+ {
+  "word": "out.",
+  "start": 39.16,
+  "end": 40.84
+ },
+ {
+  "word": "Yeah,",
+  "start": 40.84,
+  "end": 41.0
+ },
+ {
+  "word": "we",
+  "start": 41.0,
+  "end": 41.16
+ },
+ {
+  "word": "literally",
+  "start": 41.16,
+  "end": 41.56
+ },
+ {
+  "word": "told",
+  "start": 41.56,
+  "end": 41.96
+ },
+ {
+  "word": "took",
+  "start": 41.96,
+  "end": 42.24
+ },
+ {
+  "word": "everything",
+  "start": 42.24,
+  "end": 42.92
+ },
+ {
+  "word": "but",
+  "start": 42.92,
+  "end": 43.04
+ },
+ {
+  "word": "we",
+  "start": 43.04,
+  "end": 43.12
+ },
+ {
+  "word": "didn't",
+  "start": 43.12,
+  "end": 43.2
+ },
+ {
+  "word": "But",
+  "start": 43.2,
+  "end": 43.32
+ },
+ {
+  "word": "guys,",
+  "start": 43.32,
+  "end": 43.56
+ },
+ {
+  "word": "we",
+  "start": 43.56,
+  "end": 43.64
+ },
+ {
+  "word": "already",
+  "start": 43.64,
+  "end": 43.84
+ },
+ {
+  "word": "built",
+  "start": 43.84,
+  "end": 44.08
+ },
+ {
+  "word": "so",
+  "start": 44.08,
+  "end": 44.32
+ },
+ {
+  "word": "many",
+  "start": 44.32,
+  "end": 44.52
+ },
+ {
+  "word": "things",
+  "start": 44.52,
+  "end": 44.76
+ },
+ {
+  "word": "on",
+  "start": 44.76,
+  "end": 44.84
+ },
+ {
+  "word": "the",
+  "start": 44.84,
+  "end": 44.92
+ },
+ {
+  "word": "things",
+  "start": 44.92,
+  "end": 45.16
+ },
+ {
+  "word": "we",
+  "start": 45.16,
+  "end": 45.28
+ },
+ {
+  "word": "stole.",
+  "start": 45.28,
+  "end": 45.56
+ },
+ {
+  "word": "Do",
+  "start": 45.56,
+  "end": 45.64
+ },
+ {
+  "word": "you",
+  "start": 45.64,
+  "end": 45.68
+ },
+ {
+  "word": "think",
+  "start": 45.68,
+  "end": 45.8
+ },
+ {
+  "word": "we",
+  "start": 45.8,
+  "end": 45.88
+ },
+ {
+  "word": "could",
+  "start": 45.88,
+  "end": 46.0
+ },
+ {
+  "word": "just",
+  "start": 46.0,
+  "end": 46.68
+ },
+ {
+  "word": "use",
+  "start": 46.68,
+  "end": 46.92
+ },
+ {
+  "word": "it",
+  "start": 46.92,
+  "end": 47.04
+ }
+]

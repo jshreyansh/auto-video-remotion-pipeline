@@ -1,0 +1,712 @@
+[
+ {
+  "word": "I",
+  "start": 0.02,
+  "end": 0.259
+ },
+ {
+  "word": "mean,",
+  "start": 0.259,
+  "end": 0.34
+ },
+ {
+  "word": "for",
+  "start": 0.34,
+  "end": 1.7
+ },
+ {
+  "word": "software",
+  "start": 1.7,
+  "end": 2.18
+ },
+ {
+  "word": "engineering,",
+  "start": 2.18,
+  "end": 2.739
+ },
+ {
+  "word": "we",
+  "start": 2.739,
+  "end": 3.06
+ },
+ {
+  "word": "already",
+  "start": 3.06,
+  "end": 3.379
+ },
+ {
+  "word": "have",
+  "start": 3.379,
+  "end": 4.42
+ },
+ {
+  "word": "a",
+  "start": 4.42,
+  "end": 4.739
+ },
+ {
+  "word": "situation",
+  "start": 4.739,
+  "end": 5.14
+ },
+ {
+  "word": "where",
+  "start": 5.14,
+  "end": 5.54
+ },
+ {
+  "word": "AI",
+  "start": 5.54,
+  "end": 5.94
+ },
+ {
+  "word": "is",
+  "start": 5.94,
+  "end": 6.18
+ },
+ {
+  "word": "better",
+  "start": 6.18,
+  "end": 6.499
+ },
+ {
+  "word": "than",
+  "start": 6.499,
+  "end": 7.78
+ },
+ {
+  "word": "at",
+  "start": 7.78,
+  "end": 7.94
+ },
+ {
+  "word": "least",
+  "start": 7.94,
+  "end": 8.34
+ },
+ {
+  "word": "90%",
+  "start": 8.34,
+  "end": 8.979
+ },
+ {
+  "word": "of",
+  "start": 8.979,
+  "end": 9.22
+ },
+ {
+  "word": "humans",
+  "start": 9.22,
+  "end": 10.58
+ },
+ {
+  "word": "um",
+  "start": 10.58,
+  "end": 10.82
+ },
+ {
+  "word": "at",
+  "start": 10.82,
+  "end": 11.22
+ },
+ {
+  "word": "writing",
+  "start": 11.22,
+  "end": 11.619
+ },
+ {
+  "word": "software.",
+  "start": 11.619,
+  "end": 12.9
+ },
+ {
+  "word": "90%",
+  "start": 12.9,
+  "end": 13.54
+ },
+ {
+  "word": "of",
+  "start": 13.54,
+  "end": 13.94
+ },
+ {
+  "word": "professional",
+  "start": 13.94,
+  "end": 14.499
+ },
+ {
+  "word": "software",
+  "start": 14.499,
+  "end": 14.9
+ },
+ {
+  "word": "engineers",
+  "start": 14.9,
+  "end": 15.3
+ },
+ {
+  "word": "at",
+  "start": 15.3,
+  "end": 15.54
+ },
+ {
+  "word": "writing",
+  "start": 15.54,
+  "end": 15.859
+ },
+ {
+  "word": "software.",
+  "start": 15.859,
+  "end": 17.14
+ },
+ {
+  "word": "And",
+  "start": 17.14,
+  "end": 17.379
+ },
+ {
+  "word": "I",
+  "start": 17.379,
+  "end": 17.54
+ },
+ {
+  "word": "mean,",
+  "start": 17.54,
+  "end": 17.7
+ },
+ {
+  "word": "really,",
+  "start": 17.7,
+  "end": 17.859
+ },
+ {
+  "word": "it's",
+  "start": 17.859,
+  "end": 18.02
+ },
+ {
+  "word": "getting",
+  "start": 18.02,
+  "end": 18.18
+ },
+ {
+  "word": "to",
+  "start": 18.18,
+  "end": 18.259
+ },
+ {
+  "word": "the",
+  "start": 18.259,
+  "end": 18.42
+ },
+ {
+  "word": "point",
+  "start": 18.42,
+  "end": 18.58
+ },
+ {
+  "word": "where",
+  "start": 18.58,
+  "end": 18.739
+ },
+ {
+  "word": "it'll",
+  "start": 18.739,
+  "end": 19.06
+ },
+ {
+  "word": "be",
+  "start": 19.06,
+  "end": 19.22
+ },
+ {
+  "word": "better",
+  "start": 19.22,
+  "end": 19.46
+ },
+ {
+  "word": "than",
+  "start": 19.46,
+  "end": 20.02
+ },
+ {
+  "word": "99%.",
+  "start": 20.02,
+  "end": 21.78
+ },
+ {
+  "word": "And",
+  "start": 21.78,
+  "end": 21.94
+ },
+ {
+  "word": "then",
+  "start": 21.94,
+  "end": 22.18
+ },
+ {
+  "word": "it'll",
+  "start": 22.18,
+  "end": 22.499
+ },
+ {
+  "word": "get",
+  "start": 22.499,
+  "end": 22.58
+ },
+ {
+  "word": "to",
+  "start": 22.58,
+  "end": 22.739
+ },
+ {
+  "word": "the",
+  "start": 22.739,
+  "end": 22.9
+ },
+ {
+  "word": "point",
+  "start": 22.9,
+  "end": 23.06
+ },
+ {
+  "word": "where",
+  "start": 23.06,
+  "end": 23.78
+ },
+ {
+  "word": "there's",
+  "start": 23.78,
+  "end": 24.099
+ },
+ {
+  "word": "just",
+  "start": 24.099,
+  "end": 24.259
+ },
+ {
+  "word": "no",
+  "start": 24.259,
+  "end": 24.499
+ },
+ {
+  "word": "way",
+  "start": 24.499,
+  "end": 24.66
+ },
+ {
+  "word": "to",
+  "start": 24.66,
+  "end": 24.82
+ },
+ {
+  "word": "compete.",
+  "start": 24.82,
+  "end": 25.46
+ },
+ {
+  "word": "It'll",
+  "start": 25.46,
+  "end": 25.78
+ },
+ {
+  "word": "it'll",
+  "start": 25.78,
+  "end": 26.02
+ },
+ {
+  "word": "get",
+  "start": 26.02,
+  "end": 26.18
+ },
+ {
+  "word": "to",
+  "start": 26.18,
+  "end": 26.259
+ },
+ {
+  "word": "what",
+  "start": 26.259,
+  "end": 26.42
+ },
+ {
+  "word": "I",
+  "start": 26.42,
+  "end": 26.58
+ },
+ {
+  "word": "call",
+  "start": 26.58,
+  "end": 26.739
+ },
+ {
+  "word": "Stockfish",
+  "start": 26.739,
+  "end": 27.379
+ },
+ {
+  "word": "level.",
+  "start": 27.379,
+  "end": 28.259
+ },
+ {
+  "word": "So",
+  "start": 28.259,
+  "end": 28.979
+ },
+ {
+  "word": "Stockfish,",
+  "start": 28.979,
+  "end": 30.02
+ },
+ {
+  "word": "so",
+  "start": 30.02,
+  "end": 30.34
+ },
+ {
+  "word": "Stockfish",
+  "start": 30.34,
+  "end": 30.82
+ },
+ {
+  "word": "is",
+  "start": 30.82,
+  "end": 30.979
+ },
+ {
+  "word": "the",
+  "start": 30.979,
+  "end": 31.14
+ },
+ {
+  "word": "chess",
+  "start": 31.14,
+  "end": 31.379
+ },
+ {
+  "word": "program",
+  "start": 31.379,
+  "end": 32.58
+ },
+ {
+  "word": "that",
+  "start": 32.58,
+  "end": 33.14
+ },
+ {
+  "word": "um",
+  "start": 33.14,
+  "end": 34.66
+ },
+ {
+  "word": "Stockfish",
+  "start": 34.66,
+  "end": 35.3
+ },
+ {
+  "word": "is",
+  "start": 35.3,
+  "end": 35.859
+ },
+ {
+  "word": "so",
+  "start": 35.859,
+  "end": 36.099
+ },
+ {
+  "word": "good",
+  "start": 36.099,
+  "end": 36.259
+ },
+ {
+  "word": "at",
+  "start": 36.259,
+  "end": 36.42
+ },
+ {
+  "word": "chess",
+  "start": 36.42,
+  "end": 37.14
+ },
+ {
+  "word": "that",
+  "start": 37.14,
+  "end": 37.859
+ },
+ {
+  "word": "you",
+  "start": 37.859,
+  "end": 38.02
+ },
+ {
+  "word": "know",
+  "start": 38.02,
+  "end": 38.82
+ },
+ {
+  "word": "it",
+  "start": 38.82,
+  "end": 38.9
+ },
+ {
+  "word": "it",
+  "start": 38.9,
+  "end": 39.14
+ },
+ {
+  "word": "will",
+  "start": 39.14,
+  "end": 40.739
+ },
+ {
+  "word": "easily",
+  "start": 40.739,
+  "end": 41.14
+ },
+ {
+  "word": "beat",
+  "start": 41.14,
+  "end": 41.46
+ },
+ {
+  "word": "Magnus",
+  "start": 41.46,
+  "end": 41.859
+ },
+ {
+  "word": "Carlson",
+  "start": 41.859,
+  "end": 42.34
+ },
+ {
+  "word": "or",
+  "start": 42.34,
+  "end": 42.58
+ },
+ {
+  "word": "anyone",
+  "start": 42.58,
+  "end": 43.619
+ },
+ {
+  "word": "uh",
+  "start": 43.619,
+  "end": 43.78
+ },
+ {
+  "word": "at",
+  "start": 43.78,
+  "end": 44.099
+ },
+ {
+  "word": "chess",
+  "start": 44.099,
+  "end": 45.3
+ },
+ {
+  "word": "um",
+  "start": 45.3,
+  "end": 45.7
+ },
+ {
+  "word": "on",
+  "start": 45.7,
+  "end": 45.94
+ },
+ {
+  "word": "a",
+  "start": 45.94,
+  "end": 46.66
+ },
+ {
+  "word": "even",
+  "start": 46.66,
+  "end": 46.979
+ },
+ {
+  "word": "running",
+  "start": 46.979,
+  "end": 47.22
+ },
+ {
+  "word": "on",
+  "start": 47.22,
+  "end": 47.379
+ },
+ {
+  "word": "a",
+  "start": 47.379,
+  "end": 47.54
+ },
+ {
+  "word": "small",
+  "start": 47.54,
+  "end": 47.7
+ },
+ {
+  "word": "computer.",
+  "start": 47.7,
+  "end": 48.02
+ },
+ {
+  "word": "I",
+  "start": 48.02,
+  "end": 48.259
+ },
+ {
+  "word": "suspect",
+  "start": 48.259,
+  "end": 48.499
+ },
+ {
+  "word": "that",
+  "start": 48.499,
+  "end": 49.619
+ },
+ {
+  "word": "you",
+  "start": 49.619,
+  "end": 49.859
+ },
+ {
+  "word": "could",
+  "start": 49.859,
+  "end": 50.499
+ },
+ {
+  "word": "probably",
+  "start": 50.499,
+  "end": 50.9
+ },
+ {
+  "word": "run",
+  "start": 50.9,
+  "end": 51.06
+ },
+ {
+  "word": "Stockfish",
+  "start": 51.06,
+  "end": 51.619
+ },
+ {
+  "word": "on",
+  "start": 51.619,
+  "end": 51.78
+ },
+ {
+  "word": "your",
+  "start": 51.78,
+  "end": 51.94
+ },
+ {
+  "word": "phone",
+  "start": 51.94,
+  "end": 52.9
+ },
+ {
+  "word": "and",
+  "start": 52.9,
+  "end": 53.14
+ },
+ {
+  "word": "beat",
+  "start": 53.14,
+  "end": 53.46
+ },
+ {
+  "word": "Magnus",
+  "start": 53.46,
+  "end": 53.859
+ },
+ {
+  "word": "Carlson.",
+  "start": 53.859,
+  "end": 54.34
+ },
+ {
+  "word": "That's",
+  "start": 54.34,
+  "end": 54.58
+ },
+ {
+  "word": "how",
+  "start": 54.58,
+  "end": 54.739
+ },
+ {
+  "word": "good",
+  "start": 54.739,
+  "end": 54.82
+ },
+ {
+  "word": "it",
+  "start": 54.82,
+  "end": 54.979
+ },
+ {
+  "word": "is",
+  "start": 54.979,
+  "end": 55.06
+ },
+ {
+  "word": "at",
+  "start": 55.06,
+  "end": 55.3
+ },
+ {
+  "word": "chess",
+  "start": 55.3,
+  "end": 56.259
+ },
+ {
+  "word": "and",
+  "start": 56.259,
+  "end": 56.58
+ },
+ {
+  "word": "that's",
+  "start": 56.58,
+  "end": 56.82
+ },
+ {
+  "word": "how",
+  "start": 56.82,
+  "end": 56.979
+ },
+ {
+  "word": "good",
+  "start": 56.979,
+  "end": 57.22
+ },
+ {
+  "word": "AI",
+  "start": 57.22,
+  "end": 57.619
+ },
+ {
+  "word": "will",
+  "start": 57.619,
+  "end": 57.78
+ },
+ {
+  "word": "be",
+  "start": 57.78,
+  "end": 58.099
+ },
+ {
+  "word": "at",
+  "start": 58.099,
+  "end": 58.34
+ },
+ {
+  "word": "writing",
+  "start": 58.34,
+  "end": 58.66
+ },
+ {
+  "word": "software",
+  "start": 58.66,
+  "end": 59.01
+ }
+]
